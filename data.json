@@ -2,6 +2,16 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBISXhmcmdXS0l4TVBvYVBmZXU0WGJaM0VPdnNWamI4M0N4cWZhcHhMYXRHRXVuMXIwRk5NT3QtN3J6V3J5LTZ0OWJxdUVfYmZVVi1TaVVNUko4WWlub1YwUlJnMkxnVmR0UWRz?oc=5",
+        "headline": "연말 퇴직연금 자금, 여전채 수급 변수 될까?",
+        "summary": "",
+        "source": "비즈월드",
+        "published": "11/29 05:14",
+        "published_ts": 1795896840.0,
+        "tag": null,
+        "first_seen": 1795897834.0605142
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1iYU5qTTJBSW5SblV0emNzZVA4OWNCRkFmeU84MWJtWThkRENZOEtYWnJUSmRlNzdoZUx5WEhJUHdtQnFBbTBaU2laRExNbmpJLTdGa1R5QjhXZw?oc=5",
         "headline": "신용평가사 S&P, 프랑스 신용등급 전망 '부정적' 강등",
         "summary": "",
@@ -390,16 +400,6 @@
         "published_ts": 1795765527.0,
         "tag": null,
         "first_seen": 1795767327.7895472
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNLWdmTXJ0VHI5N3hvQlBBcEJJTUpsdnJDd296NnNZbW1zVWs4c2VhOFhiNUJ2RnREM0FfZHRITEF2OFAtX2JTVlpmWTNobmZiSnZPUmpSR1JiNHM?oc=5",
-        "headline": "국고채 금리 대체로 상승…3년물 연 3.685%",
-        "summary": "",
-        "source": "연합뉴스",
-        "published": "11/27 16:42",
-        "published_ts": 1795765347.0,
-        "tag": null,
-        "first_seen": 1795766447.4742339
       }
     ],
     "perpetual": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-11-29 05:15:47",
+  "updated_at": "2026-11-29 05:30:57",
   "yields": [
     {
       "label": "3년",
