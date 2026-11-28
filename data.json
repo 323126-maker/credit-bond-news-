@@ -1610,6 +1610,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMEVqQnAxalJqaGRXRXVINGpXUWJHLWZBMWNPbjVhRE5HYmRVNFoyUE92VkUzaWlBMEVZdXV1d1ktWWIzQ283cnhGSGxpeDBmWFZhNWV2OV9PajZlM2xOdTAwQkpTdTJZd1lySWNjQ2hINWNQeFJhb3hpVXVBMWhycG1VNUpkbnhi?oc=5",
+        "headline": "안전자산 벗은 엔화…日 가계 해외투자 10조 엔 돌파",
+        "summary": "",
+        "source": "글로벌이코노믹",
+        "published": "11/28 21:31",
+        "published_ts": 1795869114.0,
+        "tag": "JGB",
+        "first_seen": 1795869926.2840867
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQM2FrejBDNm9PeHZDaHBxQ1BRalI1R3Y1eFc2OHVLRFNNNkpDbDV4WEdYTUM2VzZZSUNEbllXeFZBUlBvb1pGYmRKVE1yZlNwZUwydlAxUW9GdnJwVHZnVkpVX1VzQnRna2x6WTZYQXVjT0laaEpBTmFpcWdDM204QTNncUxmalMt?oc=5",
         "headline": "닛케이지수 6만 엔 탈환 시도…엔화 160엔 방어선 시험대",
         "summary": "",
@@ -1618,6 +1628,16 @@
         "published_ts": 1795868719.0,
         "tag": "JGB",
         "first_seen": 1795869036.1554005
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOMzhoVzE0b3pzelI5M0ZIVTU2RDY1eDZRWV90UzhDTmhsUEI3T3NEcUFOR2pfYlFja0VNbjduUXRXZFQwZTZYTXp3TG9pQ3V3V1ZnMnNxRFBaVUlfNlpDRFYtNFFUS3lFZHpYSUZQelhXWGFOS0xkVDc2NlAzQ2R2cXo4cG1vcnRKMHBGTEg4RW1zOXRSaFRLX1VWdmFaSExnVVVMZkc5RVpRWGhZUzJEeDZDWXVzRmFubU9kNEFxanlIUTNjME50SG5BOXJFUHQyekpudHNXcVE2djhSU0dHUWNsb0dibzQ?oc=5",
+        "headline": "Stocks are chasing a rare buy signal as markets brace for a potential Fed hike: Chart of the Day",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "published": "11/28 21:05",
+        "published_ts": 1795867524.0,
+        "tag": "Fed",
+        "first_seen": 1795869926.2840867
       },
       {
         "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOR3ZxR3h1bE5iX2NxYVhYQjZHX2hETDM5X1p1cnFFOVpCVzNEbkREX3RQTVhLRWlLTVRvWHVZNEt3dURYTjR4WEpweUxZeEtIcWVEamNIQkFUVnRlMjVNcWFtSDdNbFVnWjMtSTNqT0w3NkJtdnFxUEp4ZFRKRW1UUUsyQ2ZBRFN4?oc=5",
@@ -1988,26 +2008,6 @@
         "published_ts": 1795776499.0,
         "tag": "JGB",
         "first_seen": 1795800634.0515242
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPam1jdHBnaVVtc21yZ0ZWam9FZzNHbm44VUlNZmk1Qk54MDlDWWhzWlB6SHM1V05TbXlIVHAxd1l6QllYNlJfTnFBVE5PQlBSalY5S2tXWTVtNzY1QU1ENFpuWGRBcmxWVHRfQ3RKc18wNGFHUjd2X0JyTFR4aXhoWHZ3RkFDMXlRcW1udF9LS3JYVkstUUprVFhhQzlhMThKbjFBNUxGd2RGUzQ?oc=5",
-        "headline": "US 30-year bond auction tails as demand disappoints for second straight day",
-        "summary": "",
-        "source": "investingLive",
-        "published": "11/27 19:30",
-        "published_ts": 1795775430.0,
-        "tag": "Strategist",
-        "first_seen": 1795779035.455477
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBaazVJdEg0cjVnczVqM0ttRFVpV0tOMkRFcVhkVllEcEFYNnZlUFpZYWhJUElZUzI0dHNMWjBHV005VnF6MFFRd1M5Rk0wM3dZdjdJS08xcVV5b0RvcS1naTY2Y1pHQVJTejJzTEhvV0VKOTZ4?oc=5",
-        "headline": "[亞증시-종합] 기술주 반등에 일제히 상승 |",
-        "summary": "",
-        "source": "연합인포맥스",
-        "published": "11/27 19:18",
-        "published_ts": 1795774690.0,
-        "tag": "JGB",
-        "first_seen": 1795778127.056821
       }
     ],
     "watchlist": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-11-28 21:30:56",
+  "updated_at": "2026-11-28 21:45:49",
   "yields": [
     {
       "label": "3년",
