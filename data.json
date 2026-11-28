@@ -2,6 +2,16 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1iYU5qTTJBSW5SblV0emNzZVA4OWNCRkFmeU84MWJtWThkRENZOEtYWnJUSmRlNzdoZUx5WEhJUHdtQnFBbTBaU2laRExNbmpJLTdGa1R5QjhXZw?oc=5",
+        "headline": "신용평가사 S&P, 프랑스 신용등급 전망 '부정적' 강등",
+        "summary": "",
+        "source": "파이낸셜뉴스",
+        "published": "11/29 03:24",
+        "published_ts": 1795890275.0,
+        "tag": null,
+        "first_seen": 1795892442.0797782
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA1enBZLVJQOE1pSjg3dm84cDFqc2hXZWJzYS0ybng0RWp4dVpURzRKYmNJVXd0WmkyU1ptbXRUeHB3M3FFanNyWGp5WFBaTzJTd0VuR3FPeVVTd1dXVGtCalVZSTg1Zw?oc=5",
         "headline": "젠슨 황 재등판에 월가 ‘경고음’…엔비디아, 기관 자금 이탈 위기",
         "summary": "",
@@ -390,16 +400,6 @@
         "published_ts": 1795765347.0,
         "tag": null,
         "first_seen": 1795766447.4742339
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5sNjJQaTUxYmlhZnJtYldwS0M1ampuY1pjM2xHYU5meE82QWQ5Qld3XzN3bjQwdTJNejUwZ2xhbTVFUW5rUWdxekZCQlNJQkladmxlbXdXSDEzMW0yb21lYWJIMjJGb19pZkFEdFVydnJHZw?oc=5",
-        "headline": "[증시-마감] 돌아온 외국인…코스피 兆단위 순매수에 4.3% 급등",
-        "summary": "",
-        "source": "KB Think",
-        "published": "11/27 16:14",
-        "published_ts": 1795763644.0,
-        "tag": null,
-        "first_seen": 1795769129.724434
       }
     ],
     "perpetual": [
@@ -1750,6 +1750,16 @@
         "first_seen": 1795882526.028896
       },
       {
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOUVPZndpcF82SF9qeGtnbGwxOEZhSlQzTVFBSGlZV2ZWZVBDdlZaLVFkNy1TVWhrczh3Vm13WFJKN2MxSjBxcWFGU3ZOdjB5VG53d1VUV3Y3MUhoWW1iekFSYVlQVW52WnMyS0hqSjR5QnFiSTJVc2owN3JobTBROXVrRi1RbE5uZWtNQ2ZzYXZnTEo0MWlZTnRCTzE3TE00bjJUUHJfeXpoWXhNaFNFdA?oc=5",
+        "headline": "Average U.S. 30-year mortgage rate eases to 7.21%, not far from 2026 high",
+        "summary": "",
+        "source": "The Dominion Post",
+        "published": "11/28 14:04",
+        "published_ts": 1795842289.0,
+        "tag": "Fed",
+        "first_seen": 1795892442.0797782
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBIcnVrX3Vnb29aWG1Pb3ZjdVlJeVhFV3k3bVJ0YkF6bk1Sa2lKSEhxWEJSdnItLTVUWnhBM2E3MFl1SFozTUJHZjFVRU80QzZPRlJlWFQxY1lJbjYtQnZaNS14TGRhMmRIcTlvZEFNMVhRcmc0WEE?oc=5",
         "headline": "US Third-Quarter GDP Revised Up to 4.3%; Inflation Still Above Target, Odds of a December Fed Rate Hike Near 99%",
         "summary": "",
@@ -1998,16 +2008,6 @@
         "published_ts": 1795789937.0,
         "tag": "Fed",
         "first_seen": 1795790726.4925349
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQN2syUWVhVDU4WjFsZmZ5eXgxTGZEdlpmdWZ0ektEQVA4TXhqbkk3X3hyeFZXT05USHlVMWd2Yno3WGFFY2syR1Y2LWRFb3UxZHFtQVMtS2YtUDNicnRrSEdlTVhBZlNCRHRGMndRbEVHZ3Fib1loZFFPNEEweE51MXFWS2pYVDJzSE9Hbzh3?oc=5",
-        "headline": "Chinese Bank Bond Spreads Jump After Huafa Payment Misses",
-        "summary": "",
-        "source": "Briefs Finance",
-        "published": "11/27 23:00",
-        "published_ts": 1795788000.0,
-        "tag": "Global",
-        "first_seen": 1795821326.324278
       }
     ],
     "watchlist": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-11-29 03:53:43",
+  "updated_at": "2026-11-29 04:01:06",
   "yields": [
     {
       "label": "3년",
