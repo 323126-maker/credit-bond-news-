@@ -404,6 +404,16 @@
     ],
     "perpetual": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFByRFF5SkltWV9maElvckRlYjYzVFhTQW5uVlctUXA1cnhLdHp6NmJIYjBnYlUzWGlOVnEtTWZCVWhaSmozMFJWY3pZTmRBR2ZzdHc?oc=5",
+        "headline": "금리부담에도 다시 후순위채 찍는 보험사…연말 자본확충 잰걸음",
+        "summary": "",
+        "source": "매일경제 마켓",
+        "published": "11/29 06:25",
+        "published_ts": 1795901100.0,
+        "tag": null,
+        "first_seen": 1795901674.9066238
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeVEwNHR3Q2xhakFDcjJsZ2VfdmpsQ0lLQXNOcER1Wl9rM2M2LWRObkgzZW1SUTlIOXhNRkxpeGM5alAxeDcwWUpqQkE4YVcxc01ZYXVPZTFWT0JlMHlKQ2wtSUF2eW9mZTl4VTJQMlRSb0tZc2FKb1Q4dEFEaThQQ3NrczgteDQ4NG1aN0ZOZ3rSAZYBQVVfeXFMTU1IdjB3bk52dWlhSmVRZ1dZRF90Uk5VamJyc0U2X2FqV2tQc0FxdW92Q2lSTkZsRzBWRXJ5TTEwa0xuLWpESW5hVjVocTNlREJlRy1OXzRmUnpuUUVnVkVtQ2FMWHVZVlFIWGRNaHBzanExMUtiSFVuYzJfUWZXVmhfekxYWllCaTJzaV9pakJxV2dBWVl3?oc=5",
         "headline": "매출 전망 상향 조정이 NEXTDC(ASX:NXT)의 투자 매력도를 바꾸고 있는가?",
         "summary": "",
@@ -792,16 +802,6 @@
         "published_ts": 1795591440.0,
         "tag": null,
         "first_seen": 1795755642.5726752
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1LVXRnaXc0eERkeC1nQTNGdng0emVjeHJjOW1BTUNnazMxVFVzMG5QY3ZQQjBXR3FiNVFZV3ZydG9NUjVDOFZFTFoyTlF6Tzg2OVFKLW5qNlVYYjJEcUJpQzcwbFhIQjVKMFg4?oc=5",
-        "headline": "후순위채 발행 나선 KB손보, 킥스 비율 끌어올린다",
-        "summary": "",
-        "source": "비즈워치",
-        "published": "11/25 15:51",
-        "published_ts": 1795589462.0,
-        "tag": null,
-        "first_seen": 1795590039.7477458
       }
     ],
     "policy": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-11-29 06:31:00",
+  "updated_at": "2026-11-29 06:34:55",
   "yields": [
     {
       "label": "3년",
