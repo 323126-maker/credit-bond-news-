@@ -1610,6 +1610,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBVSHRYY1hJWlVwX3FJd3hJN0x1Mmx0VlFNY19zaHZSdVh0THNaUG82NUpjV2xZMm9qNl9zRV80Z1N0emQyY2wwLVBnWG5ZX3FGTnFVTmlXTE1ZZVpVT1Zzc1N1bE1kdw?oc=5",
+        "headline": "엔화 더 내릴까?…日 금리 인상 기대에 12월 외환시장 촉각",
+        "summary": "",
+        "source": "제민일보",
+        "published": "11/29 02:40",
+        "published_ts": 1795887614.0,
+        "tag": "JGB",
+        "first_seen": 1795887926.4117324
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOcWdjWDVyc1dybjVJbWYwTVp3T3JKaXgyU0JaclZFUVVwTmJKcXYyYWZaQ1k4V192djlZdEQ0YXFnNmFqeFppd21MQ2pnSGQ3b3VvUUR2OVdLM1pkN2NWM3FkeHRGVHZVdW9TUHV3QjA0UVNDYm44X21kOGxfaXNkdWxwU2JjZE50TWFFdG9nY1FLT3VIeFhEVUxNWTA1X3JXLV95MkF1SjJ2NVVBQXY3YVVjdTdnd0duaWFYRFdjMFd4RERBajg3WmZELVVha3B5Y2hOang0MTFRa203emYtM0w1VFlOdllPQmotUEs1NkY2Xzl0a19z?oc=5",
         "headline": "The Cost of Insuring SpaceX and Oracle Against Default Just Hit Record Highs. Wall Street Is Pricing Their Debt Like Junk.",
         "summary": "",
@@ -1678,6 +1688,16 @@
         "published_ts": 1795867524.0,
         "tag": "Fed",
         "first_seen": 1795869926.2840867
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPY3h5WkhNM3FNOWJ1NXFDcFZhbThicE1wVDh4TTV0OG9FSE1pc3RnWTZLQVVyS0ZydkNzRFJXUElQemRVNG1hcjJBeGNXY2N0a2ZHSW9takdWZXJfY203bm82eEJQYW02aXBmeXBtS21rNW1rcjgwdEpBVENKcnFuVTZXUTMtdWgtalE1d3BtcTVsYmc5ZENWNXI4MWtNRFFjamhaeThjcUdrMS1PTmJ0bA?oc=5",
+        "headline": "Gold and Silver Crash? Mark Thornton Says the Fed Will Blink",
+        "summary": "",
+        "source": "Medium",
+        "published": "11/28 20:31",
+        "published_ts": 1795865461.0,
+        "tag": "Fed",
+        "first_seen": 1795887926.4117324
       },
       {
         "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8yZGQwbmxISTJXd19PV244LThDRV9rb1h4dWQ0MlR2QTRkN2tCQk0tUEpRcHg5SlhILW8xM3k5c2lOTEdqMGsyb1Vmc0hOMWZTbEUxQQ?oc=5",
@@ -1988,26 +2008,6 @@
         "published_ts": 1795785802.0,
         "tag": "Strategist",
         "first_seen": 1795885244.8924785
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNmppSkp4VUJrdF9RdjRjNm9uaF84YVJDbExRLVBHUUVTVmFkV2dsUV9Mb3I3aWpHZFJfUy1LZFNXN2NNaUlVR3lVSjZfT2pGcTVKMzFWZS05M3FxeDdwLTZ4LTl4OF9CZFRXMWQ5cWRDWkM2R2tXRU5YY09iVGpDS1Z2UXZUVW9PRjZSeDZPNFZsTlJOVjZyOGl6c09Kam4zaFVQaFR2bDVnZFRpNklINkd0TlM?oc=5",
-        "headline": "Why Investment-Grade Credit Spreads Widened to Their Worst Level Since March",
-        "summary": "",
-        "source": "kalkine.com",
-        "published": "11/27 22:05",
-        "published_ts": 1795784700.0,
-        "tag": "Global",
-        "first_seen": 1795856440.8410358
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQOWp1SnJRNWlGX1dTWWsxN2pCT1ZSaFpjUEJNNllUZnBmZWhXOU52TFQ2Mzg1SzA1eElIeXVwZ3hPc0hRTzhCbF9rdndQcFhqOE1jVFdaa0haMzNuV0d3d2doWXVabXRWbDlvU0FaLUY3VURjS21xei1NbE1malNJNWgzdEdyUWZIbG1LT2hIWVBTQld1ZWJkM3EycUJLb3FKdVU0OFBBd2dzS24xaW1IQU54b3VQdFV4U0ZnNWhhWXNmVXRGcnExTjBDUQ?oc=5",
-        "headline": "Week Ahead for FX, Bonds: Key Labor Data in Focus Ahead of Fed’s December Rate Decision",
-        "summary": "",
-        "source": "WSJ",
-        "published": "11/27 21:51",
-        "published_ts": 1795783860.0,
-        "tag": "Fed",
-        "first_seen": 1795803341.7512054
       }
     ],
     "watchlist": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-11-29 02:30:55",
+  "updated_at": "2026-11-29 02:45:49",
   "yields": [
     {
       "label": "3년",
