@@ -2,6 +2,16 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdDU5Y2kzdGItZVVHaUFfV0JpUTNsalZnT0RHaDJMMmM3Vm9UbGFpN1E4cUw3TkdxaUxhOC1YN3Z3b0FwMndQVTFCM19ZZUVlUGRYb0lhcU55S1pmYlRPUWlTZkZJMUlSYVNQWDI2cVJPRnFGRlZpNnlfc2VlN2RsRnZ6MmRiRktNaVRKWGtIS29CMGtxMzU1dmk4ZTFSYjFVYWFYaHlRSkp3M2REbm1FN2RxZmdUVnRzZEZoRTVGdU1kOWlkbmRhTDhzWUk2QUdSZlJPaHVnNA?oc=5",
+        "headline": "캐나다달러, G10 통화 중 중간 수준에서 보합…정책 기대 속 미 달러/캐나다달러 1.4220 부근 박스권",
+        "summary": "",
+        "source": "VT Markets",
+        "published": "11/29 18:30",
+        "published_ts": 1795944647.0,
+        "tag": null,
+        "first_seen": 1795945528.5007415
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE03cGZQT1BBVWFhdFpNSjdGSlhycGhvemViVWxUQWNJMk5BOFNPNktfZjhONXdpMk1DYS11NmZQWVNFT3VvY3RyVGF3ODBXVGg4NlpHTmxjdkh0UQ?oc=5",
         "headline": "주식·부동산 이어 채권까지…100원 단위로 24시간 거래 가능",
         "summary": "",
@@ -390,16 +400,6 @@
         "published_ts": 1795782736.0,
         "tag": null,
         "first_seen": 1795788043.1346805
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUV9OdUdNdEVDeFFDNVFnejVLVkF6SXJtQzdGR3o1amlqX3BBU0tGUXZpcUxfQjlraUZRM2ppNE9pR2NfQTVhRlpYMXVlaGN2NkhqbWI2bEdEYWo2MG0yNXpjOTFodl94V3RROWlMd3BldmR4TFhKZGhBTEhvQzQ4WEZMX3pZSGZQMXNTUVladUlUWGlWUGdSSFFWWTY3MDhwcXdOcC1iNGxQRjNU?oc=5",
-        "headline": "무디스, 베트남 신용 등급 Ba1로 상향 조정, 투자 수준에 근접",
-        "summary": "",
-        "source": "Laodong.vn",
-        "published": "11/27 21:08",
-        "published_ts": 1795781337.0,
-        "tag": null,
-        "first_seen": 1795786236.350067
       }
     ],
     "perpetual": [
@@ -1610,6 +1610,26 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPRWdtb2pBVkdiRXZfWWFIcE9nbG1JU1dBTkNkVW8zNm11SE5hWi1uSWR0QjNOaElNQUVhMFBhNHNFdk5saU9TMjZla0pDNG1qbWVvQVFvaVFtbWxoczAtOUJ2aWdTNVlGQWpDaEtYeklPMXktXzJpOVVLLVhWOHZJclBSTUp2dEU?oc=5",
+        "headline": "Goldman Sachs: Someone Forgot to Tell Credit About the Rally — A $705 Billion AI Debt Reckoning",
+        "summary": "",
+        "source": "The Dark Side Of The Boom",
+        "published": "11/29 18:30",
+        "published_ts": 1795944655.0,
+        "tag": "Global",
+        "first_seen": 1795945528.5007415
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOdHd0WTdmN1dnakQ4Vnp0TGp0WkFwRTBFNG5ZY0RMb2J0aF94dVAxaEhQRFBMZG54V0o4R0lhNUQwaDNrc3BPcDc1Q1RCTzkwYjFNanhvSzNWQlZjdXcySVNacjJLVXA4aDY5V3FMY1J5U0VReUdOdUV0M3JkMXVXR1hGb3lLODR2aHNXa3ZpRVBGbzNpcXIzNi1CN0RBcUtldlUybGIxaDVLeFduMUpLZFpYdmxBSG9yNFRZZnVUNGlBUnd5RFIwQ3VKRQ?oc=5",
+        "headline": "달러/엔 환율 160엔 근접에 엔화 지지…12월 일본은행 회의 앞두고 인상 베팅 확대",
+        "summary": "",
+        "source": "VT Markets",
+        "published": "11/29 18:30",
+        "published_ts": 1795944646.0,
+        "tag": "JGB",
+        "first_seen": 1795945528.5007415
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQSnRXYVI1eURxdTgtZXc3bWxCUUxHamFtYUZieEZOQ2d4OXhhNnZTd19qaEVQU2NXa2poZmYtbkpXU0JZZndIQkJLSy1WTDhEUVhmeXpmcHFHU1BEN2V0S3A1Q2cyazdyTFllSGRybUl4eGNaN2FCZWZSaHNIRnpKS211cEVJNmZLOE13aV9yZWR2a2xhNXBRdk9JckhJYmVHcUpTV2ZoZFNXeEN3YVo2T2E2cVpKRF93MkZzcDBqRF9lMThsWWR2LTd1TVFWX0JNMWdtQmZoaEY?oc=5",
         "headline": "도쿄 CPI 상승세 가속에 시장은 12월 일본은행 금리인상 반영…엔화는 위험선호 확대·유가 강세에 하락",
         "summary": "",
@@ -1618,6 +1638,16 @@
         "published_ts": 1795944583.0,
         "tag": "JGB",
         "first_seen": 1795944633.9707396
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbnFyLVE1RVQyZUJBYjU2QWhXdE4tdFFhOXFvV2JrZmY1LVBMa1VvcTVCR21QZTAtRmdESXN6OVRzS09yOE5FLVE4RU40ZWRHRS1FRkxBWVF4NHNPaUF0MkxDVURVb01zZV9NRDJnX0NWa28tbEtSTE1MS0lPbGFldWNSOEY1UVprTWJxaw?oc=5",
+        "headline": "뱅크오브아메리카가 꺼낸 180년 버블 차트, 다섯 번째 꼭대기 앞에서 현금을 쥐어야 하는 이유",
+        "summary": "",
+        "source": "네이버 프리미엄콘텐츠",
+        "published": "11/29 17:11",
+        "published_ts": 1795939860.0,
+        "tag": "JGB",
+        "first_seen": 1795945528.5007415
       },
       {
         "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQ0M5UGtOMHhRbVkzU2s3TnpDUHhQTFdtNWcyZGY1NTh2VzlKanFTNGNRekdWcm5xUWJIUlVPUmYxXzVHOEFrdld4cno5d0RHSkdXS2R3TTBxRDlfZUxMemFtd2FRcEVhZ01IY2JkcjV4TllOR1MtdmZsUXI5QnBuVC1UWGp0U3hyX2VFUDJEV2FYbHlZbVdieWl5RWdENTFUNjRnNTM0VzhTV1p5ZWhVOFJDdFdDVjFPLUpTQUtn?oc=5",
@@ -1978,36 +2008,6 @@
         "published_ts": 1795822706.0,
         "tag": "JGB",
         "first_seen": 1795940127.9870684
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQMTdObVFNbUNrMThCS2otRmRpVFJzandOblNPY3EtXzVuck1zOGcwRS1fd01CT2M2NzdlQ2pWRFFaekJnLUw4bFFKTUEtVHBVbTJuM1JGVXZpUTRfVGtZT3pFRGRic0otanlqNVM5WXd3a2hrNzVxdW9ndEpYOEZxdm1zUV9QWVBuTVJramdHbmdmMEhDX0ZUVXFWZUdjaFQ0SDlQN0JpN0kwZFlHRFRIT3ZqVHVqUU1CMXp3aVFTdTJvZjl1VEg2Qnc2NHQ4UFUwQm1qSnBZNzgxVE5xcFFYYkp2T3JZMkRXMzRURkEwZzN2SHBQYktZaWlZMNIB9AFBVV95cUxNRGQ3Y1pVb2o4dzhJOHpHVUJROExhaXEwMzNWYy16bnhieWthZVVjblJpVXlRQXNwTFlEUW5XVFdlOC1jQlZ5ZWN3QXA0aFhNS0EtNG1QblVNZXhmdGJBdFFQODdaYVpoRFJSTUJ1ZVVTMlhmd0c2Mzh5MS1QV1lNSXRZcFlVUFNkbUo4dW0zZFpJR2l2RjBWdnBLUG9nZGtpc0VzRXJHLXUxSnNDMmtORHE3YlZUSEpDQm15cFA3QTc0bzlteHJ3WEFxSE14cEYzRkJhNUZQTGV0OEZKaDR3VmlLdE5qMnplaWhmbFloOE13M3FU?oc=5",
-        "headline": "US Dollar rises, Bond treasury yields jump but Thanksgiving holiday fails to cheer Bitcoin",
-        "summary": "",
-        "source": "The Economic Times",
-        "published": "11/28 07:55",
-        "published_ts": 1795820119.0,
-        "tag": "Fed",
-        "first_seen": 1795895125.461249
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xclk0ME5HRXRuaUJTMFNWUXFZRnNGS3JtdzRld2I0cmtHaDJDNGZBazI2QXdZbU5MWWtnaEsxbnRzbUNaU3U0cTU4cTZiWmg0X0E?oc=5",
-        "headline": "“한은 금리 인상, 이제 시작일 뿐?”…다시 빨라진 글로벌 ‘긴축 시계’",
-        "summary": "",
-        "source": "매일경제 마켓",
-        "published": "11/28 07:52",
-        "published_ts": 1795819969.0,
-        "tag": "JGB",
-        "first_seen": 1795821326.324278
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5FS3JwQzV1c0tFZy1CVFJMTHJjZl9XM0JyY2xzNmk1dGZpMEtzNlhCUFhuRDFTQ2FrWUFFTTJWbFJBbGhkQU5HcEl2WXRBRVhxcU9CcQ?oc=5",
-        "headline": "Mid- to Long-Term Bonds Are the Key for Next Year as Fixed Income Regains Favor [Bite-Size Brief]",
-        "summary": "",
-        "source": "bloomingbit",
-        "published": "11/28 07:13",
-        "published_ts": 1795817627.0,
-        "tag": "Global",
-        "first_seen": 1795820438.8193498
       }
     ],
     "watchlist": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-11-29 18:30:55",
+  "updated_at": "2026-11-29 18:45:49",
   "yields": [
     {
       "label": "3년",
