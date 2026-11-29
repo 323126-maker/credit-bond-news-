@@ -896,6 +896,16 @@
         "first_seen": 1795730445.6224806
       },
       {
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9kTFl0a0V6MFN2dGR3ZXBiRV9wVm5tM1pvM0hkSjBLcmQtUEU3b0tmWGh2OG9yVUl4bHpkRllNU3A1OE83MU1JR3ZZREVqWU1yTjFhVUU2LXlSUnk3eXNR0gFfQVVfeXFMT2RMWXRrRXowU3Z0ZHdlcGJFX3BWbm0zWm8zSGRKMEtyZC1QRTdvS2ZYaHY4b3JVSXhsemRGWU1TcDU4TzcxTUlHdllERWpZTXJOMWFVRTYteVJSeTd5c1E?oc=5",
+        "headline": "금리 인상에 ‘불타기’한 ‘빚투’ 개미들, ‘영끌족’ 어쩌나",
+        "summary": "",
+        "source": "경향신문",
+        "published": "11/27 06:00",
+        "published_ts": 1795726800.0,
+        "tag": null,
+        "first_seen": 1795910443.4538949
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5hdjFnWDZOX0RpYUJ3NV9CN3ByMVVFdUZxVndxSTJwaTR3ZWFiaEU2eVNLUUVMVVQwOGU2djZlQ1VTWUVhQzJzZGdtd3FwTzREckltVjVmSW90c190OGRTejdoRmI?oc=5",
         "headline": "'금리 인상·매파적 점도표' 국고채 금리 대체로 상승...3년물 연 3.622%",
         "summary": "",
@@ -934,6 +944,16 @@
         "published_ts": 1795679113.0,
         "tag": null,
         "first_seen": 1795680042.294837
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBTN1lzcHR2OWFFdWg4ZXJwcUpXVHY1WkJBLVp5QllMdDlocjByME4wM1JZanlSR2xLa0Y0Um13LW5hbWM1ck5mSDVtWEg0MW5ydDA4Zk90Q0pwb1Z2X3ZnUzRUVQ?oc=5",
+        "headline": "기준금리 인상, 보험사에 호재일까…건전성 지표는 '갈림길'",
+        "summary": "",
+        "source": "톱데일리",
+        "published": "11/26 15:40",
+        "published_ts": 1795675200.0,
+        "tag": null,
+        "first_seen": 1795910443.4538949
       },
       {
         "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQjRyMy1UdHlEMXZhR1Bxb1A3NkxCdXJvQUlBQ1Y3LThoSkdrN25uQkp6dGhIWjR1UUhMaUlPaDFVa2FnRGJLTGRVRzNaaGxXSHQxNFk4eGJlRUliSmhrczRVWERnQjc5VDc1SUpPY3JCNkxiNDV3Y1p1aHBfcEhqZA?oc=5",
@@ -1184,26 +1204,6 @@
         "published_ts": 1795504637.0,
         "tag": null,
         "first_seen": 1795505434.067096
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5rcVFRcXRkNVZWRHQyZ0VxTkdyS0NXVlROajdMMjF3RlFtcUs4X1lVMi1MMWdvZXFEaE1GWVFUQUpjUzFqajhDY1pjU1dfb0dQYjZkaUxpMDZ1MXlKLUh3V2hBUldlZFdvWGFkWXZn?oc=5",
-        "headline": "엔비디아 CEO 젠슨 황 복귀, 시장 활력 재점화될까… 투자자들 여전히 신중론",
-        "summary": "",
-        "source": "민심뉴스",
-        "published": "11/24 16:00",
-        "published_ts": 1795503631.0,
-        "tag": null,
-        "first_seen": 1795504532.3046794
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE41aUU1NVItRTNmVUlPazJScjQ3TzY4V3hmWko5X3pYZUg2QWZTdXBhdTNSLUlRaWNvWEMtZThoTTNSM1JRZ2JxbEtoaXJlX0NNV3FZbTJ3R2ExT29XWkVVVW9fYk5XZFUtTDN4bkQ0eDQ?oc=5",
-        "headline": "한은 다시 긴축 나서나…채권시장 전문가 54% \"11월 기준금리 인상\" By EBN",
-        "summary": "",
-        "source": "Investing.com 한국어",
-        "published": "11/24 13:56",
-        "published_ts": 1795496160.0,
-        "tag": null,
-        "first_seen": 1795496447.9115849
       }
     ],
     "politics": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-11-29 08:45:56",
+  "updated_at": "2026-11-29 09:01:08",
   "yields": [
     {
       "label": "3년",
