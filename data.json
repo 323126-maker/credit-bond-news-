@@ -2,6 +2,16 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE03cGZQT1BBVWFhdFpNSjdGSlhycGhvemViVWxUQWNJMk5BOFNPNktfZjhONXdpMk1DYS11NmZQWVNFT3VvY3RyVGF3ODBXVGg4NlpHTmxjdkh0UQ?oc=5",
+        "headline": "주식·부동산 이어 채권까지…100원 단위로 24시간 거래 가능",
+        "summary": "",
+        "source": "한국경제",
+        "published": "11/29 17:58",
+        "published_ts": 1795942692.0,
+        "tag": null,
+        "first_seen": 1795943725.605454
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9qT2M2MTlmTklhNnBfQUFZX01GdWQtbnM1cmhDQ2RxQ3A3X3V2UUx5Q1ZwczROQ2pPR1phUVdhMUpodC1ZR2RTRVlZUm9OQVVVdFN1THJSVDRGQQ?oc=5",
         "headline": "1000원씩 회사채 쪼개 사고 24시간 거래…토큰증권이 바꿀 투자시장",
         "summary": "",
@@ -390,16 +400,6 @@
         "published_ts": 1795781337.0,
         "tag": null,
         "first_seen": 1795786236.350067
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4xYXNBUWRXOG1IdDBXc1VjS2FhbU1KemdKbC04UC01VnR2Wm8ydGxtcWNfaGNxWHVFcWRqV1ZuNGZoQkxjRnR0MGVYVlJjM3pEZXRtRGFzTjk2bVh2eml4b2pEbw?oc=5",
-        "headline": "“美 금리 동결이 더 위험”…채권전문가 9월 인상 보는 이유",
-        "summary": "",
-        "source": "쿠키뉴스",
-        "published": "11/27 20:06",
-        "published_ts": 1795777610.0,
-        "tag": null,
-        "first_seen": 1795842926.470307
       }
     ],
     "perpetual": [
@@ -1208,6 +1208,16 @@
     ],
     "politics": [
       {
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5LX0w0MUVNdFFON2U4VzJNUURER0hvMExZUk9scTdnekZWTGgtWUtqVmVGTFlQS1JXRVJUTlI4MGRoSWJkRUVMVi1fUml1M0phcWNRdHdMRWZ3QlhnMHZlSE1IVGExUXBQU0phX2tJY0l4UQ?oc=5",
+        "headline": "李대통령 \"취약계층 금융지원 규모 너무 작아…재정·금융권 역할 더 늘려야\"",
+        "summary": "",
+        "source": "KB Think",
+        "published": "11/29 17:47",
+        "published_ts": 1795942063.0,
+        "tag": null,
+        "first_seen": 1795943725.605454
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE56ZHR3UV9rdTVLSXAwSXhWa3FLaWVzYmhWRG5oVFYtc0h0ZjRreExmaWU4NnFWWDhVbTJObzN3S1Z4NzI5OFBqcGdJVGYyLVBtTE1QcVZNYzRjRERXS1hzU0JDMVNXQS1vSTFj?oc=5",
         "headline": "李대통령 \"R&D 성과 환수, 억까언론·반대정치 장애…욕먹어도 할 일 해야\"",
         "summary": "",
@@ -1596,16 +1606,6 @@
         "published_ts": 1795503439.0,
         "tag": null,
         "first_seen": 1795511729.3202732
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1SbUpXNTJNVHduVTdRTGVPQmluaXhFTXNQUHFqZVVjTVYyM0s1MGpHTHBsN3NWMWlTM3V0U3VMUWNkZEJicG42NkJISkVhT2dMTDVQVmZaTEpQYWRxaUpndNIBYEFVX3lxTE1SbUpXNTJNVHduVTdRTGVPQmluaXhFTXNQUHFqZVVjTVYyM0s1MGpHTHBsN3NWMWlTM3V0U3VMUWNkZEJicG42NkJISkVhT2dMTDVQVmZaTEpQYWRxaUpndA?oc=5",
-        "headline": "정부, 내년 경제 양극화 완화에 중점…국민 삶의 질 지표 개발(종합)",
-        "summary": "",
-        "source": "연합뉴스",
-        "published": "11/24 15:18",
-        "published_ts": 1795501092.0,
-        "tag": null,
-        "first_seen": 1795506327.9871688
       }
     ],
     "global_bond": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-11-29 18:01:01",
+  "updated_at": "2026-11-29 18:15:48",
   "yields": [
     {
       "label": "3년",
