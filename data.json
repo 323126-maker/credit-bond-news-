@@ -1610,6 +1610,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdzlPUHF5bHAyM3ZnXzVlb2sxU1BmQzRpTmJ2TDVSM29zdll6VVpscFdWYkhXSXNKdmh3U0NSM3V1b0ZsVUpOZFo4U1FyMmtyTnpZeEtWZFJrUzQ2Ukc2d0xtZmZ1UlZPMURqTHRWMEdXMTRTZmczZ2cxOFA3NFRnNmhnYXFkMFNFYWhDMjRNSEdMdk9UWWdvX005bFhCbjVZX0NJX01taDUzc1BUa3JLcVhjbVo5TjVvMmF4M0ZuY1lhaGk0clhN?oc=5",
+        "headline": "US Fed enters quiet period as policymakers see inflation broadening",
+        "summary": "",
+        "source": "www.thenationalnews.com",
+        "published": "11/30 02:27",
+        "published_ts": 1795973274.0,
+        "tag": "Fed",
+        "first_seen": 1795974325.4138951
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTm93ZXVIU2xkNzc0UE1lTTNNc3JGY05Pc3NIeWF4bWhER1hnR3RFMnE3WGdGOUZZempNREp2bTdVS1Q4NDNpUWxtdVk1LXNoSzVjR2ZXRWxKcUhDckFweWpLNkhuU05GLVJOaVh6c0ZHeEJfRmtoODdGcTFIZGxJekdOMnJTYl9FaTBz?oc=5",
         "headline": "Fidelity Total Bond ETF Q3 2026 Commentary",
         "summary": "",
@@ -1998,16 +2008,6 @@
         "published_ts": 1795880820.0,
         "tag": "Fed",
         "first_seen": 1795890633.8560874
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQY0stNlVRdWducFAxOFhXMG1aZTVXOTNvOGFNdVRjVEg0c1ZVRU11NGV1WmRIRnVHLVRFLXZJeHR0aGpFNEdJZ29KbXp0dXdXa1JtbWtXX0wwN0pIOVN4SWdscHZpc0hPNnVwQ0FjY1NLYmR1bFlLaVJEaWszaUctTndvZnpkQXg1VTlyanBNZzBSdUt5dHZ0NW93?oc=5",
-        "headline": "US rising debt may force Fed to reconsider monetary policy in 2026",
-        "summary": "",
-        "source": "Crypto Briefing",
-        "published": "11/28 23:37",
-        "published_ts": 1795876642.0,
-        "tag": "Fed",
-        "first_seen": 1795877126.486597
       }
     ],
     "watchlist": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-11-30 02:30:57",
+  "updated_at": "2026-11-30 02:45:47",
   "yields": [
     {
       "label": "3년",
