@@ -1610,6 +1610,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdkpHa1p0bmlrNDJLTXpaVWJCUTFFbmpOWFU4Qng2SGE1eGxvLXhQd0RLZXQ1TVNRRFVQbDczaWc3VVIteVhZZ0xSOFdMdWt6LVkwdy1NU0VRbElKR3Jhc1JpZjJBdXBvUkhrSFRpWUhaLVFNMXh6clBSRG5wbTNiNkVDNmswdEliRVkzRThOS0IwYlNqLWZCN0tRTEgzZHYwdEJlc2xzdFpmSF9EdmJ5MzUzMEtWbjhEcHN0SDhEVHY?oc=5",
+        "headline": "Japan's regional banks roiled by rising rates after three-decade lull",
+        "summary": "",
+        "source": "Nikkei Asia",
+        "published": "11/30 06:00",
+        "published_ts": 1795986000.0,
+        "tag": "JGB",
+        "first_seen": 1795987835.488242
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQ19BVG5GdktnS2syeFVtaUhWU3FFSnJUb013RFNJc2JOUWJET3VaMEoxeWh6VHhNdzhMcjREbFQzbjNUQ05jLUJacHRhZmdoLU9XcDQzUUx4dzJBVU5IWUlrd0V5alJFTDF5WDd6Z0RPMGljUU04VDZFM1RJTkdQeWRCWm8wSnRy?oc=5",
         "headline": "日銀 12월 인상 확률 70% 상회…경기 냉각 부작용 고심",
         "summary": "",
@@ -1998,16 +2008,6 @@
         "published_ts": 1795889902.0,
         "tag": "Global",
         "first_seen": 1795933835.1137657
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBVSHRYY1hJWlVwX3FJd3hJN0x1Mmx0VlFNY19zaHZSdVh0THNaUG82NUpjV2xZMm9qNl9zRV80Z1N0emQyY2wwLVBnWG5ZX3FGTnFVTmlXTE1ZZVpVT1Zzc1N1bE1kdw?oc=5",
-        "headline": "엔화 더 내릴까?…日 금리 인상 기대에 12월 외환시장 촉각",
-        "summary": "",
-        "source": "제민일보",
-        "published": "11/29 02:40",
-        "published_ts": 1795887614.0,
-        "tag": "JGB",
-        "first_seen": 1795887926.4117324
       }
     ],
     "watchlist": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-11-30 06:15:47",
+  "updated_at": "2026-11-30 06:30:56",
   "yields": [
     {
       "label": "3년",
