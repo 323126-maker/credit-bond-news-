@@ -1610,6 +1610,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRGQwOWNqcFoxVHRaQ0ZMMDZVZFBJV1dCWmlVZm1wUXBxUE5TRW5ua19MLVdVNS1nWW91SmN2dXBydTBhc05hNzNFQzV2cFFjb0pqM2JtQW1RWmtiQkVKYnFZY0hDT1dZU0NZcVVQRjlrbVNjYjVKZU4zRGFqdW41dHgyb01YcXdIMDFqejA0NUhDcUxXSUlDWVRjalFnR1JZSWRUREpab3JhY0VLUTBoWA?oc=5",
+        "headline": "S&P Revises France Outlook to Negative, Traders Watch 145 Basis-Point Bond Gap",
+        "summary": "",
+        "source": "KuCoin",
+        "published": "11/30 04:04",
+        "published_ts": 1795979079.0,
+        "tag": "Global",
+        "first_seen": 1795980635.2729623
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdzlPUHF5bHAyM3ZnXzVlb2sxU1BmQzRpTmJ2TDVSM29zdll6VVpscFdWYkhXSXNKdmh3U0NSM3V1b0ZsVUpOZFo4U1FyMmtyTnpZeEtWZFJrUzQ2Ukc2d0xtZmZ1UlZPMURqTHRWMEdXMTRTZmczZ2cxOFA3NFRnNmhnYXFkMFNFYWhDMjRNSEdMdk9UWWdvX005bFhCbjVZX0NJX01taDUzc1BUa3JLcVhjbVo5TjVvMmF4M0ZuY1lhaGk0clhN?oc=5",
         "headline": "US Fed enters quiet period as policymakers see inflation broadening",
         "summary": "",
@@ -1998,16 +2008,6 @@
         "published_ts": 1795882020.0,
         "tag": "Global",
         "first_seen": 1795884325.592026
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOUtaZTd6Y0ZhY09JRGd4TWxHUjIwQkZxZldKSkFMc01qQXBZalhiQ29BVk9xM1JEM2lIVkdHN2IyYnlKRTJldUxqZXNzZnZxWnhQTjZrZE8zTjlVQ0prNzVwcVpjMmtrVkk3VDc0U2JPeWVNYWJ3RGh5TlFoOVdZZEoyQzJnNDlyV211eE9fQk9ZWDlreW1tQ2FfZ2FWbW9NdVE?oc=5",
-        "headline": "The Week in Breakingviews: Sleeping agents",
-        "summary": "",
-        "source": "Breakingviews",
-        "published": "11/29 00:52",
-        "published_ts": 1795881167.0,
-        "tag": "JGB",
-        "first_seen": 1795894235.9830134
       }
     ],
     "watchlist": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-11-30 04:15:52",
+  "updated_at": "2026-11-30 04:30:57",
   "yields": [
     {
       "label": "3년",
