@@ -162,6 +162,16 @@
         "first_seen": 1795897834.0605142
       },
       {
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBaQ1BlZ3p0WUdVNjRneUpmcnVpdEtiTU1KemVPUmpJR0JtZWxlMTRTTTlyXzAzUVlpUVBLWWVDV0VWTWlNWXRXWVdpdDZkUEkyQkRpdk1SbmRrcWk5YTIzVG4yQVJ0SFlmakc5MVRLU0tzSF95OUtmMnp6OTlHdHc?oc=5",
+        "headline": "자체 토큰 담보로 유동성 절반 빼내…SKY 창업자의 대규모 대출, 신뢰 위기 촉발",
+        "summary": "",
+        "source": "PANews",
+        "published": "11/29 03:32",
+        "published_ts": 1795890744.0,
+        "tag": null,
+        "first_seen": 1795991434.3263237
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1iYU5qTTJBSW5SblV0emNzZVA4OWNCRkFmeU84MWJtWThkRENZOEtYWnJUSmRlNzdoZUx5WEhJUHdtQnFBbTBaU2laRExNbmpJLTdGa1R5QjhXZw?oc=5",
         "headline": "신용평가사 S&P, 프랑스 신용등급 전망 '부정적' 강등",
         "summary": "",
@@ -390,16 +400,6 @@
         "published_ts": 1795807386.0,
         "tag": null,
         "first_seen": 1795807836.892851
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1md0NCTHhpLWM1S3RHTmZGSW5DMVdYNzFVazVWRUd5YXdBUlVtMWgtY3BrLTFNMWZzYnJzaTJIYnktZEdPWnRiZGRMZDFUdmhtUUNFZDA4VFhUM1ExbDh2TVdzYmlwLUpGcmJqUjB3?oc=5",
-        "headline": "S&P, 스리랑카 신용등급 상향 조정",
-        "summary": "",
-        "source": "국제뉴스",
-        "published": "11/28 01:17",
-        "published_ts": 1795796234.0,
-        "tag": null,
-        "first_seen": 1795797035.7446449
       }
     ],
     "perpetual": [
@@ -1610,6 +1610,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE51eG1VSm44UlV3a2hULTM5VnplM2xlVnE1dTNDYXV6Y3MtMU5FR1ZvSWg1TjBrZVI3VGpfLUpBN0VjNVExUGEzSkdBbw?oc=5",
+        "headline": "[아침 경제 브리핑] 11월 30일…증안펀드 가동·상장폐지 기준 완화·주담대 증가 外 : 경제",
+        "summary": "",
+        "source": "재경일보",
+        "published": "11/30 07:01",
+        "published_ts": 1795989660.0,
+        "tag": "JGB",
+        "first_seen": 1795991434.3263237
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWWxMclFtTm9lc3R4RDZsVGs5SXNVQ2VLaFhvZk40Y2tWYUl0VnR5ZDEwN3prcG5FTEJJQm1WZGdIa0wyLXdpSEhwNTdnN3AtZmtpMjhzTnBzbC1SdmZkZkd1Zm1ISnRfbXZhNF9KUXhESkpQeDdYY0ZUYlh0V091ZlRwa3lMdnQ3d3pNaDM4ZW5CbzZzckRMS1VPU1FEVjNVTnJzSTlTQ2l0R0YwYkIyTjRobnhnZw?oc=5",
         "headline": "BlackRock Japan Upbeat on JGBs as Global Buyers Eye Lofty Yields",
         "summary": "",
@@ -1998,16 +2008,6 @@
         "published_ts": 1795919453.0,
         "tag": "Global",
         "first_seen": 1795919804.0131516
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcDNDcGxNRXgyRGZUQmlRVEVvLVRKV2JISlhZMnZBZ29fMVM3MS14eFNBUXhjcWhZQjFYMnBrd0NlNHZ0eG82ZEZiU1RFSDJNd2M3VWFLR29UUkxYUi1yUmxtRy1pZEVkY0ZGT3NvUW83UGhuNHZEal8xbzVqbzdUU1lfbGVFdGVENjY1N1UwYjNQekgtY2JrdVB5U0ItbnQxTXY3Mnp4cjdnVTBaZm04?oc=5",
-        "headline": "Diamond Hill Core Bond Strategy Q3 2026 Commentary (DHRIX)",
-        "summary": "",
-        "source": "Seeking Alpha",
-        "published": "11/29 09:20",
-        "published_ts": 1795911600.0,
-        "tag": "Global",
-        "first_seen": 1795913127.4787688
       }
     ],
     "watchlist": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-11-30 07:15:54",
+  "updated_at": "2026-11-30 07:30:55",
   "yields": [
     {
       "label": "3년",
