@@ -1208,6 +1208,16 @@
     ],
     "politics": [
       {
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE51UU1xYnc5OW50Y3VzXzNKRlFSWnM5cVJSYUh1RjdFYWdVODh3bmxNTG5mcHo3RlJGOVZrVk84eF93ZUhScnRMZTNzVVFXeE0yeThKTUdhbXhtVmthTzd2ZWN6QzkxNDBHMzhJdGNId9IBc0FVX3lxTE95aXgxckUxYlg4T19qdm9JOGduS2R4c3k5azFwOER2TlE4RHRPUVRsNDFxTUM0bnlPRG9RcjAxeVBBdnV5d2E1STRvbXh6SGxsWk43ZjRXVHdCTG9zRGxJMEQ0YnBPSlNOcDQ4TTNiMVo4Z3c?oc=5",
+        "headline": "李, R&D 지원 틀 바꾼다…정부도 지분 투자해 성공 이익 공유",
+        "summary": "",
+        "source": "데일리한국",
+        "published": "11/29 18:54",
+        "published_ts": 1795946091.0,
+        "tag": null,
+        "first_seen": 1795948236.157584
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBaVGNYSnFGUW1BbVlmR3psZlN3eGVGcVM2SklFR29weDctSWRvQUp6OUtLVVZWQUc3Y0pzYVdOWF9zYllIcnRITVdyNVEwWTRRbE01M1pxLVNDcHRLUTlZUTFSdkhqRmxDQUhlcG1Td045QQ?oc=5",
         "headline": "정부, 성과 공유하는 ‘투자형 R&D’ 내년 시동",
         "summary": "",
@@ -1596,16 +1606,6 @@
         "published_ts": 1795545600.0,
         "tag": null,
         "first_seen": 1795555836.692134
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8xYnJ5Um1vOGxYa2FkdThxT0diRUh5N1ItVGNHMWxTQkVobnc5SWxmcjdtZTZWenhFNTIxVzJzYzlQTmVKQ08wTW84eUNhcVpXeTRFVjljSQ?oc=5",
-        "headline": "정부 ‘국민 삶의 질 지표’ 개발… “경제 양극화 해소 집중”",
-        "summary": "",
-        "source": "서울신문",
-        "published": "11/24 17:57",
-        "published_ts": 1795510657.0,
-        "tag": null,
-        "first_seen": 1795514623.061688
       }
     ],
     "global_bond": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-11-29 19:15:50",
+  "updated_at": "2026-11-29 19:30:55",
   "yields": [
     {
       "label": "3년",
