@@ -42,6 +42,16 @@
         "first_seen": 1795959036.016025
       },
       {
+        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNWmtfMTFDT2stdlNGNE5FbHRSMG1yYmoxcW50WGUyTUQyZElpOWpiMXdQd3JESWRNaHBVY0h4QjhlbHV0MVFIRDZJWDlrcjU3Y1JSNUNBbkNyQ3FiQ0lPQmpaVEtGNm01c3FaMS0wM3N1Q2VNQ3I5cmlkZ2M3WDVSS0Jydkw4VGlYMTgxaHE0ZEM0UDlnSnZLVUh6Vlo5Wk44cE12ajN1N2F6VUllSG5JaGNKbzMxX0drZTB4dlJrRHJQM0JiNWdqV29mSmtHVl9KSlE?oc=5",
+        "headline": "달러·국채금리 상승에도 금값 3,650달러선 향해 반등…2주 연속 하락세 마감",
+        "summary": "",
+        "source": "VT Markets",
+        "published": "11/29 21:24",
+        "published_ts": 1795955048.0,
+        "tag": null,
+        "first_seen": 1795994133.4009652
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBPN3NFUWlUS3hZbmI3N2paMHBMX1lzeGNmd1pOM3FFdnJoV1VycEVQeXdJLVZ1RndHSWRtNUM0TzUtMWhvTUJWLTJicw?oc=5",
         "headline": "미래에셋·하나증권 내년 2월 회사채 토큰증권 발행 추진 : 금융",
         "summary": "",
@@ -390,16 +400,6 @@
         "published_ts": 1795815308.0,
         "tag": null,
         "first_seen": 1795817724.4799783
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE44NmFPMVZWdkhOeVlaOHJYWlJqSHJQdl85OG9CQTZsQmFHSWdDXzVtTmEzemVTRjVjT1dKVEJma1pZLUFrdFVEY3k1elo2V2NmSURvREt6M0JlQ0FmS0lScmtqVGl6VmNKOVpFLW9SdFBpZw?oc=5",
-        "headline": "[뉴욕채권] 블프 환호한 증시에 10년물 금리 8.8bp 상승",
-        "summary": "",
-        "source": "KB Think",
-        "published": "11/28 04:23",
-        "published_ts": 1795807386.0,
-        "tag": null,
-        "first_seen": 1795807836.892851
       }
     ],
     "perpetual": [
@@ -806,6 +806,16 @@
     ],
     "policy": [
       {
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB0R0ZqLVZycnFRa1p3UXVRVVNxY21VOGJRNVE5bjYwb2RuVlByZWlKYldyS2pnVThaSXo2OGI0SmhXVjkyQlNiV1U2UVZNdGNEeEI1TkhSY3VTUGIxSU1TZVFVdTVYLVphRkY1aWFfWndoZw?oc=5",
+        "headline": "[채권금리 POLL] 금통위 소화 속 제한적 반등 시도…3년 3.68%·10년 3.90%",
+        "summary": "",
+        "source": "KB Think",
+        "published": "11/30 08:00",
+        "published_ts": 1795993202.0,
+        "tag": null,
+        "first_seen": 1795994133.4009652
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1rR3BwLWptTHFEUGdMaXR2YVlPOXYzS0V4a2ZCZ0luT2xlWEs3U1oyWGJIRFBTUjJHYjdxM21rdDN2X2NnZzlOajBlcDhfMXdfa2Q0QTdLWmJhYURnYmgwRzZn?oc=5",
         "headline": "기준금리 3.25%, 더 올린다는데…김영익 \"내년 하반기 인하 가능성\"",
         "summary": "",
@@ -1194,16 +1204,6 @@
         "published_ts": 1795644822.0,
         "tag": null,
         "first_seen": 1795645845.4882228
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBjSTVsTVNhSXBzQzhPYkxLZFlSUEEzYl9VRmFPcWZWRDJpYTNHZzZPNlVleDYwNkNxcmluM3JYcWhrdUVJNU1XdmlVT0JYWHpES3c?oc=5",
-        "headline": "코스피 6% 폭락하자 채권시장으로?…금통위 전날 국고채 금리 일제히 하락",
-        "summary": "",
-        "source": "매일경제 마켓",
-        "published": "11/25 17:51",
-        "published_ts": 1795596682.0,
-        "tag": null,
-        "first_seen": 1795597242.3723204
       }
     ],
     "politics": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-11-30 08:01:03",
+  "updated_at": "2026-11-30 08:15:56",
   "yields": [
     {
       "label": "3년",
