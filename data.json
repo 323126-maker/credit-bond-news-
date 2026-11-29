@@ -806,6 +806,16 @@
     ],
     "policy": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5VdjgxWW9yOWFEdEdtb2pHaTNHX1U4TEJvNXliYnJtYmM0VmQyWERUSWFGM3BKVnhEMlJsMU9fbWVaZWpCRmZOZlVfblFfd28zUi1RSlprU2hOcjJWa1dJS9IBeEFVX3lxTE5kbHlacUlOTEVpQVF1Yi0zNE9Lenc0ekxYM2JjNDJFSHJnTC1nbUZPcEdTSHp0UVRhYjBwZjl4ckVMUTN2N2t1OGtHYm54a25EdHM4WVZUaVY3R1pDRzd1b0J2Mzc4TDJJMmlxNEpDYWVSREtiLWtlNg?oc=5",
+        "headline": "한국은행 금리 올렸지만…경제 전문가 \"내년 하반기 인하할 수 있다\"",
+        "summary": "",
+        "source": "뉴시스",
+        "published": "11/29 10:42",
+        "published_ts": 1795916530.0,
+        "tag": null,
+        "first_seen": 1795930236.4477367
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBISXhmcmdXS0l4TVBvYVBmZXU0WGJaM0VPdnNWamI4M0N4cWZhcHhMYXRHRXVuMXIwRk5NT3QtN3J6V3J5LTZ0OWJxdUVfYmZVVi1TaVVNUko4WWlub1YwUlJnMkxnVmR0UWRz?oc=5",
         "headline": "연말 퇴직연금 자금, 여전채 수급 변수 될까?",
         "summary": "",
@@ -1194,16 +1204,6 @@
         "published_ts": 1795534351.0,
         "tag": null,
         "first_seen": 1795535128.493694
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBBTzVCd3oteHVieTlDa2l0dlFnRVJDWEVJWnJ3eFczZHBsV3ZtNVI2UE5Ka1FNUTEyZnB2amJqVFVGLTVrdmhUV2VqOTZYellBTXc?oc=5",
-        "headline": "한국은행 금리 인상 전망, 11월 26일 기준금리 3.25% 가능성과 영향",
-        "summary": "",
-        "source": "EBC Financial Group",
-        "published": "11/24 22:13",
-        "published_ts": 1795526023.0,
-        "tag": null,
-        "first_seen": 1795536042.9770398
       }
     ],
     "politics": [
@@ -1610,6 +1610,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQ0M5UGtOMHhRbVkzU2s3TnpDUHhQTFdtNWcyZGY1NTh2VzlKanFTNGNRekdWcm5xUWJIUlVPUmYxXzVHOEFrdld4cno5d0RHSkdXS2R3TTBxRDlfZUxMemFtd2FRcEVhZ01IY2JkcjV4TllOR1MtdmZsUXI5QnBuVC1UWGp0U3hyX2VFUDJEV2FYbHlZbVdieWl5RWdENTFUNjRnNTM0VzhTV1p5ZWhVOFJDdFdDVjFPLUpTQUtn?oc=5",
+        "headline": "Nvidia’s Turbulent Week Exposes Bigger Risks For Markets, El-Erian Warns — ‘Incredible Volatility’",
+        "summary": "",
+        "source": "Stocktwits",
+        "published": "11/29 14:17",
+        "published_ts": 1795929476.0,
+        "tag": "Strategist",
+        "first_seen": 1795930236.4477367
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1EeEVieWJ2cnNjNjlYMGVZWURnSFZ1RTVZVTVfWmFCMEpEaXFPbkhlZ1RtWU5mUDZlYWtlYWFCeHpZN2d6NklqN2o3Y2JKOVNXMHRIUl9IZVNUeTQ5MmRiOUd6LVc3QkR1ekpUV2RQUG13dw?oc=5",
         "headline": "[채권-주간] 매파적 금통위 후 적정금리 찾기…커브 플랫 전망",
         "summary": "",
@@ -1998,16 +2008,6 @@
         "published_ts": 1795810653.0,
         "tag": "JGB",
         "first_seen": 1795811437.2427616
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSk91S1Z0dXZhaEM0Y1B4UUwwRFpyMmZpTTE2UmlDWkJFSWZpdjJHVDRtaXhDX2syNzN2WEJjTndRaUVTTGxiRlplYy1XeWVTalFKSTFVcGtVeGtDRnN0ZnlaMzNFNjZoblBJU2EtaUNRdTVVTURYZ0FGRkNzaTdfVHBIQmJxQUR4MzNVQWlTc0JKQQ?oc=5",
-        "headline": "Oil prices climb, bond yields rise as US-Iran ceasefire expires",
-        "summary": "",
-        "source": "DD News",
-        "published": "11/28 04:30",
-        "published_ts": 1795807816.0,
-        "tag": "JGB",
-        "first_seen": 1795831249.3104799
       }
     ],
     "watchlist": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-11-29 14:15:47",
+  "updated_at": "2026-11-29 14:30:55",
   "yields": [
     {
       "label": "3년",
