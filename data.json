@@ -1610,6 +1610,26 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxON2pvYXRnSzcxR1hRVTlQUWwtZ2ZXOHEzWnJVaWo3RFgxelNZSnV5YktmNlRTcTVnS2JJRVUyYy05WDJQLXNhcTlMRGhIX0JUZUpzRU5VZFlqSi1Sc2tyZ1pjY0pkVTM0ZDkxVThRZzI3SU5DcWltd1I5QUhITmtIcnczME1pY09NU0pfZHNWTkc0c3k4S2xaOXRUaS11bVNEdlpVUmR2UkVJaU0?oc=5",
+        "headline": "IG sees growth continuing in 2027, but rates may stay elevated",
+        "summary": "",
+        "source": "Mortgage Professional America",
+        "published": "11/30 19:37",
+        "published_ts": 1796035031.0,
+        "tag": "Global",
+        "first_seen": 1796035528.755702
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNaXR3U1lURlZ0VkJGOHdHUDNrZ1JxUUItOHZaSHRGdkFaMXpWVEdyU2hyWG5fcXY4UVVzaUpoaGpTM2NHX0pzREhyRjlJU0p3ek1nRTNVREVSNEhvdHQxR0J2X3hTTE0yYm00WVZacFVod2s1TU0xUkJDMDJUb0Npa1NNbzJ0MDFva1lSQUUtekdkbXBzUnJSQ1VJY2M1MVBpNE5wVlVHY0p4MEpZRGFVS0JpbV9mV0NsU2tzSkVCeVhxb2FYYWVqbE16WQ?oc=5",
+        "headline": "Worst November since 2018: Three things to know in Bitcoin this week",
+        "summary": "",
+        "source": "TradingView",
+        "published": "11/30 19:19",
+        "published_ts": 1796033997.0,
+        "tag": "Strategist",
+        "first_seen": 1796035528.755702
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWXgxVF9sUDdVVlVncHhEM2xjVlU4aEN5MzVJSV9Jb28zTG9ZM3RlMmE5NjBpTU83bUNYVHpEMk5iNnJLSlQ3NVlRazgyZjdrMzd2aTNwZ0lKZW1zWWVYZThzY29vVTl2eHhuRjRYU3hqd2R1b094ekM1YTNQbGJvVGdReEFMMFZkZHp2SGYwT1l5NnlBOEViWEN2STFFTUJHMEZSX3F0WlFXNVNGZmtMUWJVT0o?oc=5",
         "headline": "BNY Mellon Global Fixed Income Fund Q3 2026 Commentary (DHGAX)",
         "summary": "",
@@ -1988,26 +2008,6 @@
         "published_ts": 1796013180.0,
         "tag": "JGB",
         "first_seen": 1796013926.2991858
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdWZVOW5wR2gwX2JKUTFOX1V2bnd2YnV2TUlJNDNQX00tWDhIYVc1NmFjY0hmX0xuWlJkVnhFTWFwN0JHRU15MmloeTJCQ0hReXVpMWxiZlJqQkF0Q0ZYeXlvcTF5UHZxVHNxbWpISDBvcVZJSVlqUHNCUmxoU09YTXd6eTg2ZjlYcE4tblBVbXNKbXdnVVhqM3h1c3pudlZpUjJZ?oc=5",
-        "headline": "Cover Story: Beyond the AI hype, bonds quietly pay up",
-        "summary": "",
-        "source": "KLSE Screener",
-        "published": "11/30 13:30",
-        "published_ts": 1796013000.0,
-        "tag": "Global",
-        "first_seen": 1796013926.2991858
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8xZEFVU3BobTBseWsyNXFpSml2ckk0dE02cjliYkFIYl90OFZDV2hrSk9Xa0NOVmowdE84enlkR3NleXZKWGNHeWNsU2RKQzJ6aktZaUtvd28ydFNaREFHMEFSTmF4UXNrNTU0MnhQYTJiY0lxZDA3ZW5B?oc=5",
-        "headline": "Monopoly Round-Up: How the AI Bubble Put the Federal Reserve Into Crisis",
-        "summary": "",
-        "source": "BIG by Matt Stoller",
-        "published": "11/30 13:23",
-        "published_ts": 1796012602.0,
-        "tag": "Fed",
-        "first_seen": 1796033728.9422143
       }
     ],
     "watchlist": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-11-30 19:31:03",
+  "updated_at": "2026-11-30 19:45:51",
   "yields": [
     {
       "label": "3년",
