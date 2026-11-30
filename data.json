@@ -2,6 +2,16 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB5WW5sN05mWi1BTTBHTjhETkpJcjhKMEVTclAzSW5HQWVtbDNLOEZZZUV1cmRldEpOekphQk45UXB3WW1nYnU3MnpzUnlqY2t4MUlBT0FBTUtUUTNnMkxWNWdGMUFmMk91alI0Zg?oc=5",
+        "headline": "무디스, 베트남 국가신용등급 'Ba2→Ba1' 상향 조정…전망은 ‘안정적’ 제시",
+        "summary": "",
+        "source": "인사이드비나",
+        "published": "11/30 11:00",
+        "published_ts": 1796004000.0,
+        "tag": null,
+        "first_seen": 1796004936.8152623
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9vZW9CQlNWZ0liMzRCcXN1aUJJaGdJMlQxTGNNZnVpSlRUSUxNaFhJRk1CWHAyN1o4cnJVQ3FMZ0tndWhOZlhLbl9NZmhrbE42Mm5rYnNWZlBkZE1vVVMwSWRLaHM2Wk0yOHE4?oc=5",
         "headline": "美 스페이스X 59조 유동화채, A3에도 8%대 고금리 매겨진 까닭",
         "summary": "",
@@ -390,16 +400,6 @@
         "published_ts": 1795826400.0,
         "tag": null,
         "first_seen": 1795827639.5427296
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ic1BHUVFqdWFxdElUVV9vdm9lV0hVaGVtVGc2NVhZcENhLVhUbVdJWE1oWERIMHA0cmZGYlY1MWsyZHNDV21STkxKWVJrM1BKa2JxQkpGN1NQMTh1TjA4ddIBYEFVX3lxTE1ic1BHUVFqdWFxdElUVV9vdm9lV0hVaGVtVGc2NVhZcENhLVhUbVdJWE1oWERIMHA0cmZGYlY1MWsyZHNDV21STkxKWVJrM1BKa2JxQkpGN1NQMTh1TjA4dQ?oc=5",
-        "headline": "美 10년물 국채금리 8거래일 연속 하락 뒤 반등",
-        "summary": "",
-        "source": "연합뉴스",
-        "published": "11/28 09:39",
-        "published_ts": 1795826356.0,
-        "tag": null,
-        "first_seen": 1795865437.3201172
       }
     ],
     "perpetual": [
@@ -1610,6 +1610,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE10N2lEUmdlTkgxWEhRMmFIMDNIa2IweGQwUlhxRWlyTFVPOElPYzBXX2JpR3lFY3BmZzQ0VXAtWEdNME5BVm5meFRWal9DWWQx?oc=5",
+        "headline": "BOJ 총재, 12월 금리 인상 가능성 시사…시장 확률 80%",
+        "summary": "",
+        "source": "블루밍비트",
+        "published": "11/30 11:01",
+        "published_ts": 1796004078.0,
+        "tag": "JGB",
+        "first_seen": 1796004936.8152623
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5zY2Jna2ZlaHp5eHNTWTBlZnpGbmk5elo2b0ZNaUJ5Y0xCemlOMU5wTkQ2Qkx2b01hbW1jdnRORTI2emV4NWIzeDJ4Y1R5bm9fNTRQMW8wVDJXU2FHdlp1UWx6Z1VaWjJhOHNwSjJCVTZJZlU?oc=5",
         "headline": "일본 금리정책 '정상화' 넘어 긴축 바라봐, 엔캐리 청산 위험에도 내년 2.25% 전망",
         "summary": "",
@@ -1998,16 +2008,6 @@
         "published_ts": 1795944646.0,
         "tag": "JGB",
         "first_seen": 1795945528.5007415
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQSnRXYVI1eURxdTgtZXc3bWxCUUxHamFtYUZieEZOQ2d4OXhhNnZTd19qaEVQU2NXa2poZmYtbkpXU0JZZndIQkJLSy1WTDhEUVhmeXpmcHFHU1BEN2V0S3A1Q2cyazdyTFllSGRybUl4eGNaN2FCZWZSaHNIRnpKS211cEVJNmZLOE13aV9yZWR2a2xhNXBRdk9JckhJYmVHcUpTV2ZoZFNXeEN3YVo2T2E2cVpKRF93MkZzcDBqRF9lMThsWWR2LTd1TVFWX0JNMWdtQmZoaEY?oc=5",
-        "headline": "도쿄 CPI 상승세 가속에 시장은 12월 일본은행 금리인상 반영…엔화는 위험선호 확대·유가 강세에 하락",
-        "summary": "",
-        "source": "VT Markets",
-        "published": "11/29 18:29",
-        "published_ts": 1795944583.0,
-        "tag": "JGB",
-        "first_seen": 1795944633.9707396
       }
     ],
     "watchlist": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-11-30 11:01:21",
+  "updated_at": "2026-11-30 11:15:56",
   "yields": [
     {
       "label": "3년",
