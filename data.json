@@ -1610,6 +1610,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNYlhOR0gyeUFFZW5wRXRac29YOXZBMkZHOGdJWmF5UUJrQ0lYQWVnZGlzS2pTU3ZoY1pVVXNoVVpJRXJ3QVphMVVGY194RENGNHc2cTREc2ZjeVY2Slp6bzRkNGpnbkladjBuamRXZDk2OC15aFBkTkplQXpmVDFyTDgwRWZ2T2o3elpIRFY4VjRPN2FjZXl5ZEdpaXRROWc4bnZiMmlYZ1lPS0ZkbmJFSXNrUEJ0TUdDSWVrRDlmM2ZudjJIc0gwWVlR?oc=5",
+        "headline": "The Fed Is About to Raise Rates Again. There’s an $11 Trillion Problem That Comes With It",
+        "summary": "",
+        "source": "24/7 Wall St.",
+        "published": "11/30 21:32",
+        "published_ts": 1796041920.0,
+        "tag": "Strategist",
+        "first_seen": 1796042737.895381
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSHdPa3JLbFJnZ3RqdV9TdE9xcF9ScmZveDd0R20tUU9hSjVRNmNzVzFUb2pDYkg3YXVzRF9ydGRIMk1RTi1jcGZQZXN4UE9ud2gxZzVKdDBWN1RaMkF4ZkNFcXdFUUtSSGswemg2aWU2QWlBUzFsLVBKY1U2QzR1cGtLN25TYVdwbnk1S0psSU54XzA?oc=5",
         "headline": "The Fed's Next Hike Is Priced, The Dot Plot Is Not (OTCMKTS:TIPS)",
         "summary": "",
@@ -1820,6 +1830,16 @@
         "first_seen": 1796039127.0875344
       },
       {
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1ZZFFIR3pxN0ZiU2gtV2JEQm12M2R2M0dMWkZXMXBFTGFiT3YtOXBDRXF2MHFnd2ZYSUhiQWJpTl9ObnJ2enhlbkVFWWxUcC1kNG5rUDQ5WE1wUTNyd0VPYjJCMzBVYmtweUU3aGxCV1RYTi1KZExiaWxYaw?oc=5",
+        "headline": "Time for Warsh to be himself",
+        "summary": "",
+        "source": "The Business Times",
+        "published": "11/30 16:45",
+        "published_ts": 1796024700.0,
+        "tag": "Fed",
+        "first_seen": 1796042737.895381
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUjkzeXJCVURkenNBNG1uWFhFYjc4YnVJcUNGVjZLS01XM3NWNmN2SGNiWEtUTXNVbWpmeVh2eWVjZ1VwNTRobXIwZVlnaDIteUQyQjFZUFp2cFBublhQTFdMdEItXzdBYkExUzBmbktxQzk4SGJNY3duNjU1TDljVHBkdXk4ZGdscWxN?oc=5",
         "headline": "11월 30일 오전 국제 금융 및 통화 시장의 동향입니다.",
         "summary": "",
@@ -1988,26 +2008,6 @@
         "published_ts": 1796016305.0,
         "tag": "JGB",
         "first_seen": 1796016634.698852
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB3cVlDaGI3MDItYWdBaVJJMFcwRXZHNng0TUhzMkN2eEdJelUwY1RrNWlVNXl4UTNaZUNISVdpaUlUUmhDQ0VFak5MT2VOejVQSTlxYw?oc=5",
-        "headline": "Japan 2-Year Bond Auction Draws Weak Demand as Odds of BOJ December Rate Hike Reach 86%",
-        "summary": "",
-        "source": "bloomingbit",
-        "published": "11/30 14:08",
-        "published_ts": 1796015320.0,
-        "tag": "JGB",
-        "first_seen": 1796015726.2688458
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE03cERsMEZWdnVZSnJNUllYQ3VISjJIVldHd1Y3VE5DVDNRN3Z2bWRjaFBwUzF4QWFITnBEb0tDbVJLTE8tbkxTbGozVTg5NDVx?oc=5",
-        "headline": "日 2년물 국채 입찰 수요 부진…12월 금리 인상 확률 86%",
-        "summary": "",
-        "source": "블루밍비트",
-        "published": "11/30 14:08",
-        "published_ts": 1796015291.0,
-        "tag": "JGB",
-        "first_seen": 1796015726.2688458
       }
     ],
     "watchlist": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-11-30 21:30:56",
+  "updated_at": "2026-11-30 21:45:58",
   "yields": [
     {
       "label": "3년",
