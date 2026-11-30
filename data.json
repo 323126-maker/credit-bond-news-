@@ -2,6 +2,26 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9hcW4xQ3JtQmF2eUNvQmlmZllLckJ5ZEtHMnhlUnh1WXNXV2NPQXl5UW9EY3hMTExWSzVpNmNIVnA4SFV1WmFEYWdoYmE5aFhzc1I2T1RPckZDVzdKMkZKNUc1Tllpb1F00gFuQVVfeXFMT2xTZ0lnc0JGd3RyejlobDlGdlNFcHdQbUxXeG5zdklGcUM0ZTFCSTRvOUxhMFRhcU5aY2stbDl2QXNOSDBwRjNPWVVUMWVvRnVLcW1EMVg2TGFmVUJicERJbGJwNkRRRHg2Wm05eHc?oc=5",
+        "headline": "시장 변동성 확대에 우량물·단기자금 수요↑…은행채·ABS 발행 급증",
+        "summary": "",
+        "source": "머니투데이",
+        "published": "12/01 06:00",
+        "published_ts": 1796072400.0,
+        "tag": null,
+        "first_seen": 1796073326.8081846
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFAwcFNYMVdHRFhHZTVHMTNhQ1RGbTFGa3ItUFR6S0hkWHR5TEJ2eW1HR3VucGpLbjhZajBiSGhKVFV4Ym00aXhveFcxclJOYUQxaXQzaUlEcUs1MDVkWTlCM2JIVDlSZUE2RHpyQ0pVSlhydw?oc=5",
+        "headline": "[뉴욕채권] 월말 리밸런싱에 플래트닝…10년-2년 스프레드 20bp 언더",
+        "summary": "",
+        "source": "KB Think",
+        "published": "12/01 05:59",
+        "published_ts": 1796072345.0,
+        "tag": null,
+        "first_seen": 1796073326.8081846
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE40Yk1pUnhoQ1pLcUhjdlZiVXBuR2tOSFUyZWF3di1xOGstb1NXMWNWd0xzWGpxRGk4ZnJhZG9MaGZkUEg5T0h1YURSbm41RW9wd0tkejVKTXVWNXZBVlZsTnV4bnFYTmxNNlE?oc=5",
         "headline": "[심층 진단] 금융위기 대응, ‘정상화’와 ‘부실정리’ 하나로 묶었다…금융당국, SIFI 통합 위기관리체계 점검",
         "summary": "",
@@ -378,26 +398,6 @@
         "source": "미디어펜",
         "published": "11/30 09:12",
         "published_ts": 1795997530.0,
-        "tag": null,
-        "first_seen": 1795998635.999142
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1hbkVpYjdYMkQyZjJralRlSE1yLUpVdEtpZjlqU0ptb0tieWZjMXMwdGJyejV0RmpqMzFCbFNLdUZueVF3NnhuaDBZSlFzRWJZeEFmdlFLRmtCb3RaaGc?oc=5",
-        "headline": "\"증시 급락에도 회사채 스프레드 안정\"",
-        "summary": "",
-        "source": "뉴스투데이",
-        "published": "11/30 09:08",
-        "published_ts": 1795997280.0,
-        "tag": null,
-        "first_seen": 1795997734.9079015
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5vVUllU1dxc0hiWmNzcjgzREs1UzNFSldUNHg4SmNEQVlsNmVDZGpjV2Q2dXRjTndXSnJEOG1kNExZRTZxRmw5cGZybw?oc=5",
-        "headline": "미래에셋·하나증권, 내년 2월 토큰 회사채 발행 추진…소액· 실시간 투자 길 열린다 : 금융",
-        "summary": "",
-        "source": "재경일보",
-        "published": "11/30 09:04",
-        "published_ts": 1795997040.0,
         "tag": null,
         "first_seen": 1795998635.999142
       }
@@ -806,6 +806,16 @@
     ],
     "policy": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE10aWR5YThXWm9CWFhGZ1ZCcE5lNlNzWEk4RnVJSHZqRFV5M0Ruamdub1lYZEVCSlBjWWhPRWhYalY1Y3ZxR3hUZEJyWUFTa2hCWURYYw?oc=5",
+        "headline": "증시 떠받치려다 서민 이자 부담 커질라…증안펀드의 역설",
+        "summary": "",
+        "source": "뉴스1",
+        "published": "12/01 06:00",
+        "published_ts": 1796072400.0,
+        "tag": null,
+        "first_seen": 1796073326.8081846
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBhYklWM0JqdVFBenRjSTR5QVJRU1FCUXRSSXNVd19WYXd3N3h2bkRRU2RGTnNnSTFHSlRkbUs4M0hlbUFhQkNDTVdNMmItX3RMMU5QLTNUMDRFVi16OUtiNktyUGlNeXpPb29YZNIBbEFVX3lxTFBhYklWM0JqdVFBenRjSTR5QVJRU1FCUXRSSXNVd19WYXd3N3h2bkRRU2RGTnNnSTFHSlRkbUs4M0hlbUFhQkNDTVdNMmItX3RMMU5QLTNUMDRFVi16OUtiNktyUGlNeXpPb29YZA?oc=5",
         "headline": "[금융 직썰] 이자로 48.4조 벌고도 순익은 2.1% 증가…‘금리 역풍’ 맞은 은행권",
         "summary": "",
@@ -1194,19 +1204,19 @@
         "published_ts": 1795672557.0,
         "tag": null,
         "first_seen": 1795929325.0351503
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQjRyMy1UdHlEMXZhR1Bxb1A3NkxCdXJvQUlBQ1Y3LThoSkdrN25uQkp6dGhIWjR1UUhMaUlPaDFVa2FnRGJLTGRVRzNaaGxXSHQxNFk4eGJlRUliSmhrczRVWERnQjc5VDc1SUpPY3JCNkxiNDV3Y1p1aHBfcEhqZA?oc=5",
-        "headline": "국고채 금리 일제히 상승…성장률·점도표 상향에 긴축 경계감↑",
-        "summary": "",
-        "source": "이데일리",
-        "published": "11/26 14:11",
-        "published_ts": 1795669872.0,
-        "tag": null,
-        "first_seen": 1795670125.3673632
       }
     ],
     "politics": [
+      {
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9hRjNYOU00YmZzRXVHM3IxLVFZT0tXNWhULWpSNGFyWnp4d3dIcjJxVGlFLW1Fd2l4Z0FCcmZOVnAtUjlNbFhvTU94UHJ1V2RreUFWTDdVUmhsejhMUEVFWTFVVDNVVjRzQlRvNnBiU043QdIBckFVX3lxTE9hRjNYOU00YmZzRXVHM3IxLVFZT0tXNWhULWpSNGFyWnp4d3dIcjJxVGlFLW1Fd2l4Z0FCcmZOVnAtUjlNbFhvTU94UHJ1V2RreUFWTDdVUmhsejhMUEVFWTFVVDNVVjRzQlRvNnBiU043QQ?oc=5",
+        "headline": "사직 직전 참모도 불렀다…李대통령, 7대 시드 싹틔우기 위한 R&D 의지",
+        "summary": "",
+        "source": "머니투데이",
+        "published": "12/01 05:00",
+        "published_ts": 1796068800.0,
+        "tag": null,
+        "first_seen": 1796073326.8081846
+      },
       {
         "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1WNTZXS0o4NXgwckxZWnFVR29CTlEyQ09ZRS1YU0FnOEhhem04TTk0YmVJc2IyU0pnb1JMMzh4ZkxVRWxGcHBKZTgzY2VQX25EeU5PYlMzUmpSNUdDcEIzR1o0RFVIcGp6cTBn?oc=5",
         "headline": "국민의힘, \"이재명 탈옥팀 완성·사법부 탄압·세금 폭탄…국정 전면 비판\"",
@@ -1596,16 +1606,6 @@
         "published_ts": 1795681265.0,
         "tag": null,
         "first_seen": 1795681847.503066
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4ydlFDc2ljRlF6NHA1eXZyUHlyck8yTGtDYjNDMDBvVWw0N0J4YVpwUTVvazh1cnBKTTJtZlIyYTU0NzdFekctQVZUS0hjNE1MUk5nOExlUTVLd9IBWEFVX3lxTE1DZ1h2LVRfRWxfdi1ZZEhQVWpYanF5a2RCSU4zMmxwSWZvRmZrT1U5eTFGLWF4X0VDcGNjNXVYaXNPZ0JXdWZFVkR2Q0RCSTVaWVc4X3UtSHM?oc=5",
-        "headline": "李대통령 정부 지원 성공 기업, 이익 독차지 안 돼…재투자 시스템 마련",
-        "summary": "",
-        "source": "아주경제",
-        "published": "11/26 17:11",
-        "published_ts": 1795680669.0,
-        "tag": null,
-        "first_seen": 1795681847.503066
       }
     ],
     "global_bond": [
@@ -1628,6 +1628,16 @@
         "published_ts": 1796068980.0,
         "tag": "Fed",
         "first_seen": 1796069728.9106836
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZ2NwSWI1TXRvWTZQMTJ0Tnp1c2oxSUZQTUlqeHJfdEQ3a193QVRPX0E5c1lycU5Od0otTk1iYUVxU3JWSm9pcE5rTmpOSU5UeVNSMll5MnFIT1d6czJ4Zm9nRC1TMER0ZDlKQ0V2MHlzTlNOcEpBN2NVUlhEejdra3p2N0JnQVJQQ1k2QUlxU0czcm9hV3p1SFM4ajZ3OGpjdmQ1VzBTN1RGZDVBRXZ0dDZuRjhMdFQ1MnFxOVdZTQ?oc=5",
+        "headline": "The average US 30-year mortgage rate eases to 7.21%, not far from 2026 high",
+        "summary": "",
+        "source": "Hagadone News Network",
+        "published": "12/01 04:00",
+        "published_ts": 1796065200.0,
+        "tag": "Fed",
+        "first_seen": 1796073326.8081846
       },
       {
         "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVUlra3dweHFlam9EbFBOUWQ0MlRuV0RMLWtYMUZacUFoQkUxTmNKRlVUUjJBejhKanlza3B5MkxJc0lJVTJhRnBPbFRvOTA2VmhvUzgxY0pldDJmcDB0Z3hEU0x4VGdZYUZWZkJOZ2duMkpWeUJwZjlON3NIeG5vVEtabDZxVEJaSEVpMmNfTjVkQm5HVVRQUmt4U2ozWE9MLUhvT0ROVUI1eUVkbVBERG4zU3Q4dEE0ejMxemF5c01hcC00WmFHUw?oc=5",
@@ -1998,19 +2008,19 @@
         "published_ts": 1796042781.0,
         "tag": "Strategist",
         "first_seen": 1796044527.437955
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbjR6QnBCVUNlbzNkc2dCN1hZV1hrMmtYSkZRZjUwcXlpNnRrMTlHWFpQd1pqUGlnMzNtTGpmVUhBcnN4RmFxYWRnYjhFaFZRYVU1T2NIb3BvQUVBV0YxcXg1U0kzWGVzaF9PNzQ1enVhTy1jaXJKTmZEWWYyU0RSNUI3MnU5QUhyTTdmWEdFdEdoWlJlUVp5T3RRZHQ4SlVzRTdSTmV6bGlLaW8yVHJiWlgydWg3OVBzbFZyQ0ZsV2ZXYTVVdjln?oc=5",
-        "headline": "Europe: Rediscovering the home market",
-        "summary": "",
-        "source": "UBS",
-        "published": "11/30 21:37",
-        "published_ts": 1796042256.0,
-        "tag": "Global",
-        "first_seen": 1796054444.1953797
       }
     ],
     "watchlist": [
+      {
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5fUlVReGtjWnhqTE5sLXZsRERremlGbUN4a1h1RlZxVjlHVjdlam1XZ1Z4NFNuR2JZdGI5cElpcUE5MjZockw1RDdhc2VValltUUJ1X3hDVm5IeVBfMXM5T01VZk8xakV6RElEM1FPSWTSAXBBVV95cUxOX1JVUXhrY1p4akxObC12bEREa3ppRm1DeGtYdUZWcVY5R1Y3ZWptV2dWeDRTbkdiWXRiOXBJaXFBOTI2aHJMNUQ3YXNlVWpZbVFCdV94Q1ZuSHlQXzFzOU9NVWZPMWpFekRJRDNRT0lk?oc=5",
+        "headline": "[금융zip] BNK금융그룹, 부산시와 500억원 규모 벤처모펀드 조성 外",
+        "summary": "",
+        "source": "글로벌경제신문",
+        "published": "12/01 05:00",
+        "published_ts": 1796068800.0,
+        "tag": "수협은행",
+        "first_seen": 1796073326.8081846
+      },
       {
         "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBoMWE0ZDZpeGdjd3cxTFk4ajVNWUhpUW04aC15aTF6QkRNeUVpRC0xNml2WndHOG1IR2ljQjdWa3dMeFBaV1lEc1ZtVVFJMGdPY1JocmUxY0tSN0w4NHhOWHJfckZvWlEzbkdF?oc=5",
         "headline": "연회비 낮아도 호텔 할인…글로벌 브랜드 카드 혜택 주목",
@@ -2400,20 +2410,10 @@
         "published_ts": 1795762076.0,
         "tag": "삼성카드",
         "first_seen": 1795762840.0011299
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9WeFJTdllWZWpIM1dLd2NUOFZjUDE3bk54S2Q5Wi1yMDBseHVTRlE4YmxxR1F4VTNBQ1NTU1VISEp2eEhKekxCdG5mQVJienpQQ2xvcy10YmhXZWtaMXRQZzFrbzFkRi1uUXk3MQ?oc=5",
-        "headline": "우리금융, 자회사 대표 4명 교체·7명 유임…경영 연속성에 무게",
-        "summary": "",
-        "source": "뉴스락",
-        "published": "11/27 15:26",
-        "published_ts": 1795760774.0,
-        "tag": "우리지주",
-        "first_seen": 1795767327.7895472
       }
     ]
   },
-  "updated_at": "2026-12-01 06:01:18",
+  "updated_at": "2026-12-01 06:15:48",
   "yields": [
     {
       "label": "3년",
