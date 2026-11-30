@@ -1610,6 +1610,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWUxkSkd2bkdBdWRCb3dhZ3c1SmZoYXJNc3d0R3BDM0pvRjlvR192U3llYmFEdmh3SklxOFBNenJQRko0RlpocS1aUU9yd0ZSc2VwWUxmUEg1eWVOSV96ekNaSWpESF9jUUJKTmN4RTdLclJzRVg3ZHpkbDEyZU0waVVobDROVjFT?oc=5",
+        "headline": "달러화 11월 2.2% 상승 전망…엔화 160엔 접근",
+        "summary": "",
+        "source": "글로벌이코노믹",
+        "published": "12/01 03:00",
+        "published_ts": 1796061600.0,
+        "tag": "JGB",
+        "first_seen": 1796062530.4870777
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaXNlT0FwZC12RHlkbTlkZ0ZuOEllUlF4ZTdhcFBaaUt4UGhQaVlXTzdGaF9TSWYwMjNIT1M1Y2M3YVBCTVNTUXloeEhha1VOVFUwQVVDRWtHclR3VFdkY3lRMUFxSGJMN3lJM2dhbFdMMlF5QU9Bc09xUW13SUlnbkVhUUl2cUhYR0hDRGgwZ0Y4eTQwcEplRXZnTHhZN25t?oc=5",
         "headline": "Form 4 EA Series Trust For: 30 November By Investing.com",
         "summary": "",
@@ -1628,6 +1638,16 @@
         "published_ts": 1796057791.0,
         "tag": "Fed",
         "first_seen": 1796058053.4446182
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMlpIS0hWVGctLTlzRzJUT2tXUGpnT1lKOUhrUHdoNUFXV0UteEZfS3lHODc2U25DS2YzVGx4NDdVQVk0OGo3YXkwRkNHcnlpaGlHZTZUQXhWQ1pjZ0ptWVp6VDVyWXVzZWJVbGphOGk0X1U2bzF3RmlqVDYxVUx3c0tGMEVYLTVzV1FDSmdQSC1yVlI1NEFfMDNETnNERzBWVVBxRFJCUWdEVXkx?oc=5",
+        "headline": "U.S. Debt Refinancing Wall Raises Stakes for the Fed's Inflation Fight",
+        "summary": "",
+        "source": "StoneX",
+        "published": "12/01 01:52",
+        "published_ts": 1796057528.0,
+        "tag": "Fed",
+        "first_seen": 1796062530.4870777
       },
       {
         "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPd1hqa04td01CYjZHWUVGZ2tQMFdyZnJMNkFGdXdsWFFhWXRZYWNxYWdFdnpkOVMwQS10S0sxT05yT0FnWlNiNnQ2Y01uRTRoUjh4Wk90UnNYd3ptTUlGMWl1dXYtaWpyWlQtaDdadnU4RmU4RHZpOU9jX09fSmc3TngxeGhjSlQ1RkY0VUVCdTVod1BuVjh0bndMem02a2ZpTHNnVEVJOA?oc=5",
@@ -1988,26 +2008,6 @@
         "published_ts": 1796035031.0,
         "tag": "Global",
         "first_seen": 1796035528.755702
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMEpfbU5CaV9EY0paR21YRUp6TkZsbl9vcVZTNTBwMTVGdzZCT2VFcUR2R3Z5UFA4OXppbkxQT3VQWkwtYk9XVTRtbndDVnUyUlFmMUljR0ViOHlFNThONWM1MnN0ekthMWNZR1hxM0g0bnMwLTlUaG9aZDVKWkxLVVk5YUdMUm5JMFI4RjB6Zk8?oc=5",
-        "headline": "Fidelity Tax-Free Bond Fund Q3 2026 Commentary (FTABX)",
-        "summary": "",
-        "source": "Seeking Alpha",
-        "published": "11/30 19:25",
-        "published_ts": 1796034300.0,
-        "tag": "Global",
-        "first_seen": 1796040927.7863889
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1lQlpkczFRdWZMa2pRT2MtVmVnd05Va2gyZUdaVmwtWU9aQk1CeXpjZkFKVnAyWlRHWXQzQTdCTzJGMXpIMmhieA?oc=5",
-        "headline": "What Is the Fed Dot Plot? How to Read FOMC Projections",
-        "summary": "",
-        "source": "MLQ.ai",
-        "published": "11/30 19:20",
-        "published_ts": 1796034007.0,
-        "tag": "Fed",
-        "first_seen": 1796039127.0875344
       }
     ],
     "watchlist": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-01 03:01:09",
+  "updated_at": "2026-12-01 03:15:51",
   "yields": [
     {
       "label": "3년",
