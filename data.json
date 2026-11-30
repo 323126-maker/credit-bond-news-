@@ -1610,6 +1610,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPU3NEV0NPZzEza1dkSWUyM01jckhqTFJIc2tBZ2NlRjFpMXEtUHFNbEtid0I2YjllUFNWaU1DWkUwWHE4S2RNRU41a01YYktrSGhxZVpGczhXcVU3eGlwemQyVjBzYzVsWEVMaHdQWkNGNklVbG1CbDBscXI4QjZmOA?oc=5",
+        "headline": "Bill Ackman predicts a year-end stock rally after the Fed's December meeting",
+        "summary": "",
+        "source": "Quartz",
+        "published": "11/30 23:19",
+        "published_ts": 1796048394.0,
+        "tag": "Fed",
+        "first_seen": 1796049037.4171903
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTjlvYmZrbi1TY1pDOFBzTWI1TUFCZmdyakI1YkhQaW41eFVFaVRta21MSHVmaktQbHFxUzJhUFVMd1lVZFV1M0tVdmRqeFF6UXo5cVdrcDVVVmFsNG1yMk13TGVXX0R0emI1S2NwTXI1N0FTLUdjWGdKdE94UWFYeDFTTTRUUnV0NXcwNDRRQTg0b29qNGtDVDNqMWZrS3I1Yy1hNG1obDFfci1N?oc=5",
         "headline": "S&P 500 Recovery Tests Whether the November Selloff Has Truly Stabilised",
         "summary": "",
@@ -1998,16 +2008,6 @@
         "published_ts": 1796024700.0,
         "tag": "Fed",
         "first_seen": 1796042737.895381
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUjkzeXJCVURkenNBNG1uWFhFYjc4YnVJcUNGVjZLS01XM3NWNmN2SGNiWEtUTXNVbWpmeVh2eWVjZ1VwNTRobXIwZVlnaDIteUQyQjFZUFp2cFBublhQTFdMdEItXzdBYkExUzBmbktxQzk4SGJNY3duNjU1TDljVHBkdXk4ZGdscWxN?oc=5",
-        "headline": "11월 30일 오전 국제 금융 및 통화 시장의 동향입니다.",
-        "summary": "",
-        "source": "Vietnam.vn",
-        "published": "11/30 16:39",
-        "published_ts": 1796024373.0,
-        "tag": "JGB",
-        "first_seen": 1796025643.273567
       }
     ],
     "watchlist": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-11-30 23:15:54",
+  "updated_at": "2026-11-30 23:31:00",
   "yields": [
     {
       "label": "3년",
