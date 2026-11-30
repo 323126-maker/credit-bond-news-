@@ -806,6 +806,16 @@
     ],
     "policy": [
       {
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBhYklWM0JqdVFBenRjSTR5QVJRU1FCUXRSSXNVd19WYXd3N3h2bkRRU2RGTnNnSTFHSlRkbUs4M0hlbUFhQkNDTVdNMmItX3RMMU5QLTNUMDRFVi16OUtiNktyUGlNeXpPb29YZNIBbEFVX3lxTFBhYklWM0JqdVFBenRjSTR5QVJRU1FCUXRSSXNVd19WYXd3N3h2bkRRU2RGTnNnSTFHSlRkbUs4M0hlbUFhQkNDTVdNMmItX3RMMU5QLTNUMDRFVi16OUtiNktyUGlNeXpPb29YZA?oc=5",
+        "headline": "[금융 직썰] 이자로 48.4조 벌고도 순익은 2.1% 증가…‘금리 역풍’ 맞은 은행권",
+        "summary": "",
+        "source": "직썰",
+        "published": "12/01 00:19",
+        "published_ts": 1796051982.0,
+        "tag": null,
+        "first_seen": 1796056239.2713387
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1kQ2l0emxxZ0RyaTlneDdyQVRZRktkS194bXdwT2lqNXdKdUFGZkg0UjdBbVFKNU9UQnpNbzlRWm90RE1SeUJ6V0t3cHJKLWY4QVN4c0czamJEM2JGaFB5X1owdTN4ZzU0X0NnNjZGLXVvUdIBdkFVX3lxTFB3TGtSQTZ4QkhVQTlKVGFPajZwRlJIMFFoSWFBUi1mTjV0UEsyemdXN2xsNVRmWmdnQ2ZYRUFUNGV4SV85M18wN01sVTVLT2FqZTdxVFlQMGN3RHliU1F4VkpWWVJGQ0wzbWVlQ1hYTjczYXQ5NGc?oc=5",
         "headline": "금리 또 오르고 연말 차환 다가오고···카드업계 깊어지는 ‘조달 딜레마’",
         "summary": "",
@@ -1194,16 +1204,6 @@
         "published_ts": 1795669872.0,
         "tag": null,
         "first_seen": 1795670125.3673632
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9KUmlsczEyaUJxd01fN2ZZdk5PZ3hfdUt3TkN2UmczRndvakxwak1pdVBoZ2dEd3NxOTJveGtORGRuRm5BY2s3czlOMkNGNzlCWVNOLXgyWXNJMVA4akU2Yk5NZU5iSlFpX1VGUWtLanp6QQ?oc=5",
-        "headline": "한국은행 금통위, 기준금리 3.25%로 인상…성장률 전망 대폭 상향",
-        "summary": "",
-        "source": "스페셜타임스",
-        "published": "11/26 11:53",
-        "published_ts": 1795661615.0,
-        "tag": null,
-        "first_seen": 1795662041.7425606
       }
     ],
     "politics": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-01 01:15:50",
+  "updated_at": "2026-12-01 01:31:03",
   "yields": [
     {
       "label": "3년",
