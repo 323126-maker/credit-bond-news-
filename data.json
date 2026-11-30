@@ -806,6 +806,16 @@
     ],
     "policy": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9UWUNHN1BFNjNPMUVHLTFYbnN6ZzJremNLT3B6bkR4bk5xZkZ1dmUwdkhhZ19VcXRCNUI0N1YwYUc3UERHOVIxVExmcVN2bGE2eE91TW1KeVZnS050eUlULW1MTGNpUQ?oc=5",
+        "headline": "[MD포커스] 증안펀드 20조 키우는데…은행 CET1·배당·M&A 여력은",
+        "summary": "",
+        "source": "마이데일리",
+        "published": "11/30 10:12",
+        "published_ts": 1796001169.0,
+        "tag": null,
+        "first_seen": 1796001327.9373734
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB0R0ZqLVZycnFRa1p3UXVRVVNxY21VOGJRNVE5bjYwb2RuVlByZWlKYldyS2pnVThaSXo2OGI0SmhXVjkyQlNiV1U2UVZNdGNEeEI1TkhSY3VTUGIxSU1TZVFVdTVYLVphRkY1aWFfWndoZw?oc=5",
         "headline": "[채권금리 POLL] 금통위 소화 속 제한적 반등 시도…3년 3.68%·10년 3.90%",
         "summary": "",
@@ -1194,16 +1204,6 @@
         "published_ts": 1795654889.0,
         "tag": null,
         "first_seen": 1795671036.477069
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBSNG9Dcl84c3hDclhZTGdBNWxzaTczMkdrVGdZeUtFSnNhTkdpcXJJRkF2U1FYVUdNbUFNOGpGb2c4VGFLZllLd0lNUi1PX2RWRkVvdk1vTnhiemxUdUh4d2xmZjZ5ZW5yTWZnMg?oc=5",
-        "headline": "한은, 기준금리 연 3.25%로 인상…고물가에 긴축 재개",
-        "summary": "",
-        "source": "뉴시안",
-        "published": "11/26 09:51",
-        "published_ts": 1795654276.0,
-        "tag": null,
-        "first_seen": 1795677329.3660247
       }
     ],
     "politics": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-11-30 10:01:04",
+  "updated_at": "2026-11-30 10:15:51",
   "yields": [
     {
       "label": "3년",
