@@ -2,6 +2,16 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE54UWpLYUlWS1lnVFU3eWNJVm1TcjdoaXlwSTlmTnNFcnlrUDJYZzM3cU9rMUh5Q2g3V0FPVldoeHlmdm1ocjFrckFkZjExQ0o0VnNUY0ZhM0NScTd2UUk3QnNydnp4WVR3OU9lTm5pcDJBZw?oc=5",
+        "headline": "대한항공 오르자 줄줄이…한진그룹 3사 신용등급 동반 상향(종합)",
+        "summary": "",
+        "source": "마켓인",
+        "published": "12/01 16:00",
+        "published_ts": 1796108427.0,
+        "tag": null,
+        "first_seen": 1796109326.9111016
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1qN0pfMjVvdzB0TlY1ZmNlN09NV2VVRWdqaWRDNS1vMUsyVm5CR2ZTWFBibGpnTjRYSkRnSmg2YVF1S0JMQjZueDVoVzVuLW9ab1NxNDZYM1NMd1N2bTBQR3kzeHU3TWprWG1MYQ?oc=5",
         "headline": "[신상 ETF] 빨간불 2개 vs 파란불 1개",
         "summary": "",
@@ -390,16 +400,6 @@
         "published_ts": 1796030920.0,
         "tag": null,
         "first_seen": 1796034639.9624717
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVTAtYkNaQTA5ZVIwT3ZZZHNKZzdyVkFXY0xiSU5iQkRhZGlqVGZ4dS1HUXZ0MDA0WUdwQzhMMHhORkYyV1dVWDhKd2M4eUR5U3VYWjBKa2duUEZqSG9QR3kzWUFiMlRlMjIzU0VaT25BZEdjcUhsLUE5b3JpUmkxM0QyZWRZaW16RkxCYzJDbU40WGtTSWZGa0haSW9DSVZ0ZkN3VzgydU5tUQ?oc=5",
-        "headline": "VESCO는 연 12%의 이자율로 1,600억 VND 규모의 무담보 채권을 발행했습니다.",
-        "summary": "",
-        "source": "Vietnam.vn",
-        "published": "11/30 18:28",
-        "published_ts": 1796030885.0,
-        "tag": null,
-        "first_seen": 1796033728.9422143
       }
     ],
     "perpetual": [
@@ -1610,6 +1610,26 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB3TEFkRFdHdnVzTTI0aHQwczlnbFprNTN4N29CUlJya3lTaDREaWRGbmp1RzYzcnV1SUsyZVNhRHBlQV9JejlPU3FHeldqUU0xSUZzVzgtTnZmQ3NoTEhDdWpOdnNxS0NULTdSeTI0OFpINGxxMXNpZg?oc=5",
+        "headline": "US 10-year bond yield could by early 2027",
+        "summary": "",
+        "source": "Crypto Briefing",
+        "published": "12/01 16:10",
+        "published_ts": 1796109037.0,
+        "tag": "Fed",
+        "first_seen": 1796109326.9111016
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE83aUJETGEtUHlmbmIxVXpaUVZMZlhWVzAzSWtQQ2ExTGxiVE9sOG5aTGhHS0o1RF9OcTVSLWg2NXhybGVjc1pyYWthUDVLaTRTdDFEbmpHRmpqSjloT2UyN2Z3SHowaVFFeG5PNTl6dFItUQ?oc=5",
+        "headline": "[도쿄증시-마감] 4거래일 연속 상승…AI·반도체주는 혼조",
+        "summary": "",
+        "source": "KB Think",
+        "published": "12/01 15:51",
+        "published_ts": 1796107914.0,
+        "tag": "JGB",
+        "first_seen": 1796109326.9111016
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQU183Z182R3EzeFRDUW5sS2I3TEdSUTFhYTRHMWp3YXczZFdoOXlKTEVjNm5sb0Z3MmxmMTdSUHp5emNfdTNiQTRFRnYwb1B4TERSMXN2d0RFRkpsRm8xZHRaZVpCWVBhczhmLWlpakxmRUlUQ3Ywcnhid1RqdzJJclE1V01peTFN?oc=5",
         "headline": "일본 플랫35 금리 3.85%…2017년 제도 개편 후 최고",
         "summary": "",
@@ -1850,6 +1870,16 @@
         "first_seen": 1796094930.5910556
       },
       {
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeENUOFdUTnp1MGticFVsVjF6MXJkS0Y1VEp3UElhX2UxaFdtcVQ4bkN5aURMME8xSWNqT3pZeHg3djUxZDJDeWRvSG1WZm5CVW9EdEsyLUV1MGhpeVNEUWNuU1gwNHhNYlBLNU1RLXR4T01xazlkMnJKb3VlYlhVSk45RFlPQ3RkdGF3OVF2UU5TZTc3X0VHVNIBngFBVV95cUxNaW5sd25kTDRmM3NIbkFJRUFZYktrT1l1b3MzSlU0anMwMF9weUk1OGs1RmZOOGRYRFpkaGpsRklmNFloYWVVQ0hhWTZKaGhPUjJVaVN6NENieVRJZVhJSUhKb0hndk9OYTZyZFNnT3lEVjZjeG9FNlozMGZ4SExBUHN5ZU8yNF9yWkN0eFk0LWpRcEc3QWVzMXNWdldYQQ?oc=5",
+        "headline": "Fed Chair Warsh Keeps Sending Mixed Messages, Piegza Says",
+        "summary": "",
+        "source": "Forex Factory",
+        "published": "12/01 09:57",
+        "published_ts": 1796086620.0,
+        "tag": "Fed",
+        "first_seen": 1796109326.9111016
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5JSUlVT0JlSWJQbm9LQ3dJNG9GeWRwWjI4a2J4c2llcTB4ZVg2UzFzT3dlRl9pbWhxZzBzZXlhckY3ZkZ1b0JUOURTeUU1QkFkNXZZRGtiRXZhQ0E?oc=5",
         "headline": "美 FOMC 앞두고 코인 투심 지표 개선…거래대금도↑",
         "summary": "",
@@ -1977,36 +2007,6 @@
         "published": "12/01 05:03",
         "published_ts": 1796068980.0,
         "tag": "Fed",
-        "first_seen": 1796069728.9106836
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZ2NwSWI1TXRvWTZQMTJ0Tnp1c2oxSUZQTUlqeHJfdEQ3a193QVRPX0E5c1lycU5Od0otTk1iYUVxU3JWSm9pcE5rTmpOSU5UeVNSMll5MnFIT1d6czJ4Zm9nRC1TMER0ZDlKQ0V2MHlzTlNOcEpBN2NVUlhEejdra3p2N0JnQVJQQ1k2QUlxU0czcm9hV3p1SFM4ajZ3OGpjdmQ1VzBTN1RGZDVBRXZ0dDZuRjhMdFQ1MnFxOVdZTQ?oc=5",
-        "headline": "The average US 30-year mortgage rate eases to 7.21%, not far from 2026 high",
-        "summary": "",
-        "source": "Hagadone News Network",
-        "published": "12/01 04:00",
-        "published_ts": 1796065200.0,
-        "tag": "Fed",
-        "first_seen": 1796073326.8081846
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQd1lZazhOaGZUQm90bWdCMzZyRlVYZ1M1NVJrdERMcF85Z0JqSnQzeHpNY2huTFFfTWdtckIzeXg5OEJyeUgweTFPUkVGNVdFOUk1YXBXNHliZU0zV2g1bFE3MkQtbmdzNi1VRm5fWHJROUhDeUl0RkVQTFQwSFNJV1FHaGRKTTV5a1J5OHpmMDhwY3Q0TTdaVEJiZEkzNVBIX3NEcWxieTBadHQzSWhTaTg3Yk04Q3hWQXkyUWd3dDh2Y2lUakhzRkFyd3FRcEdsQmkyYzBlM0V0bmgtV3c?oc=5",
-        "headline": "Oracle stock is crumbling as investors rush to insure against potential debt disaster",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "published": "12/01 03:35",
-        "published_ts": 1796063746.0,
-        "tag": "Global",
-        "first_seen": 1796075126.9835007
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVUlra3dweHFlam9EbFBOUWQ0MlRuV0RMLWtYMUZacUFoQkUxTmNKRlVUUjJBejhKanlza3B5MkxJc0lJVTJhRnBPbFRvOTA2VmhvUzgxY0pldDJmcDB0Z3hEU0x4VGdZYUZWZkJOZ2duMkpWeUJwZjlON3NIeG5vVEtabDZxVEJaSEVpMmNfTjVkQm5HVVRQUmt4U2ozWE9MLUhvT0ROVUI1eUVkbVBERG4zU3Q4dEE0ejMxemF5c01hcC00WmFHUw?oc=5",
-        "headline": "CoreWeave Stocks Jump 8.36% as Neocloud Shares Rebound From AI Selloff",
-        "summary": "",
-        "source": "TradingView",
-        "published": "12/01 03:20",
-        "published_ts": 1796062844.0,
-        "tag": "Global",
         "first_seen": 1796069728.9106836
       }
     ],
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-01 16:01:05",
+  "updated_at": "2026-12-01 16:15:48",
   "yields": [
     {
       "label": "3년",
