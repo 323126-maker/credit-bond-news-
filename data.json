@@ -2,6 +2,16 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ucmhVWGtGYWdrQlV2aTJkVEhsZGw3TU0yYWpzT0Fsa2FxQzYxXzhBVkNoRUZoM192UVl3VDBiQ2JDUFMzc19XX0Y3RVI0SkJxZEx5ZHEycGtCbVJxQW1WbdIBeEFVX3lxTFBRckVlX3FXT3F4cTFWSGp0T3d5ak5EMm9tMUtzMXQ2ZTlrdEM0X2VLLTJVWjhfb2lIUU1GNzFMcjJYcjZMWXBrbDFSczU1OXJhM3RUN0N2alJPVndlZUFQZE5NV1Y0NWRIRG1KbGlrM2tyY1N3Umx6bQ?oc=5",
+        "headline": "한기평, 휴비스 신용등급 전망 '안정적'→'부정적' 하향",
+        "summary": "",
+        "source": "뉴시스",
+        "published": "12/01 19:19",
+        "published_ts": 1796120346.0,
+        "tag": null,
+        "first_seen": 1796121927.517891
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1CcFdaNGJ2blpOSE9oOGttZmRadFJJR0RJZFphS0M2d1BXSnFLZW1DSklHS05lQ1FBQzYtN0tDTDg2R0JtVkNsZzI4ZnZxcGMxRHVTOEc4SUVHQXl3azhWT0ZmYnNkZlZiVS0wOG5lRHDSAXRBVV95cUxPTHplcTFhUjZueE54NC1UaFhlVXdJWnlXVmdEdTYtN1pCVHdabE5tbTJwZmY2UVYtRUhqRm5zQlRCTXAzb1JaUDZSVFBSVHV0ZlE1aFhGNTFkcXduaHdYWHBLTWNUYTVJeWRBQWpzRGlIT3JuLQ?oc=5",
         "headline": "[외환-마감] 롱스톱 일단락·1,320원대 저점 결제…소폭 상승",
         "summary": "",
@@ -390,16 +400,6 @@
         "published_ts": 1796072345.0,
         "tag": null,
         "first_seen": 1796073326.8081846
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE40Yk1pUnhoQ1pLcUhjdlZiVXBuR2tOSFUyZWF3di1xOGstb1NXMWNWd0xzWGpxRGk4ZnJhZG9MaGZkUEg5T0h1YURSbm41RW9wd0tkejVKTXVWNXZBVlZsTnV4bnFYTmxNNlE?oc=5",
-        "headline": "[심층 진단] 금융위기 대응, ‘정상화’와 ‘부실정리’ 하나로 묶었다…금융당국, SIFI 통합 위기관리체계 점검",
-        "summary": "",
-        "source": "뉴스밸류",
-        "published": "12/01 02:53",
-        "published_ts": 1796061183.0,
-        "tag": null,
-        "first_seen": 1796061644.2998388
       }
     ],
     "perpetual": [
@@ -1610,6 +1610,26 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNOGhmZ01aR1VFcjRSV3B5VmNWX05PUW5GanNSdWFoeExoV2hxWWhWTWlJQ2w0OFo4bFA5UUZHSGFqZjl2Y043MkFQYTN3M2w0ZjdCSkpGNzJObHgteDZUVHFTUDltTnlmekh6QWpXdVlfcXBuT1k4RV8zY1B3bVo5SjNoYVdwWk11ZFJoLTR3?oc=5",
+        "headline": "Tech sell-off spurs Japan bond rally, but BoJ pivot needs bigger drop, say economists",
+        "summary": "",
+        "source": "Private Banker International",
+        "published": "12/01 19:35",
+        "published_ts": 1796121316.0,
+        "tag": "Global",
+        "first_seen": 1796121927.517891
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWk5Obm9NT0FFa1dIRGFtelBBNjBoaWRyVHhaU0Q3Uk1oei1ITm85c2FPSW5sSUVEQW1tWXYtU3EtRXNNWTV3bVh6SmNCMFFzazVKWTdjY0k4dDdSTEgwNkJmV3VnbnhEcjVpZmNwbDlqZ0JXbGFDLXZ4S1BhNmhJVzRXdEZVWWRpQ0dCZ1pSaFFCSGRRS2c?oc=5",
+        "headline": "The Bond Market Is Flashing a New Warning on AI - Heard on the Street -- WSJ",
+        "summary": "",
+        "source": "Moomoo",
+        "published": "12/01 19:30",
+        "published_ts": 1796121000.0,
+        "tag": "Global",
+        "first_seen": 1796121927.517891
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOX3EzRnBqMFBIT3VaaWNEWEVrVk4wY3F5TTQxQ1FmVHBjM0F4VWJ3ZWtfUDkzQUhkNVFxc0t4UDJTYURBcExNZjIxaVJCRC0wTDZMNnlFTnNmU2dFblZJZFFmX1FnZzhKdjdjaXZiYlJVVGZJZngtRzRKQ3RjTmM3eExpcWFodFl3UURMcFdER3BiN2xiblIyMUNMRzBlcTZxT1V1X0pR?oc=5",
         "headline": "Treasury Yields Snapshot: November 27, 2026",
         "summary": "",
@@ -1988,29 +2008,19 @@
         "published_ts": 1796083520.0,
         "tag": "Fed",
         "first_seen": 1796084128.6894083
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcG03aEg1aE9TcnM4Q0RMUFRYNUdqaG5ZU2dOWkdPQVJmUXFzVFpHTGFGMzQxMHNjUy1sbzAyNzJ4QmxhZlAwNGFwWTNGY3RzUmt4ZGRZNTlpbU8xbXppR0tCaDhTLUFJQXVIanROVC0tVVoyR2R5YmRiUmFZU2ZqUlZGbmFIaWx5VFBhWDdoZEdCdw?oc=5",
-        "headline": "Where GIGL Fits for Bond Investors at a Time of High Yields, Tight Spreads",
-        "summary": "",
-        "source": "ETF Database",
-        "published": "12/01 08:56",
-        "published_ts": 1796082981.0,
-        "tag": "Global",
-        "first_seen": 1796083245.349764
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBRVWM3N3U5YUI2SjlOaXJVREktZGRoLUZLeTZuLVViZWp3VEdJM0hhYS1YZWp5eFF2TmxJWmg5bk45RkE3UVZhdkhpMGZ6SUdpTHF5V2Q0Y25KZ9IBWEFVX3lxTE1lQnFUSXpiWTNnaW82VnQzdjJlczN6RmZQWEVIS3dNT0NYaGVUcGtweWhsWTRBcndYN2h5UFRrZ250QkRLZ2Y3TGQtYnNYV1pDb3hCSThLUXM?oc=5",
-        "headline": "[국제금융리포트] 고금리에도 美 소비 견조…中 경기는 두달 연속 위축",
-        "summary": "",
-        "source": "아주경제",
-        "published": "12/01 08:39",
-        "published_ts": 1796081988.0,
-        "tag": "JGB",
-        "first_seen": 1796085035.5285695
       }
     ],
     "watchlist": [
+      {
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE90aFJDRzdqZmRwdVlHZ1VDMDhDN3RBQXZjd3hKZFFfZVRFOHpMaTlTYzVXY3VtRVJGb1VqbGNuZzJKNWZSUTc4ODZRMHB1T1ZzdVpodHNlS25mWUpSUVFfRlB3?oc=5",
+        "headline": "한기평, 삼성중공업 신용등급 'A-'에서 'A'로 상향",
+        "summary": "",
+        "source": "뉴시스",
+        "published": "12/01 19:06",
+        "published_ts": 1796119611.0,
+        "tag": "삼성카드",
+        "first_seen": 1796121927.517891
+      },
       {
         "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1mVmRxZTdMc2pfdUk0Z3RyLWVWN0M5VEtfTzRqUFd3UzVmUlNuM0txaTJEVEJkRm53aVByWkgwaHUtR0g3MEJUaGVVY3poejJobkJfdU9qWDdsVGExaS1NMGdIWUxxQkU?oc=5",
         "headline": "KB금융, 금리 상승기 채권 운용 무게추 이동...'매각'보다 '보유'",
@@ -2400,20 +2410,10 @@
         "published_ts": 1795965300.0,
         "tag": "삼성카드",
         "first_seen": 1795967130.1794107
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBKYUphb1cyeGJDTVlETkR6WVNXeTBDLXpQcmhWVDRsU0p1NDJUY0NFOXU1ckd0QjdYSXI3MlBUWmw1VWROaFNwRktTbnJ3QmJla3MzX1huUllhWlEtc0R0MFdvc0h1QmpjMTNhRNIBbEFVX3lxTFBKYUphb1cyeGJDTVlETkR6WVNXeTBDLXpQcmhWVDRsU0p1NDJUY0NFOXU1ckd0QjdYSXI3MlBUWmw1VWROaFNwRktTbnJ3QmJla3MzX1huUllhWlEtc0R0MFdvc0h1QmpjMTNhRA?oc=5",
-        "headline": "신한투자증권, 신한 슈퍼SOL 전용 세전 연 5% 발행어음 특판 外",
-        "summary": "",
-        "source": "리얼캐스트",
-        "published": "11/29 19:24",
-        "published_ts": 1795947879.0,
-        "tag": "현대카드",
-        "first_seen": 1795949870.150913
       }
     ]
   },
-  "updated_at": "2026-12-01 19:30:52",
+  "updated_at": "2026-12-01 19:45:50",
   "yields": [
     {
       "label": "3년",
