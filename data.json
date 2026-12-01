@@ -806,6 +806,16 @@
     ],
     "policy": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1PdXlqdE43LUk1UmJzZmtxbUE3OE9XVGYwWGdodmNNSDhnWGtOazlyaEl6OS1ORFZRRzZzRk1iNmY5TkU?oc=5",
+        "headline": "금리 역전은 왜 경기침체 신호일까…채권 가격부터 쉽게 이해하기",
+        "summary": "",
+        "source": "knpp.co.kr",
+        "published": "12/01 09:00",
+        "published_ts": 1796083259.0,
+        "tag": null,
+        "first_seen": 1796084128.6894083
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBfUUY0bTdEUmt1dUJKaWpPVEdveUlPOEs5YjlXcFFOZVd4QVIzWE9FRXhKT3RIcms5djhELWEzSzhGUnNUdGd6NlRTS200UnMtQ3ZmRzdqOWVERXBwNUxuZzQ1YmZsWnVUZmc?oc=5",
         "headline": "증시 살리는 20조 증안펀드, 대출금리 자극하나",
         "summary": "",
@@ -1192,16 +1202,6 @@
         "source": "스페셜타임스",
         "published": "11/26 16:58",
         "published_ts": 1795679924.0,
-        "tag": null,
-        "first_seen": 1795680928.6883705
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBlajJjSk5LZVQ0RGxGQ1hucE9LYVlEUnBNZlRheVhac0xhU3Zwbl9zWnpLb1V1Mml6UkE1MGtGb2tibW5WVk1RSHVCX05kd0F5cmc?oc=5",
-        "headline": "국고채 금리, 기준금리 인상·매파적 점도표에 상승(종합)",
-        "summary": "",
-        "source": "매일경제 마켓",
-        "published": "11/26 16:50",
-        "published_ts": 1795679428.0,
         "tag": null,
         "first_seen": 1795680928.6883705
       }
@@ -1610,6 +1610,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZGdvVEtnUVVLZ2hfYlBPcG5lQTc0NTh0SHVIN040Y214M0dsWGFuS1RHZXd3NWdkSUdUMXhxTkxfdVpwYUM0UWV3bTRmbmZ4WTIyOGJ6ZGhlMFhsQmVBY3ZCbDl3RWEweVY1QmZNMmdVdXZJOVA4MjRGeDFkNE5NT1pCM0gtTlB0WGxjMFQ0NGhiY3JhclNxeE5XLU5YX0gyTHRXaHlfN1dSVlVHaXpQdnZRX3lvVURkTTdobllUQVBULVRpX0lKWg?oc=5",
+        "headline": "2-Year Treasury Yield Climbs to 4.69%, Signaling Less Fed Easing Ahead",
+        "summary": "",
+        "source": "24/7 Wall St.",
+        "published": "12/01 09:05",
+        "published_ts": 1796083520.0,
+        "tag": "Fed",
+        "first_seen": 1796084128.6894083
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcG03aEg1aE9TcnM4Q0RMUFRYNUdqaG5ZU2dOWkdPQVJmUXFzVFpHTGFGMzQxMHNjUy1sbzAyNzJ4QmxhZlAwNGFwWTNGY3RzUmt4ZGRZNTlpbU8xbXppR0tCaDhTLUFJQXVIanROVC0tVVoyR2R5YmRiUmFZU2ZqUlZGbmFIaWx5VFBhWDdoZEdCdw?oc=5",
         "headline": "Where GIGL Fits for Bond Investors at a Time of High Yields, Tight Spreads",
         "summary": "",
@@ -1618,6 +1628,16 @@
         "published_ts": 1796082981.0,
         "tag": "Global",
         "first_seen": 1796083245.349764
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQT1FRcnZidVBsaWFJemZESk9meU80RGZhWllManFVbkFMWFJET2JncFpGOURtU2tpVWJ1S2JfMkFoQ2pkNDU5VWJnTFAzamlra0wwbW9PM3JMVlpQTkptdi1ZYmUyY0RuYzBOSFNxV0JWQ0xKcXI2Ylg4OHhFLUtsVWstUGNxU1k2STRMOEFnVlhteVlrNElPWUNwa01uQmstNmEyU1ZhOTlhQQ?oc=5",
+        "headline": "Gold and Silver crash? Mark Thornton says the Fed will blink",
+        "summary": "",
+        "source": "FXStreet",
+        "published": "12/01 08:03",
+        "published_ts": 1796079796.0,
+        "tag": "Fed",
+        "first_seen": 1796084128.6894083
       },
       {
         "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRGg2ZkR3dUpSZE5vZm1rckp6VzUtdThfNDhzQkJ5WVRxZUpydGVydUZTRFRVQjhEcTNVVUd4VXFEVVZleHlJTHBNdjNlRXh4YVItTEoycWNBSUxQWURUMlJVenpYY0stX0dibzV6bnQ4TWk2SUFrYTNsWWhRTktRWFZkNjQ?oc=5",
@@ -1988,29 +2008,19 @@
         "published_ts": 1796045907.0,
         "tag": "Global",
         "first_seen": 1796047243.6510868
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQUpHYWgtd05ZX3owVGRuckdfMXNtUXVKdWhvcmgzQWRINUpFbVI3b0ZRR3ctN2s3dVFTaDFKcjg1U0xYRWdLWGJ1eXJxZXB2QkZ0U3NpS1A5cmJRSU5JMEk2SmFIVGJobUxJMmtrTDYzOS1uZERTVVRSYlUtZ1JwejZkREY2OUJhS0pfWG96MjNsYko5Y3E1bFdXWQ?oc=5",
-        "headline": "Will the Bank of Japan Raise its Rate in December?",
-        "summary": "",
-        "source": "Disruption Banking",
-        "published": "11/30 22:25",
-        "published_ts": 1796045101.0,
-        "tag": "JGB",
-        "first_seen": 1796051727.313998
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONGl6TWs1VVE2Rmpmb24wNnVqTmlEM2dGNHRzLXpubldIUUZvMmNfeTEtWkZtZVhjaDBjWXhnZVBCUFg0aHgxTWZKb3dmQ2wzYXdWY1NzSlVaMzlia3BjQWlEMjZYWkVJYmRtdFhGc0xqOUFwalJxTVhvN0JkS3gyUnVFQVRQLWtWTV85R3ZYSzJIWWJWQW95N0F5VzhnenY5MG92UA?oc=5",
-        "headline": "Homebuilder Hovnanian Faces Earnings Test as Fed Eyes Hike",
-        "summary": "",
-        "source": "24/7 Wall St.",
-        "published": "11/30 22:25",
-        "published_ts": 1796045100.0,
-        "tag": "Strategist",
-        "first_seen": 1796045439.8301532
       }
     ],
     "watchlist": [
+      {
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9JVS1uR0N1SXNFM2J2UnB0WXFxVUxNZTdWTkdHUENzZWo5cG4wdFV5eE9yckNKX1prQjFETERLRVMyOXZ4SUQ4bEgxQ3g1bkpDb0Z6VlRkdEo1M2JVZ3prc2NvVlpyd1ZxRzBUUtIBcEFVX3lxTFA2YkhvbG5RZlpJenc0S3ZPa1ZiblRER2FibGcxZ2pYTUxpcWxBWmZuV3JidnFTenRWMXNVTXhIN0FPR21vYkNpRzZKb1lFd2R6MWZOLUg4QzJhNlhHM0xlSGtlY0YzU1JWM2Zqd1NkcHY?oc=5",
+        "headline": "[창립 64주년] Sh수협은행, 종합금융그룹 도약 가속",
+        "summary": "",
+        "source": "한국금융경제신문",
+        "published": "12/01 09:03",
+        "published_ts": 1796083399.0,
+        "tag": "수협은행",
+        "first_seen": 1796084128.6894083
+      },
       {
         "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBMaVlneWJDMmpPbDN2QXNicjdNaWhIdF9OazdtNlI3djc1Z2dIR1k4RV8ySzFvZTR5REotTTl0azI5SWdIYXhaeVpnUmd4TXpydXRDRk82ZzE2aVg0Tmg4Z1V6QmVDMlB0NGp1a0hB?oc=5",
         "headline": "[금융그룹/현대차③] 완성차 ‘금고’인가?...커지는 재무리스크",
@@ -2400,20 +2410,10 @@
         "published_ts": 1795766400.0,
         "tag": "신한지주",
         "first_seen": 1796008528.3434327
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5aSGhxdURFdkxtdURTS1psTlRvVUU5emFYNlJjc1lCeGdWWTJ0eEU4LU5sQWROaVhBNDI1YjFYTmJwbnBGUU5CVHpuSS0wYmViQXlZeUJGUk41MTcyeGF5VlZ1UzEwT0tr0gFsQVVfeXFMT1VTY3kyMV9BaEw2U1l4elc1WmxIU3BPZkJRcFBicW9zZDhST2RlRzA5N1pvWnRlbGNxUkFvd3pFMDZHbHdQWGtJdDJTSXBFcUxRaEVwRzhla2UzclFFM05zLWVINW82dG9aWEpp?oc=5",
-        "headline": "인뱅 중저신용 잔액 비중 하락…차주 절반, 신용점수 오른 배경은",
-        "summary": "",
-        "source": "블로터",
-        "published": "11/27 16:33",
-        "published_ts": 1795764828.0,
-        "tag": "삼성카드",
-        "first_seen": 1795766447.4742339
       }
     ]
   },
-  "updated_at": "2026-12-01 09:01:08",
+  "updated_at": "2026-12-01 09:15:51",
   "yields": [
     {
       "label": "3년",
