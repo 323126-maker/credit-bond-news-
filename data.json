@@ -2,6 +2,16 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBxUWIwaGp6REY1Sk43cjJjZ2RxVkNDNHdhcUtDUXV5dkc5ZnZuYUlkdk1rRHhhVjE2Wm1SMFhqUXpjaHhDNjVOSzBFelY3dVJIWUlzRw?oc=5",
+        "headline": "기업 자금조달 금리 올라간다… 우량채에 더 악영향 [회사채 캡티브 규제 명암]③",
+        "summary": "",
+        "source": "이투데이",
+        "published": "12/02 05:00",
+        "published_ts": 1796155200.0,
+        "tag": null,
+        "first_seen": 1796157033.9195018
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE00bUtabDJOSHJYeXFrdTk3TERMRG1rM09tTkY1RHJNM244NHdtSnhFOWNXcXJ0eTdGTHVSdDlxd1BmaFZBakk5VVBrb0YtaVQteXZEMg?oc=5",
         "headline": "구멍난 규제…'제2의 캡티브' 막을 수 있나 [회사채 캡티브 규제 명암]②",
         "summary": "",
@@ -390,16 +400,6 @@
         "published_ts": 1796090302.0,
         "tag": null,
         "first_seen": 1796093129.640959
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE81eVFseEZZSjlGYVFITmhBQjlWckE1SFVuMXM4aHBvOWYxZ3VPTWtaSnF0R01LdmdsWEUzZ2drQ1JxakRmbmVmVzRQeGd2SmFuRS1MT1h5YXlHdWFqWDl5ajJqMFpxeVlFSVpZ?oc=5",
-        "headline": "기업 자금조달 17% 늘었어도 회사채 76%는 '빚 돌려막기'",
-        "summary": "",
-        "source": "한국신용신문",
-        "published": "12/01 10:16",
-        "published_ts": 1796087760.0,
-        "tag": null,
-        "first_seen": 1796090440.93189
       }
     ],
     "perpetual": [
@@ -1980,6 +1980,16 @@
         "first_seen": 1796126094.9834995
       },
       {
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9CcVVQZlFHWHRScE9EcnZuZndaSEYyU2dmSjZKd0phWE5lZ3ZSRVhEb3RjaGpyQXNaQk5XQzVhcFhUcjVtMGZMTXAyM3otcGIyQ1NESGNqV19iZ29kRnZMYmZ4NGs1QlBMbDVvTlVjdGRfd2xUTE1UVWk0MA?oc=5",
+        "headline": "Tech sell-off spurs Japan bond rally, but BoJ pivot needs bigger drop, say economists",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "published": "12/01 20:31",
+        "published_ts": 1796124676.0,
+        "tag": "JGB",
+        "first_seen": 1796157033.9195018
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1laEpIa1k0OHNVM3VLUEppUmlKaGZCM1lGeWVtRzJZYmR6dmRjV3JKRUhISkJwYlA3NjZGcFRMN2F1ZEFqQWNvd2RfZXVkNHNiUmJzSmduMEhIRm5CbXpYQmNLM2lkODB0MnNRVWhzUTNFSzd0?oc=5",
         "headline": "Korea’s stock rout fuels record retail purchases of bank bonds",
         "summary": "",
@@ -1998,16 +2008,6 @@
         "published_ts": 1796121943.0,
         "tag": "Global",
         "first_seen": 1796130927.6720252
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBBakpuWExoNFJ5a1E5Vl83X3pwSndETFhwbVA5MGR5OS1yTXZTVWZvX0hwSWN3bHZYUG15WnVQaThRSEVBb3ZwM1dyUm1SQjhKSV9XbWtSYTJQSndSdHl1Wlc0NA?oc=5",
-        "headline": "Treasury Yields Rise as Investors Await US Jobs Data",
-        "summary": "",
-        "source": "cwibc.co.id",
-        "published": "12/01 19:41",
-        "published_ts": 1796121678.0,
-        "tag": "Fed",
-        "first_seen": 1796128237.0549076
       }
     ],
     "watchlist": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-02 05:15:50",
+  "updated_at": "2026-12-02 05:31:01",
   "yields": [
     {
       "label": "3년",
