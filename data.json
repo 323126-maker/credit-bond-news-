@@ -1610,6 +1610,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZndUUjJBWGx6UnBINFZGQWpCLXg3ZWFYYkZQNTJxWXZDX05lcHFQZnRLM1VuSHh6VUNOLTkwTXlJenB0dHNQMTkzSFFQSzhfUTZ0SVFmY3NEUXdGQlF5eHM0VktrMnFNXzUzRllyaGtIcmNBN2RjTUVCeXQxWHRRSl9KT3RNWW9FRmNyT3Y2c3NPZ3pmVk9FUFNNODcxZk91QWc1akd6OVBMWDJCOGl1U0pTNlZncldsSUlLbF80SDlheUtDbGhr?oc=5",
+        "headline": "Billionaire Investor Bill Ackman Just Issued a Stern Warning to Fed Chair Kevin Warsh",
+        "summary": "",
+        "source": "The Motley Fool",
+        "published": "12/02 01:44",
+        "published_ts": 1796143442.0,
+        "tag": "Fed",
+        "first_seen": 1796145340.3870652
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQVBUSXJZaXJ3WVdfczdKdkZONHh1RnVSRnFQM1VMeHNMZWJzNzJidms0Ri1HVTdaV2x4YmZzekZkQ3cteFd6dzFJTTlfNHozWGhLSnc4dWZuN0ZabDlSQmF6XzFXWklKbm5DNXNXS3FPNk8welpkd3doeENZQzN4LWFDbnNEUzVmZGR2VXRhc0xfT21tWTQ4Qm9PUDNrSzQ?oc=5",
         "headline": "JPMorgan’s Michele sees US bond market ready for Fed rate hikes in 2026",
         "summary": "",
@@ -1998,16 +2008,6 @@
         "published_ts": 1796101200.0,
         "tag": "JGB",
         "first_seen": 1796104839.4482222
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5NTFJMTnNSNHJwQWtlYVItck1renMyYkVNU012aXpxNUY5N0V4LUtsY2JTRnhtRkw3c0JWX3Bka25kd211WjlZQ25tc0tTQU5jQjdySW5fVHVVUG5TbXVvem9DLXdyUW1nWldkT2NJdHFYWl9f?oc=5",
-        "headline": "한은, 일본은행과 100억달러 규모 통화스왑 연장⋯29년까지 3년간",
-        "summary": "",
-        "source": "이투데이",
-        "published": "12/01 14:00",
-        "published_ts": 1796101200.0,
-        "tag": "JGB",
-        "first_seen": 1796102132.4200203
       }
     ],
     "watchlist": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-02 02:01:12",
+  "updated_at": "2026-12-02 02:16:01",
   "yields": [
     {
       "label": "3년",
