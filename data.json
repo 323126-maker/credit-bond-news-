@@ -624,6 +624,16 @@
         "first_seen": 1796024734.3741555
       },
       {
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBlVjZBenZfWHZoanJXWE9sNjNsZWhpTjJuczNJZVlwaEhPQ0RqUkQ3eEpiUWtuaHhRampIVUdvRUhVcFF5RDRib0lrYVN5bGI5dlk1X2x6aDdpUTNjV2c1WtIBb0FVX3lxTFB0THNkclVpZHJNNXZlcU1lZGp1cmVtSVdyTlVBX3lwUUg2N0pzcEpqMDVteTBKRVpEc1FGR3NfOHpCUFpjb29OaGROTFlROUxIYWxsWnZxTlllbWFGVDY2T0QxemRyTWs2dWdNbm94Zw?oc=5",
+        "headline": "KB손해보험, 후순위채 670억원 덜 발행해도 연 이자 28억원 늘 듯",
+        "summary": "",
+        "source": "토요경제",
+        "published": "11/29 18:26",
+        "published_ts": 1795944395.0,
+        "tag": null,
+        "first_seen": 1796126442.2365713
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBvMXhyOVlQV1ppLXN0OEJIV0I3LTR4cHNDWnVCRFJKMjJCc3c4eTBtVWNoUzZMbTdENWlVRDN4cWJOS0xkVl96a0NWVENkc2lteHdPZUFkRDV5U1hIUkxyNWZqeDBhS3pn?oc=5",
         "headline": "보험사 후순위채 발행 재개…연말 자본확충 속도",
         "summary": "",
@@ -792,16 +802,6 @@
         "published_ts": 1795746180.0,
         "tag": null,
         "first_seen": 1795898725.1282043
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1VenlnbHh1cG1VeUt6X21CTDFjUnI0TXZYUUlWam1uNkp4Q0p4Q1hpUXBDQ0RDb3VjWUlldnJHSFZBeHNScmgxUTdCUkFCN3ZJTTRvQkhtZnY0SGxMTW5v?oc=5",
-        "headline": "롯데건설, 부채비율 265%→166%…PF도 절반 이하로",
-        "summary": "",
-        "source": "데이터뉴스",
-        "published": "11/27 10:29",
-        "published_ts": 1795742992.0,
-        "tag": null,
-        "first_seen": 1795743926.0252926
       }
     ],
     "policy": [
@@ -1650,6 +1650,16 @@
         "first_seen": 1796121927.517891
       },
       {
+        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZVluNllpRHlOdGlTUHZLYlNscDA1djliNTl6d1FwbUhDN1RvcWhzRVkzYnZhOEdnZmJyMVpZLXNnbFh4VlpCTDE4eVM5WUpSaTl6Tmc0X3VneU13d01ETWVQYWJTNlVpTV9fVVI2bUJfM2xsemt0VjRFUldkRVQ1eXhKWUtIV1FQMVE?oc=5",
+        "headline": "Gold Trades Mixed as Rising Treasury Yields and Federal Reserve Rate Expectations Limit Recovery",
+        "summary": "",
+        "source": "Yahoo Finance UK",
+        "published": "12/01 19:26",
+        "published_ts": 1796120803.0,
+        "tag": "Fed",
+        "first_seen": 1796126442.2365713
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOX3EzRnBqMFBIT3VaaWNEWEVrVk4wY3F5TTQxQ1FmVHBjM0F4VWJ3ZWtfUDkzQUhkNVFxc0t4UDJTYURBcExNZjIxaVJCRC0wTDZMNnlFTnNmU2dFblZJZFFmX1FnZzhKdjdjaXZiYlJVVGZJZngtRzRKQ3RjTmM3eExpcWFodFl3UURMcFdER3BiN2xiblIyMUNMRzBlcTZxT1V1X0pR?oc=5",
         "headline": "Treasury Yields Snapshot: November 27, 2026",
         "summary": "",
@@ -1997,16 +2007,6 @@
         "published": "12/01 10:07",
         "published_ts": 1796087242.0,
         "tag": "JGB",
-        "first_seen": 1796087726.999466
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9iZ2xRZ3BRVkN1Zi1mdllsVmVWTGpVYXVYZVFDWGVwOG8yeXN6LV9MdW1WZlM3ZXdvTVVreDJXNzBfZ2dPTWdvMlNJSUNGQklZdXd0OGRXWGxNX3R0V3FUdTM3TEhhZENMTTQ2SUVoVUpuUnZUR1E?oc=5",
-        "headline": "AI Rally Boomerangs on Bond Market: Two-Year Treasury Yield Nears 4.76% as Traders Bet on Three More Fed Hikes",
-        "summary": "",
-        "source": "BigGo Finance",
-        "published": "12/01 10:06",
-        "published_ts": 1796087160.0,
-        "tag": "Fed",
         "first_seen": 1796087726.999466
       }
     ],
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-01 20:55:14",
+  "updated_at": "2026-12-01 21:01:07",
   "yields": [
     {
       "label": "3년",
