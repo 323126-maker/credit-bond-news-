@@ -2,6 +2,16 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA2ZW52YVBvTGRhSi0zX1lBNWJBSk9Xb2l6TUJqa3VweGFqUkNVZDBnMlktV2k0U3hVVUVSbE9wYTRXYnBRWWpiVnNtNzB3WkVlbWV0SkxsU0g3cmd1bFllalBhLV96VWRlcDVVVTVwOFE?oc=5",
+        "headline": "미 달러화 약세…20개월來 고점 부담에 후퇴",
+        "summary": "",
+        "source": "연합인포맥스",
+        "published": "12/02 00:01",
+        "published_ts": 1796137277.0,
+        "tag": null,
+        "first_seen": 1796138133.385151
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQaWp0S0ViclBwS1J0dGlEUFVVRWVhWTdkSDl4OGxsaU1MeFZIZzd3MGRpN1FqN2w3cVh5MkNvU2VNcDFlMTUzNmhFaExHUE1tODBRaXdUSlVqY18wRDZHWXZJcDYybUxiUDN2REpOMUowRC1fYUVybmpWaXluS1hjZUFwSzk?oc=5",
         "headline": "MSB는 무디스로부터 안정적인 전망 등급을 유지하고 있습니다.",
         "summary": "",
@@ -390,16 +400,6 @@
         "published_ts": 1796087306.0,
         "tag": null,
         "first_seen": 1796093129.640959
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZU4tU1pydVZjTEhDZkF2WURjcTgxeU9PUXNFcm4yLUtIU1ZnSjNQLTRXZDZpcEtLYlRnalVXbFlib3BsdVVoTTFrZm9pMUN4U1JlNzlQSmF4ZmVQYVdQU3ZnSXc2ZVh2VTdwcDV2QzMzTHBaejJ2NE1SZ2l5eXc2NQ?oc=5",
-        "headline": "\"AI 오르면 금리도 오른다\"…채권시장, 연준 추가 인상 '베팅'",
-        "summary": "",
-        "source": "이데일리",
-        "published": "12/01 09:51",
-        "published_ts": 1796086299.0,
-        "tag": null,
-        "first_seen": 1796092238.362709
       }
     ],
     "perpetual": [
@@ -1610,6 +1610,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQVBUSXJZaXJ3WVdfczdKdkZONHh1RnVSRnFQM1VMeHNMZWJzNzJidms0Ri1HVTdaV2x4YmZzekZkQ3cteFd6dzFJTTlfNHozWGhLSnc4dWZuN0ZabDlSQmF6XzFXWklKbm5DNXNXS3FPNk8welpkd3doeENZQzN4LWFDbnNEUzVmZGR2VXRhc0xfT21tWTQ4Qm9PUDNrSzQ?oc=5",
+        "headline": "JPMorgan’s Michele sees US bond market ready for Fed rate hikes in 2026",
+        "summary": "",
+        "source": "Crypto Briefing",
+        "published": "12/02 00:03",
+        "published_ts": 1796137426.0,
+        "tag": "Fed",
+        "first_seen": 1796138133.385151
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNE9hamMzQ3hUQThWZGhMTWNsSDlyRW8xOGhTWDF0VERhdFBoTHF1LUtJZHh1RDBmeFpBX2FROEpJWnJMMVNDeXJ2dU9RbUhNLV9Zay1haTJTX2lnQjhfZlIzZ201dmNrU0F6MGUzT2kzdnhGOFI2dm9HejZxWE5tRWlZX1hjQ2Z5QzItaGllTS1PQy1YU0JrSjJn?oc=5",
         "headline": "AI Valuation Debate Shapes December Equity Market Outlook",
         "summary": "",
@@ -1998,16 +2008,6 @@
         "published_ts": 1796098286.0,
         "tag": "JGB",
         "first_seen": 1796133647.9913082
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE44T3ZOYUhMNVU5TmlaQXI4M0pJWndndzNvQ3JTMHBqMzR1ek5PQmdhZkdMNXlDYWZpYWFHN2RGY3RvOEF0UlVkOTFuV2x3QkZjcnFBdkpwWUQtU0xnVVRIemljUjVFZ1ZValVyTXVzM09Gc1F3UkE?oc=5",
-        "headline": "Japan's Hikari Tsushin Sets Tentative 3.10%-4.10% Coupon on 5.5-Year Retail Bond, at Least 0.58% Above Prior 4-Year Issue",
-        "summary": "",
-        "source": "BigGo Finance",
-        "published": "12/01 12:56",
-        "published_ts": 1796097360.0,
-        "tag": "JGB",
-        "first_seen": 1796103935.7343464
       }
     ],
     "watchlist": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-02 00:01:07",
+  "updated_at": "2026-12-02 00:15:59",
   "yields": [
     {
       "label": "3년",
