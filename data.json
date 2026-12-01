@@ -72,6 +72,16 @@
         "first_seen": 1796129137.9039767
       },
       {
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQ0c1cDU5WmNlMjB1V2dxd0p1Z1FUZU1ubVRFZW5DRXk4cUNkeHdTYkJPYXFSNGtzNWk5UVA4czM2d0U5MWhESzdSeU5QSXVsNjZmYzFURmhfazhabklscWFUeE5rRzVCcjcxcFdqN0R2Q3k0TVpFYXN3Rm9ENk5qWm9lNU1fWHUzMVJR?oc=5",
+        "headline": "증안펀드로 돈 빨리나?...채권시장도 촉각",
+        "summary": "",
+        "source": "조선일보",
+        "published": "12/01 19:28",
+        "published_ts": 1796120939.0,
+        "tag": null,
+        "first_seen": 1796135444.375521
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ucmhVWGtGYWdrQlV2aTJkVEhsZGw3TU0yYWpzT0Fsa2FxQzYxXzhBVkNoRUZoM192UVl3VDBiQ2JDUFMzc19XX0Y3RVI0SkJxZEx5ZHEycGtCbVJxQW1WbdIBeEFVX3lxTFBRckVlX3FXT3F4cTFWSGp0T3d5ak5EMm9tMUtzMXQ2ZTlrdEM0X2VLLTJVWjhfb2lIUU1GNzFMcjJYcjZMWXBrbDFSczU1OXJhM3RUN0N2alJPVndlZUFQZE5NV1Y0NWRIRG1KbGlrM2tyY1N3Umx6bQ?oc=5",
         "headline": "한기평, 휴비스 신용등급 전망 '안정적'→'부정적' 하향",
         "summary": "",
@@ -390,16 +400,6 @@
         "published_ts": 1796086299.0,
         "tag": null,
         "first_seen": 1796092238.362709
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1pRFVleTc2OGZicERpcWxvZUlyOUF2YTNpTHZWRURBeDlBSkFMckFhSFNVZHg0MDV6dEJKZ2F5cG1sU0NRdWJIWGN4eWduUU14WnVMUW5jamJlUjhK?oc=5",
-        "headline": "[모닝 리포트] \"금리 올라도 크레딧 강세…연말 여전채 매수 유효\"",
-        "summary": "",
-        "source": "뉴스핌",
-        "published": "12/01 09:40",
-        "published_ts": 1796085600.0,
-        "tag": null,
-        "first_seen": 1796085928.6483564
       }
     ],
     "perpetual": [
@@ -1610,6 +1610,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZFZyaTlJeHNaazFxTDdwZE9yQ3pqMWhmVGRYSnlNOVMwa0NoNURZWUtQTU51R3N3cHRNV2NaLWhfMWFpQkdOZXljcU56MFl2NktIOEZPUkF2TWh6Ukxrb1VFbldQY1NKbWlEc1NrenRnNjMyRmhGbTQwZFVWcGhHbXhRZ19MenBzZURmSA?oc=5",
+        "headline": "Commercial real estate debt markets remain strong as investors adjust to higher interest rates",
+        "summary": "",
+        "source": "JLL",
+        "published": "12/01 23:14",
+        "published_ts": 1796134454.0,
+        "tag": "Global",
+        "first_seen": 1796135444.375521
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9XQWtPV3BMd3FzWWRzRmIxUG5TVzVZeEtDRXVKU1VGZTZUalFRc2l3dnBrNHh3QUM3TUk4ZXlmN1NnTHdaV29tZ1lLejNFV2JYV1NWcEdaSmlydEhPV0NtUnJ2YUQ0Vi0yOFZ0bEQtVWlOUQ?oc=5",
         "headline": "미 국채가, 지표 대기·증시 강세에 하락…10년물 장중 5% 돌파",
         "summary": "",
@@ -1997,16 +2007,6 @@
         "published": "12/01 11:23",
         "published_ts": 1796091789.0,
         "tag": "JGB",
-        "first_seen": 1796092238.362709
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1oYkJBeWE3d1FBel9qNnpRVE1mRVhEdEZ5Qjl5c0RkQ1RCN3VwR3B1R1VLbmlJNjZrd2tnUmJfbU5yR2szY00yNHhXaWQzNFFuWXU3UXEtMm9QZXVCeWN6aVVVa2QtNjRYZkFzaWM0TVZjVjg?oc=5",
-        "headline": "Asia stocks pause, dollar supported as AI, Fed risks in focus",
-        "summary": "",
-        "source": "Fort Worth Star-Telegram",
-        "published": "12/01 11:18",
-        "published_ts": 1796091486.0,
-        "tag": "Fed",
         "first_seen": 1796092238.362709
       }
     ],
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-01 23:15:53",
+  "updated_at": "2026-12-01 23:31:06",
   "yields": [
     {
       "label": "3년",
