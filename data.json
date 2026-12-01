@@ -1610,6 +1610,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOX3EzRnBqMFBIT3VaaWNEWEVrVk4wY3F5TTQxQ1FmVHBjM0F4VWJ3ZWtfUDkzQUhkNVFxc0t4UDJTYURBcExNZjIxaVJCRC0wTDZMNnlFTnNmU2dFblZJZFFmX1FnZzhKdjdjaXZiYlJVVGZJZngtRzRKQ3RjTmM3eExpcWFodFl3UURMcFdER3BiN2xiblIyMUNMRzBlcTZxT1V1X0pR?oc=5",
+        "headline": "Treasury Yields Snapshot: November 27, 2026",
+        "summary": "",
+        "source": "Advisor Perspectives",
+        "published": "12/01 19:13",
+        "published_ts": 1796120019.0,
+        "tag": "Fed",
+        "first_seen": 1796121030.7255456
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWWxQRVp4X2gtTWJLMm1VdEdLN2FPNUVybFUtMmROQ3ozZzFkRHVBZWRSWVFNY3BZbmw2aURxaXJoZktqUXEycGVOQ19MWXhURU1ua292elhISkVDeTJpTVBVQ3ZGaFpLTzRWMGUtYzY2VGR2OFA2UlVqWUxZUER4REdwU0x5dnJ2OGlXR1VR?oc=5",
         "headline": "The 14% Payer That “Bought Itself for Us.” It’s Still Cheap",
         "summary": "",
@@ -1810,6 +1820,16 @@
         "first_seen": 1796093129.640959
       },
       {
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE93LXpIZXNsclZ1UlpwN251b1FzdDZuMHZrWXV0ZUlzV0hWU0c4ZUFGamhVWW5nczREM2lvbWp5U1dXM2M5MUFhaVVnWnNBamc4Q2V4VkFQMkdOTVRhNEoyYzBxb0lpRW0zYjliMEJn?oc=5",
+        "headline": "What a wobbling stock market means for Fed rate hikes",
+        "summary": "",
+        "source": "Axios",
+        "published": "12/01 11:25",
+        "published_ts": 1796091906.0,
+        "tag": "Fed",
+        "first_seen": 1796121030.7255456
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNQ2ZpUy12OVk2VDhUdk1uQkJBdU1haDluS2hUS1MwV3ZlR0FGNFliTkpqRG5NNnpiU0FGQlluaTdVa0J2aG4xRnNFUGlDeEI1cVV2ZFdIQ25lN3h0alg4cXFhRlloeTFNZF9BSERodmdra0U0TzBmOXBaMVBUQmJ2cTdMb3ZBY2RObFVhS09ZU1hHQVRiUlJfM3BXc3RZXzNGU2NZYnZGaVMyc1RjUkYwd0hXcnVzdURzbUZXNElxa1lqaTVYYnpfODhJUm5JUW1rUG5zaGRMSUpmVndkYUtGVXlFX0M1dw?oc=5",
         "headline": "일본 엔화, 강세 달러 대비 160.00 부근 유지…일본은행에 대한 의구심이 시장 개입 위험 상쇄",
         "summary": "",
@@ -1988,26 +2008,6 @@
         "published_ts": 1796081988.0,
         "tag": "JGB",
         "first_seen": 1796085035.5285695
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQT1FRcnZidVBsaWFJemZESk9meU80RGZhWllManFVbkFMWFJET2JncFpGOURtU2tpVWJ1S2JfMkFoQ2pkNDU5VWJnTFAzamlra0wwbW9PM3JMVlpQTkptdi1ZYmUyY0RuYzBOSFNxV0JWQ0xKcXI2Ylg4OHhFLUtsVWstUGNxU1k2STRMOEFnVlhteVlrNElPWUNwa01uQmstNmEyU1ZhOTlhQQ?oc=5",
-        "headline": "Gold and Silver crash? Mark Thornton says the Fed will blink",
-        "summary": "",
-        "source": "FXStreet",
-        "published": "12/01 08:03",
-        "published_ts": 1796079796.0,
-        "tag": "Fed",
-        "first_seen": 1796084128.6894083
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRGg2ZkR3dUpSZE5vZm1rckp6VzUtdThfNDhzQkJ5WVRxZUpydGVydUZTRFRVQjhEcTNVVUd4VXFEVVZleHlJTHBNdjNlRXh4YVItTEoycWNBSUxQWURUMlJVenpYY0stX0dibzV6bnQ4TWk2SUFrYTNsWWhRTktRWFZkNjQ?oc=5",
-        "headline": "The Niggle Bothering Goldman’s Rich Privorotsky: Who Blinks First?",
-        "summary": "",
-        "source": "The Dark Side Of The Boom",
-        "published": "12/01 07:48",
-        "published_ts": 1796078905.0,
-        "tag": "Global",
-        "first_seen": 1796079643.295963
       }
     ],
     "watchlist": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-01 19:15:46",
+  "updated_at": "2026-12-01 19:30:52",
   "yields": [
     {
       "label": "3년",
