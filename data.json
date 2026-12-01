@@ -32,6 +32,16 @@
         "first_seen": 1796122842.8372483
       },
       {
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOFFnYmd2NFltTlIzNXRmdlFzSDh5MEc2WlgwdkZoWTVmaGI1a3l5a2Q4NEFHV3ZFMUM1b09uMlJmaUdTOVVvWHk2Q1IwZW9CNUxPRGlha0xfaFNVY0NiQmRoMmJGdjNhempnRDl1MGdMSUplbjhrRXBSMVlvVXp6eS1oREd0S1VIcW93NHdVMjhTOGxjandrMlY2ZDlyTVhMc3d6T2tEZHJBX0FHdXBaVTBR?oc=5",
+        "headline": "무디스는 SeABank의 예금 및 발행자 신용등급을 Ba2로 상향 조정했으며, 전망은 안정적입니다.",
+        "summary": "",
+        "source": "Vietnam.vn",
+        "published": "12/01 19:32",
+        "published_ts": 1796121149.0,
+        "tag": null,
+        "first_seen": 1796129137.9039767
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ucmhVWGtGYWdrQlV2aTJkVEhsZGw3TU0yYWpzT0Fsa2FxQzYxXzhBVkNoRUZoM192UVl3VDBiQ2JDUFMzc19XX0Y3RVI0SkJxZEx5ZHEycGtCbVJxQW1WbdIBeEFVX3lxTFBRckVlX3FXT3F4cTFWSGp0T3d5ak5EMm9tMUtzMXQ2ZTlrdEM0X2VLLTJVWjhfb2lIUU1GNzFMcjJYcjZMWXBrbDFSczU1OXJhM3RUN0N2alJPVndlZUFQZE5NV1Y0NWRIRG1KbGlrM2tyY1N3Umx6bQ?oc=5",
         "headline": "한기평, 휴비스 신용등급 전망 '안정적'→'부정적' 하향",
         "summary": "",
@@ -390,16 +400,6 @@
         "published_ts": 1796080866.0,
         "tag": null,
         "first_seen": 1796081433.8810987
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9XN0tJUDdWYTRzT25DYS1EOFoxSlR2WkVvcHVDRF9GWl9yaVNRZFRHcEx3M1lfOXh5TFJEU3BHUnd3RHhWT3dUOG5lc3JwREtOSk1JbWxIcWlHTzd1eXcxZGhLT3dwRHA0YlAxSFR3Z1Y?oc=5",
-        "headline": "[뉴욕채권] 월말 리밸런싱에 플래트닝…10년-2년 스프레드 20bp 언더",
-        "summary": "",
-        "source": "연합인포맥스",
-        "published": "12/01 07:59",
-        "published_ts": 1796079555.0,
-        "tag": null,
-        "first_seen": 1796123727.127481
       }
     ],
     "perpetual": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-01 21:31:02",
+  "updated_at": "2026-12-01 21:45:58",
   "yields": [
     {
       "label": "3년",
