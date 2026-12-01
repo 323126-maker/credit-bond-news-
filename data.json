@@ -404,6 +404,16 @@
     ],
     "perpetual": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBaajdTNk1VeU50WE1OdEZlREc0c1R0eTFmeXNGTGhMR3VRZU40QXFqMTd0a09WVjh2NU5nRU9ZVXpvOWFJSGM4RlNvX3ZIYUlpSHlfR2RFSUZfU2kyVmV0aE5tMXMtUQ?oc=5",
+        "headline": "삼성생명, 글로벌사업본부 신설…해외 M&A 채비",
+        "summary": "",
+        "source": "PRESS9",
+        "published": "12/02 08:17",
+        "published_ts": 1796167053.0,
+        "tag": null,
+        "first_seen": 1796167833.9007158
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5TMi1wekFDT3JpUnRaZUNSN3ZwWDZoN1ZkbjVoS29TWWJ1WEJJMGxkNldQTVNsOFV5Q2hWRGdidjJoREIxRzlZTGZ1Q1cxTXl5ZkpNR2tWY2Y5Nlk5U1UxWFpTY2hDbHpy?oc=5",
         "headline": "푸본현대생명, K-ICS비율 4개 분기 연속 200%대 유지",
         "summary": "",
@@ -792,16 +802,6 @@
         "published_ts": 1795761190.0,
         "tag": null,
         "first_seen": 1795761934.4535253
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5BMWRVMjduZ2dqQ085ZDFselVpNFJwdEFaTXR1YUVLdFJwS0JQUjRydm5lSmJHd0xuYUZpeF8yd19Db3NFQXd0X3pDNWo4aXFvb0ZQOVJIeUpRYUg1WHlEUDcxVlNBLWJtTTA1RTZ6cXBBUdIBckFVX3lxTE5BMWRVMjduZ2dqQ085ZDFselVpNFJwdEFaTXR1YUVLdFJwS0JQUjRydm5lSmJHd0xuYUZpeF8yd19Db3NFQXd0X3pDNWo4aXFvb0ZQOVJIeUpRYUg1WHlEUDcxVlNBLWJtTTA1RTZ6cXBBUQ?oc=5",
-        "headline": "금리 안정 내다본 우리금융…회사채 만기 짧아졌다",
-        "summary": "",
-        "source": "팝콘뉴스",
-        "published": "11/27 15:06",
-        "published_ts": 1795759564.0,
-        "tag": null,
-        "first_seen": 1795765525.2484443
       }
     ],
     "policy": [
@@ -814,6 +814,16 @@
         "published_ts": 1796160604.0,
         "tag": null,
         "first_seen": 1796166045.0472333
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE42RTBwc2RpOHdLUnAwcVpoSEVRd3BIUHI0ZzR3a0MtOU5KMWo1WG1KQzJzT3JIQTNyemV3a1U1elN5aHA5QnFpQXBEMTcySkZfR2pnWnMxTTItaTlzTXdKTUIySHRySXdaVVdRZNIBcEFVX3lxTE03ZWxwdy14dTBkRVdhN1BOaVNnMXRIVGRhdHVpa2xlRU15RmVEYVdBRlo4NE1MSEtkWi02Wk1NNEJmRW01cDNMX1kyc2V0N05RMFRuVllDcm93TlRqZ2RzakU3TF9EMEF6M3ozMHFCSWE?oc=5",
+        "headline": "[기획] 기준금리 인상에도 국고채 금리 향방은",
+        "summary": "",
+        "source": "한국금융경제신문",
+        "published": "12/02 06:09",
+        "published_ts": 1796159373.0,
+        "tag": null,
+        "first_seen": 1796167833.9007158
       },
       {
         "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE95NWRhVDJBMlhfSEhWR0pkZWMtWXdFZl9GNEJNUndLSDNsUldqenIzVGVjbUlQYUFIWkptY2doTlNfZkJtd2lQbkE4Q25lY2hiOHfSAVNBVV95cUxQcEFwT0dzQ0s0V3FZQWY2VkVMZEc1a0FjWE5UcFJxTjA1bzhYRUlKTVdDaXhPRktMY2h4aXZUaWFfUVpwTmd5LXpmYTZQYjFVWW5YRQ?oc=5",
@@ -1194,16 +1204,6 @@
         "published_ts": 1795760298.0,
         "tag": null,
         "first_seen": 1795990532.56102
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE82Ql9PM0NfS0FwdzU3WW5zWGtGTzFLbVc0aXRqUkpmbm9nam5DSHVtQjFyMEdxbWFVUHZDaDNGOWhYVWJwQ2NfUDMyZU9GckxHbFE?oc=5",
-        "headline": "한은 기준금리 올린 날 무슨 일이?…국고채 만기별로 희비 엇갈린 이유",
-        "summary": "",
-        "source": "매일경제 마켓",
-        "published": "11/27 15:03",
-        "published_ts": 1795759432.0,
-        "tag": null,
-        "first_seen": 1795761040.177976
       }
     ],
     "politics": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-02 08:15:52",
+  "updated_at": "2026-12-02 08:30:57",
   "yields": [
     {
       "label": "3년",
