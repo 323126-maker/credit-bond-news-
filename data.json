@@ -262,6 +262,16 @@
         "first_seen": 1796171433.3129492
       },
       {
+        "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFAyaWhEMkhFZmtSQV9rdzh2aWE3cEhITkd4LVlxckpma1dQMElyYjExZlMybDJvZUdLX0RReHlXZzZaOThi?oc=5",
+        "headline": "단기 유동성 경색 신호",
+        "summary": "",
+        "source": "브런치",
+        "published": "12/02 01:50",
+        "published_ts": 1796143830.0,
+        "tag": null,
+        "first_seen": 1796189434.0008476
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA2ZW52YVBvTGRhSi0zX1lBNWJBSk9Xb2l6TUJqa3VweGFqUkNVZDBnMlktV2k0U3hVVUVSbE9wYTRXYnBRWWpiVnNtNzB3WkVlbWV0SkxsU0g3cmd1bFllalBhLV96VWRlcDVVVTVwOFE?oc=5",
         "headline": "미 달러화 약세…20개월來 고점 부담에 후퇴",
         "summary": "",
@@ -388,16 +398,6 @@
         "source": "연합인포맥스",
         "published": "12/01 18:17",
         "published_ts": 1796116658.0,
-        "tag": null,
-        "first_seen": 1796117445.5148304
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5uTWV4OTNUOUZGMVJHa2MyZG54b1hXSTF2YktuQWp6X3pvdnhZZGNkY3dEMFJhSmpwb2hfVTFya0ZtX2xlbnpib0swa0ZxV2FYNXVud3lULUFoZw?oc=5",
-        "headline": "佛 신용연계 유동화 거래 1조3천억…기관까지 위험 노출",
-        "summary": "",
-        "source": "파이낸셜뉴스",
-        "published": "12/01 18:17",
-        "published_ts": 1796116642.0,
         "tag": null,
         "first_seen": 1796117445.5148304
       }
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-02 14:15:47",
+  "updated_at": "2026-12-02 14:30:56",
   "yields": [
     {
       "label": "3년",
