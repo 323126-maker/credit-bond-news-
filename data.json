@@ -826,6 +826,16 @@
         "first_seen": 1796202046.5567145
       },
       {
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE45T0F5Q3VaTllYS3JqelIybFNZeDR6WUFCYzBELTBNMjVTWHZRU1BsSVNDZlNhVTJ3STh4a01FU1dBUmNTTDFzLUZPdzdrLTdnRjcwdWhKN2NuTzN5OGxmckh6cGw?oc=5",
+        "headline": "안성시의회, 제246회 제2차 정례회 본회의서 추경·조례안 처리",
+        "summary": "",
+        "source": "매일일보",
+        "published": "12/02 14:28",
+        "published_ts": 1796189321.0,
+        "tag": null,
+        "first_seen": 1796233526.3286073
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8tUmpsNVQyWjl2eDJTY3JrU0FJN2Z0N1J3dWJYUDk0WEJjV2N1c29MdUNnM182ZHQ3V18xaVRIczNMcUFCMkNpOFVIVQ?oc=5",
         "headline": "국고채 금리 줄줄이 올라…3년물 3.762% : 금융",
         "summary": "",
@@ -1194,16 +1204,6 @@
         "published_ts": 1795771387.0,
         "tag": null,
         "first_seen": 1795947328.7236218
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE52bERlTTVRaWwyVW02VVFRWkV1MXh4Vlg2cktnS2c2UmNnS0tuUnJEMEk4UTJPNFFwVzZvV2dOOS1wN0hxUXA4cV9SejRsSG8tWnM0SmpSRWNSU3l1cDMxUnhNNll3LVBHTUlfX2F5eGPSAXRBVV95cUxOZnU5Y2R6SExMWVlJbjRpRzdxZ0NUWVhRSVVrZU9pTUtHdE0tZE5RcFVHcWx6aHRoUTJuNDRTSUhLa1lpb2VLYXd6Rm8yT281aXFkNGc1YUJzWnJEQjRhTUZ6TVpJOTJFUWdxNGVPVEV5bkVfSA?oc=5",
-        "headline": "[공동락의 증시산책] 증시 부진으로 하락한 금리, 한계에 다다르고 있다",
-        "summary": "",
-        "source": "주간한국",
-        "published": "11/27 18:17",
-        "published_ts": 1795771033.0,
-        "tag": null,
-        "first_seen": 1795921243.0204833
       }
     ],
     "politics": [
@@ -1610,6 +1610,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNeHBOQ2lWZlFzc1MyMnZsUmpMbzFyd2tHVUVnZFhvcm02bnhWcnBYRVdWQUc3VXE2MG9xV0dhS0JKX19UdlE5S1pDNVBrNEN5WEtzc2V4a0J3V0dsUXhFM05FR0VLOHhQSHhXUjhkVGE2WWs4d0UzM2FfVDE4dWpDTkpGYzhrWF9PUHZ5V0l3YmtBSG5tLTZkM1pkdEFjNVJZbXRxQmRtSG5NczdITUlxQjFWYmtwOWhad1BJTDBhRTZRZGRaa3hYN3loLTk1d0lfdGpXcw?oc=5",
+        "headline": "Will the Fed ‘shock people’ at its December 2026 meeting? Fed’s Waller thinks a half-point hike may be needed",
+        "summary": "",
+        "source": "Chase Bank",
+        "published": "12/03 02:40",
+        "published_ts": 1796233210.0,
+        "tag": "Fed",
+        "first_seen": 1796233526.3286073
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5uTC1WRTFDT3p6SFVGNnJNdHBLU3V6NTFRTmpub0NjY1pxb3hqcVY0UFNhSWRuV2EtU1hwaUlmNEItYWZ0bHRrcGhMaUo5LUpvSy1CdFVXU0xORW0wMFVIaFVnUDViYVBWakxZTDg4MHF2X3pQemFlc1dYdDg?oc=5",
         "headline": "The Herd Is Nervous",
         "summary": "",
@@ -1998,16 +2008,6 @@
         "published_ts": 1796194359.0,
         "tag": "JGB",
         "first_seen": 1796199327.7926664
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNGRnYlFnQ21rRm5xcVV1QmJMTUxGeEhSSjhXa2hnQkhremIzRVNTVG9tcnI0clViVVFseDNwUjNpZjFsbktaZFR4TWNOLVZfWEdwLW84TGtwTlZyOVZCaVdtZVNjeUUzaVFiMkYxMUlVU3R6WDhDMHhVN1NUVW02SFBJY05jVldCZ290bHVUaGw?oc=5",
-        "headline": "Japanese Bond Yields Jump and Yen Slides Past 160 After U.S. Selloff",
-        "summary": "",
-        "source": "Briefs Finance",
-        "published": "12/02 15:45",
-        "published_ts": 1796193900.0,
-        "tag": "JGB",
-        "first_seen": 1796212846.9973783
       }
     ],
     "watchlist": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-03 02:31:03",
+  "updated_at": "2026-12-03 02:45:50",
   "yields": [
     {
       "label": "3년",
