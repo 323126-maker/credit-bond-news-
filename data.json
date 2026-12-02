@@ -1208,6 +1208,16 @@
     ],
     "politics": [
       {
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5aRXlfX0tFVF9IZ1l4VW1jVTQ3Y3FpYWZnQkdjcHFJaWtodm9YQmRhMDA5SkR4Q0N6ZWVod0VVeUNPNVdmMlM1VE9RV3BPWDQ1UVRNcG4zcDRUTXFveDNxTGxBeDRkTDYwZE9CYzVn?oc=5",
+        "headline": "靑, 내년도 예산안 통과에 “여야 감사”…李 “훈훈한 모습”",
+        "summary": "",
+        "source": "아시아투데이",
+        "published": "12/02 23:57",
+        "published_ts": 1796223449.0,
+        "tag": null,
+        "first_seen": 1796224529.2362773
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1xSDd3Z0FwZFUyYm5OLXN5QzJGOEd3WHR5aHFHU3Boc1R0TXRlcWtfVmNScnJTM19YeTVHdnZQRmVkSS1Vd0hiSUg5T3hmQWVYNWNOMk9KLUNtd2FMcTNEbEM5UjJhLVHSAWtBVV95cUxOOUM1TldfUUI5QWRjMFJKNmdCWHA4b2p1djJXcjhtdGFHYXJkcmFWYXBCdzRBa1NnYndkOE5MWk9Xa213Tjh2NW4yMWtFWWNKMDZqVjB2V1lGMXRnbDRfY0x0b3I3V3ptVmxmcw?oc=5",
         "headline": "국민연금·조세정책, 세대별 영향 따진다…'세대영향평가' 도입 검토",
         "summary": "",
@@ -1596,16 +1606,6 @@
         "published_ts": 1795947236.0,
         "tag": null,
         "first_seen": 1796029246.6596882
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBJdjRoS0c5OV9fYTlSRDdyZWpxV0hCT2RWbVlPc1hDM3k3Xzk3NS03WE5Dd0lQdnJ0UzZZS1RHT0FrbE1jbkF1N2lUWWJhYThIdkRZVWc4YVV4TDNRUTFZaWVpSWh3QkFz?oc=5",
-        "headline": "이 대통령이 강릉에서 느낀 것은…“대통령 입장에서 신속 처리해줄 일 많아”",
-        "summary": "",
-        "source": "강원도민일보",
-        "published": "11/29 19:11",
-        "published_ts": 1795947086.0,
-        "tag": null,
-        "first_seen": 1796017528.2019868
       }
     ],
     "global_bond": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-03 00:01:14",
+  "updated_at": "2026-12-03 00:15:56",
   "yields": [
     {
       "label": "3년",
