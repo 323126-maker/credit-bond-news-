@@ -806,6 +806,16 @@
     ],
     "policy": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBVZVZCN2dvSkpmaWdTRFZhVnFPaE1wZjF1X1JxVzZIMFhPNEVrZkw4ZlE2S3ZHNzI1cnlxRWd6TkJlSVc2dWx5dWhqeEh3REZiTXpN?oc=5",
+        "headline": "국고채 금리 전 구간 상승…30년물 12bp 급등",
+        "summary": "",
+        "source": "شبكة تواصل الإخبارية",
+        "published": "12/02 17:25",
+        "published_ts": 1796199902.0,
+        "tag": null,
+        "first_seen": 1796202046.5567145
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8tUmpsNVQyWjl2eDJTY3JrU0FJN2Z0N1J3dWJYUDk0WEJjV2N1c29MdUNnM182ZHQ3V18xaVRIczNMcUFCMkNpOFVIVQ?oc=5",
         "headline": "국고채 금리 줄줄이 올라…3년물 3.762% : 금융",
         "summary": "",
@@ -1194,16 +1204,6 @@
         "published_ts": 1795770383.0,
         "tag": null,
         "first_seen": 1795770928.5422533
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1HSlNEakY3OF9vdFhhWTRmbDBTcHEwNnZTdHhZX2MxVDcwQi1HRFlVWXFyaS02TkFteElBaWNoWjJlTk1fQTVOUzh5dTNER0s0MkJVeXNjUkVYMjlYRkw4Yk8yblJWZVE?oc=5",
-        "headline": "한은 하반기 세 번째 금리 인상…카드사, 내년 차환·대손비용 ‘이중고’ 우려",
-        "summary": "",
-        "source": "CEO스코어데일리",
-        "published": "11/27 17:39",
-        "published_ts": 1795768766.0,
-        "tag": null,
-        "first_seen": 1795979728.971635
       }
     ],
     "politics": [
@@ -1246,6 +1246,16 @@
         "published_ts": 1796184301.0,
         "tag": null,
         "first_seen": 1796184926.3755279
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBsNVFHTFJiV2xHeHBPcW1VM240cnozSEZNOFhQMWFLMW1mTlNOeHBZQkdqQVYta09mOVZLekotZ1NUbXdhUVp1YXdiLUJvOU9KZ3Q2X2k3NlVRWHBWWThBR1hyQUc0ZWM?oc=5",
+        "headline": "이 대통령 \"재외공관, 문화·기업 활동 전초기지로 만들어야\"",
+        "summary": "",
+        "source": "연합뉴스TV",
+        "published": "12/02 11:47",
+        "published_ts": 1796179620.0,
+        "tag": null,
+        "first_seen": 1796202046.5567145
       },
       {
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5nTWlKUTJaWVc0M003WWlHYjJ2WFVxZ192MXE0MzR2WHE2Yng0R2JpQjhMUkpiZ19qVUF2QnhHQXlMTjRVajlia2xiWkkyQ28taTQtbVFQXy1uQQ?oc=5",
@@ -1596,16 +1606,6 @@
         "published_ts": 1795946520.0,
         "tag": null,
         "first_seen": 1796180447.004944
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE51UU1xYnc5OW50Y3VzXzNKRlFSWnM5cVJSYUh1RjdFYWdVODh3bmxNTG5mcHo3RlJGOVZrVk84eF93ZUhScnRMZTNzVVFXeE0yeThKTUdhbXhtVmthTzd2ZWN6QzkxNDBHMzhJdGNId9IBc0FVX3lxTE95aXgxckUxYlg4T19qdm9JOGduS2R4c3k5azFwOER2TlE4RHRPUVRsNDFxTUM0bnlPRG9RcjAxeVBBdnV5d2E1STRvbXh6SGxsWk43ZjRXVHdCTG9zRGxJMEQ0YnBPSlNOcDQ4TTNiMVo4Z3c?oc=5",
-        "headline": "李, R&D 지원 틀 바꾼다…정부도 지분 투자해 성공 이익 공유",
-        "summary": "",
-        "source": "데일리한국",
-        "published": "11/29 18:54",
-        "published_ts": 1795946091.0,
-        "tag": null,
-        "first_seen": 1795948236.157584
       }
     ],
     "global_bond": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-02 17:45:51",
+  "updated_at": "2026-12-02 18:01:10",
   "yields": [
     {
       "label": "3년",
