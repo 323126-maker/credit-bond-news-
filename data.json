@@ -2,6 +2,16 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5NVmVHOHhZdHNqa25ncDRhazZ0b29FQnVPbV94aVVuLWVFNHAtUi1KblNJZktvUm9ZWUxabENaOVVzekx4amJDTElHejNBcWFLYjVzV2s2Qmp3M1VMVGltatIBeEFVX3lxTE0yZWN3TXp6bGg2cXlKRW80R0NHb3dYZ1hCTm5vYjgzeUtyVk9pOGV3em1PZHd2Zi0xdHlPSkNnc2xnOURCWXBwZWowNVdmVHdoMDhEY2d2REk4MXgyZjhxa3hqazhMbXQ3RUhrRlVtT1NXU1VqM3FDYw?oc=5",
+        "headline": "신평 3사, 롯데케미칼 신용등급 'A+'로 일제히 강등",
+        "summary": "",
+        "source": "뉴시스",
+        "published": "12/02 19:33",
+        "published_ts": 1796207621.0,
+        "tag": null,
+        "first_seen": 1796211038.1806798
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9vQXEzUUR5S25mTHM5NmtSWFVPQXRhQ00zSEFDZWQ3RTJKdFZIM1UtQVhEa1h6NjZOSHF5MFBQYzZCcHFLbTc0ZUlwTkdDcllXblhrTEpnalhBQQ?oc=5",
         "headline": "'100조+α' 시장안정조치 내년에도 유지",
         "summary": "",
@@ -390,16 +400,6 @@
         "published_ts": 1796137277.0,
         "tag": null,
         "first_seen": 1796138133.385151
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1VQklHeFprZ0E5alNueHBCSjJXblhiU05PVkVEbmF1QXNIa1piS0RvODVZMHVxeVFDMmJ1ZHRDZ2h6Y2FHZzd0andhSEVOcFNwekpFUTg4aDZzbm1mYXZfMTlXZW1ZZ9IBZkFVX3lxTE1VQklHeFprZ0E5alNueHBCSjJXblhiU05PVkVEbmF1QXNIa1piS0RvODVZMHVxeVFDMmJ1ZHRDZ2h6Y2FHZzd0andhSEVOcFNwekpFUTg4aDZzbm1mYXZfMTlXZW1ZZw?oc=5",
-        "headline": "크레딧 코옵, 미국 은행 송금으로 온체인 대출 상환",
-        "summary": "",
-        "source": "토큰포스트",
-        "published": "12/01 23:35",
-        "published_ts": 1796135730.0,
-        "tag": null,
-        "first_seen": 1796142645.0789573
       }
     ],
     "perpetual": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-02 20:15:46",
+  "updated_at": "2026-12-02 20:31:01",
   "yields": [
     {
       "label": "3년",
