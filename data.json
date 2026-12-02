@@ -2,6 +2,16 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9vQXEzUUR5S25mTHM5NmtSWFVPQXRhQ00zSEFDZWQ3RTJKdFZIM1UtQVhEa1h6NjZOSHF5MFBQYzZCcHFLbTc0ZUlwTkdDcllXblhrTEpnalhBQQ?oc=5",
+        "headline": "'100조+α' 시장안정조치 내년에도 유지",
+        "summary": "",
+        "source": "파이낸셜뉴스",
+        "published": "12/02 18:23",
+        "published_ts": 1796203420.0,
+        "tag": null,
+        "first_seen": 1796204728.2981284
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9acGR5NW5HaEY0NFdSZUFwcVhxNTkycTlTRzAxWDY5M0xpNk9WM19UTlJWNzBxRUczZUN1b1IyaWxtOGdyQ25tenVYNWZ1NW1PYXR5Qw?oc=5",
         "headline": "[채권마감] 초장기금리 급등 ‘6개월만 최대폭’, 미국채 약세+외인 매도",
         "summary": "",
@@ -390,16 +400,6 @@
         "published_ts": 1796127719.0,
         "tag": null,
         "first_seen": 1796128237.0549076
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOEtvejhNb2JQaWVzNXVLU29wTWE5MTVZb0xNSklLVmVtVnZJWl9ZVUhQVjQzMHROQUpDTXlVVzVHc1BaUDZVRjVaa3RPT2p6VFd2MDZLQzJ6SUFYd05MWHV3b0ZIWGFZTmVaQ24yQ0llal9uZ2g3Sk5TeWYwS09fSlY1SmJSSUpqTDl2MlRJdVA1NG8xWHV5b0tTenlsYTQ?oc=5",
-        "headline": "무디스는 VPBank의 신용등급을 Ba2로 상향 조정하여 국제 시장에서 추가적인 경쟁력을 확보하도록 했습니다.",
-        "summary": "",
-        "source": "Vietnam.vn",
-        "published": "12/01 21:08",
-        "published_ts": 1796126936.0,
-        "tag": null,
-        "first_seen": 1796132726.516229
       }
     ],
     "perpetual": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-02 18:31:02",
+  "updated_at": "2026-12-02 18:45:50",
   "yields": [
     {
       "label": "3년",
