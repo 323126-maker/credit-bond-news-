@@ -2,6 +2,26 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBMTnNmNE5aNTNFb2pGZnUxeXp1TEtsT3l5UnRwd1JlNUg5VGlSOGVWOV9aOVl5VnlZTURjZm00WXBkUjB3c3FSOWd5eE42bHNHaXZJUFc4TFI1Z2VKNXg2cNIBeEFVX3lxTE5kWVpST2lxZjFvX3dsZVJRaUNzclljYmxGRFpqN1Q3X18yWWFfTkhPODVfa2dFRktHNERlX1YyTjNTZGc2cnFUNnRmSnkxMm5QczNab05UckdabnhSY014WEZ5Y3RQd3ZveEpZQnk2dVpyMTBzaUlHRg?oc=5",
+        "headline": "AI 회사채 홍수에 갈라진 美 채권시장…업종별 가산금리 격차 이례적 확대",
+        "summary": "",
+        "source": "뉴시스",
+        "published": "12/02 11:11",
+        "published_ts": 1796177483.0,
+        "tag": null,
+        "first_seen": 1796178633.838201
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBjVUljTEl3bnRIX2hSMjJETjBsMzdWckF0TEY5SzNlckZCcTBFbkFjNzBkTERHUGo5c3lxTmJ4TG9yWlhaWWtpcTBBZmZoUQ?oc=5",
+        "headline": "100조원+ 시장안정프로그램 연장…시장 변동성 대비",
+        "summary": "",
+        "source": "전자신문",
+        "published": "12/02 11:08",
+        "published_ts": 1796177294.0,
+        "tag": null,
+        "first_seen": 1796178633.838201
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeWxReHNVRkdSUHAwYkNYQUs1UXh1eTlBUGR5VUxhM19SaFk2aW10bF9ORFdYVC14OEpUbzkzdllkVzBZams0YXhkbEEtMjNxMnBWQ2VZdnRCMEYxU0hvZkpoREV3OFA3V3lndUgzdklxQlBuS1VLUkpmZlFFX01Ua2NLbTVoc0VH?oc=5",
         "headline": "기업 '돈맥경색' 막는다…100조원+α 시장안정판 내년에도 가동",
         "summary": "",
@@ -378,26 +398,6 @@
         "source": "매일경제 마켓",
         "published": "12/01 16:54",
         "published_ts": 1796111698.0,
-        "tag": null,
-        "first_seen": 1796112928.994919
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE95eDhzM2F2VGs0VG5tVkVJcFJ3YnFzMUVCV25zaDVFSFViblM5TnVhOWdxWnRLUFFxa3I0WXlna0d4YzI2c2ttMWpxOHRiX2FZcmRSdHpBRzRFR3JhSzl6RDJpaU1hWjZNTFdGZzQ2amEzZw?oc=5",
-        "headline": "[채권-마감] 금리 상승…K-보너스 우려 등 반영",
-        "summary": "",
-        "source": "KB Think",
-        "published": "12/01 16:39",
-        "published_ts": 1796110742.0,
-        "tag": null,
-        "first_seen": 1796112042.6789064
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9fSFRRWW1IMkhyVUM0ZkJhRGVNVjdJd3ZxSXNuNndQZk8zelFnaFlsbThZekxBNFhtOXZxbTBXa3J3TUJjek5iTGJaX0l0S2ZkUHd5Q0pCdEVxanRCd0E?oc=5",
-        "headline": "교보증권 \"채권시장 약세 예상… 위험자산 선호 지속\"",
-        "summary": "",
-        "source": "아시아타임즈",
-        "published": "12/01 16:28",
-        "published_ts": 1796110080.0,
         "tag": null,
         "first_seen": 1796112928.994919
       }
@@ -1208,6 +1208,26 @@
     ],
     "politics": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5nTWlKUTJaWVc0M003WWlHYjJ2WFVxZ192MXE0MzR2WHE2Yng0R2JpQjhMUkpiZ19qVUF2QnhHQXlMTjRVajlia2xiWkkyQ28taTQtbVFQXy1uQQ?oc=5",
+        "headline": "“이재명 대통령은 K2 군공항 이전의 취지를 왜곡하지 마라!”",
+        "summary": "",
+        "source": "경북매일",
+        "published": "12/02 11:26",
+        "published_ts": 1796178360.0,
+        "tag": null,
+        "first_seen": 1796178633.838201
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE43ZFFST003RUZiVlctNzR6Q1pTdGNObzV0Y2FaTDM3ZnR5UG40dkpBN0xYTTlYckpiMURVUTdnYUloa29uT3IwZ1V1NG9xQkhtMFE3aWgzQlBuNklZV2xnVTBncHpWeWNiZW1HczdjSdIBc0FVX3lxTFBmcXk0cl9QcGpxdS1CT3JBMS1vWFpvZVZLM1h2NmhkYlJGQ3kwUDJ0NThxcklaSkpoNWFKNGJwNEk5WHp0N09QU3dSRlNYb2NscUFQSWRqdmpDaWNsaWlwR0F6azNTR3pTc0xOUS1wci1JYzQ?oc=5",
+        "headline": "李가 현대차서 꺼낸 '한국판 IRA'…1년9개월 만에 전기차도 품었다",
+        "summary": "",
+        "source": "데일리한국",
+        "published": "12/02 11:03",
+        "published_ts": 1796177022.0,
+        "tag": null,
+        "first_seen": 1796178633.838201
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1aeUJiUklhNFdpdEtTTmd5Z3FrRm5HQ0IwTU9xVUhVSG8yX0pCbnh4bjhkMGdmUG1NMW5pOF91OEx6N3FIc0VUQXhEanBnVV9fOWfSAVNBVV95cUxOM2NONlRSSExmTUVaSVMyNU5aaHJ2c0FERDQ5aTRvQk85NTFRVWV4emlDRi14c040WC1rUkdiSVR6cUlJT09DTVFSTkh1ZkM2NnJKdw?oc=5",
         "headline": "李 대통령 “금리 조정 불가피”…채권시장, 발언 파장 예의주시 [Pick코노미]",
         "summary": "",
@@ -1586,26 +1606,6 @@
         "published_ts": 1795767840.0,
         "tag": null,
         "first_seen": 1795947328.7236218
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0tT2Y3WnlnS3pUanFfbm42UjZxQktsUU1obzJJcG1wa1BQcjhtbW5wNDc0elJIWVNCMG9GaU5nNFpNMEFYWTdsR1ZNeGNTQ2RqZUtaY2QtNVNGWVpJV2lfMy1CWFlwVWdHQ1p6RW1xYTVNbnM?oc=5",
-        "headline": "이재명 정부 기업 지원 '출연 넘어 지분투자로', 기업 성장 결실로 재정 튼튼히 하나",
-        "summary": "",
-        "source": "비즈니스포스트",
-        "published": "11/27 17:04",
-        "published_ts": 1795766660.0,
-        "tag": null,
-        "first_seen": 1795778127.056821
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9HaVlWSklqa1RRMWYtYjQtcHJGRWpSMllFdm9UTHpRTU85TlU0ZjFRRDhPUVF5aHRyY0JBN2N6emc4R2kxVU1Tb3llS2pSeDZHUnlUalM3cm5zQWZ3VHZGS1k0b2Z2MkJMeEkxRVhJZWtHV0k?oc=5",
-        "headline": "이 대통령, 성과공유형 재정지원 걸림돌로 '억까'·반대 정치 지목",
-        "summary": "",
-        "source": "스페셜타임스",
-        "published": "11/27 17:02",
-        "published_ts": 1795766545.0,
-        "tag": null,
-        "first_seen": 1795767327.7895472
       }
     ],
     "global_bond": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-02 11:27:46",
+  "updated_at": "2026-12-02 11:30:56",
   "yields": [
     {
       "label": "3년",
