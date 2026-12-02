@@ -404,6 +404,16 @@
     ],
     "perpetual": [
       {
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBvckw5bXdCcHYwcmk4b09MN182MVMwWExzeFFKalVOWmNxXzc0UHNHSzJiWnRvQWFFb2JTUnRDc3FNcTRZUHFWSm1SYU4wb2Zhd2dfUnNEMDAyWmRfdXltbU1pcVl1WDVBVHpwX0k0ZTJzUmM?oc=5",
+        "headline": "엔브리지, 2027년 배당금 3.1% 인상…조정 EBITDA 가이던스 최고 220억 캐나다달러 제시",
+        "summary": "",
+        "source": "데이터투자",
+        "published": "12/03 06:37",
+        "published_ts": 1796247434.0,
+        "tag": null,
+        "first_seen": 1796248844.6020231
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBGQmwzcF9LdXpVb0lJZDhwVzc3YzcxVEVWZ01JX3NteUFzU3pSQUtlY2lZTWVLWTlRSk93NXZtZllLVnAzTDJTZEF6anpLdFl6enFtd1R5MlNGUDJ6YXB3XzJQSlZ1aXktd2RN0gFrQVVfeXFMUEZCbDNwX0t1elVvSUlkOHBXNzdjNzFURVZnTUlfc215QXNTelJBS2VjaVlNZUtZOVFKT3c1dm1mWUtWcDNMMlNkQXpqekt0WXp6cW13VHkyU0ZQMnphcHdfMlBKVnVpeS13ZE0?oc=5",
         "headline": "보험사, 기본자본 규제 앞둔 탓에···고금리에도 연말 채권 조달 '재개'",
         "summary": "",
@@ -792,16 +802,6 @@
         "published_ts": 1795906894.0,
         "tag": null,
         "first_seen": 1795908634.7409277
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5nVi01VkhvTHl5VV93cW44NlFRVGJUT1NNcEE5YjRCVUl6UFFxVDRCczhQMks5aGtkWjE3V3FPd0FiejgzZXRtRDlKYw?oc=5",
-        "headline": "내년 기본자본 규제 앞두고 보험사 후순위채 발행 재개 : 금융",
-        "summary": "",
-        "source": "재경일보",
-        "published": "11/29 06:32",
-        "published_ts": 1795901520.0,
-        "tag": null,
-        "first_seen": 1795903240.6119404
       }
     ],
     "policy": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-03 06:45:50",
+  "updated_at": "2026-12-03 07:01:09",
   "yields": [
     {
       "label": "3년",
