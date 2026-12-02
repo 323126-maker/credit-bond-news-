@@ -2,6 +2,16 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE84clRub0FzQUtYNXgxMDdaVjV0NVhEQVo4MDUwSWdsREhkWjAxRk8wS3hCdGw1ci1jc0pSdW91TXpHYjB1MHp5TVlsYTFjV2habkNrb1QzRDNwVVJxTEZpOEZBNUNIOTRrTEdYUzJWTDg?oc=5",
+        "headline": "S&P, Marriott Vacations 신용등급 ‘BB-’로 상향…전망 ‘안정적’",
+        "summary": "",
+        "source": "Investing.com 한국어",
+        "published": "12/03 07:42",
+        "published_ts": 1796251320.0,
+        "tag": null,
+        "first_seen": 1796252446.0107667
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA3dFRrdVhpd0NtN19kTGxTSEwzQjg4WmFsWlRVOGlpZTZnN1VhWW14dThHRFdVdXJDalgtSDhyY1NXMExlS2dfaXVDQllRZjd6bVZmRXNBVzFxNG5ULTRaVDdManFuemg4SjA5TzR0M3VIQQ?oc=5",
         "headline": "\"美 'B등급' 회사채 위험 프리미엄↑…신용시장 주시\"",
         "summary": "",
@@ -390,16 +400,6 @@
         "published_ts": 1796165120.0,
         "tag": null,
         "first_seen": 1796166926.4640985
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAwcVItNlFTdERZamJtVjAyUmtNbkhBNG5ienREalBZOVN3NkZ4bzJPNDJPNG81cUtPa3JwbVF2WW9zVnZUSEN3dldLTW1lQXpCbmRRQXRkRGJkcHFUQV91NER5Zm43QUh3cGJ6eEdyVFI?oc=5",
-        "headline": "[뉴욕채권] 연준 압박 재료 총공세에 빅스텝 베팅…10년물 5% 돌파",
-        "summary": "",
-        "source": "연합인포맥스",
-        "published": "12/02 07:35",
-        "published_ts": 1796164545.0,
-        "tag": null,
-        "first_seen": 1796245253.1507154
       }
     ],
     "perpetual": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-03 07:45:49",
+  "updated_at": "2026-12-03 08:01:10",
   "yields": [
     {
       "label": "3년",
