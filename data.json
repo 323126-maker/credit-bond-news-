@@ -806,6 +806,16 @@
     ],
     "policy": [
       {
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBuR1hyQzN3R0RDQTA4RXV1TmVKRENsY0RxaTJSOVJQNHIzdmJNZFNXa0lqelZtWDdjWEFJV25lbVBKNkNwMWVQOHJiRTl2MnQtWDNnMjBtVUpkQW5pUGNGUkEzNWIwSUNkN2Z1dV9hWm5GZw?oc=5",
+        "headline": "[노현우의 채권분석] 평균의 착시, 한계의 경고",
+        "summary": "",
+        "source": "KB Think",
+        "published": "12/03 07:57",
+        "published_ts": 1796252279.0,
+        "tag": null,
+        "first_seen": 1796255128.30632
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9QM1FoOXRESjJkNGdPY3JZdmpIem12eThMR3ZPek9TUFdVVHVkdnc5cEFGbzZ3eUhsWGxEOWEyY212NlNTcy1pOVZ1aHhsN0FnQWNLaHRFaUVCN2pH?oc=5",
         "headline": "[2027 예산] 국채 발행 17.5조 줄인다지만…세수 호황에도 늘어나는 나랏빚",
         "summary": "",
@@ -1194,16 +1204,6 @@
         "published_ts": 1795821829.0,
         "tag": null,
         "first_seen": 1795842926.470307
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE13R0dTN1RvOGlPaUF5UTdjVDRwMHdNRWtkWlZmOEsxOV9hVkNzM3hFbk55dXNTVzI5a2poN3Z3cUkzSHZ0MnBjbGdzQnhXYXZ3UWRCQVdvNFpnQWFUYXV1RndpSFpSWU5HaHF2dNIBcEFVX3lxTFBtcy1vLU5mTmJrRlVlOWNkeGxVazNIVGk0U2l1OXVrVFdCZFBXRXdBTlJpNkVnaTBvdUY3MlNRYXdpdTU1REtTNDFhVGl2M09NZjhweUJYRlU0Vmc0aG9EXzhVOHI1bUdLekxKcWtJc0Y?oc=5",
-        "headline": "[기획] 증권사 채권운용, 4분기 ‘숨통’",
-        "summary": "",
-        "source": "한국금융경제신문",
-        "published": "11/27 18:23",
-        "published_ts": 1795771387.0,
-        "tag": null,
-        "first_seen": 1795947328.7236218
       }
     ],
     "politics": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-03 08:30:59",
+  "updated_at": "2026-12-03 08:45:53",
   "yields": [
     {
       "label": "3년",
