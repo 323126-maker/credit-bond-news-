@@ -806,6 +806,16 @@
     ],
     "policy": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9QM1FoOXRESjJkNGdPY3JZdmpIem12eThMR3ZPek9TUFdVVHVkdnc5cEFGbzZ3eUhsWGxEOWEyY212NlNTcy1pOVZ1aHhsN0FnQWNLaHRFaUVCN2pH?oc=5",
+        "headline": "[2027 예산] 국채 발행 17.5조 줄인다지만…세수 호황에도 늘어나는 나랏빚",
+        "summary": "",
+        "source": "뉴스핌",
+        "published": "12/02 23:43",
+        "published_ts": 1796222580.0,
+        "tag": null,
+        "first_seen": 1796222732.6805294
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBVZVZCN2dvSkpmaWdTRFZhVnFPaE1wZjF1X1JxVzZIMFhPNEVrZkw4ZlE2S3ZHNzI1cnlxRWd6TkJlSVc2dWx5dWhqeEh3REZiTXpN?oc=5",
         "headline": "국고채 금리 전 구간 상승…30년물 12bp 급등",
         "summary": "",
@@ -1194,16 +1204,6 @@
         "published_ts": 1795771033.0,
         "tag": null,
         "first_seen": 1795921243.0204833
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8tSE1NbE1fNFpQX2ctNWdfZVlaMWtXNFlYSTU5WUdPQl9na2JRUDg3QnJIZmN1LWZVRUozYlBlUmc1cG04TFltbWRqR1dBYUgxb2c?oc=5",
-        "headline": "[단독] 국회 동의 없이 13조 더 쓴다…162조 미래기금 강행 ‘상시 추경’ 논란",
-        "summary": "",
-        "source": "매일경제 마켓",
-        "published": "11/27 18:06",
-        "published_ts": 1795770383.0,
-        "tag": null,
-        "first_seen": 1795770928.5422533
       }
     ],
     "politics": [
@@ -1610,6 +1610,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOV00zSTVNZW9rdEdtTktZb3FFVHdDam91SXF2di03MXotM21PbEFUYTFCZGFMTktFR1JOYml1SWVfMENGQUM5TjNKMzVoYnZvanB6ZURHM0dtbkdPRGM3YVFWMlc5Tlh4aVVrZ21XWFp2QmtCQmdhU2hzTThaS2tSRVdiSmduU3JXLWNRLTU4WEE0T3FrVS1DcXdn?oc=5",
+        "headline": "Dudley urges Fed to consider rate hike to curb overheating economy",
+        "summary": "",
+        "source": "Crypto Briefing",
+        "published": "12/02 23:33",
+        "published_ts": 1796222005.0,
+        "tag": "Fed",
+        "first_seen": 1796222732.6805294
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZzdHbVJJUS1VbHlTRzZtN0V5bE1fV0NCcjUza1BQRm9LX25vMHpVdWFlMkdFcnBXdGpnbUdzUUZSTXBOWVU3NlNBajBaRzZBSW9xdDZHVnF1TVRFSlkwVVZzc1o2TnJEX1hyOVpMM0VhZXpRc2tVaFpQcHJJenNQZHh0VXBKYkxlWUhSZEF2cEZGMHlDUW9ucC1fRFJEdkpD?oc=5",
         "headline": "AI Valuations, Inflation & NFPs: Markets at a Crossroad",
         "summary": "",
@@ -1996,16 +2006,6 @@
         "source": "OBC 뉴스",
         "published": "12/02 13:50",
         "published_ts": 1796187019.0,
-        "tag": "JGB",
-        "first_seen": 1796187640.914279
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE94Y2pVLVJpR2FERjV1b21TU21VU1daRUc4OUozUUk5SDV2Zm00U2JMM2w1ZVVQUjhSVDl3eVRpaE81ZFhqNWk3SEt3WXVwTXdwSTdJRWF5eTEzLW5JNkZtRlZyRnBIQQ?oc=5",
-        "headline": "일본환율..엔화·원화 동반 약세, 한일 환율 흐름에 쏠리는 시선",
-        "summary": "",
-        "source": "제민일보",
-        "published": "12/02 13:37",
-        "published_ts": 1796186227.0,
         "tag": "JGB",
         "first_seen": 1796187640.914279
       }
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-02 23:31:06",
+  "updated_at": "2026-12-02 23:45:57",
   "yields": [
     {
       "label": "3년",
