@@ -1610,6 +1610,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0tTFBLRlI3dXJuM2FYUkhXYUhFNlhiMUN2aGU0YWdKbUhaLXptVVFEZ2dKX1VqaUZwNU1NcGFZYXNydjAxNW1UQ0VXQUZrQnZmZU5lMjVmU2FNWm1KS0VqcmY2ZG4?oc=5",
+        "headline": "S&P 500 Gains Nearly 1 Percent as Chip Stocks Rally",
+        "summary": "",
+        "source": "bsinews.id",
+        "published": "12/02 23:43",
+        "published_ts": 1796222634.0,
+        "tag": "Fed",
+        "first_seen": 1796223646.1517367
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOV00zSTVNZW9rdEdtTktZb3FFVHdDam91SXF2di03MXotM21PbEFUYTFCZGFMTktFR1JOYml1SWVfMENGQUM5TjNKMzVoYnZvanB6ZURHM0dtbkdPRGM3YVFWMlc5Tlh4aVVrZ21XWFp2QmtCQmdhU2hzTThaS2tSRVdiSmduU3JXLWNRLTU4WEE0T3FrVS1DcXdn?oc=5",
         "headline": "Dudley urges Fed to consider rate hike to curb overheating economy",
         "summary": "",
@@ -1618,6 +1628,16 @@
         "published_ts": 1796222005.0,
         "tag": "Fed",
         "first_seen": 1796222732.6805294
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1FR2VPc0Z6aVpNR3ctZFI1c1EwOU52cHB2Z0xQbVFQSlU2Y1duV1RaWUNSWVNlblhKNkpTbG9lYzZCOUpCeGZKTlJYNnpaLXNHX01XSTBDMUNTNkNOangweFJNZWZiOWpMRW1BLXU2Rl9GNkRVMVJnTEh5M09qQQ?oc=5",
+        "headline": "KGI 2027 Global Market Outlook: Alpha over Beta",
+        "summary": "",
+        "source": "Macau Business",
+        "published": "12/02 23:22",
+        "published_ts": 1796221336.0,
+        "tag": "Global",
+        "first_seen": 1796223646.1517367
       },
       {
         "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZzdHbVJJUS1VbHlTRzZtN0V5bE1fV0NCcjUza1BQRm9LX25vMHpVdWFlMkdFcnBXdGpnbUdzUUZSTXBOWVU3NlNBajBaRzZBSW9xdDZHVnF1TVRFSlkwVVZzc1o2TnJEX1hyOVpMM0VhZXpRc2tVaFpQcHJJenNQZHh0VXBKYkxlWUhSZEF2cEZGMHlDUW9ucC1fRFJEdkpD?oc=5",
@@ -1988,26 +2008,6 @@
         "published_ts": 1796188560.0,
         "tag": "Fed",
         "first_seen": 1796194851.105538
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOR3FzcWtTSmFjUzRQV2tLQ0ViU1RnSmNESnpWbndYUkd0VEhIeEtKMVJreG96WkNidFRYQndMQ3g4Y0xwcUIwSk5ncU1KX1VaMFUzbGdpZ0ppN043Y2lnWE1VcnJ0ZTZaWWRWemxYYTVxLTlDR2s3N0FPYzNCTjBlVU1qWkZ6YUItUmQ3WUhPTV9oa0ctT0JvSWEtRm40TTNlNkVqclM3dWFTU1V6ZHIxUXpydlpiUQ?oc=5",
-        "headline": "AI debt selloff exposes growing divide in financing its growth",
-        "summary": "",
-        "source": "Reuters",
-        "published": "12/02 14:03",
-        "published_ts": 1796187780.0,
-        "tag": "Global",
-        "first_seen": 1796188524.8123815
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5SakN6SjlHR0Z4NmxMZFB4VlRQRG0xTHZpLUZ1Y0l3RzNSeHhUckxNSlRxdVU4dlVpd3ZhVUNodzF5dGZkQnZLbUlzSFYtVnE0Y3VqM1pfNjRCSXVRc0JSRDB4NnA4bXF3a2c?oc=5",
-        "headline": "외환｜달러 강세·엔화 추락에도 원화 선방…1325원대 안착",
-        "summary": "",
-        "source": "OBC 뉴스",
-        "published": "12/02 13:50",
-        "published_ts": 1796187019.0,
-        "tag": "JGB",
-        "first_seen": 1796187640.914279
       }
     ],
     "watchlist": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-02 23:45:57",
+  "updated_at": "2026-12-03 00:01:14",
   "yields": [
     {
       "label": "3년",
