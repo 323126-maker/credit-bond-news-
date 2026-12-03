@@ -806,6 +806,16 @@
     ],
     "policy": [
       {
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE45VXJHWEVQOXNyV0MyS0t3dGFkZEhVZUxzbFd0NlRXaXhTVEZGUjBqQTZHVDNFQXVpT2VNRTdrQnYybGhONi1BWWZXT0ltX0FBSklMcTg3Q1VVcFB5UC1ZSGY2UnpHTWhub3VqamFsUdIBc0FVX3lxTE9Oa0hSWm5BOHFISk80ekV0RUJWV2Vld2tkN1VTbUhHY2MzR091bG1ocDJtdy1NWlhxSHZIVkZPSEdNUXhqMUJ5S0FpNEVwbFVGMjRjdm1HRTBJdjE5YTJ0cG8tU3J5RFg0OUNERFR5eFE1U1U?oc=5",
+        "headline": "與 \"예산 20.6조 확보…국채 발행 대신 미래대응기금 활용\"",
+        "summary": "",
+        "source": "뉴스웍스",
+        "published": "12/03 15:20",
+        "published_ts": 1796278800.0,
+        "tag": null,
+        "first_seen": 1796281246.3425844
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5mRm1lN19fb19xNW5vTkw1VzhiOFJtOXQ4cGFYM0ZCbzZkMDNTb0VrNE5FQXFJNngtTGh6amZUalhNeXV0aG1LdWViSEx4N0NhejJybWhZU1BBXzVkenlfay0ybUlQSmQ1NlBkLTVR?oc=5",
         "headline": "與 “예산 20.6조 확보”…소상공인 2조·서민금융 1.2조 늘려",
         "summary": "",
@@ -1194,16 +1204,6 @@
         "published_ts": 1795997220.0,
         "tag": null,
         "first_seen": 1796027434.353941
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB0R0ZqLVZycnFRa1p3UXVRVVNxY21VOGJRNVE5bjYwb2RuVlByZWlKYldyS2pnVThaSXo2OGI0SmhXVjkyQlNiV1U2UVZNdGNEeEI1TkhSY3VTUGIxSU1TZVFVdTVYLVphRkY1aWFfWndoZw?oc=5",
-        "headline": "[채권금리 POLL] 금통위 소화 속 제한적 반등 시도…3년 3.68%·10년 3.90%",
-        "summary": "",
-        "source": "KB Think",
-        "published": "11/30 08:00",
-        "published_ts": 1795993202.0,
-        "tag": null,
-        "first_seen": 1795994133.4009652
       }
     ],
     "politics": [
@@ -1610,6 +1610,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMEFLYVljUU5NeC1vaG0wS21xQ2dvd0pTUkdwVWszQTc1VERRdjY4Y1lOWUM1dktWWVdBY3pvZkpTazNZU2h1WGtyWnkyeXU3ZDBDb0Y1dXlleVpUenJWeXRrVXFldUxnY2txdm4tM0JnVTlkWjl0ZnNmNFpBc1I3dlZvdU1rQnY0VjFCQ2ZNekVJSk1ydFIta2dHLWZPeGExMnpIZXNKdXQ0MVU?oc=5",
+        "headline": "The Bond Market View: structure versus cycle",
+        "summary": "",
+        "source": "CommBank",
+        "published": "12/03 15:51",
+        "published_ts": 1796280681.0,
+        "tag": "Global",
+        "first_seen": 1796281246.3425844
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5pUWRFdk15SnlVRUNaRU9wV05tRjl5bWJBa1JONDRQR0Y3MnVYUlVOZTdPcmFKSXFDN201eDBzWnJJa1VqOUM1YjZOcXY5dlU?oc=5",
         "headline": "Goldman Warns AI Is Becoming a Debt-Fueled Financial Revolution",
         "summary": "",
@@ -1998,16 +2008,6 @@
         "published_ts": 1796222634.0,
         "tag": "Fed",
         "first_seen": 1796223646.1517367
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOV00zSTVNZW9rdEdtTktZb3FFVHdDam91SXF2di03MXotM21PbEFUYTFCZGFMTktFR1JOYml1SWVfMENGQUM5TjNKMzVoYnZvanB6ZURHM0dtbkdPRGM3YVFWMlc5Tlh4aVVrZ21XWFp2QmtCQmdhU2hzTThaS2tSRVdiSmduU3JXLWNRLTU4WEE0T3FrVS1DcXdn?oc=5",
-        "headline": "Dudley urges Fed to consider rate hike to curb overheating economy",
-        "summary": "",
-        "source": "Crypto Briefing",
-        "published": "12/02 23:33",
-        "published_ts": 1796222005.0,
-        "tag": "Fed",
-        "first_seen": 1796222732.6805294
       }
     ],
     "watchlist": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-03 15:45:46",
+  "updated_at": "2026-12-03 16:01:08",
   "yields": [
     {
       "label": "3년",
