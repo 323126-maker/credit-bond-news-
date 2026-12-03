@@ -1610,6 +1610,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZndsMnhzNE5KSWl5a1RXdEduRkNpNjJsamJjWmk2eVpGS1ZTTm8teWwyRF8wbGRJdGVRZHUyVG1CTWJicDA3TFVFaC1KVjZZcVRRWjFNV2lQNDdOdUoxcWtNRGxwandaUHZzLUI4a0FMZ1lBaXlUMXU2Um9FTElqaG1jSm53Wm5CUHhaM3h4QTFSRTlrNTdEaHJIN25PRHJWWV9WV2dSS1ppMjk1dHUwcXA4b0Q?oc=5",
+        "headline": "Pimco Hires Ex-Apollo Executive Cornell to Head Capital Markets",
+        "summary": "",
+        "source": "Bloomberg",
+        "published": "12/04 02:53",
+        "published_ts": 1796320409.0,
+        "tag": "Strategist",
+        "first_seen": 1796323526.9107938
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSXpWbG1DUWZHUXJEQ2YzbDlpSnFqa2ZJVFBEOTk5Ql9OT2psZUM4Vnc3UnZTNkJtVVRjWTZzNUY3S3dmMGd4UEs2QXdULTdTMUZuenFqNnhsSkZkbGJENHZUdFlTaDFmSmFDejhnd1VYN0Uyc0lJeFNiR0tvRTVsckhQVExGWFJwblJnRmlvZDk0TTFWLURoTjZISFVOemtSeFVz?oc=5",
         "headline": "TCW Corporate Bond ETF Q3 2026 Commentary (undefined:IGCB)",
         "summary": "",
@@ -1980,6 +1990,16 @@
         "first_seen": 1796312726.5036328
       },
       {
+        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNcWdYSGZ4NF9CSThqN3RHQ1BvdEpmU0szYlM0SHlPMC1FeXZISGs3NTlaVU02MGtQbGNfRjNBTUp3UnZ2cXB4R2RYVS1ncGhHb09TN1NSanF2bExMMXVmSF9Dc1RyNjNyNDNMNm5lVHotRUVRdGJyOUF6OWdnMGU3bDE2WnhHNllaWFozT3NjR1ltSzl2bFZyUWNuZEM5MDVMQ1lNMmVwS21TSXNZZm9hMVotdl84SHFzeFV0Z0E5b0FWelF0aUVOYVRQd0xoRklUUkxrQ1BTTQ?oc=5",
+        "headline": "Insurance Outlook 2027: Higher Yields, Nuanced Opportunities",
+        "summary": "",
+        "source": "AllianceBernstein",
+        "published": "12/03 16:02",
+        "published_ts": 1796281346.0,
+        "tag": "Global",
+        "first_seen": 1796323526.9107938
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAxZ1Z5S1h6T05tamdMYjZBanlvQVpGcXMzeXhUOHQwcGUtMmRBWEY0V3RaUFFBOExmVGdoS1Fua0k0eUFMaHNFYnh3bDFzREdPejZKTllIek5QMVBGQ2xVOHk2R1ZTcWc?oc=5",
         "headline": "일본 가기 딱 좋은 환율? 엔저에 국내 수출기업은 비상 > 뉴스",
         "summary": "",
@@ -1988,26 +2008,6 @@
         "published_ts": 1796281320.0,
         "tag": "JGB",
         "first_seen": 1796301929.1819355
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOX0llS0hkRW9Vc0RCTEVZdWZ6bllFbGJudm9ldHdyS0l4Vmo2X0ViaDg1MnF4WUoxNVcyNENMTTk3OTJaNEZkYm5RX1ZLbFl4V2U0aGdJTGtjNDBaandVSkhlX09oNW11QUJaTlpZazZoaHBLZTdBZ3BUQm5xR2NqeFF2WENEMmJYYWN2MFVRVkdVMUtYUU05amMtd2MtVzduSGVhVVkwSE8?oc=5",
-        "headline": "US Treasury chief Bessent backs using US financial power as foreign policy tool",
-        "summary": "",
-        "source": "DD News",
-        "published": "12/03 15:57",
-        "published_ts": 1796281075.0,
-        "tag": "JGB",
-        "first_seen": 1796290234.7247055
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMEFLYVljUU5NeC1vaG0wS21xQ2dvd0pTUkdwVWszQTc1VERRdjY4Y1lOWUM1dktWWVdBY3pvZkpTazNZU2h1WGtyWnkyeXU3ZDBDb0Y1dXlleVpUenJWeXRrVXFldUxnY2txdm4tM0JnVTlkWjl0ZnNmNFpBc1I3dlZvdU1rQnY0VjFCQ2ZNekVJSk1ydFIta2dHLWZPeGExMnpIZXNKdXQ0MVU?oc=5",
-        "headline": "The Bond Market View: structure versus cycle",
-        "summary": "",
-        "source": "CommBank",
-        "published": "12/03 15:51",
-        "published_ts": 1796280681.0,
-        "tag": "Global",
-        "first_seen": 1796281246.3425844
       }
     ],
     "watchlist": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-04 03:30:57",
+  "updated_at": "2026-12-04 03:45:50",
   "yields": [
     {
       "label": "3년",
