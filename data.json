@@ -1630,6 +1630,16 @@
         "first_seen": 1796282128.1309812
       },
       {
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1FeC1oMm84cnZ3VDhrV2VkUlVGbzVIa0g2dnNfLXF3bllqSVM3RzhUSEVhWG1EcEs0SmNUakg0N3oyTFVZUElnMmRJd1pRSWhSUy03NGN1eTFJVGUwYS1tYklCb3Vmai1hMFlKUEFCZmdfdw?oc=5",
+        "headline": "[도쿄증시-마감] AI·반도체주 강세에 상승",
+        "summary": "",
+        "source": "KB Think",
+        "published": "12/03 15:41",
+        "published_ts": 1796280095.0,
+        "tag": "JGB",
+        "first_seen": 1796283928.1611028
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5pUWRFdk15SnlVRUNaRU9wV05tRjl5bWJBa1JONDRQR0Y3MnVYUlVOZTdPcmFKSXFDN201eDBzWnJJa1VqOUM1YjZOcXY5dlU?oc=5",
         "headline": "Goldman Warns AI Is Becoming a Debt-Fueled Financial Revolution",
         "summary": "",
@@ -1997,16 +2007,6 @@
         "published": "12/03 00:27",
         "published_ts": 1796225220.0,
         "tag": "Global",
-        "first_seen": 1796226326.8579195
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9jRmpVZ2tydURYVS1DeWFFMlpuZkJpOVJ2U1hucG1oNTFRblFSdEU2dElDSm50NHp5bEN2aXVXcVVjbGtXb0pwRFM1R2xQRktBT0p0V3dyZElvR2JVUjNiNnRwT0FNSnByMXR6MkwzblE?oc=5",
-        "headline": "미 달러화 강보합…유가 상승 속 달러-엔 4개월來 최고",
-        "summary": "",
-        "source": "연합인포맥스",
-        "published": "12/02 23:45",
-        "published_ts": 1796222748.0,
-        "tag": "JGB",
         "first_seen": 1796226326.8579195
       }
     ],
@@ -2413,14 +2413,13 @@
       }
     ]
   },
-  "updated_at": "2026-12-03 16:31:04",
+  "updated_at": "2026-12-03 16:45:51",
   "yields": [
     {
       "label": "3년",
-      "value": 3.739,
-      "chg_bp": 4.6,
+      "value": 3.766,
+      "chg_bp": 2.7,
       "series": [
-        3.669,
         3.613,
         3.639,
         3.633,
@@ -2439,15 +2438,15 @@
         3.685,
         3.674,
         3.693,
-        3.739
+        3.739,
+        3.766
       ]
     },
     {
       "label": "5년",
-      "value": 3.806,
-      "chg_bp": 7.0,
+      "value": 3.838,
+      "chg_bp": 3.2,
       "series": [
-        3.769,
         3.717,
         3.731,
         3.718,
@@ -2466,15 +2465,15 @@
         3.734,
         3.726,
         3.736,
-        3.806
+        3.806,
+        3.838
       ]
     },
     {
       "label": "10년",
-      "value": 3.93,
-      "chg_bp": 7.0,
+      "value": 3.956,
+      "chg_bp": 2.6,
       "series": [
-        3.887,
         3.853,
         3.863,
         3.85,
@@ -2493,15 +2492,15 @@
         3.832,
         3.841,
         3.86,
-        3.93
+        3.93,
+        3.956
       ]
     },
     {
       "label": "20년",
-      "value": 4.048,
-      "chg_bp": 10.2,
+      "value": 4.108,
+      "chg_bp": 6.0,
       "series": [
-        3.985,
         3.969,
         3.98,
         3.977,
@@ -2520,15 +2519,15 @@
         3.965,
         3.939,
         3.946,
-        4.048
+        4.048,
+        4.108
       ]
     },
     {
       "label": "30년",
-      "value": 4.015,
-      "chg_bp": 12.0,
+      "value": 4.073,
+      "chg_bp": 5.8,
       "series": [
-        3.998,
         3.971,
         3.977,
         3.959,
@@ -2547,7 +2546,8 @@
         3.9,
         3.887,
         3.895,
-        4.015
+        4.015,
+        4.073
       ]
     }
   ]
