@@ -1610,6 +1610,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBuakZsQnpWWnhvcGtaVG5tb3pxSFRXSVN0VWttNmJlMW1WS1Y5ekM4QUk2bmVrQ3d0cHV6MjAtSnhTSXM?oc=5",
+        "headline": "엔저 시대의 경제학 ⑤ “엔화가 움직이면 세계 금융시장이 흔들린다”…",
+        "summary": "",
+        "source": "한국공공정책신문",
+        "published": "12/04 06:03",
+        "published_ts": 1796331815.0,
+        "tag": "JGB",
+        "first_seen": 1796332529.199113
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOY1BTSFdDTUFKWnVmWWs2bVVlSy15bTVXUnhuX1FYSXlGZjJIWDRpd3JWbG1jbmx6dU9pX0x1b09tTXQyaVFyeUtxMHhObjQ0WlB6dEx1d3NrTGp5YkhfaEw5M3FJaTM1V1pYdTlscWk0SjZXWTBSVlNFSkN4LURiMzY0ZUp6YnlvSXI2ZUJDeEM2VlgtRC1rQTRYYy1lZmlyclpFZWNXRXh6NHdZVVVzYUczYTJZUjg?oc=5",
         "headline": "Trump says Fed chair praises US economy but may push for higher interest rates",
         "summary": "",
@@ -1998,16 +2008,6 @@
         "published_ts": 1796287629.0,
         "tag": "Fed",
         "first_seen": 1796292041.1870506
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8tdk4yb0JqM2ZoZ3ZsQlowaFNqMlo5VmVsRDlsQ3hvOUdZMmcwbzBOcUxCT3YxQWR3MEdhaElPNkxIY0tDUGprSmNpMEZMai13Snc?oc=5",
-        "headline": "엔달러 160엔 뚫리자 만난다는 美·日 경제수장…또 공동 개입?",
-        "summary": "",
-        "source": "매일경제",
-        "published": "12/03 17:33",
-        "published_ts": 1796286826.0,
-        "tag": "JGB",
-        "first_seen": 1796289328.4385946
       }
     ],
     "watchlist": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-04 06:01:22",
+  "updated_at": "2026-12-04 06:15:52",
   "yields": [
     {
       "label": "3년",
