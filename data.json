@@ -1610,6 +1610,26 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBHWUJLV2xWdVlKcDc4cHdQZmxFYXBYcU0wZUViVExxN2xKekExMTRyOFcyWXR3azFDMmw3bFJZLUMzR293RG9McEJQcTZTZkIzaHJ5amljLXJ6QmtaTExJbUZKb2hBR3c?oc=5",
+        "headline": "Trump claims Fed Chair Kevin Warsh called him this morning to kiss his ass and adds that the Fed should lower interest rates",
+        "summary": "",
+        "source": "X",
+        "published": "12/04 05:01",
+        "published_ts": 1796328072.0,
+        "tag": "Fed",
+        "first_seen": 1796328928.9177234
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOV9Ud0JSS2psVGhyLXE4dVlxQmJ0aTViOHYwTnBRUVB2QmhkS21FNlFWbkhfc2J2SWo2a1NCVkN5bWhHb21wRkp0ck9yOHJvZEFNUFl5MnV2SzRwS3FaRVFNVzRsdnRucEx2ZERRNERuNXl5S01kaVhzZTlkM3JqZzhhTTl6YTBEcHFja3VwTTdUcUQ3SDlEQ3doOUxqdlA0cG41aVRMem9JX0k?oc=5",
+        "headline": "Bank of America bets on three straight Fed rate hikes, but Charlotte analyst sees a likelier stall",
+        "summary": "",
+        "source": "The Business Journals",
+        "published": "12/04 05:00",
+        "published_ts": 1796328000.0,
+        "tag": "Fed",
+        "first_seen": 1796328928.9177234
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZndsMnhzNE5KSWl5a1RXdEduRkNpNjJsamJjWmk2eVpGS1ZTTm8teWwyRF8wbGRJdGVRZHUyVG1CTWJicDA3TFVFaC1KVjZZcVRRWjFNV2lQNDdOdUoxcWtNRGxwandaUHZzLUI4a0FMZ1lBaXlUMXU2Um9FTElqaG1jSm53Wm5CUHhaM3h4QTFSRTlrNTdEaHJIN25PRHJWWV9WV2dSS1ppMjk1dHUwcXA4b0Q?oc=5",
         "headline": "Pimco Hires Ex-Apollo Executive Cornell to Head Capital Markets",
         "summary": "",
@@ -1988,26 +2008,6 @@
         "published_ts": 1796283523.0,
         "tag": "Fed",
         "first_seen": 1796290234.7247055
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPVTgxX2k4Um9kQ1k2bGZ4WC1Ca2pMZy1CUnE4MVVxYlNQanQ2bTlOM0pCTGFqLVBBa1FVVUlaSE9TVm03ZmdmZTlwZ0hfbkMxWWM1ZkhlQ2JfTFpVVmxGVjk0a0JtOFExU2oxUnlPOVlsN3hlYXcyOTA0ODRXY2dqdVBNVkhrWmt1eWRGSERuT25pVl9CMEF1a3h6aWJISjVOMDNoRXg1VzRCeUw1eHV4Nm1laU5fRk93Uk9lZVowSng0Z0RPZVgyUUpYYWtqOWZpVFhSd0gxaFdON250MDdBVS1MbFRaSmkwY3RHZHlta01jRUsxZ3ZVSlktSENWYlp0eVlF?oc=5",
-        "headline": "Credit Investments Group: The Red Thread – Alternatives",
-        "summary": "",
-        "source": "UBS",
-        "published": "12/03 16:18",
-        "published_ts": 1796282321.0,
-        "tag": "Global",
-        "first_seen": 1796287526.501345
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNTE5xV3dxREJKM2FVQ1Exd1N2cTY2WDYyZDFjbzdNS0Y2d2hva3lYcHFsdmhBUUZoSERhcWdKOTdPbmkyYXdnS2VlaHhHc3lwZnl4Rm5aX0VaeVItTG5qeGxFNlZVNDdvOWV2aE4ybEdhMHZ4UFVmN2RQQjVSRlNCTVpqVGFZczdXQlVwNUdZdHJuNm1EakRRQ0ZGb2NJa3RNU0JWRWNoUDZWVXBPZ2tzMzdXQnBLbExuNUU1bHZ2RTl3V0haQ242QzQzLTlIaDhDdm9ZN1drSVpOcWxBakpyN2JveXFnb3BSSjJLMGpB?oc=5",
-        "headline": "Fed Chair Kevin Warsh says third quarter GDP is above three percent",
-        "summary": "",
-        "source": "WLOS",
-        "published": "12/03 16:04",
-        "published_ts": 1796281480.0,
-        "tag": "Fed",
-        "first_seen": 1796312726.5036328
       }
     ],
     "watchlist": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-04 05:01:18",
+  "updated_at": "2026-12-04 05:15:49",
   "yields": [
     {
       "label": "3년",
