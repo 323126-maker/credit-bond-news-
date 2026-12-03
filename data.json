@@ -2,6 +2,16 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5Vd0ZMaVU4TUhvZTJQRlZCQXNqV1IzbE1PMU9QdkpjQ01mcUxROXFqMEFEMDJWNHQ2UlRXMkVCMC05NHd1aEpkTEFaN0ZPUmo0UFlYaHNKNGY3N3A2M1pkYXEtTUtjbm5abGszTXc5NUJNQQ?oc=5",
+        "headline": "[뉴욕채권] 비트코인과 증시 눈치보다 보합 마감",
+        "summary": "",
+        "source": "KB Think",
+        "published": "12/04 05:42",
+        "published_ts": 1796330579.0,
+        "tag": null,
+        "first_seen": 1796331658.1197515
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5HanBNZGo3WHQwejF3b0tudDF5NXpQSjdaVGJnZFRLM3pNd1lldEFCT09MTGttQ2tjT3hWVGhpak9zQUlvbk80TWVUckpCVTc0MWd5ZVBvZzlEaUFNX1VNZG9YOFpaSzZ0M1BFaVVwUUw?oc=5",
         "headline": "[외환-마감] 쏟아진 매도 물량에 연저점 경신…한때 1,320원 하회",
         "summary": "",
@@ -390,16 +400,6 @@
         "published_ts": 1796199300.0,
         "tag": null,
         "first_seen": 1796200234.3249073
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1wbW5nT3V4eW9ZeXRfRWJKZVRVWXVPc1JxSWUzMHhDWk5ZTHpBUDRBV1ZHNm1iRUNUS05LaGZNOTQ4RUxuUnBsQTJ4dWJIRlVBcllFLXBhTVhCLWx6ZktCY1dVdmJkZkRfdkRZb2VTdllwRHhuVFlrUHhGOGJaZw?oc=5",
-        "headline": "월드 오브 탱크 2027 라쿤 탐험 조합법 — 가장 효율적인 자원 조합",
-        "summary": "",
-        "source": "Wotpack.ru",
-        "published": "12/02 17:00",
-        "published_ts": 1796198400.0,
-        "tag": null,
-        "first_seen": 1796307328.7157733
       }
     ],
     "perpetual": [
@@ -1610,6 +1610,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOY1BTSFdDTUFKWnVmWWs2bVVlSy15bTVXUnhuX1FYSXlGZjJIWDRpd3JWbG1jbmx6dU9pX0x1b09tTXQyaVFyeUtxMHhObjQ0WlB6dEx1d3NrTGp5YkhfaEw5M3FJaTM1V1pYdTlscWk0SjZXWTBSVlNFSkN4LURiMzY0ZUp6YnlvSXI2ZUJDeEM2VlgtRC1rQTRYYy1lZmlyclpFZWNXRXh6NHdZVVVzYUczYTJZUjg?oc=5",
+        "headline": "Trump says Fed chair praises US economy but may push for higher interest rates",
+        "summary": "",
+        "source": "Anadolu Ajansı",
+        "published": "12/04 05:51",
+        "published_ts": 1796331113.0,
+        "tag": "Fed",
+        "first_seen": 1796331658.1197515
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPZmlfdDhFQXJWZjlWNURpRy1ZT3FYX2EzUEFtSl9xYmpfdnpTY09LOHdJV1dzdENSSWxHRlVGUW9INndmM2NEckZNX3RGYjMtWV93eW1Lc1NWcGw4TmctNjRqVmpSSk9NTEZud0pVeUZZSWMzOXlBRndPM0xJSkpYWVpGc01SQlNNRE5xdEhEdzFHRVZMbmc3ZlpIb1dGSVd4c1ZYcHlyUjgxV3ZjaER4WFpiZjNNanp6cV8wV0hyNEg1WE14T2xVNUZ4RlFXbnk2V21JNkVwdGREYXlVSTlDMExkVUVTUDNEanA1LTBQT096OXFEemJOeEJRaHJWQQ?oc=5",
         "headline": "Credit Investments Group: The Red Thread – Alternatives",
         "summary": "",
@@ -1998,16 +2008,6 @@
         "published_ts": 1796286826.0,
         "tag": "JGB",
         "first_seen": 1796289328.4385946
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ucXVqU1BfTE80ODdEREJIa3llNnBMb0ZDaDN6cTNzZi1jTFM0eTVJZFVSV2VBNjdDbnhGdEVES29SWk1KV2NsT25oZXB2cU4tVk43ODV4b2phY2FGNV91U0x0eGlfeHhMT3lsYzJGQ1phZw?oc=5",
-        "headline": "[亞증시-종합] AI주 투심 개선 속 혼조…日·臺↑中·홍콩↓",
-        "summary": "",
-        "source": "KB Think",
-        "published": "12/03 17:11",
-        "published_ts": 1796285511.0,
-        "tag": "JGB",
-        "first_seen": 1796286634.596286
       }
     ],
     "watchlist": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-04 05:45:58",
+  "updated_at": "2026-12-04 06:01:22",
   "yields": [
     {
       "label": "3년",
