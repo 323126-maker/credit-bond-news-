@@ -2,6 +2,16 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5hOE5fdllsUGVNVHlQMXhfZXFUbzNEazJSWG1iZ1h5VGtfMzFBWlpoX3VIUkdIS3JsRjl6MERfb2ExV3o2dWJtU1dzMk80bC1Mak1sZU5sUTRQUU3SAWBBVV95cUxQUVdaVmVPQ1ZqREFRQk96UVlFMWtldC1rOFh5dFJ5RUUyRVI2bE1UVHM3QVhtTWZzdXIzS1JaMWN4M3ViSlFULTZoMHlucG5mWHp6NFYzbWwyamQyN09KclM?oc=5",
+        "headline": "\"증안펀드 가동 시점 언제? 코스피 4,500 수준으로 예상\"",
+        "summary": "",
+        "source": "연합뉴스",
+        "published": "12/03 14:58",
+        "published_ts": 1796277538.0,
+        "tag": null,
+        "first_seen": 1796278536.0419707
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0wRkZEWFlZVk1XNmY5OU1UeDU4ZEYxVTl3UV95YTAzTE4yV1ZGUmlhODg3cEtES1NKa3lvZ083Qy1DMXlrSW4tbmttZkpsbnI1WXFLUHlNLXZkUQ?oc=5",
         "headline": "AI 투자 열풍에 美 회사채 시장 균열…10년 만에 최대 격차",
         "summary": "",
@@ -388,16 +398,6 @@
         "source": "서울파이낸스",
         "published": "12/02 11:29",
         "published_ts": 1796178569.0,
-        "tag": null,
-        "first_seen": 1796179524.4651387
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBRUjZKZ0tHa2ZiRFBlVXJ1cW43WWxJVVZKRDR5SG1IQ2ZGVVBGTUJybXgxaGdSc2lmWm00clVLWXNlQ0dwcWxnZ19LV1hCNjN4SFc4aHhSMWdKUdIBVEFVX3lxTFBlclhKVjVxUTVISVlUZGV3YkowWTNfWGx1OFdBaGd4SG1TNGt6VUlmSzhFRVhMbVVBS21RSEFuYWxiZ3VvaXM3cUZpdTh6VXlzZ2ZUQg?oc=5",
-        "headline": "\"시장 불안 대비한다\"…100조원 규모 안정프로그램 내년에도 가동",
-        "summary": "",
-        "source": "더팩트",
-        "published": "12/02 11:27",
-        "published_ts": 1796178448.0,
         "tag": null,
         "first_seen": 1796179524.4651387
       }
@@ -1610,6 +1610,26 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5pUWRFdk15SnlVRUNaRU9wV05tRjl5bWJBa1JONDRQR0Y3MnVYUlVOZTdPcmFKSXFDN201eDBzWnJJa1VqOUM1YjZOcXY5dlU?oc=5",
+        "headline": "Goldman Warns AI Is Becoming a Debt-Fueled Financial Revolution",
+        "summary": "",
+        "source": "매일경제",
+        "published": "12/03 14:23",
+        "published_ts": 1796275393.0,
+        "tag": "Global",
+        "first_seen": 1796278536.0419707
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSkpsLUpZakxheTdhWkZTeTEtcUJncng5VlM5RnpuRHBYZTRMdWU5dTVrazZpeDVQT05UYWptYm1CMkdoRUxyNlNYV3hBdThQYU5ITnRnZWJ4dHhwc3dpZ0l6UWRXejFRbUhESUp0Rk41U1VCOEVldTVmc2FHcEdMZ2wzeWk4c0RxenFfdm1qUEFtRTU4TXliMXA2UExIZzJxS2c?oc=5",
+        "headline": "Apollo's Torsten Slok delivers blunt warning to Fed Chair Kevin Warsh",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "published": "12/03 13:33",
+        "published_ts": 1796272380.0,
+        "tag": "Fed",
+        "first_seen": 1796278536.0419707
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPMzRKN0w3aEMzYUNGckN3LTQ4Sk8wLVJhNHVodmIxRHN3Qmk2aG1oNVZrb3YyUUdLRGJTanpra0dkYUc2dngwTTNCa0R2SVlmeG4yVWwyZ2FMTzRxdG5mZDRQZE15cXVJUW55bU5LS0J4NzZpellWTEVrOFIyOHNxSU1jbU5faGM4aHNWeFMwOTY4bnVoSDlWZlRob3l4RXlkMUgxcV9idmdWbFVxUEF1VlVWUmh5dkpqV29xYTBrVjAxOVBWb25oU3JYMlpSX29XMFFudmhLNNIB3AFBVV95cUxPbW80Vm1ub1hKTnVXN2gzamNOdTBMOUQxZlVORnota0N1YzZGY1BrYS1OakhYNk42a0Y5S0JRWXMzek5oMHp4NDltWG9IdTZqYlA4SjB2Qi1wTEE3d3huZ2tjTkxFNnFac3Q2d2VVS1MwdENRa0QybVdTV2l5RUVWZjliY3hLcU91QWx6N1JjNUlsUEZKVHZhM3JPVWJPaUNOdWR3WXpEdkJINElFV2ZkRURjOWNuS0lrWjMwd2E2ZE5UaEhzelQxaTB0QW1GaXR6UjVJVjFJTEJmYURZ?oc=5",
         "headline": "Japan 10-year bond yield rises ahead of government debt auction",
         "summary": "",
@@ -1988,29 +2008,19 @@
         "published_ts": 1796221336.0,
         "tag": "Global",
         "first_seen": 1796223646.1517367
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZzdHbVJJUS1VbHlTRzZtN0V5bE1fV0NCcjUza1BQRm9LX25vMHpVdWFlMkdFcnBXdGpnbUdzUUZSTXBOWVU3NlNBajBaRzZBSW9xdDZHVnF1TVRFSlkwVVZzc1o2TnJEX1hyOVpMM0VhZXpRc2tVaFpQcHJJenNQZHh0VXBKYkxlWUhSZEF2cEZGMHlDUW9ucC1fRFJEdkpD?oc=5",
-        "headline": "AI Valuations, Inflation & NFPs: Markets at a Crossroad",
-        "summary": "",
-        "source": "FOREX.com",
-        "published": "12/02 23:13",
-        "published_ts": 1796220781.0,
-        "tag": "Global",
-        "first_seen": 1796220930.8584585
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5JYTlPY2xaUGhVUElCcHFsZzdzclhPRmxURzRiS3V4WkZmelRpYmZ4R1huWk4wcUVoUWdhUHpQZUc5amhpczNTVmlwTkhBcFoyRUlsRnMtdXlGa1FxTDE3UEd2YzROdHl2V2ZDZThDVS1ZZ1lKdHJ6eg?oc=5",
-        "headline": "Gold: Looking Beyond The Election",
-        "summary": "",
-        "source": "Seeking Alpha",
-        "published": "12/02 23:00",
-        "published_ts": 1796220000.0,
-        "tag": "Global",
-        "first_seen": 1796238927.751332
       }
     ],
     "watchlist": [
+      {
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1MNHpyZlhQZ0NGWF9abXZhRjh6OU40VEtodldIbC1fTWZPVi1VaVNyWE1OTVBVNkFOYjduNXVyRDhqMkptM1o2LTdVUEJ1RjB5X2JB?oc=5",
+        "headline": "[현장] 무디스·한국신용평가, “2027년 금융권 신용도 안정적”…AI 투자·고금리 변수 주목",
+        "summary": "",
+        "source": "더밸류뉴스",
+        "published": "12/03 15:04",
+        "published_ts": 1796277879.0,
+        "tag": "삼성카드",
+        "first_seen": 1796278536.0419707
+      },
       {
         "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9TaUlZdGhJZjlLOTc2U3lxMElENVBJQVZLS2pXSjhWVjc1dVZPR2xxRHc0bmlWTU5sSG9PeGhHTERuUmw3R25UaEktMDFKTG5SaEJzUE5UaXFYRXVLTHE4cHJnM3NDYU9pMmRGd214NkhRNmFfY0QtallZbw?oc=5",
         "headline": "[DCM] 한국투자금융지주, 한투증권 지원 위해 공모채 2500억 발행",
@@ -2020,6 +2030,16 @@
         "published_ts": 1796275679.0,
         "tag": "신한지주",
         "first_seen": 1796276732.2652216
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5mNDNLaGVmYWNKY2V1N0ZCdFNvRGFHeTZTUnVjalk0SnFiN2dRdEwzYXdlUG54aUVEX2tOQ2p1WnIzT0ZFM2VzVE15NDdVVUk?oc=5",
+        "headline": "SK, 최대 3000억 회사채 발행…연말 상환 수요 대응",
+        "summary": "",
+        "source": "딜사이트",
+        "published": "12/03 14:24",
+        "published_ts": 1796275498.0,
+        "tag": "우리지주",
+        "first_seen": 1796278536.0419707
       },
       {
         "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB0cDhrTXF4SEFwdUtXYnVockFWNzBfaEo4aDFDcDlGSHhqYVFnTVVhVVBHYjAtOElfdUdTVG1OWUt4ZUUyR2VCMENZU2ZfRTQ1eGVUYXlkOXZXMkNqX2NiR0xRTnhKdkZwT3c?oc=5",
@@ -2390,30 +2410,10 @@
         "published_ts": 1796111604.0,
         "tag": "현대카드",
         "first_seen": 1796112928.994919
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAwNjFYazdBU0w0TmFJSU1ZdllIOEVkSUl1U29RSE5UZFhjZmNQVnpIWEZBQldTcHhpMTBTU0RsZEVHZFVHN04yWVV6UlBzWUN5UldTM21zdzFnd2ZsSVVybWZmWlVQLU1yNW1jOUFzUQ?oc=5",
-        "headline": "[뱅크 NOW] KB금융·신한은행·하나은행·우리은행",
-        "summary": "",
-        "source": "위키리크스한국",
-        "published": "12/01 16:23",
-        "published_ts": 1796109818.0,
-        "tag": "우리지주",
-        "first_seen": 1796110237.2938218
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA5SV9EN1NSQldXYlE2N0ROUTFVZGY2ajY2ajdfT1g3MmNQUFg3THkxLVpyWVNxRFlOMGlYSEVZMmVTRDBOR3dYOUxaUjkyN1ZU?oc=5",
-        "headline": "한화오션·삼성중공업, '신용등급 A' 안착…재무 전략은 '각각'",
-        "summary": "",
-        "source": "톱데일리",
-        "published": "12/01 15:46",
-        "published_ts": 1796107560.0,
-        "tag": "삼성카드",
-        "first_seen": 1796108445.2951577
       }
     ]
   },
-  "updated_at": "2026-12-03 15:01:05",
+  "updated_at": "2026-12-03 15:15:56",
   "yields": [
     {
       "label": "3년",
