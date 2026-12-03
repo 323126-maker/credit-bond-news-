@@ -1820,6 +1820,16 @@
         "first_seen": 1796298328.1122658
       },
       {
+        "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNZjlkYS1lc0JVb0ktcGJyWUdEMXZka1cyWnhralVNY1hVLWFHUl9xejZuWFJXRWpldURpSEtaZUJfZW9ON3FCSFhsbV9HQ3BvUllpYWJxOV95NXNZVk54Q1c2TXBYQ1RJOFdBQW5KRWhnOWY3bk5zOVRUcG5jdmNRMFRaUDk3cVhoWHJlLThmQmxLZmZ3bENCNmktU2RJdFV0LXZtV0NXTnFqSjlSZlhPdThBa1AxaVB0SFNaV3p2azhOS1VFZmFJck5YbUV2NXBRd1BGMTFDN1JqOUFJbHdCOW81Z3prOFZKbk01Wkl30gHzAUFVX3lxTE5qLW5UYnZSOHFJUVlDTFF3VnIwSm96RDhJMXRLX3VDY0RzeFdzUHJLcFNWaXVCSmhaNDV0c3BscjhnSVZtNGpUN0VIS3lDc0JGaWhENDFSQnY4c21ocndMTHpNcW5iLXA1dk9Pb0k5TG5fZnNJdlJqOWlQOWp0ajBJUW5zQ0tVQXkxY1o1ekJrbkpuRnUxT2Exa25GbU9ncGl5dmJfcGNUX2NxNG9iS1hFdWNmSk43cDF1cGlIWmNpcDAxa3FYbE1MYk5ERGExOW9odFJ4M09jNFNqUEtBTFRHSEloY0c1eENJYS1IUUxud3VuVQ?oc=5",
+        "headline": "Eurozone bond yields steady as investors assess ECB rate outlook, French politics",
+        "summary": "",
+        "source": "The Economic Times",
+        "published": "12/03 20:14",
+        "published_ts": 1796296485.0,
+        "tag": "JGB",
+        "first_seen": 1796327127.219889
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUXRVa2JFcEIzZlJQRlFCRGRqQWoxR2RZRktOWWZmU2UzckJacjM1dnlrREVvb0pVOW5VX1Q4X1B2dWdHUU03UVlCdTN1NTdGOWlYZkNhWkVUNlZ0Z2Y2amsweVJTVHl3bHpBN1lQQkJLd2h5VXlBY1FQbTZLQ1UzVmk3WUc?oc=5",
         "headline": "Mohamed A. El-Erian: Yen remains above 160 against U.S. dollar despite recent intervention",
         "summary": "",
@@ -1998,16 +2008,6 @@
         "published_ts": 1796281480.0,
         "tag": "Fed",
         "first_seen": 1796312726.5036328
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNcWdYSGZ4NF9CSThqN3RHQ1BvdEpmU0szYlM0SHlPMC1FeXZISGs3NTlaVU02MGtQbGNfRjNBTUp3UnZ2cXB4R2RYVS1ncGhHb09TN1NSanF2bExMMXVmSF9Dc1RyNjNyNDNMNm5lVHotRUVRdGJyOUF6OWdnMGU3bDE2WnhHNllaWFozT3NjR1ltSzl2bFZyUWNuZEM5MDVMQ1lNMmVwS21TSXNZZm9hMVotdl84SHFzeFV0Z0E5b0FWelF0aUVOYVRQd0xoRklUUkxrQ1BTTQ?oc=5",
-        "headline": "Insurance Outlook 2027: Higher Yields, Nuanced Opportunities",
-        "summary": "",
-        "source": "AllianceBernstein",
-        "published": "12/03 16:02",
-        "published_ts": 1796281346.0,
-        "tag": "Global",
-        "first_seen": 1796323526.9107938
       }
     ],
     "watchlist": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-04 04:30:55",
+  "updated_at": "2026-12-04 04:45:50",
   "yields": [
     {
       "label": "3년",
