@@ -1610,6 +1610,26 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTUpuX3hxMlNWTHdwYmNRSTFiQ1I2NkJxRzFhdFg1RVhyWnZhTUhsVERaZng2aVBjSlRvWVJubldycnZPVTJ2bGZPUlFCOTl2SjQ5Vl9MQXp3T0xaQy1SdVRwczVXVEhQaGJSWk5TUUNrV2R6ZU4yR19ZRG0wS21zSUQzc2RZX1hQM1ZXSDRuaTJTT2p5MWZ6a1N5S0N2V2dyME5zNzFSQ25FZElhRkZFbDl3?oc=5",
+        "headline": "S&P 500: AI Concerns and Crypto Sell-Off Threaten Stock Market Recovery",
+        "summary": "",
+        "source": "Investing.com UK",
+        "published": "12/03 20:16",
+        "published_ts": 1796296560.0,
+        "tag": "Global",
+        "first_seen": 1796298328.1122658
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUXRVa2JFcEIzZlJQRlFCRGRqQWoxR2RZRktOWWZmU2UzckJacjM1dnlrREVvb0pVOW5VX1Q4X1B2dWdHUU03UVlCdTN1NTdGOWlYZkNhWkVUNlZ0Z2Y2amsweVJTVHl3bHpBN1lQQkJLd2h5VXlBY1FQbTZLQ1UzVmk3WUc?oc=5",
+        "headline": "Mohamed A. El-Erian: Yen remains above 160 against U.S. dollar despite recent intervention",
+        "summary": "",
+        "source": "Traders Union",
+        "published": "12/03 20:10",
+        "published_ts": 1796296209.0,
+        "tag": "Strategist",
+        "first_seen": 1796298328.1122658
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSEszQTRUZkJyZUlIZ3J5TGZNYkNudVVWRHBkZWZNaklibDNLbFZzZXl2Tm9tYW5aajNHLW5Hd0lJNktEaXphazZ5QTJwbGk3XzVpVDVXWk5KSG92WnNGdEJidGtMVU9rOGE0ZGlscF9QdERFcTNzYTU5dmdhd3NYUDVBYVlyaUJqNlh6SXNneHJsNWcxNU9VXzVxdGNYMkxZdVdoOEVB0gGrAUFVX3lxTE5MVEtLSkd3bGxyRkZBVzltbUQyc0xTMXJVdFMyV0ZpMGg2T2JqR3VHUnEzM0JjOXNabnNwdWRLQ1dzVXktRDNpbk1xZkVPaENxc0UyX0phRW93SkpDdUphcXpHM1JCTVQ1RHIzaVdhZkQ2S3J4SHFaZFRYbWRnZjE2LVlJRXJIRnZ4RDZudERZa3Q3bDlPUDlyNDF2U25nb0xycVZHa3JrdUtXTQ?oc=5",
         "headline": "Jobs report to provide snapshot of hiring as Fed weighs interest rate hike",
         "summary": "",
@@ -1988,26 +2008,6 @@
         "published_ts": 1796250380.0,
         "tag": "JGB",
         "first_seen": 1796254235.9186397
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1yV3h3Q0I4Tk9nVjVkVXFWWTRZcDZ2WUJSRnhscWFCMnhWXzlzUlJjRG15bU9uN1h3WHVvRFBxYXBPZjRYUFljMkZCZVdzbXpaakU4WVg0Q1N3eGth?oc=5",
-        "headline": "[채권/외환] 미 국채 수익률 상승·달러 5거래일째 강세…유가 상승에 연준 긴축 전망 강화",
-        "summary": "",
-        "source": "뉴스핌",
-        "published": "12/03 07:24",
-        "published_ts": 1796250240.0,
-        "tag": "JGB",
-        "first_seen": 1796254235.9186397
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNc3RqSVliaDdsckQ3emlSRXAyWFFTVlhuM01vaWMteDRrcTBFbWJBXzlLNmlyR1RwNV85elRKZUxvSVd6Y0Z5cjBVdm42N3lYREp5bGoxZVdwaDdFTG9rMnREZWxuQkZkRHJwQ3dZN2s0cU5QSEJTNGJfc2U2RUlSUkNEcXQxcUs5UE1hckRReWtLSFQ4YUluTFp0VUVLcTExZjZuSG1tNG04QTdUU1VtRjV4T0ZJUmc?oc=5",
-        "headline": "Michael Burry, David Rubenstein, Leon Cooperman, and others weigh in on Warren Buffett's legacy",
-        "summary": "",
-        "source": "Business Insider",
-        "published": "12/03 06:20",
-        "published_ts": 1796246429.0,
-        "tag": "Strategist",
-        "first_seen": 1796290234.7247055
       }
     ],
     "watchlist": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-03 20:30:56",
+  "updated_at": "2026-12-03 20:45:48",
   "yields": [
     {
       "label": "3년",
