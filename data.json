@@ -2,6 +2,16 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQXJaa25jd2JLVzEzcEU1RjVFM1J1dk9PakdlVFRrU0dBdXF3STB1ZGM1VXQtZVhydXRVVjhxV2FBZWVnU2F1N3dDSmZDX3lLRUlwc01QNTgyWDQ1QlZOdUw1NUd0M2hGMVlOcnhTYVZySmlJYVVCb180NWxlTkZyOQ?oc=5",
+        "headline": "나이키, 무디스 신용등급 ‘A3’로 하향…실적 회복 지연·현금흐름 악화 우려",
+        "summary": "",
+        "source": "이데일리",
+        "published": "12/05 00:21",
+        "published_ts": 1796397663.0,
+        "tag": null,
+        "first_seen": 1796398235.3231666
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTXFzdHFabmpaVFpGUlAzTHJveG51SkhTQ3V4aE9mTzNIMzVJTjZNY2Eyak45UVhtckFvMDN4b0hCVW9iZXdPeGxVNHhheF9sSlA1YlAzcHJ6UUp0c0Fnd1hPSVRST0hwZ1ZFTWp0eDd2a3pmR0xzX2Y3SHAtTW9WMHhQcWdHLXoxZHFKUFJnSmE4c2JzLW5VcDBxWQ?oc=5",
         "headline": "에스콤, S&P 신용등급 zaA+ 상향에 환영 입장 - 뉴스 및 통계",
         "summary": "",
@@ -390,16 +400,6 @@
         "published_ts": 1796277538.0,
         "tag": null,
         "first_seen": 1796278536.0419707
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9lZjVCc0daZDdzNUluNWEtSlloUDBKUm5mSEVHYjIzNzhNQ3VVcDVVZDRLSFlRU1NDQ21OMno4WU41UGNGZ280QlgxZjMzZEpycnpuYnVGdnQ0aVVWVmFrbmNmemxYNGpXOGc?oc=5",
-        "headline": "아이엠캐피탈, PF 부실 털어냈더니…가계대출 '경고등'",
-        "summary": "",
-        "source": "IB토마토",
-        "published": "12/03 14:49",
-        "published_ts": 1796276992.0,
-        "tag": null,
-        "first_seen": 1796301618.3239067
       }
     ],
     "perpetual": [
@@ -1610,6 +1610,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPemp1a2J5RXRiR25yQjVGdnZWeWdBQ19KMHdaZXlUaG5nMDlEaldHSllraVRzM1l6b0dtMG5uZmJPNmNSVExEbHhzXzYzSTFad1NQc19oODk4M3ZBNmNRcVhhS256NmVEU1FxUy1MaDdZcExzT0NTNGstVy13bmFxSk5iNXI1VGg1QnUyelJmYkxtTkNpQ3I2cnlFSk5QX3ZoQVE?oc=5",
+        "headline": "U.S. stocks struggle in the red; AI trade dips as OpenAI drags markets (COMP:IND:)",
+        "summary": "",
+        "source": "Seeking Alpha",
+        "published": "12/05 00:03",
+        "published_ts": 1796396621.0,
+        "tag": "Strategist",
+        "first_seen": 1796398235.3231666
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQa0JYZmhXaFpRODJVMTV5TUJBQlVXeTAxMGlIRGlzM2RKY0dfUkt2UlhZSVNzd1ZPYWdPVmR6UGhLdnlDa25CNm00dEtqN0hvN0R4Mmo5MFE1U1VFdUtOTi1QXzhOaWJFZm1RNXRnYTF2SFZqUGoxelJmZFZrcW0zcnZtcUNWc3hWdUFqelVIblFRYzNOa2x4NTFB?oc=5",
         "headline": "The Bond Market Is Flashing a New Warning on AI",
         "summary": "",
@@ -1998,16 +2008,6 @@
         "published_ts": 1796357820.0,
         "tag": "JGB",
         "first_seen": 1796358635.949306
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5hR3A4SllTQ01OcXdJMWJiV25nMjg5M3lMbFdJY0o5Z1JrVWxsNlhXUFpFajY4QXdUNDdTX1ozRER3WFNHOHlMS1k5cF9CYS1yMUdLSTV1Qk80ckR0OWdsUXhoMDg2UGlkRWc5MS1pakVyaUVuY2c?oc=5",
-        "headline": "Japan's Households Pile Into ¥2.03 Trillion of Government Bonds in November as Yen Rates Turn, Setting Nearly 20-Year Monthly High",
-        "summary": "",
-        "source": "BigGo Finance",
-        "published": "12/04 13:05",
-        "published_ts": 1796357100.0,
-        "tag": "JGB",
-        "first_seen": 1796357730.9280665
       }
     ],
     "watchlist": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-05 00:15:50",
+  "updated_at": "2026-12-05 00:30:57",
   "yields": [
     {
       "label": "3년",
