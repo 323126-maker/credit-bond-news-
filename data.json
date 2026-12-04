@@ -1610,6 +1610,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5wS1hFaFFOdU9vSE91Nnh2eENTVzVtai0wTi1aVmRTcUMybUVKdDFKNGJfWjd6R3dKdm1Xc2dtRnIzUUh4OXUwZENGLS00LXdyV0xLd0x3TXpDOFByOGc?oc=5",
+        "headline": "\"엔-원 환율 19년 만에 최저…800원 위협 가능성\"",
+        "summary": "",
+        "source": "뉴스투데이",
+        "published": "12/04 13:17",
+        "published_ts": 1796357820.0,
+        "tag": "JGB",
+        "first_seen": 1796358635.949306
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5hR3A4SllTQ01OcXdJMWJiV25nMjg5M3lMbFdJY0o5Z1JrVWxsNlhXUFpFajY4QXdUNDdTX1ozRER3WFNHOHlMS1k5cF9CYS1yMUdLSTV1Qk80ckR0OWdsUXhoMDg2UGlkRWc5MS1pakVyaUVuY2c?oc=5",
         "headline": "Japan's Households Pile Into ¥2.03 Trillion of Government Bonds in November as Yen Rates Turn, Setting Nearly 20-Year Monthly High",
         "summary": "",
@@ -1998,16 +2008,6 @@
         "published_ts": 1796320020.0,
         "tag": "Global",
         "first_seen": 1796321729.1359563
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOVhkY3hYZHdRSXp3ZkpicktOMGU1eU9CQmdVU0hwWlc5SWgtSi1YVXVZZ1BScW1UVHl0bVdWX2MyUnlRSWtNRllYYks1V2tCaFlQWHpJcGttXzU0eEJMSDRfOEJwaWZhQ0dSNXc0Z2YzRWlGR0pUdUotMEN4WVR4V0ROUWJFYW5wZVg2MXU5RFlfcHF3SUh4ZVNkT0JHYTJaU3ZuMHJoSk4?oc=5",
-        "headline": "The average US 30-year mortgage rate holds steady at 7.21%",
-        "summary": "",
-        "source": "News-Times",
-        "published": "12/04 02:08",
-        "published_ts": 1796317714.0,
-        "tag": "Fed",
-        "first_seen": 1796318139.503573
       }
     ],
     "watchlist": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-04 13:15:53",
+  "updated_at": "2026-12-04 13:30:59",
   "yields": [
     {
       "label": "3년",
