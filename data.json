@@ -1610,6 +1610,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE44MUNZSEwzYXJtTEcwOHNsN1dQMDl5UDhEOFZjWVRvdWJtWENEc2xNOVZDTXBoTjhnakVkcXBIWmE1Q0w3M1I0cUFLUko2ZzFxaVZQbU9jRW9LMHBBZDBhbzVrbDEydVFlbWFTMGhtbVBDQVl4VUE?oc=5",
+        "headline": "Bank of Japan Likely to Raise Rates to 1.5% at December Meeting; Further Hikes Possible Next Year",
+        "summary": "",
+        "source": "BigGo Finance",
+        "published": "12/04 15:35",
+        "published_ts": 1796366100.0,
+        "tag": "JGB",
+        "first_seen": 1796366726.0261488
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMWo2ZzF5OGxRMWJ6c0FsUzlwZmVSaWtrQ3ZSSzRiNHNCS3VYRnJBbVVGMnljQm1pdXZvaERrR0RCUlNjWUo5V083a0NPTUo4V0c4NWNiY2lJLVJkcF9QTm01ZlNzZ0ZfTHhubVh1V2pUNE1uakhieTlhMzQ0R1JwdFNTZ1dFWTExQ3FZblFuLUh5YXVBaUlNNldhVnotc3UyMXdQSUF1Z2Q?oc=5",
         "headline": "Impax High Yield Bond Fund Q3 2026 Commentary (PAXHX)",
         "summary": "",
@@ -1998,16 +2008,6 @@
         "published_ts": 1796328360.0,
         "tag": "Fed",
         "first_seen": 1796339727.2849927
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBHWUJLV2xWdVlKcDc4cHdQZmxFYXBYcU0wZUViVExxN2xKekExMTRyOFcyWXR3azFDMmw3bFJZLUMzR293RG9McEJQcTZTZkIzaHJ5amljLXJ6QmtaTExJbUZKb2hBR3c?oc=5",
-        "headline": "Trump claims Fed Chair Kevin Warsh called him this morning to kiss his ass and adds that the Fed should lower interest rates",
-        "summary": "",
-        "source": "X",
-        "published": "12/04 05:01",
-        "published_ts": 1796328072.0,
-        "tag": "Fed",
-        "first_seen": 1796328928.9177234
       }
     ],
     "watchlist": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-04 15:30:56",
+  "updated_at": "2026-12-04 15:45:49",
   "yields": [
     {
       "label": "3년",
