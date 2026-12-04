@@ -2,6 +2,16 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5xMDNpVmxJODFYNDNkTnFURmtHc2hXNnotbmtfZ0lsd18xNW9GTUxOMExLRy1Udm1FRG5oY3IzWlpKeWRfMnY1LW9Rb2FxNGtINy01RUp4cF9QRmVaak1Mb1c1YVppT3V1TVRz?oc=5",
+        "headline": "메리츠화재 美 신용등급 전망 긍정적 격상…K-ICS 225% 통했다",
+        "summary": "",
+        "source": "한국신용신문",
+        "published": "12/05 06:21",
+        "published_ts": 1796419260.0,
+        "tag": null,
+        "first_seen": 1796420725.8993373
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE03MTBEUzJucG1CalU3ZmMtUWxPQ0I5YkdXdU16T1VVNXIwYlAxTjVjY1d6TFI5RnpiQ3U4ek9mWVdiNnUyXzZGZlprcnNPVjBkZHVQRGd0NW45STQxb29Ock9KOEpacFE2emVsNm8yMzNyQQ?oc=5",
         "headline": "[뉴욕채권] 고용이 연출한 강세 드라마…10년물 잠시 5% 아래로",
         "summary": "",
@@ -390,16 +400,6 @@
         "published_ts": 1796280980.0,
         "tag": null,
         "first_seen": 1796284843.8156252
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAwWkc2SDFNMWpZNHAyaXJBZUs4UTdSeEVRYnQzMUNtM0VLQlJTWm9tT01SdzRWYnpBb21pWlJXeVNEbGpnWW9JclRacXEzQUEzOEtjNE90T25ZSmVaMjBBY1JVdl9UaE51SEkxag?oc=5",
-        "headline": "\"내년 기업 신용도 양극화 심화...반도체·조선 긍정적, 석유화학·건설·철강 부정적\"",
-        "summary": "",
-        "source": "생생비즈플러스",
-        "published": "12/03 15:18",
-        "published_ts": 1796278723.0,
-        "tag": null,
-        "first_seen": 1796279434.956448
       }
     ],
     "perpetual": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-05 06:31:03",
+  "updated_at": "2026-12-05 06:45:49",
   "yields": [
     {
       "label": "3년",
