@@ -404,6 +404,16 @@
     ],
     "perpetual": [
       {
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAxLXR3UHRKRjVnTGtNWGxxSmVFcndkelFXdl9aYWszNlk4anV3X1RkWXJyLXlpelQtU0ZsLVk4OEdPdGN2S2Y5UEdRT0VlUGtLS0duTnRNZTVjMno3dHgwYW03VDZQa2dqOTQwOQ?oc=5",
+        "headline": "한국금융지주, 한국투자증권 5,000억 원 신종자본증권 발행…채무상환자금 조달",
+        "summary": "",
+        "source": "파이낸스투데이",
+        "published": "12/04 16:11",
+        "published_ts": 1796368315.0,
+        "tag": null,
+        "first_seen": 1796369443.3229024
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9aUXRpY0ROcDhvTTJ5N1hJbl9veVB4UVQzSlVSOG9BcEFZa1lObFJWRHJtWUtrWUdUa1Q2RjJ2TVZkREhyMU1YUXhjVFRLemJVbHVwblBWOHhTcjJGVVhhdjJJUEVicW1pZWg4?oc=5",
         "headline": "인천시, 자동차 신규등록 시 2,000㏄ 이상 일반형 제외하고 채권 매입 면제 연장",
         "summary": "",
@@ -792,16 +802,6 @@
         "published_ts": 1796083740.0,
         "tag": null,
         "first_seen": 1796085035.5285695
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE14aGJ2SVdjeGt1THdwWklQeE9tRTRwYlJyMm1tb0VGRWhzZlhnSF9WeDZCeDEwTlljOE9tOGcyM3FpRFJLLWlPOTFMTk1XRG5ZNlRhS0IxY1lwNFRKMTdaeA?oc=5",
-        "headline": "생보사 기본자본비율 22곳 중 20곳 하락…대형사도 기준선 미달",
-        "summary": "",
-        "source": "라온신문",
-        "published": "12/01 08:23",
-        "published_ts": 1796081008.0,
-        "tag": null,
-        "first_seen": 1796088637.4202132
       }
     ],
     "policy": [
@@ -1610,6 +1610,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTktEMENhZFl1S3dvNF95bWgwUjZDVDhwWlQyZ01wb0NOQlVZcThrNWFLVnE2eHV4WWNXTmxQUnZHcFV5RU1wbnVoSGFKc3hfajFrV2UtVFVMYXNMZTNmSjJVeG1OVlB5ZlpOQUZMSUlXSWhpNEQzNGtZYnRZS3kzVEdqMWxUaUZRYm1SdQ?oc=5",
+        "headline": "Inflation-linked bonds gain favour in 2027 outlook",
+        "summary": "",
+        "source": "www.investordaily.com.au",
+        "published": "12/04 16:18",
+        "published_ts": 1796368699.0,
+        "tag": "Global",
+        "first_seen": 1796369443.3229024
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5oT1ZQbVpQV01TTEJzdkc5bFIwVS1FQXZWWUtReEdkeVFaUFNZb0ZzUUFPdWhKWktnRnhWalJmc0l5VXJlNVlPTHJzMFFRWUowMGlYYWk2azU0Z2FHMWVvOU9QdHRrNzBvVUliQUVycUZidw?oc=5",
         "headline": "[도쿄증시-마감] 오픈AI발 매도세에 6만선 깨져",
         "summary": "",
@@ -1638,6 +1648,16 @@
         "published_ts": 1796364912.0,
         "tag": "Strategist",
         "first_seen": 1796367644.113308
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdi1mZ1VNZmpwVWJwc1dvbjJEZmJfX0U5bHJReFByNUZDMVdQb2VhMUZpcEtoVVJJRnNVWW0wVk1LVS16eU1BVERpUHppNlFIM0xFMHNVYnNMeDh4VjJ6WGE0dlEtM3R2NXh2OUJqNlA2V0RBQkxoVnZZb3p2UFlpUkN1Tm96aHhlYzNhX01LTHlrLXVkWkxjX2pZcFpObEtXU1dtdHBtNDVLTmhweXdvWW1kcw?oc=5",
+        "headline": "Traders Eye Jobs Data as Test for Rate Volatility And Fed Path",
+        "summary": "",
+        "source": "Bloomberg.com",
+        "published": "12/04 15:05",
+        "published_ts": 1796364300.0,
+        "tag": "Fed",
+        "first_seen": 1796369443.3229024
       },
       {
         "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMWo2ZzF5OGxRMWJ6c0FsUzlwZmVSaWtrQ3ZSSzRiNHNCS3VYRnJBbVVGMnljQm1pdXZvaERrR0RCUlNjWUo5V083a0NPTUo4V0c4NWNiY2lJLVJkcF9QTm01ZlNzZ0ZfTHhubVh1V2pUNE1uakhieTlhMzQ0R1JwdFNTZ1dFWTExQ3FZblFuLUh5YXVBaUlNNldhVnotc3UyMXdQSUF1Z2Q?oc=5",
@@ -1710,6 +1730,16 @@
         "first_seen": 1796353249.9491904
       },
       {
+        "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOTmc0RW93UkYzMUN0RWd6X3ktbmZpOHZxUU1zdi1RT0tzMFJ3RnFpWFV2NHFudGhla0lWakZhNzNxM2xFUWdQc2IxRHM3ZEZWSWtacWhqVm9iUUJKR3JpNVlmd014dlVMd1ZWUng0WjdXVlEtNElCSmVDbjRnaWotN2FENXpQMjFsNzQ4aEY0MW91d25Wdk10aGk5eF9JM3Jja05vY2ZTQlNaMVNfYl9UU3lGVndIbGdVQm5xMk5kUlU5UVY4YkZkcExEUk91TVNRNTdGWG9LMno4em0ySXZrMzNpbWJBa19rdEVhMmhwak1RcWVyTEJLYll1eEpCQQ?oc=5",
+        "headline": "Credit Investments Group: The Red Thread – Alternatives",
+        "summary": "",
+        "source": "UBS",
+        "published": "12/04 11:33",
+        "published_ts": 1796351604.0,
+        "tag": "Global",
+        "first_seen": 1796369443.3229024
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8wQVJsZFk1YnN6bmFvSWVNOWlWZVVrNjVsTFVtTVNGSHAzWjNpMWFZVW1BUW8yREJ6c19VM2tfWm9xaWNXQTJBY2x4WjRpaWRnS1RrOV85Y3RtT1BqLTJmZHVFanNFTUtCcTJDSQ?oc=5",
         "headline": "엔화 161엔대 추락에 미일 재무장관 공조 강화",
         "summary": "",
@@ -1718,6 +1748,16 @@
         "published_ts": 1796350350.0,
         "tag": "JGB",
         "first_seen": 1796364926.3399987
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOU01lVjY1R25vTUdYalV1NGFDc0FaUk5tT2E3TmUtdTFJcGR4eGFveF9rUS1yYmhjenl2eEl0WkxUWmpacW9FTGNxNGJXZFdHSnJnZnhGa2NqWTRqa3VHSUxNYXRpMTBkWGlKUXVsTF9YR1lBdjZDVHdTTW9rek5MQ2wtN2NZZzNsdWgzMVl4bWdyT2hfWW1Pb2pEMFpNaU1hb1l5N2xfanphYmJFNGI5SjZjd1VkbFh4ZkkwU3o1TFdSWjB6Qk1DaXhrMDFzakR0M09iR0ZkQmZKa3BvQVZscXJyaWJnOHF3amdDZ0I2R3RFb1lYRmUtVjdueTFURHNULWttQ3VuRzQtMlNHMDBMaU82cG1rM0syYmUtSGdwdEtEZGx0akpKUjBBNmw?oc=5",
+        "headline": "Odds of higher interest rates soar after Fed Chair Warsh's remarks",
+        "summary": "",
+        "source": "KVII",
+        "published": "12/04 10:45",
+        "published_ts": 1796348707.0,
+        "tag": "Fed",
+        "first_seen": 1796369443.3229024
       },
       {
         "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9iUVJnRkV0b0ptbDFFN3JQT09BV3BEdG15RFZ4bXlGUVlHV1prQlpkeVZXRkhJb3NBdHZURzUtcGV5dFV1X3luY3JWWHl3MXRBSi13SDA2S01qVWlORUNTRFpvX3ZsM29uTDZLSHJpTDZKV28?oc=5",
@@ -1738,6 +1778,16 @@
         "published_ts": 1796347643.0,
         "tag": "Fed",
         "first_seen": 1796348728.4922838
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5zMmVVUmZlV2lCVVpYRkd0OUJyYkpEeHFCTGZkellBTjR0ZU5nWHk5TkdOUjZSQmU3MkxTdzdxUjhNY0N0SjI0Zm45UkFKZUpJdExkVHU1NEd4bEFuWE1hTzNZaDd6WFl5Tmc?oc=5",
+        "headline": "트럼프 \"워시 연준 의장과 통화···지금은 금리 내려야\"",
+        "summary": "",
+        "source": "뉴스웨이",
+        "published": "12/04 10:20",
+        "published_ts": 1796347256.0,
+        "tag": "Fed",
+        "first_seen": 1796369443.3229024
       },
       {
         "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBITUhUTldPcW8xTFcxY3NvRlItRXM3dDhoc0JRbm96N01LMVVaMWhRdUNBSHdyYW53V0J6OS1YWi12am9LUnUxNF8ySUpSQVFvb1FfU2hn0gFbQVVfeXFMTU9yU3cxcktzUFNOS2JsZjhUcWVFSUFFajFYOFJENlJSWXRvWHBmSXhhci1oR0tidHphMjFJcTUxSXNEZkY0cFB0NGNPOW9ocEMzTXFMUWRRc0hURQ?oc=5",
@@ -1958,59 +2008,19 @@
         "published_ts": 1796333995.0,
         "tag": "Fed",
         "first_seen": 1796340636.8116002
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcUhKODJJdW5QcFMwYkVyWkpNN01YZERtLTNsT0NrTzJOTXJlOWNQU1FIQmlQUjJFbUFJRzFBX3JvRjlEX2kwc1JGeFZUXzBuU1BENk9JUDJvX0lZZXY1TEJ4UG42UWloa0FMbWhtT1B6dmF6d1lFTDd4WnpCMGJrcWNFcEc4a3lNUzZNdlVZYVNEZw?oc=5",
-        "headline": "Trump Said Fed Chairman Called Him to Laud Strong Economy",
-        "summary": "",
-        "source": "The New York Times",
-        "published": "12/04 06:13",
-        "published_ts": 1796332396.0,
-        "tag": "Fed",
-        "first_seen": 1796334326.1745257
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUDlnaFp5Ri1WUVp2N0N4SnpoU1FRMVpid0w0RjBFenhQYVcyTVBnbkhwQTA0eG1Ma1EwdVh5X3lTcVFFSHJLTUtuT3hHUnVGVmZyREJGbFZZVFUzR2JhY2NzWjFpMXFWS2hNbFZqZmlYRWw5ejZoYWVqRXBWME9JNDk5ZXVnNkdLOHlNdzJuREw0QmttZFlCYTNHUm9tMERDc3JmWtIBqgFBVV95cUxPUXFWeVR4UVVsVnNLWHRQVm8ydWRPRmVlazVoR0E1ZEI0c1pZckp0MUxXYnhNem44WnozMlhfRDZDb2o0SW5WVkZuX2JxbE5oZTBmbWZLdVlDQVMtakJXOWMwTlBsbWd0eUNIVDhLWEhLUGNWRGp0WnJSMU5FZEhyenExT0FuWkRCc1JDZ2dyY0FTQjV4T0M1MjNkMVVXd0pYck1NMzFRVU4zUQ?oc=5",
-        "headline": "Trump says he received phone call from Warsh ahead of Fed meeting",
-        "summary": "",
-        "source": "CNBC",
-        "published": "12/04 06:08",
-        "published_ts": 1796332136.0,
-        "tag": "Fed",
-        "first_seen": 1796337034.3577602
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBuakZsQnpWWnhvcGtaVG5tb3pxSFRXSVN0VWttNmJlMW1WS1Y5ekM4QUk2bmVrQ3d0cHV6MjAtSnhTSXM?oc=5",
-        "headline": "엔저 시대의 경제학 ⑤ “엔화가 움직이면 세계 금융시장이 흔들린다”…",
-        "summary": "",
-        "source": "한국공공정책신문",
-        "published": "12/04 06:03",
-        "published_ts": 1796331815.0,
-        "tag": "JGB",
-        "first_seen": 1796332529.199113
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOThoS1lxTEN5ZWJiNHdscDB5dndXcFEwakhXWjhhVFdnS1RWN1Y4bnJrZWhDc3MtM3lOTUdzdmNiUWdLSXctMnZPR3pjZ2E5UFN0b1JDU0VTaTdQSHF3eVJiRmtReDZvbUxPVGJYRDh1SHdnb1pDUVVNbmhCZ21WX0JMRDN3d0lUNGtleFdrclhoRXI3RlI0WkJrM2xSaExVYURaUWk4STFZNDN5a092c3FrbTFudw?oc=5",
-        "headline": "Trump said Warsh called to praise US economic growth",
-        "summary": "",
-        "source": "TradingView",
-        "published": "12/04 05:56",
-        "published_ts": 1796331413.0,
-        "tag": "Fed",
-        "first_seen": 1796333435.24988
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOY1BTSFdDTUFKWnVmWWs2bVVlSy15bTVXUnhuX1FYSXlGZjJIWDRpd3JWbG1jbmx6dU9pX0x1b09tTXQyaVFyeUtxMHhObjQ0WlB6dEx1d3NrTGp5YkhfaEw5M3FJaTM1V1pYdTlscWk0SjZXWTBSVlNFSkN4LURiMzY0ZUp6YnlvSXI2ZUJDeEM2VlgtRC1rQTRYYy1lZmlyclpFZWNXRXh6NHdZVVVzYUczYTJZUjg?oc=5",
-        "headline": "Trump says Fed chair praises US economy but may push for higher interest rates",
-        "summary": "",
-        "source": "Anadolu Ajansı",
-        "published": "12/04 05:51",
-        "published_ts": 1796331113.0,
-        "tag": "Fed",
-        "first_seen": 1796331658.1197515
       }
     ],
     "watchlist": [
+      {
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5vZk50bUpsZEprWkZNaVJlaUdjUFI5eU95T3lURWxTTUl5S1VWTjVualgxZ2YweE1EVFU2VDdpSXpUQ3h3Z3BvNkpGSm02T0ZiQTR4LXQweU53eHdDMFhEX0VvQ3VPOFZlczZfdA?oc=5",
+        "headline": "우리금융지주, 120,000,000,000원 무보증사채 발행…전액 채무상환에 사용",
+        "summary": "",
+        "source": "파이낸스투데이",
+        "published": "12/04 16:05",
+        "published_ts": 1796367939.0,
+        "tag": "우리지주",
+        "first_seen": 1796369443.3229024
+      },
       {
         "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5qT1BhRlpoOUdBMWszMXZueW9RcmFLWWVwWGlsRDJFanBrMUI2Ml9WZ2NEcktSZXlkSU9UODlEUVhCcFBwcjZ2dFpFemtHZlZFczVBdHFB?oc=5",
         "headline": "납품 전 대출?…기업 간 거래 정보가 돈줄로 [무엇이든 물어보세요, 매코미]",
@@ -2400,20 +2410,10 @@
         "published_ts": 1796255081.0,
         "tag": "삼성카드",
         "first_seen": 1796258725.9318538
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1SRnlaZng4N1pVZjh1WHc3OVVrM3FOUnRqdFlWMkRucHZxcy1GQVpDMnVKTjJyd0o3TUhRUGs5R0FRbUh4ZGdZeTN1REZVRVdwTTVsQ3F3UnZTNS1aZEZoYQ?oc=5",
-        "headline": "삼성E&A, 한국·나이스신용평가서 기업신용등급 'AA-' 동시 획득",
-        "summary": "",
-        "source": "아시아경제",
-        "published": "12/03 08:44",
-        "published_ts": 1796255065.0,
-        "tag": "삼성카드",
-        "first_seen": 1796256048.0153155
       }
     ]
   },
-  "updated_at": "2026-12-04 16:15:46",
+  "updated_at": "2026-12-04 16:31:06",
   "yields": [
     {
       "label": "3년",
