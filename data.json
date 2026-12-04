@@ -806,6 +806,16 @@
     ],
     "policy": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ZN1p2dF96bEV6OS1iVzBWNDRMYkZCWUpvVmotNEZwMUlyRGxqV0tOOXJrUDd0ZmhLdTU5RE5CUGI4VEtjZkxKS296dFVOLU1hTkxZNHpPSVg4MWRRQlhJcnFWZGg0RnU4MXc?oc=5",
+        "headline": "코스피 폭락에 채권 강세…금리스와프도 하락",
+        "summary": "",
+        "source": "OBC 뉴스",
+        "published": "12/04 19:45",
+        "published_ts": 1796381130.0,
+        "tag": null,
+        "first_seen": 1796382044.998956
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5tQ1JMMHpWSTd6RTJFbjcxR3J4NFZMMXgzZE9qSlhuekVIQk5EMDBBZnFUbmQtRUpEbGpodHpma3RUbHZtd3dUUUY2ZGFjUnlOVGowRg?oc=5",
         "headline": "[채권마감] 나흘만 강세, 플랫 ‘오픈AI발 주가 급락에 반색’",
         "summary": "",
@@ -1194,16 +1204,6 @@
         "published_ts": 1796083259.0,
         "tag": null,
         "first_seen": 1796084128.6894083
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBfUUY0bTdEUmt1dUJKaWpPVEdveUlPOEs5YjlXcFFOZVd4QVIzWE9FRXhKT3RIcms5djhELWEzSzhGUnNUdGd6NlRTS200UnMtQ3ZmRzdqOWVERXBwNUxuZzQ1YmZsWnVUZmc?oc=5",
-        "headline": "증시 살리는 20조 증안펀드, 대출금리 자극하나",
-        "summary": "",
-        "source": "OBC 뉴스",
-        "published": "12/01 08:34",
-        "published_ts": 1796081662.0,
-        "tag": null,
-        "first_seen": 1796083245.349764
       }
     ],
     "politics": [
@@ -1216,6 +1216,16 @@
         "published_ts": 1796360567.0,
         "tag": null,
         "first_seen": 1796361327.3890224
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9xN3RISmdJa0thamxyM2gxR0VtOWI5S2RwUElJWTc2bEtPeFVaSlFVUkJnbFBqeTR5bzJtdXdwQjB4cFF1U08yRzZQSQ?oc=5",
+        "headline": "윤호중 “유시민 발언, 한 시대 풍미한 진보 지성의 몰락” : 정치",
+        "summary": "",
+        "source": "재경일보",
+        "published": "12/04 09:42",
+        "published_ts": 1796344926.0,
+        "tag": null,
+        "first_seen": 1796382044.998956
       },
       {
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3Y3R3a2Roa0JpQzk2Z1FXUHk5R0dCTmhTUmI0R21VVEU2QXE2T0E3WTFHdHo0UDkyNmlGX1FhbFZMQ040YWhXTnBhcnI0Q0lLeVVLdU10bGhyUdIBX0FVX3lxTE8zTzZPeDNCdUgwbkVfMUt1V3VFbWd4YWg5THM5ZzNHTFdwcW9RRlZRYnV2emNsYktrenNucEQtcEZrc2QyT2ZjMXhrV0YzWktyeExEeEpxOW55aXhiVEdF?oc=5",
@@ -1596,16 +1606,6 @@
         "published_ts": 1796106023.0,
         "tag": null,
         "first_seen": 1796112928.994919
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5vb3ZaTmNXb3lGM1lmdkF1V09YeW1BYkVEUFdfMHlLeHUyR0dEck5HVHlsNG1fX0h6Z3d3UWR4N2hFbEt0U0E?oc=5",
-        "headline": "이 대통령 “AI 시대에 주소 하나씩 열람이라니”…부동산 등기 전면 공개 주문",
-        "summary": "",
-        "source": "매일경제",
-        "published": "12/01 14:42",
-        "published_ts": 1796103778.0,
-        "tag": null,
-        "first_seen": 1796112042.6789064
       }
     ],
     "global_bond": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-04 19:45:49",
+  "updated_at": "2026-12-04 20:01:05",
   "yields": [
     {
       "label": "3년",
