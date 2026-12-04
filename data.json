@@ -404,6 +404,16 @@
     ],
     "perpetual": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5aenllVFUwNGFMNkV6cTctSHBGZVVSVncxVG5GSm05S2xuSnRCazV5OHFmaWd3RE56aVE2WlpMWmU2aUNyYi1rRFh4S1JIOUlPbk5QTDVXdDI5WlZCWFE?oc=5",
+        "headline": "한투지주, 한 달 만에 한투증권에 5000억 추가 수혈",
+        "summary": "",
+        "source": "뉴스톱",
+        "published": "12/04 17:41",
+        "published_ts": 1796373703.0,
+        "tag": null,
+        "first_seen": 1796373927.8409226
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE85Y0lraU5JREtjRmpNazhydUdKYjhiSEw0TUxPSHdCSnFQNTU3bkU3dGt3U0c3a3pnSTZHb1dHcm90cmRvNVZKaHQyVUFWdWkwMlRzR3I2UGNZek5EczBFMlBKbFEwcFhy?oc=5",
         "headline": "한국금융지주, 한투증권에 또 5천억 수혈…자금조달 한도 확대",
         "summary": "",
@@ -790,16 +800,6 @@
         "source": "블로터",
         "published": "12/01 10:42",
         "published_ts": 1796089350.0,
-        "tag": null,
-        "first_seen": 1796101243.8611844
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA2RGZuLXpiVFZxUlhLMHc2RmJvcWdZSm0ybUJ1TzU4WmJSS1I4OEZzVGg3a2R3aTNWV2dUS2I3Q1lNWHVGWGdvVlI5aWpKR2V5QkhKTmpUZkgxZ1ROSFNkOVhuMWhqUTd0Y3c?oc=5",
-        "headline": "한양증권, 4대 금융지주 채권 휩쓸었지만…수수료는 뒷걸음",
-        "summary": "",
-        "source": "IB토마토",
-        "published": "12/01 09:30",
-        "published_ts": 1796085000.0,
         "tag": null,
         "first_seen": 1796101243.8611844
       }
@@ -1610,6 +1610,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPUHNueGp0RkFlM2xzaUtfTFpDeDJ2bjJzNmRjUGVHNnZSdEdyRUlpbC1WZEhVeDZVZ2IwNkM1c01tU3FsMV9UM3l5djU0S1dvbDZSLXI3bEVScjRuNm1MMnM5VU5oYk5fRlNuU2U2WEVnb19JaVNuVTMyd2RtUEkzTDhQa2NWSG5rQnNlV1VmY1FfZDc1cXVvOW1wdVVSeDBrSy1QM3NEeGF6SzVLQW0wY3BwU21DRHRXXzdCTWN3RDdqUXM2OENnb3BGR19pbUQtek9F?oc=5",
+        "headline": "'We Should Lower Interest Rates': Trump Says Fed Chair Kevin Warsh Raved About the Economy Ahead of Jobs Report",
+        "summary": "",
+        "source": "Benzinga",
+        "published": "12/04 17:34",
+        "published_ts": 1796373289.0,
+        "tag": "Fed",
+        "first_seen": 1796373927.8409226
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOX1Z1Z29KLUQ3TTBwckdHZk5Na3dLOE1scTV6OW5VRHdEcEMtWkY5SEJ6Mm0wUnVlX2dsTXFFTTRQaWZJZmZFVUpobVVBanNQREpIUGVVSW9ZUU16UEFvZDhDRG9TRG1PVjNabWVsSldRUHcxdDlMM24xWVAtc1ZWcVlUWjAtSk9nYzBrQk91TW5qNTlNSHdKTWhvZzRrLS1ZSl9n?oc=5",
         "headline": "AI Stock Market Volatility and Bitcoin Fall Amid Encryption Worries",
         "summary": "",
@@ -1998,16 +2008,6 @@
         "published_ts": 1796337801.0,
         "tag": "Fed",
         "first_seen": 1796337928.9886422
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBpLWppcGNDX1FhQXdvaGg0MV9RWXVLaTcxcDRiYkxPN2pzdnRaVVNYQVdha1hFbl85Rjl4cDJvcHpEaWg4emNnWHFtRFhjdzVWa2JMZ2ZzTkYtbF9fMm9WQnJTZjY?oc=5",
-        "headline": "[K-INVESTORS]A Restructuring Expert's Outlook on the Rehabilitation and Workout Market",
-        "summary": "",
-        "source": "아시아경제",
-        "published": "12/04 07:42",
-        "published_ts": 1796337720.0,
-        "tag": "Global",
-        "first_seen": 1796338846.0964518
       }
     ],
     "watchlist": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-04 17:36:01",
+  "updated_at": "2026-12-04 17:45:50",
   "yields": [
     {
       "label": "3년",
