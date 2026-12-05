@@ -856,6 +856,16 @@
         "first_seen": 1796375728.7993731
       },
       {
+        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB5YW1EX0VWbHFoeUR2UlBTVk84UDZEMVd2RUNLTENPc0xvZTlqLVUyc0k0R3diYU5KR0gyZ0tHTHR1RU5YZkJ3cGwzdzBZR1ZiVmpZaExZdFpkVC12YVJ3NEh2VHd0M1pSNUd4YlFRbmdUeTNUU01yMVY5TGo?oc=5",
+        "headline": "[KFT 모닝 브리프] 2026.12.04 — 오늘 꼭 알아야 할 국내외 경제뉴스",
+        "summary": "",
+        "source": "한국금융신문",
+        "published": "12/04 07:28",
+        "published_ts": 1796336909.0,
+        "tag": null,
+        "first_seen": 1796439643.8617356
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1xUFNpTmxyQmlqNHlJWEluRzNUZVJyZDJTMFVUMU52cFVlWTVzbDhPeDZxSjl0a3lFR2pZQVpHeEVXdjBweEkwRDBBUDdtN2RSWWlVYXp2SURpX1FCYkZIU0htY195ZU1idGc?oc=5",
         "headline": "IRS 금리 일제히 상승…긴축 장기화 베팅",
         "summary": "",
@@ -1192,16 +1202,6 @@
         "source": "서울경제",
         "published": "12/01 17:40",
         "published_ts": 1796114437.0,
-        "tag": null,
-        "first_seen": 1796117445.5148304
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE80YTB5WW5vRnAyUEpTN0RBdGZTSEdoNDNPT0E1WV9rX2lMb0kxN0hWLW5TMG94Mmp2OW1MUk53aVh2a0RsdDl1WTRsb2ZIZXNVYjR1Sg?oc=5",
-        "headline": "[채권마감] 30년·50년 금리 2주만 반등, ‘30년물 입찰 스플릿’",
-        "summary": "",
-        "source": "이투데이",
-        "published": "12/01 17:17",
-        "published_ts": 1796113020.0,
         "tag": null,
         "first_seen": 1796117445.5148304
       }
@@ -1610,6 +1610,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA2RTRJdGFBb1VkVklUUXF5RmtzQ2lFR3VXSTdrVTJ2SXhyYUpSR1BScEtBakZnOThxMjAzVDM1NHJlSEtDSmdINy1KOGF2ck91VmtTVnptTWx5bzdZbTJubjR0WTlvcFdqSjg1Z2c2bXZMekhvYXc?oc=5",
+        "headline": "Bitcoin Clings to $50,000 as Nvidia Slide and Weak Jobs Data Rattle Markets",
+        "summary": "",
+        "source": "finance.biggo.com",
+        "published": "12/05 11:55",
+        "published_ts": 1796439300.0,
+        "tag": "Strategist",
+        "first_seen": 1796439643.8617356
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdzVaWEdyTlFsUWNIa00wZVdMN2t3OU9YRWFNZkhmTVBMeHFuWE9yOFVuLUU5N1Z5WDNsc19rWmJWbTJ1RTVfbWJRcklsRXhIUWp3Q2Nnakp0dmJJSzhoVjRMR0Y4aU10NmdZV0tObXdIWTg2cEp5QXg1ZkdLcldLRDI5bDlJV05CVWk3TGhQenFFTXNR?oc=5",
         "headline": "Why Tenaris (TS) Ranks on the High Dividend Stocks List Picked By Billionaire Ray Dalio",
         "summary": "",
@@ -1998,16 +2008,6 @@
         "published_ts": 1796384894.0,
         "tag": "Fed",
         "first_seen": 1796391927.3742447
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQa1Y1bG95YU1kSHVBNlFmWW9TV3B3aFFyajZqNm9lRC1VcDBMZHlOUWpQUnUwZV9HbnZZSU81WDVqZHFta3BLdTI3STRLNUY0WVpEOHVMSXo4Ui1zdG43d2JsZ2tabnd2OF9FWTQzZnByRThrMVU4b0lVMHVXWVhQX2dlM1VGOEdNdDJybW9nRmwzM25Rb2drOTN2ck9Mb1hmUmdqTy1uMlNnZ2U5NENRSzgxN1BoRmtYX056c3ZqcTZaTW5GbWZR?oc=5",
-        "headline": "John Hancock Multimanager 2025 Lifetime Portfolio Q3 2026 Commentary (JLEAX)",
-        "summary": "",
-        "source": "Seeking Alpha",
-        "published": "12/04 19:50",
-        "published_ts": 1796381400.0,
-        "tag": "Global",
-        "first_seen": 1796383836.8885133
       }
     ],
     "watchlist": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-05 11:45:50",
+  "updated_at": "2026-12-05 12:01:08",
   "yields": [
     {
       "label": "3년",
