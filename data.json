@@ -2,6 +2,16 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE14eDhvRWhRejdRUUFJWnlCMEU4bXY2elIyYjU4bnZWQzZTWEwtdEl4dWFBUV92WWRuRTduUFZNS193aVkxU2dOcUhzM2FpSl9CX0E?oc=5",
+        "headline": "한기평, LG전자 신용등급 전망 '긍정적'으로 상향",
+        "summary": "",
+        "source": "매일경제 마켓",
+        "published": "12/06 08:00",
+        "published_ts": 1796511603.0,
+        "tag": null,
+        "first_seen": 1796512527.4337616
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9oRW1paU9xcjhHZkMzbTJ5SkxiNlZTU1BQbWhVamhURnRVcG1NR2Zwd3VFNVhUbmhRN1EwVWR3TzRpNG9EckxybGE5NnV1SDd2NTZEbEJnM3FEOWVRaDU1SmlXUnRBM0ta?oc=5",
         "headline": "[채권마감] 베어스팁 30년·50년 금리",
         "summary": "",
@@ -390,16 +400,6 @@
         "published_ts": 1796359712.0,
         "tag": null,
         "first_seen": 1796479240.9016635
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5sZ2lEXzdLcWp2QWNPX0NlZGlFVmwxNVVreW9rQU9aSFZncE52bS1hZ1Q0dzBsaFR3NHpMU0xLMmVyLVUtYkdKaWIyd1RtZk5wWmMzdU1UWi1NX1hhM3c?oc=5",
-        "headline": "\"미래대응기금 139조원 운용 여력…은행채·공사채 수혜\"",
-        "summary": "",
-        "source": "뉴스투데이",
-        "published": "12/04 13:28",
-        "published_ts": 1796358480.0,
-        "tag": null,
-        "first_seen": 1796471127.2813752
       }
     ],
     "perpetual": [
@@ -806,6 +806,16 @@
     ],
     "policy": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1PZGhoVHQ3UWJMRWJrUE85YjF6aEtfclNfQTNMOEhtdGQ3SVJSaEl6b2stZjY0c0lTbVphM1Z6alBZamFVMzNLeXVXUXpfb21EdUwyalhEMC1fRDlwdjh6c2ozYkFpRzdn0gFsQVVfeXFMTlgzQlhqdjlmVXh6TGxSbEpHQ3lUc1M0M1JpU0VPR1VMVVJ6cVBTQndsN19Lem1FQkstdnB6MEZlMXZLVDFMS3JOb1ZUVFpMbGRwbldEUnlBM0RGWTMxTUp0VGUxc2FHa19oZ2FH?oc=5",
+        "headline": "[금융 직썰] 연준 긴축 시계 더 길어지나…한은, 금리·시장 조달비용 ‘비상’",
+        "summary": "",
+        "source": "직썰",
+        "published": "12/06 06:00",
+        "published_ts": 1796504400.0,
+        "tag": null,
+        "first_seen": 1796512527.4337616
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE14WUVJODZzZGV3Yjk4NmFoX2pKbWpfTGhabE1vZ2R4SWxHQXNsZ3ljRVhsUERlV2ZBdEJGc0JkTV9yMXFvR1ZmbWRUNUd1Q0RRMHh0VG1JMEh5ano4YVE5bGstZGZMX3U4QVE?oc=5",
         "headline": "노무라 \"내년 韓성장 2.9%\"…한은 비관 전망 3.4%에도 못 미쳐",
         "summary": "",
@@ -1194,16 +1204,6 @@
         "published_ts": 1796189321.0,
         "tag": null,
         "first_seen": 1796233526.3286073
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8tUmpsNVQyWjl2eDJTY3JrU0FJN2Z0N1J3dWJYUDk0WEJjV2N1c29MdUNnM182ZHQ3V18xaVRIczNMcUFCMkNpOFVIVQ?oc=5",
-        "headline": "국고채 금리 줄줄이 올라…3년물 3.762% : 금융",
-        "summary": "",
-        "source": "재경일보",
-        "published": "12/02 11:55",
-        "published_ts": 1796180119.0,
-        "tag": null,
-        "first_seen": 1796182236.5086796
       }
     ],
     "politics": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-06 08:01:05",
+  "updated_at": "2026-12-06 08:15:49",
   "yields": [
     {
       "label": "3년",
