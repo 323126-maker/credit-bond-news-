@@ -2,6 +2,16 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9oRW1paU9xcjhHZkMzbTJ5SkxiNlZTU1BQbWhVamhURnRVcG1NR2Zwd3VFNVhUbmhRN1EwVWR3TzRpNG9EckxybGE5NnV1SDd2NTZEbEJnM3FEOWVRaDU1SmlXUnRBM0ta?oc=5",
+        "headline": "[채권마감] 베어스팁 30년·50년 금리",
+        "summary": "",
+        "source": "이투데이",
+        "published": "12/06 03:45",
+        "published_ts": 1796496336.0,
+        "tag": null,
+        "first_seen": 1796503526.4246917
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9xOFUwNW5pSFl1T3g0TXp6MFlybElWb3poWHFIaE5sR2xQek8yWXB5dU50N3ZHNlZ4V0NWRzZLclRDblVDSnk5VG51aENEZlZXNGJuWUhwUlZOMGVqSmdBN0pPeHMtOVkx?oc=5",
         "headline": "[채권마감] 3년금리 10일만 3.6%대",
         "summary": "",
@@ -10,6 +20,16 @@
         "published_ts": 1796486536.0,
         "tag": null,
         "first_seen": 1796499035.094077
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1yQWstMTdMSS1kdk9oMHhjQjhfMmJKWDZmUFBZTTc3ZE0zcDltSk5aaWp6RHQ1aW1EdFhJQ2p0VnBJOGJjbTBvY2Y1V0dmdERBVGVhRFNWR0pweDdsTXptN1NMRGFBdUtx?oc=5",
+        "headline": "[채권마감] 금리급등, 매파 신현송+3",
+        "summary": "",
+        "source": "이투데이",
+        "published": "12/06 00:46",
+        "published_ts": 1796485594.0,
+        "tag": null,
+        "first_seen": 1796503526.4246917
       },
       {
         "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE84QXhOVnhSYWNvZUo5cFpKRmU4Y1J6UlpNYTZQYl81cERzbWJ0M0NuNlhYclVXZjlkTFFTcjVWZGZaS1g2MzJFd0cybVNWRWNHSjlNWg?oc=5",
@@ -380,26 +400,6 @@
         "published_ts": 1796357040.0,
         "tag": null,
         "first_seen": 1796362239.081948
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZWJsVkdVWmxBQXluTFNOZ2E0R21lU3N0Wl9vdTkyb2wxRVNESHRobWVBeC1lU1Ztd0JPMkQwUVNTa2ZKM2NHS1lXTW04VW9qVXcyNnUtanNIYWpuaklQVC1YV1VLemhqTDhva19JTlVodXBsVHBkdmYyanF0ejM4aTNn?oc=5",
-        "headline": "주가가 상향 조정된 후 7개월 만에 최저치를 기록한 이유는 무엇일까요?",
-        "summary": "",
-        "source": "Vietnam.vn",
-        "published": "12/04 11:54",
-        "published_ts": 1796352849.0,
-        "tag": null,
-        "first_seen": 1796391927.3742447
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBvM2wtM205QUJxa0w2eWt6R2FQTFRLUVA2bTJOcHdMNGVIN3hRS0EyeC12NWFod3p0a1dKLXQ5MlNaNGFseGdPUjlTM0YyS3YxZVFmMDlhQjlvemxpSng2V2dqVDRMYXQ4OXlR?oc=5",
-        "headline": "지배구조 뇌관 터진 美 엔비디아, 신용등급 AA 박탈 위기",
-        "summary": "",
-        "source": "한국신용신문",
-        "published": "12/04 10:16",
-        "published_ts": 1796346960.0,
-        "tag": null,
-        "first_seen": 1796347842.1743693
       }
     ],
     "perpetual": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-06 05:30:55",
+  "updated_at": "2026-12-06 05:45:48",
   "yields": [
     {
       "label": "3년",
