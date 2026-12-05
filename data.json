@@ -806,6 +806,16 @@
     ],
     "policy": [
       {
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5VTGFjVzJvT1RqTUpWOXFNdTZrR2duZ2UwbHIwWVZrN0lWZGtUN3ZGVzY2MjdTMFZES05FdGN5MkZWbk9QQVhiem9XMVpuX29Wc1E3LW90Z05pWnFmTEhBbVhIOGVtb1JDaWdj0gFvQVVfeXFMUEdQS0dPcnZsWnpxTm50WTJYZzJvNmhyZnZibzFhYUdWT0UwNjRfYnNDQWpuSzBhbExySmc3V1phNjdFdmRWXzhidFpCaEE3MDNTdmRGcEsyRzhFc0QzdVhEUWd1Q3R5QmUzaGkwQTFJ?oc=5",
+        "headline": "기준금리 연 3.25% 인상에 ‘신용대사면’ 카드 꺼낸 정부…100조 원대 채무조정 검토",
+        "summary": "",
+        "source": "더퍼블릭",
+        "published": "12/05 09:07",
+        "published_ts": 1796429242.0,
+        "tag": null,
+        "first_seen": 1796458527.5108058
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0xU3RNZTlqbHhBUDJjZ2xObndWTThlR1hrWjVleE9WbEZncWFBTmhhNnBKYXVObXVtRHZSVVNXdzNnV3NmUkhnMWg5UXpQcnAzOHRsX3Awb0ZVYlExNGs0MjJHZ0V0cUpGRUJoanZLOW5DUXpp?oc=5",
         "headline": "노무라, 내년 韓성장률 2.9% 예상…한은 4.1% '장밋빛' 전망에 이견 |",
         "summary": "",
@@ -1194,16 +1204,6 @@
         "published_ts": 1796160604.0,
         "tag": null,
         "first_seen": 1796166045.0472333
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE42RTBwc2RpOHdLUnAwcVpoSEVRd3BIUHI0ZzR3a0MtOU5KMWo1WG1KQzJzT3JIQTNyemV3a1U1elN5aHA5QnFpQXBEMTcySkZfR2pnWnMxTTItaTlzTXdKTUIySHRySXdaVVdRZNIBcEFVX3lxTE03ZWxwdy14dTBkRVdhN1BOaVNnMXRIVGRhdHVpa2xlRU15RmVEYVdBRlo4NE1MSEtkWi02Wk1NNEJmRW01cDNMX1kyc2V0N05RMFRuVllDcm93TlRqZ2RzakU3TF9EMEF6M3ozMHFCSWE?oc=5",
-        "headline": "[기획] 기준금리 인상에도 국고채 금리 향방은",
-        "summary": "",
-        "source": "한국금융경제신문",
-        "published": "12/02 06:09",
-        "published_ts": 1796159373.0,
-        "tag": null,
-        "first_seen": 1796167833.9007158
       }
     ],
     "politics": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-05 17:01:06",
+  "updated_at": "2026-12-05 17:15:46",
   "yields": [
     {
       "label": "3년",
