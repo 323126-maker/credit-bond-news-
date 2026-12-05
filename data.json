@@ -2,6 +2,16 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9xOFUwNW5pSFl1T3g0TXp6MFlybElWb3poWHFIaE5sR2xQek8yWXB5dU50N3ZHNlZ4V0NWRzZLclRDblVDSnk5VG51aENEZlZXNGJuWUhwUlZOMGVqSmdBN0pPeHMtOVkx?oc=5",
+        "headline": "[채권마감] 3년금리 10일만 3.6%대",
+        "summary": "",
+        "source": "이투데이",
+        "published": "12/06 01:02",
+        "published_ts": 1796486536.0,
+        "tag": null,
+        "first_seen": 1796499035.094077
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE84QXhOVnhSYWNvZUo5cFpKRmU4Y1J6UlpNYTZQYl81cERzbWJ0M0NuNlhYclVXZjlkTFFTcjVWZGZaS1g2MzJFd0cybVNWRWNHSjlNWg?oc=5",
         "headline": "[김남현의 채권썰] 증시·연준·KTB 콘퍼런스가 가른다",
         "summary": "",
@@ -388,16 +398,6 @@
         "source": "한국신용신문",
         "published": "12/04 10:16",
         "published_ts": 1796346960.0,
-        "tag": null,
-        "first_seen": 1796347842.1743693
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9Uc2FvRm0wNWNzazFFWVdyTmZyanZiZldHVFN3WmxGcG5obWFxZ1hlMVYyRHRjVjdLOTRiZ0llTUN2ZVRlSk5Od0ZmWTBReG5NNHdxdThyWnJMa2x2cTFvLWU0akFHQ0lOMURoeE43YldiQQ?oc=5",
-        "headline": "日 국채 금리 전 구간 상승…美 금리 오름세에 10년물 6bp↑",
-        "summary": "",
-        "source": "KB Think",
-        "published": "12/04 10:00",
-        "published_ts": 1796346025.0,
         "tag": null,
         "first_seen": 1796347842.1743693
       }
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-06 04:15:52",
+  "updated_at": "2026-12-06 04:30:58",
   "yields": [
     {
       "label": "3년",
