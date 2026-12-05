@@ -2,6 +2,16 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Ub0E4ZFloZnp3WU9WSmY4YVVRR09Ia2hwUE5NQ1BUZ1N5Uk9EV0F3eVhvbTA3Q21yd0Y2eXdaSVNSR2tPbm13MTdLUGYyRzNDVjZ5SUhYUE91U054V3c0QmZkNGxPXzA?oc=5",
+        "headline": "LG전자 신용등급 전망 '긍정적'…한기평 \"실적·재무구조 개선\"",
+        "summary": "",
+        "source": "공감신문",
+        "published": "12/06 08:13",
+        "published_ts": 1796512435.0,
+        "tag": null,
+        "first_seen": 1796513434.533296
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE14eDhvRWhRejdRUUFJWnlCMEU4bXY2elIyYjU4bnZWQzZTWEwtdEl4dWFBUV92WWRuRTduUFZNS193aVkxU2dOcUhzM2FpSl9CX0E?oc=5",
         "headline": "한기평, LG전자 신용등급 전망 '긍정적'으로 상향",
         "summary": "",
@@ -10,6 +20,16 @@
         "published_ts": 1796511603.0,
         "tag": null,
         "first_seen": 1796512527.4337616
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Fc3p5c1RIQ2tuVTZvVDI5d0JJOE15SnVUZGNzRmM2bTRidG9JR0dxb3NkMzBaa0UtazJKbmVaYld6QW0zRHF5ZHUwNV9GbEhYRkx3U2pGZmE1S1FRQm5zSHNicVJ4VVcw?oc=5",
+        "headline": "[채권마감] 20년물 중심 초장기물 강",
+        "summary": "",
+        "source": "이투데이",
+        "published": "12/06 06:25",
+        "published_ts": 1796505925.0,
+        "tag": null,
+        "first_seen": 1796513434.533296
       },
       {
         "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9oRW1paU9xcjhHZkMzbTJ5SkxiNlZTU1BQbWhVamhURnRVcG1NR2Zwd3VFNVhUbmhRN1EwVWR3TzRpNG9EckxybGE5NnV1SDd2NTZEbEJnM3FEOWVRaDU1SmlXUnRBM0ta?oc=5",
@@ -380,26 +400,6 @@
         "published_ts": 1796364407.0,
         "tag": null,
         "first_seen": 1796378450.0815766
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1wN1NRUEU4cW9lNWpwTUNrSm9uYTJGMEFlNnpMVk9oNmRtQ0JMZ1Z6RVY2TTA3RlVRY29UOUF0YWNNNlVSLTJhanMtcEl2VWZEbjBmc0Y4eVdnT0RRQlpsQUlsME1Ob3FMOTJqbVFsdF9Pdw?oc=5",
-        "headline": "무디스, 나이키 신용등급 'A3'로 강등…\"턴어라운드 지연·현금흐름 악화\"",
-        "summary": "",
-        "source": "KB Think",
-        "published": "12/04 14:13",
-        "published_ts": 1796361210.0,
-        "tag": null,
-        "first_seen": 1796363126.3317919
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5hYU1SamtYcUl2V3JlREczc2lKMmtZVmNseVU0dGxxRVNZZE52RG9EUDZjNm1MS09jZ1htYmVLOFZ6QWhrenNvQUtKOFlRSVc4SXJkZndzbk1NT0VaZUQ5cktocmJNN2ZVeWt6U0FRRFdlQQ?oc=5",
-        "headline": "국채선물 상승 반전…코스피 2%대 하락·30년물 급강세",
-        "summary": "",
-        "source": "KB Think",
-        "published": "12/04 13:48",
-        "published_ts": 1796359712.0,
-        "tag": null,
-        "first_seen": 1796479240.9016635
       }
     ],
     "perpetual": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-06 08:15:49",
+  "updated_at": "2026-12-06 08:30:56",
   "yields": [
     {
       "label": "3년",
