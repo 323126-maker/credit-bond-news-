@@ -1610,6 +1610,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPbUhtbXFBVW8xUF9tTU9XaUVFUWV4U2t1b1Rld1NnUGV1QWppLTlaYkR5ZVFmcl9fU0VOdnBDSkhrcHJCNU80MVd1b1E5Wm9uTVdqMUhrN1UyTk5oTHpubDJZc0xhSGVtQlM1cjlYeXpWeWZreUJfR1cwejIzR0gwRW9rMWxtVVdUM2YxRXVBV2p6Qi1VeEpLM1lYV280R19mT19wNG4xeXpWSGNMOElyUVFLRFJtbTdzN1A2Yzgtb2NmS0pIX2pJS1hlUW5tMGJkcGJEUENiWDVFQU9vSEZRNmZBTV9YVjViNXJaUU00Q2RjUEE?oc=5",
+        "headline": "Oracle's Five-Year CDS Widens to a Record High of 384.87 bps as 2031 Bond Yield Hits 8.47% on OpenAI Concerns",
+        "summary": "",
+        "source": "Kotak Neo",
+        "published": "12/05 15:23",
+        "published_ts": 1796451791.0,
+        "tag": "Global",
+        "first_seen": 1796454926.8126597
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA2RTRJdGFBb1VkVklUUXF5RmtzQ2lFR3VXSTdrVTJ2SXhyYUpSR1BScEtBakZnOThxMjAzVDM1NHJlSEtDSmdINy1KOGF2ck91VmtTVnptTWx5bzdZbTJubjR0WTlvcFdqSjg1Z2c2bXZMekhvYXc?oc=5",
         "headline": "Bitcoin Clings to $50,000 as Nvidia Slide and Weak Jobs Data Rattle Markets",
         "summary": "",
@@ -1998,16 +2008,6 @@
         "published_ts": 1796387760.0,
         "tag": "Global",
         "first_seen": 1796390132.0705004
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5TU1ZDQ1JQdVNhQVFpZXZUSWpQNnY2bnFXV0M5Qlg4MFNBQTh4Zl9NM01INnhmdWJ5N0NJeGtEYTBrVDhmNmdRM1RLMVBLcDVvWEp1V0ZoUzMyRTVpbWNpYzZuNEFsSk9pck1YRzIycXpMaVZvWTdfc0lNWG4zUQ?oc=5",
-        "headline": "Lessons from the Oracle – Market Outlook",
-        "summary": "",
-        "source": "www.sc.com",
-        "published": "12/04 21:29",
-        "published_ts": 1796387363.0,
-        "tag": "Global",
-        "first_seen": 1796391036.7010965
       }
     ],
     "watchlist": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-05 16:01:16",
+  "updated_at": "2026-12-05 16:15:48",
   "yields": [
     {
       "label": "3년",
