@@ -806,6 +806,16 @@
     ],
     "policy": [
       {
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0xU3RNZTlqbHhBUDJjZ2xObndWTThlR1hrWjVleE9WbEZncWFBTmhhNnBKYXVObXVtRHZSVVNXdzNnV3NmUkhnMWg5UXpQcnAzOHRsX3Awb0ZVYlExNGs0MjJHZ0V0cUpGRUJoanZLOW5DUXpp?oc=5",
+        "headline": "노무라, 내년 韓성장률 2.9% 예상…한은 4.1% '장밋빛' 전망에 이견 |",
+        "summary": "",
+        "source": "연합인포맥스",
+        "published": "12/05 08:11",
+        "published_ts": 1796425884.0,
+        "tag": null,
+        "first_seen": 1796430639.0331612
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9sa19yeTNubHMtU0RnT0VzUk80TEk3eDgwOVhQdldtQThQbkZ2S3RFRUpmQUtZY3JmeXI3QVBTbFk4RDFnQlNYb1dfazBXTzk4eTRHQ3Vmaml5VzFSUlpmTWxMY3dvV0c5Mnc?oc=5",
         "headline": "美 증시, 연준 추가 인상 공포에 AI 신용·지역은행 리스크 이중고",
         "summary": "",
@@ -1194,16 +1204,6 @@
         "published_ts": 1796104173.0,
         "tag": null,
         "first_seen": 1796113837.670152
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0zdldkd3p3eEt3VUM1NVl4ckItMFlFWWc1TjhPdUUxOEs1U1M4OVdFUFV4MGxzZ3pKa1dmc2FvWlFTV0pQTnppSDFPUlp6TktYdzI2VVcxczNTSmgycXc?oc=5",
-        "headline": "코스피 겨우 5천선 회복했는데..\"韓 장기간 '고금리' 시대 도래한다\"",
-        "summary": "",
-        "source": "YTN",
-        "published": "12/01 11:13",
-        "published_ts": 1796091180.0,
-        "tag": null,
-        "first_seen": 1796093129.640959
       }
     ],
     "politics": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-05 09:15:50",
+  "updated_at": "2026-12-05 09:31:04",
   "yields": [
     {
       "label": "3년",
