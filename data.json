@@ -2,6 +2,16 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9RWlVhY0VlTmFkVTcxc2FMWFFWcDVvbkJSVVZ5TUNJS1Vld3U5RE4yN1V3cEszSlhpMEIwYUJxa3ZDSE9pYkd6UTlB?oc=5",
+        "headline": "[빅테크 예측] 메타 신용 강등 확률 28%…하루 새 11%p ‘뚝’",
+        "summary": "",
+        "source": "코인리더스",
+        "published": "12/05 19:04",
+        "published_ts": 1796465066.0,
+        "tag": null,
+        "first_seen": 1796465726.243519
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4zaHJkQnZyT2pkdGFjeV83elU5d2k0c0JORDZGem4yNzJNTGNDSmdHMlBjdERRalp6YjNhU2cyX3V6MU16cUZPeWZDWDhMVFJXd3lLek5CVVZNd0xpbXNKb0hBU1k4QXdXWkE?oc=5",
         "headline": "미래대응기금 21조, 회사채·은행채로 가나…국고채 매입이 변수",
         "summary": "",
@@ -390,16 +400,6 @@
         "published_ts": 1796339097.0,
         "tag": null,
         "first_seen": 1796362239.081948
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE03TTRSMldzV3NudTdubnBWQk5ZVFVPcGVEOTBSaGRBRi13cGF2TWRMOTBfNDFOMWVMVUN6Z1VBNzhFYnRiUVdlMUkzLUF4a3hveFhTWjlfYks3R3gtT0xJbi1HLWZqLXhxQ0dR0gFrQVVfeXFMTTdNNFIyV3NXc251N25ucFZCTllUVU9wZUQ5MFJoZEFGLXdwYXZNZEw5MF80MU4xZUxVQ3pnVUE3OEVidGJRV2UxSTMtQXhreG94WFNaOV9iSzdHeC1PTEluLUctZmoteHFDR1E?oc=5",
-        "headline": "금융위원회, 1~11월 채권·CP 등 20조원 매입…시장안정프로그램 2027년 연장",
-        "summary": "",
-        "source": "금융계",
-        "published": "12/04 07:46",
-        "published_ts": 1796337995.0,
-        "tag": null,
-        "first_seen": 1796342451.0279403
       }
     ],
     "perpetual": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-05 19:01:07",
+  "updated_at": "2026-12-05 19:15:46",
   "yields": [
     {
       "label": "3년",
