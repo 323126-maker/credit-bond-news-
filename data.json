@@ -72,6 +72,16 @@
         "first_seen": 1796543124.0917914
       },
       {
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9xblkyVEZBY19sVGxZZkc0Mm9BQjRJVXRUaVlUTW9iVGZMd3dmZ2d2X2l1YjMteEdQMEVDTUZuMk45VEYtd1NyakZBX3ZSSkpDLWhsN3VlWmpxcVk4MndmLW9LMjFtRU0?oc=5",
+        "headline": "한국은행 기준금리 3회 인상…차주 이자 연 49만원 늘어",
+        "summary": "",
+        "source": "자본시장뉴스",
+        "published": "12/06 15:30",
+        "published_ts": 1796538600.0,
+        "tag": null,
+        "first_seen": 1796560233.6511762
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1WTFV0cnZIeDVFQ01uY3dacXNheTByTnVlZWZwSU9hNnFZMF9jQ1BVTS0yOVB3SUtEVWpCQmUwLVpneEo2Nl9lZHJBSTJtdWMzZzg3UU5YYlhSdw?oc=5",
         "headline": "고금리에 20조 증안펀드까지…채권시장 '복병' [fn마켓워치]",
         "summary": "",
@@ -390,16 +400,6 @@
         "published_ts": 1796417728.0,
         "tag": null,
         "first_seen": 1796454054.1189246
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE03MTBEUzJucG1CalU3ZmMtUWxPQ0I5YkdXdU16T1VVNXIwYlAxTjVjY1d6TFI5RnpiQ3U4ek9mWVdiNnUyXzZGZlprcnNPVjBkZHVQRGd0NW45STQxb29Ock9KOEpacFE2emVsNm8yMzNyQQ?oc=5",
-        "headline": "[뉴욕채권] 고용이 연출한 강세 드라마…10년물 잠시 5% 아래로",
-        "summary": "",
-        "source": "KB Think",
-        "published": "12/05 05:36",
-        "published_ts": 1796416597.0,
-        "tag": null,
-        "first_seen": 1796417124.6328712
       }
     ],
     "perpetual": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-06 21:24:48",
+  "updated_at": "2026-12-06 21:30:55",
   "yields": [
     {
       "label": "3년",
