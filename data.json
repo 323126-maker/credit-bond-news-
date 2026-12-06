@@ -806,6 +806,16 @@
     ],
     "policy": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9lbV9nT2pmTjdyZnUxblU5VTFsRlhvdjhqOEphVTRfbUotYlpDeGJlYUVOeEJ6Z193SDJFU0xJZmNQYXZlMmpUN3NHQjdiYmZjVlB0Rg?oc=5",
+        "headline": "2030년 나랏빚 1734조, 연이자만 53조…힘 실리는 '국채 상환론'",
+        "summary": "",
+        "source": "뉴스1",
+        "published": "12/07 06:00",
+        "published_ts": 1796590800.0,
+        "tag": null,
+        "first_seen": 1796591729.1914463
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1iLWJpZHl4U3E3M3hYLTVNM1RJZmpkb0dnbWduZV8zbFBkU3BKVG9UNmRYUjJ6NEVCbkM5RTVONThQRUdvWEtEN0YyTm9YREQ2QTFzeA?oc=5",
         "headline": "내년 녹색채권 이자지원 4배로…발행시장 ‘훈풍’ [ESGX]",
         "summary": "",
@@ -1194,16 +1204,6 @@
         "published_ts": 1796261642.0,
         "tag": null,
         "first_seen": 1796262326.0901668
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBMMGtyWGxuWWxBVFBzYnI5NHNtLUdaRkIxaXpyY3dKSWlaVFZaallUSGVsSXVmbzBPWnhZX2JkejN2V3l4aUFFaTdzOTYtczhKR1R2cHNLYXNpV3FtckZxYkw1Y0N4eUFOUzlz?oc=5",
-        "headline": "‘예산안 국회 통과’ 제주 교부세 3200억 추가 확보",
-        "summary": "",
-        "source": "제주의소리",
-        "published": "12/03 09:57",
-        "published_ts": 1796259426.0,
-        "tag": null,
-        "first_seen": 1796259643.5749488
       }
     ],
     "politics": [
@@ -1610,6 +1610,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9KUkZIeE1hWllJQnc2ZktfUEZnZDA0VnQxNFV2d3RZSlp0NUphWDFpVmpXbXViZDllSFBzcUVuQm9MOUR6M0JTU1VrRTAtT09nOGY0NzU1c3NBQQ?oc=5",
+        "headline": "'다시 161엔' 日 금리 올리고 개입해도 엔저 잡기 어려운 이유[재팬인사이드]",
+        "summary": "",
+        "source": "파이낸셜뉴스",
+        "published": "12/07 06:00",
+        "published_ts": 1796590800.0,
+        "tag": "JGB",
+        "first_seen": 1796591729.1914463
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBmSHV1bFNVVWlfOW1ZbVEwZWZpel9hXzMybFVIdHZadG5xZldNb2lSa2FHVndFOUlqbl91Z2hXSXIyNF9CNGxTbEJYNlNzTFhnaGNsaXlMNGtyZkhwSjd3azFIenZPSW1rUkoyRTQxMTBKcFJtZEt5cWs3WQ?oc=5",
         "headline": "Investors expect the Fed to pencil in about 2 hikes for 2027 — more would be ‘a hawkish signal,’ a top economist says",
         "summary": "",
@@ -1998,16 +2008,6 @@
         "published_ts": 1796500800.0,
         "tag": "Global",
         "first_seen": 1796501736.5184238
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMDczenh5ZUYyZ3M5bjdUWHlMVlFOTU44SnRhcVBFR1JkcXZEOXNUSU96VHo5VXBBWFR5QjRxTFc3YzNUbUVNQWZLSjJBdTJNLWd5WFRfb09RZWl5NVhmbDdzSWtUYmZ2S0VCV2tHRU9FTmRTUVNPRXF3NmxxYWNsWDk0Z0FLWmxaVHpQdHJMMjM5XzVDd3RaVy1STDNQNjV2c3R4TEFqXzhObHpFQmFUUlNPX0pTZ3M2UHVZV0ZzYVl6N01qTFpKQ3BnOVc5SXJud3V3?oc=5",
-        "headline": "SpaceX (SPCX) Fell Despite Investment-Grade Ratings — Why the $20B Bond Deal Matters",
-        "summary": "",
-        "source": "TradingKey",
-        "published": "12/06 03:00",
-        "published_ts": 1796493632.0,
-        "tag": "Global",
-        "first_seen": 1796535934.5465167
       }
     ],
     "watchlist": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-07 06:01:03",
+  "updated_at": "2026-12-07 06:15:52",
   "yields": [
     {
       "label": "3년",
