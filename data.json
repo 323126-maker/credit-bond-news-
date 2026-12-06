@@ -806,6 +806,16 @@
     ],
     "policy": [
       {
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWllENFZBX1hCY0h4UmFTem9GSEU5NnpweU9CMVZuaTZXYlB6Qy0wWl9HWG1fajFQcFBOS08tMWJZdGIzOE44TS0xdUJmZUptdE9sU29LSDFlTDBRblRXWm9iZjlWMUQ5SkVWbEp2VDN6STNVZF9yOFdwV3E1eHZjM9IBlAFBVV95cUxQZEpnSlo0U1VlR09pOXFVOHRDVERBVzV1OFo5N0djT2xGSE45MGM5dUgwd3dBU19mV1J5anREZmdVNkgwSmMxOFFTMTl2bkwwVE5tRkhpS2s1MmFzb29qLWlJYVVadmlTbzJ0ckdNVFFwbUU2UGo3OUxmVXNwTFFEUkRIU1hua1QycjZqa3I1ZmtnclRZ?oc=5",
+        "headline": "연 금리 4%대 은행 정기예금 줄줄이 등장",
+        "summary": "",
+        "source": "Chosunbiz",
+        "published": "12/06 17:08",
+        "published_ts": 1796544480.0,
+        "tag": null,
+        "first_seen": 1796545832.3909564
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1DckNSczRmTVBDT05Cb1Vkdjl5VE05aHNjNXlRQkJZRHpvQThsSVJOYVpZNWprYUQtTks0OU1yYzl6eE1sdlJuLXlEcGxoa0ZEOV82Q1RQbkl2VGJPR0YtT9IBeEFVX3lxTE5lVGlPRXJteV9mVThqY0ZDYnRNdFRyOUhWUHhWaWNKcVhsbzYyaVZ5eVluVnc5bTdIY0VJdml1WkRNS091Rm5MVU1TTl9Sc0U3WWl3VV9rQlBkNWFxTkFLQVZWSTRRRHBLUnJRSXFab3hMTklzMkFuRA?oc=5",
         "headline": "\"금리 인하 기다리다 더 힘들어진다\"…전문가가 강조한 대출 구조조정",
         "summary": "",
@@ -1194,16 +1204,6 @@
         "published_ts": 1796252279.0,
         "tag": null,
         "first_seen": 1796255128.30632
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE03ZVhseExzVFd3dW04c1l6OF8waFJMdDJNNXRaTjlMdldTTG44cXJmU2p3bVRmMVE0NFJEODlGQ0NGdk1mWXh0WG56eWd4ZFZUSUJZZ3VLeWV0UFk0SWliSndoaV9TVmhC?oc=5",
-        "headline": "‘벚꽃추경’ 공식화…이 대통령 민생 집중·통합 드라이브",
-        "summary": "",
-        "source": "KBS 뉴스",
-        "published": "12/03 06:08",
-        "published_ts": 1796245691.0,
-        "tag": null,
-        "first_seen": 1796289328.4385946
       }
     ],
     "politics": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-06 17:15:50",
+  "updated_at": "2026-12-06 17:30:50",
   "yields": [
     {
       "label": "3년",
