@@ -2,6 +2,16 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBPbW5QUEFaSEVYLXh3eUVxSkRLMkFNcXU3UENWcVgxRUtHdC1sV1NnbE1BamVuTUFiTG5tMzhfMUkxM0MyRFlOOFJoVTQya1d4WU5kd2NwdU9sZ3V2NFpycVhheE4yZ2syRzd3?oc=5",
+        "headline": "LG전자 10년 만에 AA+ 눈앞, 3조원대 비영업 현금 통했다",
+        "summary": "",
+        "source": "한국신용신문",
+        "published": "12/06 08:45",
+        "published_ts": 1796514300.0,
+        "tag": null,
+        "first_seen": 1796515243.8316646
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Ub0E4ZFloZnp3WU9WSmY4YVVRR09Ia2hwUE5NQ1BUZ1N5Uk9EV0F3eVhvbTA3Q21yd0Y2eXdaSVNSR2tPbm13MTdLUGYyRzNDVjZ5SUhYUE91U054V3c0QmZkNGxPXzA?oc=5",
         "headline": "LG전자 신용등급 전망 '긍정적'…한기평 \"실적·재무구조 개선\"",
         "summary": "",
@@ -390,16 +400,6 @@
         "published_ts": 1796366025.0,
         "tag": null,
         "first_seen": 1796373337.0985475
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB5dGFVY3Y4OXpmd0g5YlJJU1NfS0t1QmV0UkNoM2YzLS1WR09CeUtrQzRBOFpRc2xZQmFXZkdFV1JnU19SSmhPVDFZTW1BSE5FRkR4NTVTVXhmY1Q1N0QyLWhjajVqU1VUVUFhT0xZclM3VUk?oc=5",
-        "headline": "롯데케미칼 기초소재 반짝 회복으론 역부족, 이영준 신용등급 줄하향에 여수 사업재편 부담도 커져",
-        "summary": "",
-        "source": "비즈니스포스트",
-        "published": "12/04 15:06",
-        "published_ts": 1796364407.0,
-        "tag": null,
-        "first_seen": 1796378450.0815766
       }
     ],
     "perpetual": [
@@ -916,6 +916,16 @@
         "first_seen": 1796468441.35674
       },
       {
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5VZWRkVHdZZG9UM09KODJscWZ0ZFc4WWFNRmNvVlZwbTZmN0ZFUXkyclh5ak5fSWl4VHp4clN0STU2bjl6SHVxTk5rRmNnbHVqdDJSTVpqS3JPQWZlYlltU0kzcExRNk1HbVBWTXlLTXHSAXRBVV95cUxNa0RKd1c0WjFjTEp3cy1vUEJZTlY4RU5hNDlJTk80R25pelFIS0dXSjk5UGhjRVlGYTB5SERKSUtUVEdqcGs1cXVZYTVUSEc3enRlVVZ4OGZCVXE0VndoUnIxbHZJNktpdnNwWWtMdGpickNkcg?oc=5",
+        "headline": "[김대준의 증시산책] '방패·엔진' 갖춘 韓증시…공포 넘어 개혁으로",
+        "summary": "",
+        "source": "주간한국",
+        "published": "12/04 17:20",
+        "published_ts": 1796372400.0,
+        "tag": null,
+        "first_seen": 1796515243.8316646
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5tQ1JMMHpWSTd6RTJFbjcxR3J4NFZMMXgzZE9qSlhuekVIQk5EMDBBZnFUbmQtRUpEbGpodHpma3RUbHZtd3dUUUY2ZGFjUnlOVGowRg?oc=5",
         "headline": "[채권마감] 나흘만 강세, 플랫 ‘오픈AI발 주가 급락에 반색’",
         "summary": "",
@@ -1194,16 +1204,6 @@
         "published_ts": 1796190590.0,
         "tag": null,
         "first_seen": 1796305529.52023
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE45T0F5Q3VaTllYS3JqelIybFNZeDR6WUFCYzBELTBNMjVTWHZRU1BsSVNDZlNhVTJ3STh4a01FU1dBUmNTTDFzLUZPdzdrLTdnRjcwdWhKN2NuTzN5OGxmckh6cGw?oc=5",
-        "headline": "안성시의회, 제246회 제2차 정례회 본회의서 추경·조례안 처리",
-        "summary": "",
-        "source": "매일일보",
-        "published": "12/02 14:28",
-        "published_ts": 1796189321.0,
-        "tag": null,
-        "first_seen": 1796233526.3286073
       }
     ],
     "politics": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-06 08:45:46",
+  "updated_at": "2026-12-06 09:01:04",
   "yields": [
     {
       "label": "3년",
