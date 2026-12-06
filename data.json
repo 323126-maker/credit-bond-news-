@@ -404,6 +404,16 @@
     ],
     "perpetual": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5rajNXTm1QTGpZVWdmdjZ1bTJfdkJmNVBoZjVSRGk1R3BBYk9EbHBxSjRkOXV4SF9wNjBJRVEtME9tOUpBb3IwRGp2bUdXWjRYZTNOVHpVd1ZOOGpxNl9pVHBCWGtrdw?oc=5",
+        "headline": "KB금융, 신종자본증권 3350억원 발행 결의",
+        "summary": "",
+        "source": "비건뉴스",
+        "published": "12/06 22:12",
+        "published_ts": 1796562751.0,
+        "tag": null,
+        "first_seen": 1796563835.446884
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBpdkYzSk5SLTZneDVDSUh6RlBmb1RNRmd3b29QOWk1VUVtV2NPdFNxcUl4emVyT0NtN3BBZFVQdHdQSXh1Q2JRTjJUdkdTOWNGRklPc3Y4UnpmekRCVWtjWXl4QkNIRE1IMVBN?oc=5",
         "headline": "종투사 요건 빠진 신종자본증권, 한화투자증권 연 214억 이자 출혈",
         "summary": "",
@@ -792,16 +802,6 @@
         "published_ts": 1796192640.0,
         "tag": null,
         "first_seen": 1796196635.6136603
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1YV3RpSG56R1hBeF96UWpBdTV6RHk1aU1kRzdEaGw2d0RUdHg1ZmdReTM1dWZHVWRobWNRNGNlY2RDTTlyNXhnTUZrOENrMnhHc1QtWC0tQWJqc0NFTU5XWHFFVFAwQ0RD0gFsQVVfeXFMUEQ1aldlQ245NWZxWEItdHdUdGNkMFdoM2RSWURWZVBfUy02SEl6aENxeFFzeVQ2MHRodVJfa0tUYnJnQWZUU2JKT1ZqZ2pmVy02VmduVmNrNGJTUFplcVpmZWRwRmN3U2pmMWJQ?oc=5",
-        "headline": "트리니티항공, 영구채로 자본 방어...모회사 '소노' 의존 심화",
-        "summary": "",
-        "source": "블로터",
-        "published": "12/02 15:07",
-        "published_ts": 1796191654.0,
-        "tag": null,
-        "first_seen": 1796192125.776374
       }
     ],
     "policy": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-06 22:15:49",
+  "updated_at": "2026-12-06 22:30:56",
   "yields": [
     {
       "label": "3년",
