@@ -806,6 +806,16 @@
     ],
     "policy": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1CUTQ4V3cxY2p6dWoxNFpXYWlMUzdxV1ZGdmJNVGw2VDFvczVUTEFwTGl5OXZfdTZTYUZwTVc2cklTYk9NMlR5cHhPZEN1c1NIRHc?oc=5",
+        "headline": "은행 정기예금 금리 줄줄이 인상…연 4%대 상품 속속 등장",
+        "summary": "",
+        "source": "매일경제 마켓",
+        "published": "12/06 10:00",
+        "published_ts": 1796518802.0,
+        "tag": null,
+        "first_seen": 1796519725.3265426
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1PZGhoVHQ3UWJMRWJrUE85YjF6aEtfclNfQTNMOEhtdGQ3SVJSaEl6b2stZjY0c0lTbVphM1Z6alBZamFVMzNLeXVXUXpfb21EdUwyalhEMC1fRDlwdjh6c2ozYkFpRzdn0gFsQVVfeXFMTlgzQlhqdjlmVXh6TGxSbEpHQ3lUc1M0M1JpU0VPR1VMVVJ6cVBTQndsN19Lem1FQkstdnB6MEZlMXZLVDFMS3JOb1ZUVFpMbGRwbldEUnlBM0RGWTMxTUp0VGUxc2FHa19oZ2FH?oc=5",
         "headline": "[금융 직썰] 연준 긴축 시계 더 길어지나…한은, 금리·시장 조달비용 ‘비상’",
         "summary": "",
@@ -1194,16 +1204,6 @@
         "published_ts": 1796190906.0,
         "tag": null,
         "first_seen": 1796280326.0050254
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE91dW11T1llR0xxQi1sa2NGODdTMVRSSUJZMEFYN3hIQ3ZTVTJnZ3pIUXBTNjVzdmVqS04wWlh3OVhKNEVlUmRUVUF1MUYwYy01QjFTQk1zMHpzT1ZFazZrWTlhX1VDWDkxdHNLVi1xRXrSAXRBVV95cUxOelFNRDlwaGNTaFUyOXp1WmJ5MzRSUVdqU05PdktIdm04SXQ1c1lDY3ZYb3I3N0lLbjBoS1VOZVdQV3JEUnhSbWR1TFNpMEk1ZktzbF9UV2RoNVpQVjhXeXQ5NVBfcm1pS2R4aDdLWWNrNGdkMg?oc=5",
-        "headline": "기업 차환 부담 커지자…100조원 시장안정책 연장",
-        "summary": "",
-        "source": "팩트인뉴스",
-        "published": "12/02 14:49",
-        "published_ts": 1796190590.0,
-        "tag": null,
-        "first_seen": 1796305529.52023
       }
     ],
     "politics": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-06 10:01:08",
+  "updated_at": "2026-12-06 10:15:48",
   "yields": [
     {
       "label": "3년",
