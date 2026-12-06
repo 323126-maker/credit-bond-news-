@@ -1610,6 +1610,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5jMjNxdmZVdFJLbm5RLTVVNGEzTkFyUV9wd214dGZVOHhlS0oxN2NhZEtVbnBLZFZHdXV2X0ItN0hzanMyQUxHZXBBb2kyNlN6RkpCdk9NUTdhc0dRUk1PTlFlWFRCX3VyVHVfcWZaWXc1SlFGbW9SNkJKbw?oc=5",
+        "headline": "Ticker: Fed rate decision looms",
+        "summary": "",
+        "source": "Boston Herald",
+        "published": "12/07 07:11",
+        "published_ts": 1796595091.0,
+        "tag": "Fed",
+        "first_seen": 1796596235.6915057
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOaF94MlJzZW10TUE2WlV3R3RkNEtsODRSQnp0ZG5mTG5yZERlcDV3ZVlPWWhYbXpLTnZWM3Z4Y3BzbW1ZNFJSOURmeUJYN29qbnRuSEFMN0gyUGlMN3Q4OXhnX2pzNE1WUkswNVFlbzlMOEN2RnFIMno1TUhDVzJseXNOVHlTZ1ZOMEptWUtnZ0pXSjQwR3I0UXZFREppcW1TajRPTHRReDk0RnJ6ZVJaRDNwcnhRcF9vd0pqUkRMNmhVUzVLVkdlVXprMS1rMW0wSFYxMnkyVnhVd2Myb0FTMWh3?oc=5",
         "headline": "The Week Ahead – The Bounce and the Chop Came on Schedule. Now the Fed, Broadcom and CPI Get Their Say",
         "summary": "",
@@ -1998,16 +2008,6 @@
         "published_ts": 1796522878.0,
         "tag": "Global",
         "first_seen": 1796524235.0816786
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQUFWLW11NElsd2Y5ZFlBeU1qMl9FRTVQNUNEdTYwWllSZFhVTHZXSUdleXkwLTdndDg2SnRvcmJnMndwRnFSZ0ZOR0NfSHRoWHVSMlVFeTFvenI2NVZyUkZDdnVGQ3BuVDdGUkhvZkdwTHFxRDFFUmp6eUJTTmFWYTM4NkFKa295YnNMbTJkaDRiSnN4RGhZRWdqd3hDdUo2UzNFQUQ0NkNsN3lk?oc=5",
-        "headline": "US Federal Reserve expected to raise rates as inflation bites",
-        "summary": "",
-        "source": "France 24",
-        "published": "12/06 10:27",
-        "published_ts": 1796520440.0,
-        "tag": "Fed",
-        "first_seen": 1796520635.6685896
       }
     ],
     "watchlist": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-07 07:15:52",
+  "updated_at": "2026-12-07 07:30:56",
   "yields": [
     {
       "label": "3년",
