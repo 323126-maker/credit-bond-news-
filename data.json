@@ -1610,6 +1610,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaUtZM21TTHk5QWptNThLc0xoeTUtUmJ0dXpQZWdHWWZrdkxwTEFnNVdmenptdGVFTUdIQTVOc29aX1pRYVc2bWN3eG9PUFN3OUYxNy1UZnktd1JYR0sydF9Na1l4emZhMENacWVodWdFWDIySjYxNGhCX2ltdElnWmpKVXlsbkVTNV8xdkJQRDZjTldzNWN1eTU5V0xQRWFoR2hCOFZjRk5WNjA?oc=5",
+        "headline": "Trump demands ‘giant’ Fed rate cut, days before an expected hike",
+        "summary": "",
+        "source": "NBC News",
+        "published": "12/07 03:09",
+        "published_ts": 1796580569.0,
+        "tag": "Fed",
+        "first_seen": 1796580926.301814
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWkt1Vi1hUDZ1T1J6OHp5REhJdUdXTDdGaEFCMlpBR1UwRmZoOERXZjB2cEtLRFZ6M3hjMlBkOFNkdEdHbGlWSWFXVzJXdVJNSFllWndMWnJObktfbV80NDkzOURGcW9vVVVQcVdRMVQtOXdzb3Z6cXRFY3BlT1N1czIxY2MyeEJfZWx3cExGRkd1OC1SdDV3ZUNVVE9Gc0JORHNlRENhdVh3ay1SM2hUcU1mZE4yVG5sbXlhQ1N6TmtjWjFXM1dVa0pfSFVadXV3?oc=5",
         "headline": "JAAA: A Nearly 5% Yield Without The Traditional Bond Market Headaches (NYSEARCA:JAAA)",
         "summary": "",
@@ -1998,16 +2008,6 @@
         "published_ts": 1796477222.0,
         "tag": "Fed",
         "first_seen": 1796539526.662832
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE01ZGkySHpzZjRyUHRJbzYtRC1ib0pwY3JjemtfTFpTMlU3cjB3ZGdKalhyWEZ3bHp4RmxFcmlsOFFGTlVSWnVsSWdKNW1LTmNrM1hyNWM0blBUTmhqdlkwcVVhUm0xZGp5M09UT1BvSQ?oc=5",
-        "headline": "일본 여행 엔화 환전 어디서 할까…은행·트래블카드 비교",
-        "summary": "",
-        "source": "강릉뉴스",
-        "published": "12/05 22:17",
-        "published_ts": 1796476660.0,
-        "tag": "JGB",
-        "first_seen": 1796477432.1650362
       }
     ],
     "watchlist": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-07 03:01:01",
+  "updated_at": "2026-12-07 03:15:47",
   "yields": [
     {
       "label": "3년",
