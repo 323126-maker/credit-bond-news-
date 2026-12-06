@@ -404,6 +404,16 @@
     ],
     "perpetual": [
       {
+        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONlliUFIxbU5DbXd6dlRrX2VCSHJhU3dOMW83elJ2Skx6T1UwOVNxOTcwNnQxaTRuLUI2akR1VGZJdHRuRy1ucHJyYjBXYjR1MHJTYTR5UHdMTktMTzJkVFpDd2lBeWtiU0p3U19tNDFhX1dKSVFndGNMSDFOc1JVOThJUzhwUXRIb1JhRUZQS0JQVEdnaWJjd0psV1lic1o4VHBVcEw3Z2YzV2RFcS1kMmZMS0RZMGNJaUFQUThJOA?oc=5",
+        "headline": "LPS증권(LPS)은 연 10.5%의 초기 이자율로 1조 8천억 VND 규모의 채권을 일반 투자자에게 발행합니다.",
+        "summary": "",
+        "source": "Vietnam.vn",
+        "published": "12/07 03:33",
+        "published_ts": 1796582024.0,
+        "tag": null,
+        "first_seen": 1796589035.6407297
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5jQ01BWkZRV1FOeTdBdEY1aHd2TElvRGtBdFdGY3hRemhrNE43M2lMRU5vME1YdXNodGt6T0NfejBidGFkSDcxWG5NcS0xTWtnckQtZ0dkNnlqd2xva3NlUFlqMFRtZw?oc=5",
         "headline": "한국투자증권 5000억원 신종자본증권 발행…한국금융지주 인수",
         "summary": "",
@@ -792,16 +802,6 @@
         "published_ts": 1796194268.0,
         "tag": null,
         "first_seen": 1796194851.105538
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1WOG95ek1mWElNUkpDdE94SUZkS0twQkFPSEtjcDY2ZHR5dFd1Qy1UMW9LLWdPZzIwMTlHUmpjZEYzQmJURGVqRUhob1FUR0t0emtheHNWSkJUcVpGYk9sUjhEV2ozWWF0ZHhrUQ?oc=5",
-        "headline": "킥스 방어 위해 5%대 채권 발행 늘리는 보험사···기본자본 규제 앞두고 부담",
-        "summary": "",
-        "source": "스마트비즈",
-        "published": "12/02 15:42",
-        "published_ts": 1796193766.0,
-        "tag": null,
-        "first_seen": 1796196635.6136603
       }
     ],
     "policy": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-07 05:15:46",
+  "updated_at": "2026-12-07 05:30:58",
   "yields": [
     {
       "label": "3년",
