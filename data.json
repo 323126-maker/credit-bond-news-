@@ -1610,6 +1610,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWkt1Vi1hUDZ1T1J6OHp5REhJdUdXTDdGaEFCMlpBR1UwRmZoOERXZjB2cEtLRFZ6M3hjMlBkOFNkdEdHbGlWSWFXVzJXdVJNSFllWndMWnJObktfbV80NDkzOURGcW9vVVVQcVdRMVQtOXdzb3Z6cXRFY3BlT1N1czIxY2MyeEJfZWx3cExGRkd1OC1SdDV3ZUNVVE9Gc0JORHNlRENhdVh3ay1SM2hUcU1mZE4yVG5sbXlhQ1N6TmtjWjFXM1dVa0pfSFVadXV3?oc=5",
+        "headline": "JAAA: A Nearly 5% Yield Without The Traditional Bond Market Headaches (NYSEARCA:JAAA)",
+        "summary": "",
+        "source": "Seeking Alpha",
+        "published": "12/07 01:44",
+        "published_ts": 1796575458.0,
+        "tag": "Global",
+        "first_seen": 1796580039.0837584
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9fR0hrUTgxSWtuV3pIYzZwOGN0Z1cwc1JqQVJCaWVOa004UVRDend3X3FRbWNkNGQ3QW1HTmlXMl9Icm9XOXlKS0g5MUVlbVVSdG12TFBjamJGZ09mTWVOWldyNUZYUzF0Qy1wRi1BTDBfNDJsZ0E?oc=5",
         "headline": "Trump Pressures Federal Reserve Again: Blasts Interest Rates as 'Too High,' Demands Sharp Cuts",
         "summary": "",
@@ -1998,16 +2008,6 @@
         "published_ts": 1796476660.0,
         "tag": "JGB",
         "first_seen": 1796477432.1650362
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE51d2NUem9HWmpFeDJUalYwWHhReGhRMC1NRkQ5MUNXUEZlenc5elpMRFpwRVdEX3dRXzVoaFlJaTFZcVRqTTFvTGg0ZjlFeG1LS3B1MXVSS3B0aHN4U2JEUjB3NnU3X3l5dFhLN1lRM2ZFZ2lUamFFYzlSTGg1UQ?oc=5",
-        "headline": "CPP Investments lost $4.7 billion to rising bond yields — and the same forces are hitting your retirement savings",
-        "summary": "",
-        "source": "Yahoo! Finance Canada",
-        "published": "12/05 21:00",
-        "published_ts": 1796472000.0,
-        "tag": "Strategist",
-        "first_seen": 1796474728.4833553
       }
     ],
     "watchlist": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-07 02:45:45",
+  "updated_at": "2026-12-07 03:01:01",
   "yields": [
     {
       "label": "3년",
