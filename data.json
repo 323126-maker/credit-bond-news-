@@ -806,6 +806,16 @@
     ],
     "policy": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1wZG1oanZ1LUJ4cGIwcVlkMmZPNGt5SllUYU1nX1ZjczlsNzU0cHpyZWU0NjRPVFVRdmxjdGtELWFWeXRadUVRVWtR?oc=5",
+        "headline": "11월 고용 부진에도 연준은 긴축 깃발을 내리지 않았다",
+        "summary": "",
+        "source": "얼리어답터뉴스",
+        "published": "12/07 01:30",
+        "published_ts": 1796574636.0,
+        "tag": null,
+        "first_seen": 1796575526.006559
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9mRHcwVUNUOVp3ZVdWeG9TTWZxdUl1MHQzaDFSSTVTcG1mZkRxdUhwRzVJSWNqTDBad2RnUXlBeHZWcVR4SlZsOXZLcWo2dWdxNzc4QmREREtOV3lQU2J3Q3NnZE1kSEU?oc=5",
         "headline": "증안펀드 1조 납입 시작…연말 CP·전단채 자금 경색 우려",
         "summary": "",
@@ -1194,16 +1204,6 @@
         "published_ts": 1796258845.0,
         "tag": null,
         "first_seen": 1796259643.5749488
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBPYTlMVndGUnVxN2ZVbnViaTlTWFczel9yV3F2enRJOTc1NkZmdXgxSkNFVzN3TlI4QUhLdi1JZEk1REp2MEdYZHVtc3ZaOHAtSVcxdFFyb1VaSmpXeTRtRnRuSkUwdW5TWEE3b2RKWnVyUQ?oc=5",
-        "headline": "外人 손 떼자 날아온 금통위 청구서…로컬은 '살살' 받는다",
-        "summary": "",
-        "source": "KB Think",
-        "published": "12/03 09:07",
-        "published_ts": 1796256420.0,
-        "tag": null,
-        "first_seen": 1796256928.2857118
       }
     ],
     "politics": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-07 01:30:55",
+  "updated_at": "2026-12-07 01:45:58",
   "yields": [
     {
       "label": "3년",
