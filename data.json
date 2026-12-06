@@ -1610,6 +1610,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB2SGFfaHlSZVdRVnBTOW96SVY4aHhMNWNSRUIxWlYwSU1tYlU5LTBlVUkyMDRpeXg4V3ZRYW1PbC1GQS1kT0QwQ2RQN1ZpZzNQaXFZNjBnMHIwbHM5TE9pdmNDV1ZUN2F0YjA00gFvQVVfeXFMUHVHWG11LUVGMDJJZVJ3WWJGMk16cUtVZmdQUXNHakRJUXV5RVBJOUM5WkI3VXgzNUVmY0pyWFNlQjVQMzdtNEtyRXQxRm5CTnRKQUQ2ZnJZV3RRYWZDcXNiTUJ6Qlgxb2xSY1FidFk0?oc=5",
+        "headline": "일본 9대 생명보험사 환헤지 비율 역대 최저… 엔화 약세 압력 확대 우려",
+        "summary": "",
+        "source": "한국보험신문",
+        "published": "12/07 00:00",
+        "published_ts": 1796569200.0,
+        "tag": "JGB",
+        "first_seen": 1796574633.2765167
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA2UGF6czNVVm9wME03cFlMaW1maTVyWllBWE1mdXlCeEs5eUp0SUlzdVFHaHNGWnNTUE5MMm9hQkRZbWlOdnZJXzE2QlA3RHRMQ2JxTFhSNG5vQ3ZVdUozeUMyT0xabWxhTlE?oc=5",
         "headline": "BOJ, 17~18일 기준금리 1.25%→1.5% 인상 방침 정부에 전달",
         "summary": "",
@@ -1998,16 +2008,6 @@
         "published_ts": 1796465520.0,
         "tag": "Strategist",
         "first_seen": 1796495433.4714801
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNbTBUb0YwcVpFaGhFajJpaUFCeFBnUUpadUlYX19FblROdVVIWXNHbXQxT09zbW9tR2tfSEZTOTBhblZSLUMwMHJNTHhYUjVDdGYxbHVMeHUtWTV1UjZHcVEyUFgxUUZ1T0gxblVXT1lWcHhheDRlYjZvNVJMY2lPT25VZlJqbDFqcUxFSjQ0MldfXzdka3VYUENCeEtjUlJRbFktdVdYSWE0T3RQaUhINU9xbmc2OS16NnphNlUyY3RHSXhiNGE5Wms5Vy1WUjFEeDNjdld4VHlibm5hV3E3cEQ3UGlocUpvM3A4a1hDWV9MZTBtdnl5MFNja21KODhPOWJYTkpHSFVVRzJjcmlLTUFiOElBVlU?oc=5",
-        "headline": "RBI hikes rates, opens corporate debt market to FPIs: 7 big takeaways from MPC",
-        "summary": "",
-        "source": "The Economic Times",
-        "published": "12/05 19:01",
-        "published_ts": 1796464908.0,
-        "tag": "Global",
-        "first_seen": 1796470233.0152583
       }
     ],
     "watchlist": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-07 01:15:48",
+  "updated_at": "2026-12-07 01:30:55",
   "yields": [
     {
       "label": "3년",
