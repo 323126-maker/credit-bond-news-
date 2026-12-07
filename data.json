@@ -806,6 +806,16 @@
     ],
     "policy": [
       {
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBIM0tUTTBqVzRTVmRUME9sTzYzN0RxLTNKRWxfWG5aV0xkOFROa1RCNDBHNUQtV2dzeThlMHVUaHdRa2JIOWpXNTBBaTVGWlB6QWF4VENvU1pKb1A2UjhCSGRZYUdxY0J1M19nSA?oc=5",
+        "headline": "AI가 끌고 금리가 흔든다…2027년 내 돈 어디에 둘까[2027 대전망]",
+        "summary": "",
+        "source": "한경매거진",
+        "published": "12/08 06:00",
+        "published_ts": 1796677200.0,
+        "tag": null,
+        "first_seen": 1796680840.251417
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBudldFVVg4MFlEa2JBWUdqZ2ItbWZ5bFZPdzVNeHlJM3Z6TEtNdnJiTUdBbTdncmR5OGVwMU1HMDJvdkhLYmg0TzRlUnN1NFExWTA2YlhzRDdFbTZMR1R3NWZKWEJSVXM?oc=5",
         "headline": "[현장] 김진일 금통위원 “점도표, 약속 아닌 조건부 전망…불확실성 클수록 소통 강화”",
         "summary": "",
@@ -1194,16 +1204,6 @@
         "published_ts": 1796390640.0,
         "tag": null,
         "first_seen": 1796419838.0124776
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ZN1p2dF96bEV6OS1iVzBWNDRMYkZCWUpvVmotNEZwMUlyRGxqV0tOOXJrUDd0ZmhLdTU5RE5CUGI4VEtjZkxKS296dFVOLU1hTkxZNHpPSVg4MWRRQlhJcnFWZGg0RnU4MXc?oc=5",
-        "headline": "코스피 폭락에 채권 강세…금리스와프도 하락",
-        "summary": "",
-        "source": "OBC 뉴스",
-        "published": "12/04 19:45",
-        "published_ts": 1796381130.0,
-        "tag": null,
-        "first_seen": 1796382044.998956
       }
     ],
     "politics": [
@@ -1910,6 +1910,16 @@
         "first_seen": 1796660128.853146
       },
       {
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObkhlZlpFbHVteHNZT19rUkY1c3prencxa2x0QnNPa3lzSlVWd2g3M0xMREdzelp0MnhZTE5zZnkycnd2YmdfbEdGdzZuaUJtUVZ6cEFSLWx1V00yX2JLdkJraHB2QVdBdFNmMFhwT09yTHBWNEFZaHJBSmZDeTVlNWMxODhadG9UMnVZ?oc=5",
+        "headline": "AI market selloff 'healthy development', central bank body BIS says",
+        "summary": "",
+        "source": "Reuters",
+        "published": "12/07 23:20",
+        "published_ts": 1796653210.0,
+        "tag": "Global",
+        "first_seen": 1796680840.251417
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNGh5RXlSd2stRUdxV3k1X1NxYVRzUDI3T1BvNTNqbkxTVlpycW5zeE5tMVBCbWhvOXBYRlJzeXV6Z1hlRGUyRm13TGR3eGxPNURWVzRIbk1lVnd1RzBLVDNoR0N5emFSRU54azBxZ0c0RkJpeXBzNE9iVXE2RGxTbWRGY1ZHVG5YLVZUZklqTnhWbXB1N09la0M5Mjl3dGJINXY4QjVydkRoeUpkbkE?oc=5",
         "headline": "BREAKING HUGE: BOE Denies Denmark Access to its Gold!",
         "summary": "",
@@ -1998,16 +2008,6 @@
         "published_ts": 1796647404.0,
         "tag": "Fed",
         "first_seen": 1796657443.2043374
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOMzBubmRzT29lajhKN3QyTVY4VjVFU1pzbWtZOTdBdW4xY3J0NEp0NGw4Q3hzeHNKb3BUOUNOeXJqYXgtV1NXWExFM19pXzlKd09EbWtYRXJlUll3U216R3dEN1U2LWdkRl9XY1c5VVI4RVh1TmZLTlVYR1hsMm1maTY1ang?oc=5",
-        "headline": "Rising financing costs bite into markets",
-        "summary": "",
-        "source": "Bank for International Settlements",
-        "published": "12/07 21:26",
-        "published_ts": 1796646389.0,
-        "tag": "Global",
-        "first_seen": 1796656526.8232634
       }
     ],
     "watchlist": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-08 06:45:49",
+  "updated_at": "2026-12-08 07:01:04",
   "yields": [
     {
       "label": "3년",
