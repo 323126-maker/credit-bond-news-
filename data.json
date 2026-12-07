@@ -2,6 +2,16 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOM0doWXU5aUJJOWI2WHB5RHlUMkFDbm9Wb0dkMXZtSUs3aTJhUDhkdndEM25jT0VKTnloYUhkdlF6S0lDYlpEb3NkVzgzU0czWk9qbWkyN28zVDVHenpUY1FKUFhiYm02QllldThpd2RxLUhZSll4QVJEaUE5WE1kXw?oc=5",
+        "headline": "미 AI 공룡들 비달러 채권 조달 급증…구축효과 경고등",
+        "summary": "",
+        "source": "이데일리",
+        "published": "12/08 07:29",
+        "published_ts": 1796682591.0,
+        "tag": null,
+        "first_seen": 1796683530.5434377
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPeF9Ra0txZWh6OVNCVHUxSzlqRzdMN2QwbGt0QjRHZzNjTEs2NHBBeDlFUldma1g4TlBwVk9sZlZqNlk0V2JRZlJoeEp1TC1vbjJVUFRpRkdra1VmTnl2UlZydkhKMEx4TW9oWTBxak16Rml5c1JWV3BvZVVtSUdmbXhwbw?oc=5",
         "headline": "AA급 지위 내준 롯데케미칼, 1.3조 PRS 조기정산까진 한 등급 남았다",
         "summary": "",
@@ -390,16 +400,6 @@
         "published_ts": 1796608800.0,
         "tag": null,
         "first_seen": 1796610643.0128055
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBjMDM2enlJTzNkMmRWQVNHZEFnMzAwNDdnb1piOGdvQThxVEU3SHRDeGZ2ZU1NR3FDZkNRX2NNblQ5R002bS1uTGFiVkFGREZ3Vjc0WlFQUENCTE1GeHBVOdIBb0FVX3lxTE5Bc2JsVnZTakhpeG1wdDl4OE5uM0lObXRteV9CNmRZMWlBQ3hqU0huQ0JQR3VqZ1ozSUVrQjJvRkRTSnNlb0g2MW8xclpIR1psT1JMOFVPcHdXYjkxZjYwTXhHQjZOSEFCbTVKcmFDWQ?oc=5",
-        "headline": "메리츠화재, 신용등급 전망 올랐지만 준비금 제외 이익잉여금 31% 급감",
-        "summary": "",
-        "source": "토요경제",
-        "published": "12/07 09:30",
-        "published_ts": 1796603409.0,
-        "tag": null,
-        "first_seen": 1796682637.6284213
       }
     ],
     "perpetual": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-08 07:30:56",
+  "updated_at": "2026-12-08 07:45:51",
   "yields": [
     {
       "label": "3년",
