@@ -2,6 +2,26 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSHhwck15VmxqeThYUEZxLUM1LXJDUU9mWjl0bFdsYjNyZkcwMWcwc2t5NExEQzBaY1lNNEoxZGlaaHdQNDN0WXliN0dZajdZSnR0S3N6c2ZHOVVCT2RkVEtPbE8xcDJ5X290ZWxvWkdWR0FoNXFXbzZfZ19GNU5pcA?oc=5",
+        "headline": "신용등급 상향 조정은 국제 자본 유입의 길을 열어줍니다.",
+        "summary": "",
+        "source": "Vietnam.vn",
+        "published": "12/07 08:46",
+        "published_ts": 1796600792.0,
+        "tag": null,
+        "first_seen": 1796601650.027752
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE94c0d1N2NPQjRZRWVIRjBTZkZDOGFncEMzZk5CV0ZRRHZmVWxxam1BZUFKaXpxZ0d4T1VfTmc0emlzVndZSzlicGxmZU5PeGR5WkUtUUNoN3VhMFlzenI5VVMwOVBnYlJucXNKNVNGcWJKUQ?oc=5",
+        "headline": "강세도 약세도 가파르다…서울채권시장 흔드는 국고채 30년물",
+        "summary": "",
+        "source": "KB Think",
+        "published": "12/07 08:46",
+        "published_ts": 1796600768.0,
+        "tag": null,
+        "first_seen": 1796601650.027752
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5mbGxOR0hCU1diSjFzTHdHc0d0TXV4SnBTejR1eUMtNWdndDczMm9KT1BpY1J6NUJ5NVpOVEhtUDY0VFA4VlFieEQ1eDhYNDBKNkJXcmRzRm9uaXBoLVluSkQ2UlByMUEwV3Y0SVlpNA?oc=5",
         "headline": "[데스크 칼럼] 무너지는 건설산업의 생태계…민생경제 붕괴의 경고음을 외면할 것인가",
         "summary": "",
@@ -380,26 +400,6 @@
         "published_ts": 1796471282.0,
         "tag": null,
         "first_seen": 1796542233.2619393
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9RWlVhY0VlTmFkVTcxc2FMWFFWcDVvbkJSVVZ5TUNJS1Vld3U5RE4yN1V3cEszSlhpMEIwYUJxa3ZDSE9pYkd6UTlB?oc=5",
-        "headline": "[빅테크 예측] 메타 신용 강등 확률 28%…하루 새 11%p ‘뚝’",
-        "summary": "",
-        "source": "코인리더스",
-        "published": "12/05 19:04",
-        "published_ts": 1796465066.0,
-        "tag": null,
-        "first_seen": 1796465726.243519
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4zaHJkQnZyT2pkdGFjeV83elU5d2k0c0JORDZGem4yNzJNTGNDSmdHMlBjdERRalp6YjNhU2cyX3V6MU16cUZPeWZDWDhMVFJXd3lLek5CVVZNd0xpbXNKb0hBU1k4QXdXWkE?oc=5",
-        "headline": "미래대응기금 21조, 회사채·은행채로 가나…국고채 매입이 변수",
-        "summary": "",
-        "source": "OBC 뉴스",
-        "published": "12/05 18:32",
-        "published_ts": 1796463128.0,
-        "tag": null,
-        "first_seen": 1796464845.4079306
       }
     ],
     "perpetual": [
@@ -1610,6 +1610,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYTBIb3BrWWZqY290YlVWYkhCb2VKNkR6dWswdXRzXzBsaFZ6VDFzeDBmVF9YSDIxdjE4OGZzOU9UM3RxWGZqdnk2RGVnQjVtclRReVN0dWdlTHN1aF8yZkJySGJXZHlQQi0wYlNSMk5PMC1Nd05Sa2lBRTV5NTF4Q1JPQUdpWS0yMDJuWWZuV0pqN0pMRWxKbQ?oc=5",
+        "headline": "A December rate hike by the Federal Reserve is all but certain, yet bond markets are pricing in rate cuts as early as 2027: the “anchor of global asset pricing” is beginning to loosen.",
+        "summary": "",
+        "source": "富途牛牛",
+        "published": "12/07 08:58",
+        "published_ts": 1796601520.0,
+        "tag": "Fed",
+        "first_seen": 1796601650.027752
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9xRXpBX3BGQ2p3ZkVpOF8xREJKcjM4QUxXUklCUGZ3V2FBTDR2QThhdElabE9QNDRIdzlTX1dLTVduV0EySzVaRjIzcDJQVVJDc0otTFpYVklZcGZMQ0x4RHVKLU15WFR5Qm5rYmkwTkdvM1XSAXdBVV95cUxOd2dkUjBMTU9KVU1POFlqWVlxdU05WjJTQWxwV29NRkxvVnJwcFY5cjZZVjFDSFR2RmNyNkV1MG1VU1VxeVBuQ0pQRHF2TWhpZnRndDFyR09aZGdzNmh0MXlvSU1OU2tmbVNwb2lQOW1oZnAxNGJEWQ?oc=5",
         "headline": "미국 국채금리 3.5%와 5.7% 사이…LG에너지솔루션·신한지주 투자 셈법 달라지나",
         "summary": "",
@@ -1998,16 +2008,6 @@
         "published_ts": 1796533860.0,
         "tag": "Global",
         "first_seen": 1796535035.2757664
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUUI3SV90cS1MY1F6bl9IRU9ESmJ5eFM3UzRCaGhuRk5YV0NjTTBtUTFaaEtURFNDbFVvZUROdjY1SnlaM2R4ZjJkek5CR1gxN2gwclh5dDhCSFBZV0J4VHFoRGtQQTBhSHNqdElUcWtqT0NhYmp3NFNaMk5Fc05uMVo5ekJOQQ?oc=5",
-        "headline": "Bonds Pop Bubbles: Michael Hartnett's Roadmap Through the Next Market Cycle",
-        "summary": "",
-        "source": "The Dark Side Of The Boom",
-        "published": "12/06 12:30",
-        "published_ts": 1796527846.0,
-        "tag": "Global",
-        "first_seen": 1796528730.0145752
       }
     ],
     "watchlist": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-07 08:45:50",
+  "updated_at": "2026-12-07 09:01:19",
   "yields": [
     {
       "label": "3년",
