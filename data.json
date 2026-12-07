@@ -1610,6 +1610,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZjdpd2tTTUQ1cHFQeHdGMUtFMWFJcWdCeUtpWVJBNzJ2cVphU0ZrTFhHMkg4MVNnR1U4T014OWk4YnNUOWo4MTBlZHk5XzhoNUZfN2pXZ0RDWUhhMG1FLTI4UV8tQXhNMjNTMHR0MXMzdzE4cWxJSHppb2owVDNySXJ3WU5NUi00TlJORC1jVS1TLUlwNFpDOUo2UmZEYlE4X1lFR01oUlJselg1NXBoM0RaZw?oc=5",
+        "headline": "SoftBank credit risk surges to highest level since 2009 on OpenAI concerns, Bloomberg reports",
+        "summary": "",
+        "source": "MLQ.ai",
+        "published": "12/07 11:37",
+        "published_ts": 1796611032.0,
+        "tag": "Global",
+        "first_seen": 1796611527.6814933
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPczZyMlNvWVR6TlZkWm4zakhub2ZhdmtyQ0w4RGtkaF9HVnd1RmtJeklKNTRtSmhXYWFGWG9EaXBwYUo5UWphdEIyTEplTTVuUlVzUml2QmZkd2czREtlRmdCZDBmYVpKNEZBeXg3M09yX2FRTVhkWHphRTJCZWtYbWlCX3NqSjg1N1JWU3FGbVdYZW0ya2tMczZwY2xCY3VSdjMzSzRReVBGcklHQmowc2tQc2lpZDFTaFltV2lXNUQ1bklRaTdZclBEN1ktMGZYbjBueGRaWTRHeHdTR0pxLU1aV2hzN2lOTUx2LWdiRWhVWTVRR3FFb2hSUHo?oc=5",
         "headline": "Pre-Market Update: GIFT Nifty Signals Positive Opening; Wall Street Selloff, RBI Rate Hike and New Market Timings in Focus",
         "summary": "",
@@ -1996,16 +2006,6 @@
         "source": "이데일리",
         "published": "12/06 18:29",
         "published_ts": 1796549367.0,
-        "tag": "JGB",
-        "first_seen": 1796550327.0105195
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVTd2N0JZd1lpenl3ZFVNcjU4Wm9tbG9oUnNGTFhtSzhtMDMyRWhBM0NFemFLaTk5NjdoeUtOVXVsa2ZNNDgxOEdQMkl1bXVHVThIMnNCVnpFZVhJcjhuOVVxRkdPa2RNY1VrQjkxdUV2aXFhMHhQa3dIWkU3bXNDZU92a3hXUjMtQlRicG0zcm5nUldQUDNrc0tDYmczLTdCU0k4NmFQMHo3UmJ2VkxQanVBTHQ4cUNJM0tFRG1TV0tiOGY3?oc=5",
-        "headline": "BOJ has told Japan government it plans to raise rate to 1.5% next week, Kyodo reports",
-        "summary": "",
-        "source": "Investify",
-        "published": "12/06 18:06",
-        "published_ts": 1796547985.0,
         "tag": "JGB",
         "first_seen": 1796550327.0105195
       }
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-07 11:31:03",
+  "updated_at": "2026-12-07 11:45:50",
   "yields": [
     {
       "label": "3년",
