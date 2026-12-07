@@ -806,6 +806,16 @@
     ],
     "policy": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wSmFwRXBUS0pKY3RjaFNQbTVKTjN1a1g2MFRQQmRSYmVZd3BhUS1UTnhNbWs0cXEyMmI4V3NDZUJhR24zdzUtNjlPLUZxWTFqUk94cnF2OF9CUQ?oc=5",
+        "headline": "\"美 금리 올려도 코스피 5500 간다\"…산타랠리 기대감 솔솔",
+        "summary": "",
+        "source": "한국경제",
+        "published": "12/07 15:48",
+        "published_ts": 1796626117.0,
+        "tag": null,
+        "first_seen": 1796626841.2229013
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBfQWlJWS1vSXJWSnkzR0F2dGZuUmRhVFQxRmZhWUNoTjhXZTlWbC1YemtlYlIzWW5xQklhTHI3OENaazZFVVlhMC1vY0ctS3Aya1Budg?oc=5",
         "headline": "금융위 장기고정금리 주담대 TF, MBS형 커버드본드·주금공 지원 병행 검토",
         "summary": "",
@@ -1194,16 +1204,6 @@
         "published_ts": 1796372400.0,
         "tag": null,
         "first_seen": 1796374843.095567
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBkZVdaQ2dBX1ZWdWxiSU44Ql9fVzd6S1J0S1ZaeHM5ZElacDlUZlhZVWJYa0FMS1dNOGkwUHRkUy0xbUpkUnFWUWFpQzVoNi02eUF4MkkyOUdwZw?oc=5",
-        "headline": "부동산 PF 시장 전문가 간담회 개최...\"시장 충격 최소화해야\"",
-        "summary": "",
-        "source": ":: 위즈경제 ::",
-        "published": "12/04 17:00",
-        "published_ts": 1796371200.0,
-        "tag": null,
-        "first_seen": 1796491835.3600426
       }
     ],
     "politics": [
@@ -1610,6 +1610,26 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAzYUc1SnNUWWVGRnNYdHJIVTY4dGxHbFgwSWVWdXN6MUJvMG9wVzl0Sm1FRDJRNEFGd0J3bGZObS12aXlnSUJ2X2FLV0poNVl6aFZmOXhyeklPaWdfOUFadF9EQUZrOG5ITEFDN3dkOXlCRlHSAXdBVV95cUxNcl8wY0s3dS14Nkd1THhWcEdyVXhLMzlUVERDMWlkX3B5ZkFrVXVHRS1rUWZPOHdQX1UxMVZLMjNTNDhxa3ZxdzhwU2ozS2had01BZE9oVjF0TkNJQUViWXU0YV9mTjdMR3JJTHhjeUJQdEFSTmVkVQ?oc=5",
+        "headline": "원화 약세 다시 증시 흔든다…현대차·기아·한화에어로스페이스 주목",
+        "summary": "",
+        "source": "핀포인트뉴스",
+        "published": "12/07 15:43",
+        "published_ts": 1796625816.0,
+        "tag": "Fed",
+        "first_seen": 1796626841.2229013
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ZVThPYmM4Slh5OVYxNWxJdXVObWVxR3daOXFBTmVhaHAtTGxKQzNtSnA2NlU0bFowZHZsOWFuS3VyRWZjSzlwQUpScGlsSTAxclo2TnMyU2NFZ05fQjY5MU56SnJZeU55b3hYMDc3MHNhdw?oc=5",
+        "headline": "[도쿄증시-마감] 엔비디아 불안에 2거래일 연속 하락",
+        "summary": "",
+        "source": "KB Think",
+        "published": "12/07 15:42",
+        "published_ts": 1796625727.0,
+        "tag": "JGB",
+        "first_seen": 1796626841.2229013
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0ydFRDUU9tS3JnRXRKYXJRY3RJNEdLdVliYnp6Y3dxOFNkaEowYlYxcXkwd3lYSnlxaU9tLWdhbDVkY20xekhJdXpyRDBMcVc3dFdXbG00VEV0QQ?oc=5",
         "headline": "\"달러 떨어진다더니\"…월가 전망 뒤엎은 달러의 '대반전'",
         "summary": "",
@@ -1628,6 +1648,16 @@
         "published_ts": 1796624280.0,
         "tag": "Fed",
         "first_seen": 1796625035.0136576
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObDRPQ2hHNUduQVVDVnI0Ti1nTzZEREtGeE1iWWtFYWlvdTBDSlF4UlFzNGZRVE9MblZ4cFFnNGRadGEtTG11NmZNbU9wSWE3ZTdiR25JdFhLUlgtQ0VENWpka1VUTWRKbzlGUy1QSEFMUkpWQkZoLTNZZ0dudUhaV29MdUtvcEt1S3E3c0VZZkV0N3R1N2NHVGJKRWhLTGVEQVluTmFnRzlYSXJpc3BKMGpod2E?oc=5",
+        "headline": "Valuation reset: Defensive stocks and selective bargains in focus",
+        "summary": "",
+        "source": "KLSE Screener",
+        "published": "12/07 15:00",
+        "published_ts": 1796623200.0,
+        "tag": "Global",
+        "first_seen": 1796626841.2229013
       },
       {
         "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNUVZTY3F0QWNUYjk1RmdybnMtSVhsaW5VUVRZb281UlpIdjNUcUJqQm9wU2pFWjVkbFZIYTJ1RnVWZXVmRzhVM3RqWkJsRnhzNVNOQ2tqUW5tbFJwRVVjR2syVHhITnNyTk9nY0twUlBZUUhVMDFxYnhrci0tMDNtUnpySFFpaW9iTGFyM0NUOUdKbXZFSU1oa2FsMGQ4elQ3NWU2VUJpQ3ExZXV1STZMd0d5c0JnZDF2QURSRlE3MDA5TU5JRVlncHpMUGdZaFJ1Ulk3ZUJSMmFfa1Ra?oc=5",
@@ -1978,36 +2008,6 @@
         "published_ts": 1796595091.0,
         "tag": "Fed",
         "first_seen": 1796596235.6915057
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOaF94MlJzZW10TUE2WlV3R3RkNEtsODRSQnp0ZG5mTG5yZERlcDV3ZVlPWWhYbXpLTnZWM3Z4Y3BzbW1ZNFJSOURmeUJYN29qbnRuSEFMN0gyUGlMN3Q4OXhnX2pzNE1WUkswNVFlbzlMOEN2RnFIMno1TUhDVzJseXNOVHlTZ1ZOMEptWUtnZ0pXSjQwR3I0UXZFREppcW1TajRPTHRReDk0RnJ6ZVJaRDNwcnhRcF9vd0pqUkRMNmhVUzVLVkdlVXprMS1rMW0wSFYxMnkyVnhVd2Myb0FTMWh3?oc=5",
-        "headline": "The Week Ahead – The Bounce and the Chop Came on Schedule. Now the Fed, Broadcom and CPI Get Their Say",
-        "summary": "",
-        "source": "RealMoney Pro",
-        "published": "12/07 06:22",
-        "published_ts": 1796592120.0,
-        "tag": "Global",
-        "first_seen": 1796592637.142499
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9KUkZIeE1hWllJQnc2ZktfUEZnZDA0VnQxNFV2d3RZSlp0NUphWDFpVmpXbXViZDllSFBzcUVuQm9MOUR6M0JTU1VrRTAtT09nOGY0NzU1c3NBQQ?oc=5",
-        "headline": "'다시 161엔' 日 금리 올리고 개입해도 엔저 잡기 어려운 이유[재팬인사이드]",
-        "summary": "",
-        "source": "파이낸셜뉴스",
-        "published": "12/07 06:00",
-        "published_ts": 1796590800.0,
-        "tag": "JGB",
-        "first_seen": 1796591729.1914463
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQeTl2TjZFTTdmTXhGNldZR3l1RURwRkhlWEVQMVZwazhQTG1iSTZkTTJ0SmxxRUxfQnpmUURCNVp4S2JsOFpzakN0TkVEZWd4UmZQSE9KbVpneG14a2ZweXhwZHU0VzFmNndNd0xTR1djZ2ZGMndTSWg1bXp2eUFxQ1IwQQ?oc=5",
-        "headline": "Outlook 2027: Investment implications",
-        "summary": "",
-        "source": "AdviserVoice",
-        "published": "12/07 05:51",
-        "published_ts": 1796590262.0,
-        "tag": "Global",
-        "first_seen": 1796600726.195967
       }
     ],
     "watchlist": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-07 15:45:55",
+  "updated_at": "2026-12-07 16:01:03",
   "yields": [
     {
       "label": "3년",
