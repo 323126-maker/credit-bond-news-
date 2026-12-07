@@ -826,6 +826,16 @@
         "first_seen": 1796602528.0926328
       },
       {
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBQSkkwUzQ1ZXZ4ZlY3ZTVTNlNhOGdaVDI2ZDBPYkg3SlJZM0dZblZzc0cxWmJLd2ZDVmYzZ2VjbU1NQWVxTjlMU2J4bHZVVkdXdkM4UTd3ek4?oc=5",
+        "headline": "美 금리 인상은 기정사실…월가, 내년 금리 4~5%대 놓고 엇갈려",
+        "summary": "",
+        "source": "블록미디어",
+        "published": "12/07 08:58",
+        "published_ts": 1796601486.0,
+        "tag": null,
+        "first_seen": 1796604327.7870092
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5tQzhIYl9DMklDbG5FcTZRUVFmeHhFcnBfYXZBbU5VZGdRMjF1UjNKeTFEVWVnS3RTQmxwS0tVU25wOXN2aVZCZ29heE16Mzg2OGFpa2oxLWV4bWlQOTA2bW10NnBnNm8?oc=5",
         "headline": "증권사 단기 발행어음 금리 인상…장단기 격차 축소",
         "summary": "",
@@ -1194,16 +1204,6 @@
         "published_ts": 1796284377.0,
         "tag": null,
         "first_seen": 1796284843.8156252
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE50MFZZQmdhcUN1c2NIOWswLUNYYm5xTExtalA2YklBY2d1bk04dTY1X3FwWVhjX05IVERtUVRsQTdiVllRcnFsa3FDcjNJcDBGYkFUZi11M2ZRUTNjR2hKeFdLeG1pZUhRQTJn?oc=5",
-        "headline": "[2027년 전망②] 세계경제 3%대 중반 성장…AI 수익성·고금리 장기화 변수",
-        "summary": "",
-        "source": "대한데일리",
-        "published": "12/03 15:55",
-        "published_ts": 1796280940.0,
-        "tag": null,
-        "first_seen": 1796531433.955579
       }
     ],
     "politics": [
@@ -1610,6 +1610,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Ga0ZQbW9Yc3dBVy05bHNvVmtWUlNRSml3bG1wUi1IRG5ZQnVhYTZwbmM1TzNDLWV5X2FvVjNiM1pXSEJldUU5TEFYUlFaNFJzQTR3eW1oWmJFYWx5T3pGcDJXQmZBSTlGYUE?oc=5",
+        "headline": "'역대급 엔저' 끝나나…일본, 연 3회 '이례적' 금리인상 추진",
+        "summary": "",
+        "source": "nbn 시사경제",
+        "published": "12/07 09:35",
+        "published_ts": 1796603714.0,
+        "tag": "JGB",
+        "first_seen": 1796604327.7870092
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9BcHppbGt4YmwxREZveE5JTkZJUXlYR3NTd2Q5OHJmeHpFNXJBVFpJRjBNdm5ob3RjWU1KWHN3STJjOXduWUp2d2phcnQwUWxJekRaMw?oc=5",
         "headline": "트럼프, 연준에 또 금리 인하 압박…\"찔끔 말고 대폭 내려라\"",
         "summary": "",
@@ -1998,16 +2008,6 @@
         "published_ts": 1796545712.0,
         "tag": "JGB",
         "first_seen": 1796582725.700288
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE83andXMzRLenlHaWw2ajB3MUw0QkFtSENiX3JaaDlqMElWSkV4M3FNU3RBSnBWd1NramlZM1VzTjlOUVJ6OUlCS09ITFpsWmd1cVE?oc=5",
-        "headline": "BofA Warns: For the Fed to Resume Rate Cuts, Markets May First Endure a Round of Pain",
-        "summary": "",
-        "source": "Longbridge",
-        "published": "12/06 17:03",
-        "published_ts": 1796544196.0,
-        "tag": "Fed",
-        "first_seen": 1796584529.2794828
       }
     ],
     "watchlist": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-07 09:30:56",
+  "updated_at": "2026-12-07 09:45:50",
   "yields": [
     {
       "label": "3년",
