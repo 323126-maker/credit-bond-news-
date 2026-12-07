@@ -1610,6 +1610,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNa3Vlc0RSeF9DdmdCQTY3RlFhdGJldWZwbkJaMGM1UmFqVm00TzVmaDZSbG02amNJMHVqc3NBbDJEbm9lWHJaX25PMWVRLXFkZTc1cmZXanJla0FXOVRoamVkU3ZNakxtTnBZMUJtX0FyeFZjekRzZGxhQ1JWb1hXRG50ZDVrQW13UkJIZm5LNExHaWhOZ3VucWQzMXdYNVR5aWJjRF93MWQ?oc=5",
+        "headline": "The Scoop: The new Fed chair is paring back communications. That’s causing problems.",
+        "summary": "",
+        "source": "PR Daily",
+        "published": "12/08 00:26",
+        "published_ts": 1796657186.0,
+        "tag": "Fed",
+        "first_seen": 1796658327.0552313
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTmhsWS0tMnRaelF1NUk2OEtLZ3EyLUJQV1QzVkdBNEV6cGhWLUpFcXRmNFdaZUpGaUNnaDZqZUdZbGlCc1d0Q0pJd3g1MjJNajhVY1BEbUpjM1RoY2VVRk9kX1ZSN2ZvSFhNcE5kekZjTnRXdFJacVVaSDc2SE5ERjNfLUxwMWVEYWRmcXRuYXJsRGVPUTVzRDE4dGs4RzNVRnc?oc=5",
         "headline": "AI Debt Binge Is Upending a 40-Year Norm in the US Bond Market",
         "summary": "",
@@ -1728,6 +1738,16 @@
         "published_ts": 1796646151.0,
         "tag": "Global",
         "first_seen": 1796646634.1551368
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWDF6OFZUTEQ4cHFweDBsajdJa1BaUFZobXpUUTd6eDhLMGN3TWhDZGY3MzdWVW9LNGFGa2lDVE1aSEphV2g3MVNsRHBUeWhIX1lyUXhaRXVzUEVwZm1laUc3YlpfclBDd0V5Tjgya3lSeElBSEkweDV5NVRTYU9OTk12ZDJSMUNJSVpYQlR3?oc=5",
+        "headline": "BIS \"빚 많은 나라, 금리 더 올라…선진국 이자 부담 30년 만에 최대\"",
+        "summary": "",
+        "source": "조선일보",
+        "published": "12/07 21:17",
+        "published_ts": 1796645860.0,
+        "tag": "JGB",
+        "first_seen": 1796658327.0552313
       },
       {
         "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSnJ4QTNPM1ltMFRpZ3h2THJQNzlBS2xSeGduLUhuWEFQbUIwa05ucnJuZ1huaGtqemVUMVVrbmlrcUFVTFZCTFE0YmNpZG1wRnBQYVA4THlqNlpCVThRYVVSUkptUFhQeWJWOS1FaWVHUjlFbDBuZnNqSzdRWWpxZkotTzJSVDNRTVlBNUlGUkNaNFhQRkxtVUJLNl9JQnBfWWFpaHJiOENwaWNlWG51WHRYMjhYdw?oc=5",
@@ -1986,26 +2006,6 @@
         "source": "IDNFinancials",
         "published": "12/07 17:00",
         "published_ts": 1796630400.0,
-        "tag": "JGB",
-        "first_seen": 1796631327.3488953
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQd0FwS1BjNWxiaXVVT0tlVmFkeHktajlwWkpvR2JLMElvdUJUTFYzaUdvWVFBd3BqT0g5RHVKLXZfenB1VmxzNjJCQUp3Z29QanFrcWVVa1RGXzM3cEZBdlEyemZkak10YVMyZ0tnb0s4MHItV182WkpFb1R4V19iWmRZMkQ2X2hPMjlQYmh2NWF2QWRnZC1JQmRVaFJZZlJpd1A5TFUtZk5zUQ?oc=5",
-        "headline": "Dow Futures Slip as AI Trade Faces Fresh Scrutiny, Bonds Retreat",
-        "summary": "",
-        "source": "FXLeaders",
-        "published": "12/07 16:54",
-        "published_ts": 1796630060.0,
-        "tag": "Fed",
-        "first_seen": 1796633128.0888946
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPc3VPRWdiSE85WGcyR0NSbkVXcVhlRVZCNHdabmd2YndIcVFqVjdVTlVacFZ5eTdKRjM3VnhUNHJzOS1OYWdHVXBTZVFvWVFRWlhZZVFXTmk4OGhJamZPdEdGYXBIeDY2MHdsUW9ZczFWUkRZN0o3RDNMWXhGUHdwNWFMdw?oc=5",
-        "headline": "BOJ set to raise rates in December, cautious of back-to-back hike, sources say",
-        "summary": "",
-        "source": "Yahoo Finance Singapore",
-        "published": "12/07 16:51",
-        "published_ts": 1796629918.0,
         "tag": "JGB",
         "first_seen": 1796631327.3488953
       }
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-08 00:31:06",
+  "updated_at": "2026-12-08 00:45:51",
   "yields": [
     {
       "label": "3년",
