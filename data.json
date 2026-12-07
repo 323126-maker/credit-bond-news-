@@ -1610,6 +1610,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUVZiS2VQMVVCbnp0OFhKemhSTUJIMjRVOFB4RWtzX2tFdlZnem8xbmpYREwxLXdjWFJvcDJQU1dWOTVNVXpVLW05bzlUa21GMjQ3Ullja3VNenVGRnRUbndYVmFFMFVvOHN5RThuOGplRy1KSXBDSHpiZlczQkVnamxuUU0zeEdxeHdpQl9TYVI0d0x2RHJlS0tIRFZ4Q0RyVTNOR3NsX3hSRzQ0Skhv?oc=5",
+        "headline": "Japan bond yields fall as shaky stocks lift haven demand",
+        "summary": "",
+        "source": "The Standard (HK)",
+        "published": "12/07 11:41",
+        "published_ts": 1796611316.0,
+        "tag": "JGB",
+        "first_seen": 1796613327.8298533
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZjdpd2tTTUQ1cHFQeHdGMUtFMWFJcWdCeUtpWVJBNzJ2cVphU0ZrTFhHMkg4MVNnR1U4T014OWk4YnNUOWo4MTBlZHk5XzhoNUZfN2pXZ0RDWUhhMG1FLTI4UV8tQXhNMjNTMHR0MXMzdzE4cWxJSHppb2owVDNySXJ3WU5NUi00TlJORC1jVS1TLUlwNFpDOUo2UmZEYlE4X1lFR01oUlJselg1NXBoM0RaZw?oc=5",
         "headline": "SoftBank credit risk surges to highest level since 2009 on OpenAI concerns, Bloomberg reports",
         "summary": "",
@@ -1658,6 +1668,26 @@
         "published_ts": 1796607463.0,
         "tag": "Fed",
         "first_seen": 1796608844.626396
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0zWFpsQ0xndFBVeFkxakVrWDVZUFpwNmRSdk9jLWQ3WTlUYXhBOWtnTjE1RXhaN0xPMEQyZGFfd1pRVTlYOF9hZg?oc=5",
+        "headline": "Top Tokenized ETFs by Market Cap",
+        "summary": "",
+        "source": "Coingecko",
+        "published": "12/07 10:31",
+        "published_ts": 1796607109.0,
+        "tag": "Global",
+        "first_seen": 1796613327.8298533
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE93enhnaEkzMXVKVDNLaDFfMTNCV0NCLThKeUNuRFVfdWp0WVNINDJQMHVzN21TZnV5Rnh5cU5OZjB6Qjh6dFB4NktManRDNEV4LWNUYUFLY3BpTGxuSXVmVlJMWWNkb21ZRkNfR2x0SThUQdIBckFVX3lxTE93enhnaEkzMXVKVDNLaDFfMTNCV0NCLThKeUNuRFVfdWp0WVNINDJQMHVzN21TZnV5Rnh5cU5OZjB6Qjh6dFB4NktManRDNEV4LWNUYUFLY3BpTGxuSXVmVlJMWWNkb21ZRkNfR2x0SThUQQ?oc=5",
+        "headline": "이찬일의 글로벌 경제 브리프 240-1",
+        "summary": "",
+        "source": "한국목재신문",
+        "published": "12/07 10:07",
+        "published_ts": 1796605674.0,
+        "tag": "JGB",
+        "first_seen": 1796613327.8298533
       },
       {
         "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Ga0ZQbW9Yc3dBVy05bHNvVmtWUlNRSml3bG1wUi1IRG5ZQnVhYTZwbmM1TzNDLWV5X2FvVjNiM1pXSEJldUU5TEFYUlFaNFJzQTR3eW1oWmJFYWx5T3pGcDJXQmZBSTlGYUE?oc=5",
@@ -1978,36 +2008,6 @@
         "published_ts": 1796556211.0,
         "tag": "Strategist",
         "first_seen": 1796556631.676498
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMGNvNmhkVV8ySDR5ZWdHMmtxclM3cUR6Z05HMDBMZE1mc1UzX0VUeENSQUs0OEx1bUdYVml4NEs2UzVzLTFJQ0FwM2xwcVFFcHhPZEIyNHh4STBqLXhCNUp6cG51cWxkU01NbTNtYkpZblRfRjV4TjhDVTRhSkVja090TUcwa1pZc0dNalQtNkpUdWVXMFIzQTNfMUdxUmxTREJzeEVJTmNOOUtPM2QxNjlR?oc=5",
-        "headline": "Fed expected to raise rates again this week, putting Warsh at odds with Trump",
-        "summary": "",
-        "source": "The Washington Post",
-        "published": "12/06 20:01",
-        "published_ts": 1796554871.0,
-        "tag": "Fed",
-        "first_seen": 1796562928.1384978
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9SYVdYRHcybW5PdWpCdVpDdV9DbHpHcmxBc0pEQlBpQzdkaXdNclc0dFFFTkV1ZmY2X1hNWF84Ti1jcm0tcGNPaGxlVDE5a213WXdZdmRn?oc=5",
-        "headline": "엔화의 40년 숙명…금리 올리고 돈 퍼부어도 ‘美 손바닥 안’ [Deep Spot]",
-        "summary": "",
-        "source": "헤럴드경제",
-        "published": "12/06 19:00",
-        "published_ts": 1796551200.0,
-        "tag": "JGB",
-        "first_seen": 1796552125.5169375
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVm8xbFVXZmVNZ0lXRWpqSzFsNk9jU0tQZVFXMWJ0R2JWcFVHWS1XcjhZSTl2Zl9ZU3V6Wm9JRFY0ZkhwRk9CSEJ1U2ZFVi1LT09mRXRxZjEwU0l6YzBReklMenFGOWZBcWM2LW5lV09aU1dUdFpxYmRPUDAtWXF3T3JXUHNLOWNaN0ZLeTZ0dHBGek5FYXdoUlVBdw?oc=5",
-        "headline": "엔화 약세로 인해 일본은행이 연준의 금리 인상에 발맞춰 금리를 인상하고 있다.",
-        "summary": "",
-        "source": "Vietnam.vn",
-        "published": "12/06 18:39",
-        "published_ts": 1796549978.0,
-        "tag": "JGB",
-        "first_seen": 1796553034.1761906
       }
     ],
     "watchlist": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-07 12:01:07",
+  "updated_at": "2026-12-07 12:15:49",
   "yields": [
     {
       "label": "3년",
