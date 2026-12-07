@@ -1610,6 +1610,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRjctN1pjOEtoYXNVbEpGMlhhRzUyam5JVzVFV3c3UVBBQVZCTU9Bck1yTzVoNzJSTjJGRjV0WDU3VkV3R1JUNXplRVVlaXJjQVBzeTh1V2RVQ3R1YWx3TEgxS2U4MEhxd3NBRUpUY3BrSlhQV3NhU3VkRjlSTjdtVkFlbnpxWlJxSFVvZDJ5NTEwX1BwNC0wLWtFVUMyakI4XzJUX3NDV0o5UQ?oc=5",
+        "headline": "Market Minute: Financial conditions tighten but not enough to tame inflation",
+        "summary": "",
+        "source": "The Real Economy Blog",
+        "published": "12/07 20:00",
+        "published_ts": 1796641216.0,
+        "tag": "Fed",
+        "first_seen": 1796642126.3991232
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPenBHQ1N0UVdQTjhwbWl1SHdPakRRSXpvNXVfUzhBdW9DVFZiRDRkZGFBMVFxX1gtMTQ5cTd5QVR6SDRXRzA5QkFOMFE5TWk4bUdONTNTclVyMGNmck8wNjVZSzVlekhHVFlzZGZkWGt2djV3LUswRVhTajJQLVJPeWo1V3diSzVrenAzOGhBVzhGM0hQTjlQdXl2OWJSc0NQamRvMVNrRVlERndOemEwTXZEYnNfZFE1TGdCc1E5Mzk?oc=5",
         "headline": "Six Months In, Kevin Warsh Is Struggling to Sell His Vision for the Fed",
         "summary": "",
@@ -1998,16 +2008,6 @@
         "published_ts": 1796617909.0,
         "tag": "Fed",
         "first_seen": 1796618725.4214427
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOZmF2NFdKSEpXXzQ3eERsc3dzM3JJNmp2bVhsQU5YZmZHT1pLSzlNWnNBSEJleUowaUNyWlRLR19hUERLNndxbDJsTGRrUkVxX1ppa1pmcGJ1YW9iZXlfdW9zemRwNlJMNDZxUFB2SlVDc3g5cWpMQWd1YVVvMWFMdjJEVWZzY2kwQm5XRi1yNTZkejh3X3V5ZmpHNGdvZUNXX2YwUW1RUEYwcTBUbDhqYkEzTUktWVllWmMweUpHVUNqS2RtQndkNVpYeTZGMWN2ZzJjVENmRlA1T1kyTjhYZzI5Rkt0a0prTWFzejFiOUlwWTVBU0RaUVNfdUZLc09scXfSAYcCQVVfeXFMTjREZ0wxTmVNSkF4MUFnVTlzUE5QX19ydXRQLWEydlVSaWFRVy1pc1Y4OWNYMXR5b05DaGFfQWVtS0R0VTBnbl9RRTZwUlFTTk0wZ2JKUmpHZnV3aHJaaDcwaTIyamNOc1g2dTh5Y0xTaEEwbXJXZjh6RW9VN2hOdVl2U0w2VGdzbUJpZWd3eGd5Ymtsa3M2dFYxR0RORTRMSkgwdmhrRjJJb1gzVGcyc2E5YWlkSUJTT2Y4cWJ4WHhYakVqM0tSclV1RldZUUU0TEM5NnRZSTZOdFlDd3d1Um5HY1ZKQl9wX3dDM0xtYnJrTlZSV1pXX1pVb3oxeGNkaTNsU0VaYjg?oc=5",
-        "headline": "Japanese bond yields fall as weak US jobs data, equity market volatility boost safe-haven demand",
-        "summary": "",
-        "source": "The Economic Times",
-        "published": "12/07 13:26",
-        "published_ts": 1796617595.0,
-        "tag": "JGB",
-        "first_seen": 1796628635.2366471
       }
     ],
     "watchlist": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-07 20:01:05",
+  "updated_at": "2026-12-07 20:15:45",
   "yields": [
     {
       "label": "3년",
