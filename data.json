@@ -2,6 +2,16 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBySERuaEpBOFduVGxFZVJ3bVVwWnUtcU5kMGVYS0c3TTBWYTRKRTVmVUEwVkExcU1MMWF0RU83NlJySDRVMnVBeTZLaEJrWXNBVVlrbHNZV3pRODdROTFrQWM3Rks2aXp0MEduNW1oMlI?oc=5",
+        "headline": "미 달러화 하락…엔비디아 불확실성 고조에 기술주 약세",
+        "summary": "",
+        "source": "연합인포맥스",
+        "published": "12/07 23:52",
+        "published_ts": 1796655141.0,
+        "tag": null,
+        "first_seen": 1796655646.1929004
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE54OWVhZEh5djU5ZVEya1BJdTN2VElEQVhQZV9wQkZmdVhldU1RSW9OSGpHZWtnQW9UVUVoOGFZMlFDZFh5Y0JhajdiUEhNRTZYSDFNUzBxaGhCQVlhNHB6YXNLcVB4UDVwQ0M0c3YtUUI?oc=5",
         "headline": "유로존 3분기 GDP 성장률 확정치 0.4%…잠정치 부합",
         "summary": "",
@@ -390,16 +400,6 @@
         "published_ts": 1796598003.0,
         "tag": null,
         "first_seen": 1796599835.4162376
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBnTGZBV0xSVlp6SU9GY1Y2ai0wZUdfbzFoQVZRd01KcGVhR1NHNmhOQ3hZY0hNeW9jaWpyazhnbVF0R0pLMV9QemExSU1rRUs1WlI5MWw1TzJWV1VveDZCR21pQnM0MktRczFKSlFjV3LSAXRBVV95cUxQSjFIZUIwbGVIN2ZnWnpaTkxGS2h2Y29EN1EwWEpDbElMakQxajVFMUE4OVh5LXlUSlU0YW1naWdMNkZ6NG9HeEh2LUZRWUIwWWl1amE1LXV2N0JvNE0wNm9nRFBZNjJyLVJteWpNbnFGWXJJdg?oc=5",
-        "headline": "반등하는 국내 증시···증안펀드 없이 고비 넘기나",
-        "summary": "",
-        "source": "이뉴스투데이",
-        "published": "12/07 08:00",
-        "published_ts": 1796598000.0,
-        "tag": null,
-        "first_seen": 1796598929.1869967
       }
     ],
     "perpetual": [
@@ -1610,6 +1610,36 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNN3gxb2RyOW5EMGgyWFY1NEgtLUFrSGVVa0daWEhFd245SjhWU0FPVGxsNXI0YTR5QlFoV3h6MzZ0VnBndU1Hc0Y2QnVKQTVxcl9SRndKdEpSZmJEejBVbDl5RjVnbUlibno0ZTNKT2J4VnpIcWJFZzVsdE5GZ21BS1NjUE52WHh2NzNQOQ?oc=5",
+        "headline": "Weekly Commentary: Don't Believe A Word You Say",
+        "summary": "",
+        "source": "Seeking Alpha",
+        "published": "12/07 23:52",
+        "published_ts": 1796655120.0,
+        "tag": "Global",
+        "first_seen": 1796655646.1929004
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSHFpZEItQ2o2Y1F4SThMRWZjX0JPOGJqSkdPUE55dFFOLXYxQzV6TmpfNDZjRjZmUkN6cnZaV2c4N0kycFFfbklWQmFXM0FjNHd6QkZ3cmRnR1ZLYnhGM0gzRVgzTEM4SzNsWV9sU21TSkRCaVctVjZ4cHNVaGRRTWxwd3FQdFlzenQ0X29FZlBEdmJNbDNUZUVfdkc?oc=5",
+        "headline": "Moody’s Reaches Deal for Minority Stake in Saudi Credit Rater Tassnief",
+        "summary": "",
+        "source": "Securities.io",
+        "published": "12/07 23:51",
+        "published_ts": 1796655112.0,
+        "tag": "Global",
+        "first_seen": 1796655646.1929004
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVGhsNVp1R2FkU0VFZnNuYk1QNTJfWmNJdW9nZFFpQm02VlNXcTVCQ2xEODdTVk05WHlGbXZJYzRpdXZ0UUlkSktCQzltd1IzMmZ5OGxwNk1aVGc1Sml6bVJIakRDbUVkTHFHVjYtUmk1dldiNk40TkR3OHdvYWZCcWNpVmQ2ajM1NXlzTC1LS2tsdkJNNUNmZHQ1R2d5SUdqUzN2MEprbFg0WnNsQVJBZmRKdW9TY0NNMUg0?oc=5",
+        "headline": "Trump slams Fed for housing slump as rate hike looms",
+        "summary": "",
+        "source": "Mortgage Professional America",
+        "published": "12/07 23:46",
+        "published_ts": 1796654814.0,
+        "tag": "Fed",
+        "first_seen": 1796655646.1929004
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNGh5RXlSd2stRUdxV3k1X1NxYVRzUDI3T1BvNTNqbkxTVlpycW5zeE5tMVBCbWhvOXBYRlJzeXV6Z1hlRGUyRm13TGR3eGxPNURWVzRIbk1lVnd1RzBLVDNoR0N5emFSRU54azBxZ0c0RkJpeXBzNE9iVXE2RGxTbWRGY1ZHVG5YLVZUZklqTnhWbXB1N09la0M5Mjl3dGJINXY4QjVydkRoeUpkbkE?oc=5",
         "headline": "BREAKING HUGE: BOE Denies Denmark Access to its Gold!",
         "summary": "",
@@ -1688,6 +1718,16 @@
         "published_ts": 1796644882.0,
         "tag": "Global",
         "first_seen": 1796645730.1998508
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRFV1MTdkOXV0WXN2TGNMX3BUdk40blFQZm9TdTZ2NHlaakpqd0E4djZWZ1NLYUZ2VlNfTHlRakFsQkZGZlozT1hFMk9Gc0p2ZE9OZHFOSU9ublA3NmFtZHFoQV9jaG5rZFowMkhXejM2aWpXbDJvMmg0LU9kTDRGUDhKUGVkLVRuUzZvZXVoOTlQTlIzdUtER0FRUFc?oc=5",
+        "headline": "Trump insists Americans face no inflation and that the Fed killed the housing market—calling for a ‘giant’ cut when Wall Street expects Warsh to hike",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "published": "12/07 20:59",
+        "published_ts": 1796644782.0,
+        "tag": "Fed",
+        "first_seen": 1796655646.1929004
       },
       {
         "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOFl6a1JlZGlOUTZBRDZRMXU4Q3Y4WlZxRHI1WlNwcEx4QmZJQlFUQXAwNDh2RkVCVzVwNEN1THlKbVJ2OFhfSk14UUdEbW42aXFmUEdfWUpqNXhGM0lKTktwb01WQWI5eWJ1RFNCai12REFOamQtQjZBcHBOdmd3X1pCeGk1VHhJWnVZYmtHQ2wzZ3RqV3JBY2JOV0Z3NWlsS1B1MU5GUTBCVzhJ?oc=5",
@@ -1968,46 +2008,6 @@
         "published_ts": 1796628758.0,
         "tag": "JGB",
         "first_seen": 1796629535.9030497
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTXhnbzhtems3QktObkQxSmduSXVGemFtTUhqQjVFWFIzVXJYck9Vb1RpTHQyZDJJVGZZUGhSWEc4X19vWFdnSlZiSWtkTnVwZmtBd1ZkZjVtNWpDZHI0c3dIa2E5SzFYM01Qc2FjRzBNQW9makYwRXFCYmNYdU5jc0tna1NtSFhKY2tURkRQT0RLZzc2TWdpWXN4dUI1bTZrRUxPdExCYXVkNFFUU1FqaUhxTnRNd1U3YTJvMUFTNVVsUzFJcUQxemxiVkFnWVJWRlpKM19kNGVsbW5RY3c?oc=5",
-        "headline": "EU Market Open: APAC selloff led by TAIEX after NVDA re-evaluates Taiwan shipments and LG energy faces outage",
-        "summary": "",
-        "source": "Newsquawk",
-        "published": "12/07 16:29",
-        "published_ts": 1796628540.0,
-        "tag": "Global",
-        "first_seen": 1796629535.9030497
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZmRWWEtyOGgwUmk3ZnRQZDJWeE9MeHpidUhhbmFreVVzVmRqU3ZSZlNXbXJNeUJRVmg1R2Rwczh2X1RxdEZUTGdfVGFQNWpYSG93REVTMmJwMkZWWmtXSllFQ294OW9KR1FGT19yQTNoaktkWDh2ek1ETEg0MUc0bWo3NnlmczM10gGcAUFVX3lxTFBGaG1TaWpKT2FoNmh3MDlqTlZ3N0V1LXVKZWFBMTRqRnNGaUhWd0NJYkhWZlhPck9BNXROODhmVFAxazVuYXFpTFJucWZ5RlJJZURQMXhrcjVJeFUyUGNiY1RMdXdzd1hHQks3UFJGVzBrVWNzTnQ4cERuMjdSUmpFVlA0RXJ2V1dad25JUndpTE12RFU5enF5dGJXeQ?oc=5",
-        "headline": "Fed expected to raise rates despite Trump pressure for cuts",
-        "summary": "",
-        "source": "Chosunbiz",
-        "published": "12/07 16:13",
-        "published_ts": 1796627580.0,
-        "tag": "Fed",
-        "first_seen": 1796628635.2366471
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOd3RlSVVrR2ZGOU1DV2tnc3VnMWZfME02dWtCb2pDTENvQ3JEbThJTldBZFVFZEc4R3d6ZUNSalRwVzZMMFJ4T3dEQTFINW13R1lTNTBJOFZ2bFJNWG9aWGt2MncwWWRadlpsdWI1SmhfWU9uLXJmTEVqR1VwMlNjWTdPYjRJMDJfTk5BSm90V3BJbEc0STRZ?oc=5",
-        "headline": "ABS-CBN News. . Follow the latest in the world of business as ANC talks to analysts and decision-makers on Market Edge.",
-        "summary": "",
-        "source": "Facebook",
-        "published": "12/07 15:59",
-        "published_ts": 1796626795.0,
-        "tag": "Global",
-        "first_seen": 1796652929.6394541
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9UVXcxOTVsQUtwWEhiVEVyLWNWVFJqREtGOXBiX3p6SVNJTGEzWU5IQVBLbnhXUGZTdVBaWTNNUm5ZbzVOLUx5d3RMUnZndDhabjRuZmx2d3Q0OFJ5SlROcF9MWnBocmMz?oc=5",
-        "headline": "강달러 복귀·달러인덱스 10% 상승, AI 붐·매파 연준이 배경",
-        "summary": "",
-        "source": "공감신문",
-        "published": "12/07 15:57",
-        "published_ts": 1796626671.0,
-        "tag": "Fed",
-        "first_seen": 1796627729.7450466
       }
     ],
     "watchlist": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-07 23:45:49",
+  "updated_at": "2026-12-08 00:01:09",
   "yields": [
     {
       "label": "3년",
