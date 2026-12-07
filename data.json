@@ -2,6 +2,16 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBUaEZsUWFMSFNmVXBpc3ZCamc0ajBZajFtT2YwelI0N1h6Qm5QOUhSZVRYZWZ0N25faF9KU0RMRU53NFBxOTdJUUVGblQ1djM0cWJpOHBLRldmQkHSAWBBVV95cUxOT0NPLXF1OWlvNVRIT0dDbUVfeEhWcC0zeDg3Tnk3bmkzN2VtRG15NjU3OVNiYUVMMjhCbGVNNThfQjhCVExrNHByZVVvcG02VXR3QVo2X0ZZaFJSandIMmk?oc=5",
+        "headline": "10대 그룹사 중 9곳 올해 회사채 순상환…금리 상승에 조달 부담",
+        "summary": "",
+        "source": "연합뉴스",
+        "published": "12/07 12:32",
+        "published_ts": 1796614334.0,
+        "tag": null,
+        "first_seen": 1796615127.8224492
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9WaE8wSEN4TE5JYl9sUnoyaXljVzNGTktmYVJybnpNdV9peDNhZkFETTFjbERYaW53NG1BOG5MckpuM0VPSkdma1B2S216SVFyenBldFpBRW9BYlZDVjBibXRFT1c3TldhMkY5dXFlTkZwLUY2eUxrT3BIOA?oc=5",
         "headline": "국고채 금리 대체로 하락…3년물 장중 연 3.738%",
         "summary": "",
@@ -390,16 +400,6 @@
         "published_ts": 1796505925.0,
         "tag": null,
         "first_seen": 1796513434.533296
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9oRW1paU9xcjhHZkMzbTJ5SkxiNlZTU1BQbWhVamhURnRVcG1NR2Zwd3VFNVhUbmhRN1EwVWR3TzRpNG9EckxybGE5NnV1SDd2NTZEbEJnM3FEOWVRaDU1SmlXUnRBM0ta?oc=5",
-        "headline": "[채권마감] 베어스팁 30년·50년 금리",
-        "summary": "",
-        "source": "이투데이",
-        "published": "12/06 03:45",
-        "published_ts": 1796496336.0,
-        "tag": null,
-        "first_seen": 1796503526.4246917
       }
     ],
     "perpetual": [
@@ -1610,6 +1610,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE83NHYxbE9USVZWRGhRY1ZBLUtVQzJ2X0laU1lZbjJvOUxOTFlBVDJTQU9PZm9XaFFFZUowbV9WSEVrdU5sZklnanBnQndDQlFtY003R3RxOF9IYzll?oc=5",
+        "headline": "[일본 특징주] 소프트뱅크 신용위험 2009년 이후 최고",
+        "summary": "",
+        "source": "뉴스핌",
+        "published": "12/07 12:39",
+        "published_ts": 1796614740.0,
+        "tag": "JGB",
+        "first_seen": 1796615127.8224492
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUVZiS2VQMVVCbnp0OFhKemhSTUJIMjRVOFB4RWtzX2tFdlZnem8xbmpYREwxLXdjWFJvcDJQU1dWOTVNVXpVLW05bzlUa21GMjQ3Ullja3VNenVGRnRUbndYVmFFMFVvOHN5RThuOGplRy1KSXBDSHpiZlczQkVnamxuUU0zeEdxeHdpQl9TYVI0d0x2RHJlS0tIRFZ4Q0RyVTNOR3NsX3hSRzQ0Skhv?oc=5",
         "headline": "Japan bond yields fall as shaky stocks lift haven demand",
         "summary": "",
@@ -1998,16 +2008,6 @@
         "published_ts": 1796561100.0,
         "tag": "Fed",
         "first_seen": 1796565640.9194343
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5qRmNMVzcwaWNhZE9TZHo4aVV0aVo3U0E1ejctT1RaRWU1MVUyRnlYbGhTalp4QlJWRVRvZE9GcmFMM2oxLThsZjVOZ3JXUHZHQkE?oc=5",
-        "headline": "젠슨 황 악재 겨우 넘었더니 또 살 떨린다…목요일 새벽, 워시의 입에선?",
-        "summary": "",
-        "source": "매일경제",
-        "published": "12/06 21:19",
-        "published_ts": 1796559556.0,
-        "tag": "Fed",
-        "first_seen": 1796597128.100379
       }
     ],
     "watchlist": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-07 12:31:04",
+  "updated_at": "2026-12-07 12:45:50",
   "yields": [
     {
       "label": "3년",
