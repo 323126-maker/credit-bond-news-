@@ -2,6 +2,16 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE54OWVhZEh5djU5ZVEya1BJdTN2VElEQVhQZV9wQkZmdVhldU1RSW9OSGpHZWtnQW9UVUVoOGFZMlFDZFh5Y0JhajdiUEhNRTZYSDFNUzBxaGhCQVlhNHB6YXNLcVB4UDVwQ0M0c3YtUUI?oc=5",
+        "headline": "유로존 3분기 GDP 성장률 확정치 0.4%…잠정치 부합",
+        "summary": "",
+        "source": "연합인포맥스",
+        "published": "12/07 23:05",
+        "published_ts": 1796652353.0,
+        "tag": null,
+        "first_seen": 1796653836.6442277
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA0Mm9HRVNJbFc2QTVNSzVCUkllUzczTVh3MUFQUmc1X2FOOVJubU9yOGZUdUZkb3hFQ3FLTXRGNHhONzZPaGdOT1BYcTZMamFMdDlHMGNjNW1mMDhHa0s1aXM4MTFqRE1oWG1tVTBHU3JWZw?oc=5",
         "headline": "미 국채가, FOMC 경계·AI 회사채 팽창 주시하며 강보합",
         "summary": "",
@@ -390,16 +400,6 @@
         "published_ts": 1796598000.0,
         "tag": null,
         "first_seen": 1796598929.1869967
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1wdDJvWHRXaUNjekFKQUY0bXZnazZLRUdSaDhJVUFLVHFFd3pZdUd6UWFHSHEzbUhVeXc5TU83ejNiRWhsam1hWEYxV1paZlU?oc=5",
-        "headline": "[DCM 레이더] 회사채 甲이 된 SK…수요 10배 주문에 금리 11bp 낮춰",
-        "summary": "",
-        "source": "딜사이트",
-        "published": "12/07 07:00",
-        "published_ts": 1796594400.0,
-        "tag": null,
-        "first_seen": 1796597128.100379
       }
     ],
     "perpetual": [
@@ -826,6 +826,16 @@
         "first_seen": 1796633128.0888946
       },
       {
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE04aTc3TnA5WVdYZ3JUaTRZMWRwV09UWFVTZXpvVjZOTlF1ZUd1S1ZVelFHVW81TU9VbVRtOWJQWFpMUkYxcW8weU1HTFBlQ0NHMEE?oc=5",
+        "headline": "한은 금통위원 “높은 불확실성 아래 양날의 검”…점도표 개선 필요성 검토",
+        "summary": "",
+        "source": "매일경제 마켓",
+        "published": "12/07 15:56",
+        "published_ts": 1796626598.0,
+        "tag": null,
+        "first_seen": 1796653836.6442277
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wSmFwRXBUS0pKY3RjaFNQbTVKTjN1a1g2MFRQQmRSYmVZd3BhUS1UTnhNbWs0cXEyMmI4V3NDZUJhR24zdzUtNjlPLUZxWTFqUk94cnF2OF9CUQ?oc=5",
         "headline": "\"美 금리 올려도 코스피 5500 간다\"…산타랠리 기대감 솔솔",
         "summary": "",
@@ -1194,16 +1204,6 @@
         "published_ts": 1796377560.0,
         "tag": null,
         "first_seen": 1796598929.1869967
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcXY0LVdtbFdqN3dPRHhXYTg5Sll6dEpBTUxFZnJHWERpbW5fbVBKWWI5ZlRlOGpkSHE5SFVwUEtFVlktRDlkdi15QUFpbkFwR2pJMlprQm5GWkpkUlRhMFJUbllyUk1XQzVJSGNyNU9tc3Y1RFlVYUZzYmVTTFBmQVNGRWROWktiTi0tUE1vMA?oc=5",
-        "headline": "825조 원 슈퍼예산과 원화 나홀로 강세, 비상금은 미국채로 향할까",
-        "summary": "",
-        "source": "네이버 프리미엄콘텐츠",
-        "published": "12/04 18:23",
-        "published_ts": 1796376180.0,
-        "tag": null,
-        "first_seen": 1796451325.1868377
       }
     ],
     "politics": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-07 23:15:49",
+  "updated_at": "2026-12-07 23:31:01",
   "yields": [
     {
       "label": "3년",
