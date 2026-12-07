@@ -1610,6 +1610,26 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPOW9NVndQVXBSQnJCWE1MaldEZWx2MDZBVlN5NDhjc0tUWk93dlphaTNCMUplQXdNZ09pdWNPTzN2ejV6LWUtWVVZb09WRE9kdjRBZnlXdWd5VVY1Szl5U0ItOXI1LXVyckFhZ2NuN0IxWjZTUmZSdVNIOGlmQ28yckJobzJmQVJmeU1idjlIUEY0ZXFUdWlJTHVZZUVzVDY3aGxQVTZrYjJHV2oyYVFKb3dSaGdiVDYtUXROTkR3X01udEs3YVNwUGVHNWpsaHVqbTNKQl9LMF9DRjhvTkM0UHdNYTg?oc=5",
+        "headline": "Japan's interest bill forecast to more than double by 2028 as cheap money ends, with France close behind - IntelliNews Lambda",
+        "summary": "",
+        "source": "IntelliNews",
+        "published": "12/08 04:40",
+        "published_ts": 1796672413.0,
+        "tag": "JGB",
+        "first_seen": 1796672733.977201
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZGJIaENTWVhHazI1LWdDZy0wQjNzQTRvMEVhWnV3TkcxYWZuc0xiM2ZOVFU0dEhjR3daMGszV2pMeWJmRnVJOHdvUjU5TVhkeGpfcXNZcjZzTnladWNJa25pendKQ3V1c0txcmszd0kxRkVaWTFoUTFWRGF3MzZ2bHVsaVFmajB0eUdGRGVxNDlVZmYtNl94dVpYSHFaUzVHYXRkRnZlLXBMaVNvQVV0bllONldHS3RfX3U4el9iWXZSMVI0QmpKSXRXNA?oc=5",
+        "headline": "Investors' Emerging Market Risk Exposure Should Rise – Ninety One",
+        "summary": "",
+        "source": "Wealth Briefing Asia",
+        "published": "12/08 04:36",
+        "published_ts": 1796672198.0,
+        "tag": "Global",
+        "first_seen": 1796672733.977201
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQLThIbHJHN2ZiVWJZbmphRXFFVmRUclFPejBSeU5oRjF3QTlFeWRRRG5fUkwydDd3bXJJZE1qMEtvZDB0X2VPY0l0cHZJaGVKdUJ3MGRYN1JiT0xpQlZEMkRKdHhJUFIycXFhV2VPV2VZUmFCVWhoOUhnY3J1b1FKbEdFU1VKTTQ2cjVEbGY3RTEwdURobTMtMG03UzU2ZmVXdG54TjNNMnc2U1BmTHJ2QldoRUxtOWxqVEFhRUozWFZNS3YwYmgtakVWV1A4UGw3cG5uTjJmOHlrcTJ6U204?oc=5",
         "headline": "How to earn money on cash while keeping it ready for your financial goals",
         "summary": "",
@@ -1988,26 +2008,6 @@
         "published_ts": 1796637876.0,
         "tag": "Global",
         "first_seen": 1796642866.6983144
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYUhlbVZnQmphWmxRUlVHWFZXVFd2VktmMVQ4X3JmeE1QNzhTYzhmS2NKc0R6T2VLVHVCeFdLM3gxN1hmVWN6OS02T0JVRVB1U3VhYW9wVXVWdUxjeF9ESjh2QnZSWG5iUXRVeUl3ck9JSHM5NFJka3RDRjJaNXBWQlU5ZWE?oc=5",
-        "headline": "Opinion | What on Earth Is Kevin Warsh Talking About?",
-        "summary": "",
-        "source": "The New York Times",
-        "published": "12/07 19:00",
-        "published_ts": 1796637631.0,
-        "tag": "Fed",
-        "first_seen": 1796638537.7074356
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMXdabV9fcWZYV1ViekY4b0JzU0NobGVkSVNSNEJWTG5EX0RUaEo2ZFFQcHFVNmh3NDYweFJEUUY0T28wTlNTXzhQLXRDa2dsSGNNYWlJUG1WNlVQbnF6NnVjT3k2UTNQcVd2enZsYnpHbzVSOTVranBiODdOa2IwWVI0YzFQcnlUakNwcVFMTDVUVEpLN1VjejlVM0Zrczk0ODRFTVY0QUZJOGlkUGc?oc=5",
-        "headline": "Treasury Yields Broadly Stable Ahead of Fed Meeting; Eurozone Yields Mixed",
-        "summary": "",
-        "source": "WSJ",
-        "published": "12/07 18:54",
-        "published_ts": 1796637240.0,
-        "tag": "Fed",
-        "first_seen": 1796638537.7074356
       }
     ],
     "watchlist": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-08 04:35:43",
+  "updated_at": "2026-12-08 04:45:57",
   "yields": [
     {
       "label": "3년",
