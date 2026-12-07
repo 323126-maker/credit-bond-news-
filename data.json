@@ -1610,6 +1610,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQNkVlQzlEVGx1em9JWHVjaFNvTVd4bGc4ZTVBMWZqem1yN0VlVm5WbjVuSXctZUZOZHJCeE9GcXdINUYxWE1IN0ZaWlN5aHJtclBJeXp6UnFvWEt6NjRLSW9fY0hJNWtYSHM0SURmVHZPZGdYZkl2THZONGdULU9wY0JjaF9WdjFGUDc0R1lYSmZ6NUZ6dnBINXJBZjR6OURfQ2x6OG9pZ2ZvSG9jVWExS2hLLU9uWlJlWDJVelJBYXE1WlRCUWFNcUFHT3Y1NFR0amNkUFFIbnRLcTI0cXU0ZDZqbUc3Yjgxa0JjWnhBbzZCeTZfN0NmMXRRMGtRRTZrbTRybExyUHcxVWtS?oc=5",
+        "headline": "Dow Jones, S&P 500, Nasdaq futures signal mixed open amid tech selloff pressure; Tesla, SpaceX, Nvidia shares in focus",
+        "summary": "",
+        "source": "Upstox",
+        "published": "12/07 22:06",
+        "published_ts": 1796648799.0,
+        "tag": "Global",
+        "first_seen": 1796650247.7359636
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNazktem96b0ZSSGR3bjUydmdMN2J6R0JORFNMRERsdGNkbURSRTlaVHBDMEFiX3hEa29VV21OQmJkZlVhUnVGQXRJenVEVS1VOW1CRy1hd1ZfeXdmaDB5eGt2OXUteTZrNXJwYXNWRGJVU3dPenN3SE02R0UwbU5xdFhjS0tyU1hJYW5ya0ZYUllSSkNCUVBKNzNqaGdFLVJKODVlOGxn?oc=5",
         "headline": "Japanese Yen finds some breathing room as US Dollar retreats",
         "summary": "",
@@ -1998,16 +2008,6 @@
         "published_ts": 1796625727.0,
         "tag": "JGB",
         "first_seen": 1796626841.2229013
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1FQnliRmdzbW5qSEEwOTVGU25iMmF6Q3J3emR3Qk1RZFFqX2pMYkc2cHJ0RUhVenhTV0Ric1lrR0M0amJmRzNGSkVjaGx3UjVTelVCcWJtYVcyOVR6ZXlhSQ?oc=5",
-        "headline": "[Mebuki Financial Group FY2026 Q2 Earnings Call] Interim Net Profit of ¥59.2 Billion Marks Record High Since Merger; Full-Year Forecast Raised by ¥7 Billion, Annual Dividend Increased to ¥48",
-        "summary": "",
-        "source": "finance.biggo.com",
-        "published": "12/07 15:34",
-        "published_ts": 1796625240.0,
-        "tag": "JGB",
-        "first_seen": 1796627729.7450466
       }
     ],
     "watchlist": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-07 22:15:53",
+  "updated_at": "2026-12-07 22:31:08",
   "yields": [
     {
       "label": "3년",
