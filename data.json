@@ -1610,6 +1610,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObWVXc3J1eTZPWFp3NlNBbFRVS1dRZkJOUy1RUkw1dlpMU3paWDNwcW53WGNwX29TN29QR2lFaF9adDUtU3A3bEp3MGl6bTc2LU1YWXR4MmY4U0VJT3RnRlBBOWp3MFNaOWdpU1luTlBHR1lLQ0owcmNIMGFVM0M0THNwbmxUMURfYlpYNDI1SC02Vm1PSVhsRmI4OHNEanFFakNWXy1kNm9nY0MzdGlYTGlIR25mWld4R0h0dEFCOTDSAcYBQVVfeXFMTTREZThJS0JBd3hRVElpOGVoVEctTGc5VFoteGxxdmYzaHVVTzF0WHFxVFEtdGh1eTVYeHZuQkxfaU1wLUJnc1N2Rzk4czJpWlcyemJKTi1qSzY2cnljcjgxdHdwUFJNeTZKNlBpMDBJMFdMV1N2VzYxZmkxNzhJNDBqQUhfZ21rRERjRWtIYVdrcDQ4cEVRdnJ5dTM5aGNHdGtOeXYyQ3ZlZnlDLWZKb3poNnQ3OTNQQUoxZTlTVDVRVFNmNXNn?oc=5",
+        "headline": "WATCH LIVE: Fed chair Warsh holds news conference after latest interest rate decision",
+        "summary": "",
+        "source": "PBS",
+        "published": "12/09 05:47",
+        "published_ts": 1796762852.0,
+        "tag": "Fed",
+        "first_seen": 1796763640.8211033
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPM1FLVXc4RUtabjU5RGJZeWpSSVB6ZU9RR0xJclZ6UmhHNXFUdy11NTNHZUttMndpNDlycnRnb3g3SWVPRDBfQVhrdlE5bFg0VkRBaG9VY1gxbXNKUFY5YWxsRnZhRkE4QllsYUhWclBOUUNJVUtqeVVJVjZxRU45RFY0dTVVcDRsV1E?oc=5",
         "headline": "Kevin Warsh is about to raise rates, but the Fed's own models can't agree whether hikes will even fix inflation",
         "summary": "",
@@ -1998,16 +2008,6 @@
         "published_ts": 1796731576.0,
         "tag": "Fed",
         "first_seen": 1796743838.0238497
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObnNneWJYSmtXaXlvYjNkMGpEVmxuYW05eWFkT2RmXzB3eGFkcXItSWFTTWRZTmM3Z3VlMlA3UXc3REp2Z3pseE5TUkJaQ1BOSHFucjRlZTFKU29MaUpvSWlVd2xpczlZTjkybjZqWHNkRk4zWHBmdUZuaXZmOUh0MmhTNV9HdnJyQ1hRZ2RkckZTUWpTVjNyTkFmM0dLV211ZHN2UG4xdmt1MFprTFFkc3hR0gG_AUFVX3lxTE9sZUZhbXNSTmZPU0RZSnNzckt4aWR0Y0Q1djBQUmItTE1NOUs3MnJkOEc0bWN5bTNwZ0NWOEJzbnlucnFjaXV5R0x2OEhXMmg5YlFZRnFzaWl0UGRubnlGTTFBTXFzWVdnSEoySXpxRzcxYTN5RkExUjFGU1BNQ0g3N2lTWmN0VXl1cGE0LUVRZnEwbnVSYlpqRi1jZThpZjBGelRJX2RpUG1MamZaSkRCX3RydGV4YW1nVkYwMEJ3?oc=5",
-        "headline": "RBI’s Jumbo Rate Hike Splits D-Street: Is The Market Underestimating Risks?",
-        "summary": "",
-        "source": "Outlook Business",
-        "published": "12/08 21:05",
-        "published_ts": 1796731517.0,
-        "tag": "Global",
-        "first_seen": 1796736647.2020686
       }
     ],
     "watchlist": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-09 05:45:52",
+  "updated_at": "2026-12-09 06:01:04",
   "yields": [
     {
       "label": "3년",
