@@ -404,6 +404,16 @@
     ],
     "perpetual": [
       {
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE42aWRiMHJGb3VfdVUzaW5wOVVrTmNYeFJKV2NOOGI3MEl1OGpzdWNsb0l0cmJlOW1fcEozY3d4RUJJVGl4ck1SWlZiVWtkRlhwUGd0Vm82STF5YnEzRE01Tmd0dkMxajVES0dZcg?oc=5",
+        "headline": "HD현대, 계열사에 5,000억 원 채무보증…신종자본증권 자금보충",
+        "summary": "",
+        "source": "파이낸스투데이",
+        "published": "12/08 11:41",
+        "published_ts": 1796697698.0,
+        "tag": null,
+        "first_seen": 1796698845.0816832
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9QUjc3Nm0ySmVUQUswamhXcWRKZGd6cWRYeEhObmVhRFk0dUl1S1VJNWFQM01nMjdsQnFKVFhHeEpfbVh5d2UwMll0QTNSOGtYQVE4TUtfTUFwVjkzdGxnMGVHNlFwWUZldF83QVJmWDE2UQ?oc=5",
         "headline": "보험사, 기본자본 규제 앞두고 자본성증권 발행 재개…'고금리' 부담 확대",
         "summary": "",
@@ -792,16 +802,6 @@
         "published_ts": 1796368315.0,
         "tag": null,
         "first_seen": 1796369443.3229024
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9aUXRpY0ROcDhvTTJ5N1hJbl9veVB4UVQzSlVSOG9BcEFZa1lObFJWRHJtWUtrWUdUa1Q2RjJ2TVZkREhyMU1YUXhjVFRLemJVbHVwblBWOHhTcjJGVVhhdjJJUEVicW1pZWg4?oc=5",
-        "headline": "인천시, 자동차 신규등록 시 2,000㏄ 이상 일반형 제외하고 채권 매입 면제 연장",
-        "summary": "",
-        "source": "인천in 시민의 손으로 만드는 인터넷신문",
-        "published": "12/04 15:19",
-        "published_ts": 1796365164.0,
-        "tag": null,
-        "first_seen": 1796365834.285923
       }
     ],
     "policy": [
@@ -1610,6 +1610,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ILXdRdm9wZkpSSGtUbE5vbFNKN3pUTWJzWDY0a01Zc2IySExwQ1ZReUVPcVJCX3g0MG40MHNSM1RjSnVUbDMxQ25tYTctXzFrUmVkeElQOUdqQXlxQUhnYTNsZmctV2FiY0QzRjRKS0HSAXRBVV95cUxNa0UtaTg1dlhjRGRRV3IxMTgtbTJUaVNhZVFPREYzVk95Yk03TC0wVUkzSWN4OEFxSHl0UmlRTHlBbVVOeWRnel9yaGlsZUNjWW9UUHBQQUs0VlkwRXV5N1dfSnJ4UjZuZldDZUdZWThfSGpnOA?oc=5",
+        "headline": "일본 경제 3분기 연율 0.8% 역성장…경기 위축에도 금리 인상 전망",
+        "summary": "",
+        "source": "뉴스워커",
+        "published": "12/08 11:43",
+        "published_ts": 1796697797.0,
+        "tag": "JGB",
+        "first_seen": 1796698845.0816832
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ZYlRPTk03a3BQV1JlaUtXOUJDMlV1Zi12Vmk0ZGRidFR3QjJmeTYzdTNZSjU1cThpd0swQWp3V1RHSE93TC1ueTJaTVhfbzBCYnlKdkVsdVc2cnpXUDk3LUJvbmVqTU92eUE5VlRzSmY0LU9zb3B1aV95THVfUQ?oc=5",
         "headline": "'AI가 일자리를 빼앗는다'는 걱정 대신, 인간의 존엄성을 지켜나갑시다.",
         "summary": "",
@@ -1997,16 +2007,6 @@
         "published": "12/08 02:57",
         "published_ts": 1796666269.0,
         "tag": "Fed",
-        "first_seen": 1796667327.36144
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUmYzcUJBM1VRZlp2UkoxOGlZQlVPU1oycjNBd1h3XzFvQlFUZExIY1Rta3p3Uy1ENVVnLU1MaDlmWjRvVnNSUU95SkVQRC1DYWF1M3Fwa1JVVTZLRFVITFN4TVc4TVpzR1l1R2MwNmFfSTJWUUJnanhJdkU5dlVVR0x1Y1d5RzhRZ3kxbA?oc=5",
-        "headline": "Citi's new markets MDs are not like Barclays'",
-        "summary": "",
-        "source": "eFinancialCareers",
-        "published": "12/08 02:55",
-        "published_ts": 1796666140.0,
-        "tag": "Global",
         "first_seen": 1796667327.36144
       }
     ],
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-08 11:45:49",
+  "updated_at": "2026-12-08 12:01:08",
   "yields": [
     {
       "label": "3년",
