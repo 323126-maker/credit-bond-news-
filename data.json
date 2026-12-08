@@ -2,6 +2,16 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9nNC1nZWNCLVNYUXUzNE5ublB0V3djSmhWRkhuQmJxY2h6bVN4Y3RtdWw2VGtHZG9uV25XOGI3N3UtTGJ2bkQteFdpMnR2Rm5Ielpxd0FwWGRYSEs4NEhGOENzbmk?oc=5",
+        "headline": "“회사채도 토큰증권으로 발행한다”…한국투자證, 내년 2월 시장 진출",
+        "summary": "",
+        "source": "디지털데일리",
+        "published": "12/08 10:27",
+        "published_ts": 1796693233.0,
+        "tag": null,
+        "first_seen": 1796695242.6722362
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB0SlcwZ2lEdkhLWlRnZHVhaVRHQ0ctcW5KM2swWDlXeHZ2ZEljWE9kODNvZ0JDWUZGQ3JnZmRsaFJ6Q2JNOVg4eHpCS29aSkRUTlNhR014R3l2a1VqU1RPUg?oc=5",
         "headline": "[IB토마토](크레딧시그널)포스코이앤씨, 흑자전환에도…매출채권 4.3조 '복병'",
         "summary": "",
@@ -390,16 +400,6 @@
         "published_ts": 1796621580.0,
         "tag": null,
         "first_seen": 1796622328.9391155
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBfQUsyb1YzV3hoSkN0eWlNbzh6WnM3Mkt6aFU1VnlYQm1DTnpycHZkRnh5MUxjQklQNGhqYUV4emdwMmFkalZ3OTgya1drb1BUMnRCa2lTSE42ZkxVUmY5d2dZVGl4b1di0gFuQVVfeXFMTTJfZ1ZmbS1IbEczOUtGX3BVdkVmbmc3S012d0wtRXpUejRCTzVtaHA1OVAzOHo2b213ZjFlZm5Jekd4aURXQ2hGbC1RNnlaYkxkYWVZWW1PTUFvOE9pMFZsWG1PNWNUZWVSX25jNWc?oc=5",
-        "headline": "고금리에 회사채 등 돌린 10대 그룹…4년 만에 '순상환'",
-        "summary": "",
-        "source": "머니투데이",
-        "published": "12/07 13:35",
-        "published_ts": 1796618126.0,
-        "tag": null,
-        "first_seen": 1796618725.4214427
       }
     ],
     "perpetual": [
@@ -1610,6 +1610,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNM2hRWHhYbU0zWTZPeGxSVjZjR1hUeER5UGhjV1FzNjAxYkxCTWMydk1HVFhkRnctUzJJbUpMZVFjUEp0N2tEMjFFb1NjVHdtdmFfLVFNbjFsR1ZBWV90X1RuOWJvVld0OTJCWUtMUEpYdHVyNnJuYU9ScUFpeWRVOWkzQQ?oc=5",
+        "headline": "Asian shares extend slump as AI jitters weigh; oil, Aussie dollar fall",
+        "summary": "",
+        "source": "Reuters",
+        "published": "12/08 10:46",
+        "published_ts": 1796694384.0,
+        "tag": "JGB",
+        "first_seen": 1796695242.6722362
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9BdlhwZFlGWlJRR3ZkNDI3ZkhCOU5hVUJvaFFjQk0wU0FvMHVEN2JqN3J1ZTZHbXA2RnN5clZuX19KYzlUOHZieFlISTRreVhobTd0NjlLR2JGX21Vb2hIdzgxVjRoYXZhZkdRekxBMA?oc=5",
         "headline": "금리 올라도 잔액 무조건 안 늘린다…日 생보사, '저수익 채권 교체' 승부수",
         "summary": "",
@@ -1998,16 +2008,6 @@
         "published_ts": 1796662429.0,
         "tag": "Global",
         "first_seen": 1796685324.5226643
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNERMN3otQ3NrVUtjTldrOWZZWnl6UEFtMk5FbjA0RGRJZzZlUG9vRnNsRzNHZjAyVzN0eDBGdFVtdGJaX0QtVVlzTGIyM2EzWkpzTkxBVTFib2ROc0hqaXA5a2xLeV9sMkUwOEZjOHdnUVpIYlN2SFBOVW5XQWZUamRuUQ?oc=5",
-        "headline": "Why Core Bond Exposure Looks Attractive Now",
-        "summary": "",
-        "source": "Morningstar",
-        "published": "12/08 01:53",
-        "published_ts": 1796662390.0,
-        "tag": "Fed",
-        "first_seen": 1796684442.770045
       }
     ],
     "watchlist": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-08 10:45:56",
+  "updated_at": "2026-12-08 11:01:09",
   "yields": [
     {
       "label": "3년",
