@@ -806,6 +806,16 @@
     ],
     "policy": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQem1sWk5PQ1BuVS1mZU4tdkNOM3QxYkk5RnZja25IRHBpRWhjVWVrRFhLNklzUkRWVFp1dDhCeHBjZklZY01YRmpSakNYbmw1c09BTURFMVozb0Z4cFh3Zmhib3Q4dEF3ejYzMDlPQTlnLUVVeG9CSG5kN2ZBZWNBNmZ1UXhuVGRY0gGcAUFVX3lxTE4tWkN2ZjMxM2VNcTE3X2Uwd1NwNVVHY2tFSXE2bElOcDFtUXRqTjQyeHJKRkU1UFBtbmVNV1FDeThTdE9XUURDVElWeThxSjFFN25pa0FaUDNTdEMwc3BkX2F0RFJUWElPNHZGTUdEdWx5VGNYNnJ3NDZVcFVYUFdNd0hSbXE2cW92WlJIR0k0TzFOUmZ6dWtIejVjaw?oc=5",
+        "headline": "美 금리 인상 확실… “채권 투자, 단기채 위주로 해야”",
+        "summary": "",
+        "source": "Chosunbiz",
+        "published": "12/09 00:35",
+        "published_ts": 1796744100.0,
+        "tag": null,
+        "first_seen": 1796744729.1294415
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9PZW5ySkE3WlRmVlFyX2t3YVBidEFUS2FCbXc4RzdmdVhYYlpjUmFTaGtSQVpvdkl5Ukx6NjVsdWJLUlpNeEQ0VDJEbG5zcnV0akRiVzc3TG1zUFpjZTZmOWY3SjlGSlpxRHpHRUpjUVRRZw?oc=5",
         "headline": "KTB컨퍼런스 \"WGBI 편입 마친 韓국채시장…투자 기반 확대·구조개선 과제\"(종합)",
         "summary": "",
@@ -1194,16 +1204,6 @@
         "published_ts": 1796550292.0,
         "tag": null,
         "first_seen": 1796551238.2554805
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE53TUYwWWpoUHphUFEyaDlCT1Q4dTF1cFl6SmkzTEZBRWl1MTFZc1BJS0M0OVNYNTA3MnZJcVlwUWtjclZvR0F0TGhuQ1RhRS11amlYR3dyZmlvUQ?oc=5",
-        "headline": "MMF 환매· CP 추가 발행 가능성... 채권시장 \"연말 기업 돈줄 마를라\"[증안펀드 분담 논의]",
-        "summary": "",
-        "source": "파이낸셜뉴스",
-        "published": "12/06 18:32",
-        "published_ts": 1796549524.0,
-        "tag": null,
-        "first_seen": 1796550327.0105195
       }
     ],
     "politics": [
@@ -1610,6 +1610,26 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZDUwd19Ra0RUckpMeVBGVG1kTmxETEFZaUsxVE1LMFo1Z25HQ2NyU2tFXzVKNTJaMzEwTzMxbTlOU1pGTi00VTBmaDdlcHNFOXVtb0luNHIxZGhNSkxudVJxNy1nblA5MXJ0Mk5aazA1VnhzR1VWN05EVW9SVmktbGhRaFlyVnVzNVVUVk9vNi1kNktxWEtr?oc=5",
+        "headline": "Global debt hits record $372 trillion as AI, sovereigns compete for cash",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "published": "12/09 00:33",
+        "published_ts": 1796743992.0,
+        "tag": "Global",
+        "first_seen": 1796744729.1294415
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSWhBWjVHaG9RWGdnNFI1ZUFlUEJ3dHFOcGtjRS1rNjFRdFVlLUhvSzQ0LU1laEtPQmJIUmlLRVBVeWJmZkV2Y21EaW5TLURGVW1HbnhUbU1jXy02a0dLdmFIV0ZYXzlCbmRWYmVZVDFNcGd2SU1jNmluSUs4SUdBdGtXbWFjU2hBMzVRX2N3S0JreTBFMUZReXl2RkVUaDUyZTdSTTdBS2JFRUk4eTFPdFY4aEMzRm1KbGYwRkR1eWFKMDEzNTAzNw?oc=5",
+        "headline": "$372 Trillion In Global Debt Intensifies Competition For Capital",
+        "summary": "",
+        "source": "Forbes",
+        "published": "12/09 00:30",
+        "published_ts": 1796743800.0,
+        "tag": "Global",
+        "first_seen": 1796744729.1294415
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPOHpfLS1FWmhhRkhpT0E1bFE5ZWFMR01BeVNHdGFFMmo5VlhNbmJZQ1pBbUwwVlNTVFR1dV9MUmN4bEcydzdiekFjSW5hQUlZVS1VTmhHcG1PWkYyeS1JMERabmNXTF9XcXZYcVZZR0FnLUZxTUJRVDMtQ3JuRFNXdHFWdVp1OEVLanVyUzI1M19acVhBLUNwTUowX25xR2VqbVN0cQ?oc=5",
         "headline": "BondBloxx Releases 2027 Fixed Income Market Outlook and Top Investment Ideas",
         "summary": "",
@@ -1658,6 +1678,16 @@
         "published_ts": 1796737950.0,
         "tag": "Global",
         "first_seen": 1796738443.8774545
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0zMUxCdmdfSG54ZTZrRHBDdlJPSjRKQUJfRUZaVXlFR25zYlJyWHZmUURZNGVqWEtKeTFYdHdxZHd6YTRVbXJyZW82MWlOUU5VdWlrb25ZeXZlNzJRQVlyM1lndnR4LVFpSnc5eQ?oc=5",
+        "headline": "Wall Street follows global markets higher early Tuesday after two-day AI sell-off",
+        "summary": "",
+        "source": "Pioneer Press",
+        "published": "12/08 22:50",
+        "published_ts": 1796737859.0,
+        "tag": "Global",
+        "first_seen": 1796744729.1294415
       },
       {
         "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOY3ItcDBMM1RaalNBajZMNzZzTGQ1U1RoWDVoczFrU1NqUzNwSlVzU1RIRGNSYWxGNUwyYlBXRVlfY2Z4SDRSWFYwR1o2TDdkcmpZcDNsSFJTaE5tUUQ0VlhBTVUtTFNtY0tPZ28tNElCYTBCZHF4SlZya0NoV1ZxYlM4SFRzVTE1MFpkSC04YWVSaFJYbGFXR3oyNUpuM0NOcVhqYWRJMzBpeVlZVDVkbk4xbWRkV1h3Tmc?oc=5",
@@ -1808,6 +1838,16 @@
         "published_ts": 1796729257.0,
         "tag": "Global",
         "first_seen": 1796734850.623197
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdHRCTldkLWMzQ2VqRXZpNUlhWEVZNW0wQkxqd2lrSmYzb2JWOUVEVlNDTTRFdDVSWEdYU3ZHV0tLa0VvS1hFNi1NOElHUnRkNENXMDhSYzlnT2M4T1BsSnBtRlVWbDBobFZ2OEJ5dVVnd3JLOUtoVFZ3WkJRczRVMFZMazR1azdRSWJKRWQxX3hWWkZhVm1mblZxbzhhcDJqdDdUbzVzZlI2c1E?oc=5",
+        "headline": "Cybersecurity Stocks Are a Rare Haven in Tech Selloff",
+        "summary": "",
+        "source": "Bloomberg",
+        "published": "12/08 20:07",
+        "published_ts": 1796728079.0,
+        "tag": "Global",
+        "first_seen": 1796744729.1294415
       },
       {
         "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNVFOZVlGWktzWk93SmlJNjNsandqYlRVQWZyQjVfbkp5UXVGajgzbXRtel9IZ2pTQ1Q4YmFtYThHa0w3cGtxQ0dkeFA4Mk5nTHIwZDhBXzlCdDExa3d0bUxDdUNqanB5RHhNd3dhVzE1aUxjUmZfenVwWGFFOG1xaUpUTFdtYmIyeTJpampxR1dKZWM1a2lKdWVEcG0zSEs3VlF5VzNWSENPb3ZJdHNzT1Zn?oc=5",
@@ -1968,46 +2008,6 @@
         "published_ts": 1796718960.0,
         "tag": "JGB",
         "first_seen": 1796719526.3091195
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5KbzYxdW1odFNtdXluZzZ1ZGV6MG54akh1cnVMVkJ3VkFTbzNuWE0yWmhfaWhqZHVEUXY2YXdOMDVmNzQ5UmN4NVVRUVRFX2tTVWc?oc=5",
-        "headline": "2026년 미국 국채 보유액이 줄어든 11개 국가·경제권",
-        "summary": "",
-        "source": "EBC Financial Group",
-        "published": "12/08 17:35",
-        "published_ts": 1796718929.0,
-        "tag": "JGB",
-        "first_seen": 1796730329.8165166
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0zWFpsQ0xndFBVeFkxakVrWDVZUFpwNmRSdk9jLWQ3WTlUYXhBOWtnTjE1RXhaN0xPMEQyZGFfd1pRVTlYOF9hZg?oc=5",
-        "headline": "Top Tokenized ETFs by Market Cap",
-        "summary": "",
-        "source": "Coingecko",
-        "published": "12/08 17:30",
-        "published_ts": 1796718619.0,
-        "tag": "Global",
-        "first_seen": 1796722234.4065254
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1sNkQ4eXgzLVpLWHRWVW40TFk1VjlJZmxwLUN5ZWRCR2R5V2RIZWNXTzZiMWtkdFA4MTBlQW55ejlNY0lEOE5KLXhwM3BJZ0RGUUFWTzRaa2pOYnJDVTRDaTdGQ2YyOFBsWWRsMnJyZ25rQQ?oc=5",
-        "headline": "[亞증시-종합] 일제히 상승…선전 2%↑·닛케이 6만선 회복",
-        "summary": "",
-        "source": "KB Think",
-        "published": "12/08 17:28",
-        "published_ts": 1796718488.0,
-        "tag": "JGB",
-        "first_seen": 1796719526.3091195
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNV2xMOTFwSUJmeUoyNFZFb3d2aVFNRVNNa0tmTVNiLXJ0TlR5TlZoQ0RSQUlRMFlFa1UtWWhZZWhOS3M2NU1BbjV0RTg4ZlRGMVBtZk9KRVdFeTNjeGZqSjVoR3NhM2I4X2ozTWgwM01MRHRra09RdlVjeHJ4bTJ5Qno1VGtIMDdNcTdGWEk0bDVUUXBKWThHMG5iTmZDcVhpNUtsblBGQzB2bTV2VXZObmZNUU9wQ1AyeHpZcmR5bjBzQTBNaVU5ZmFjOTk2c3hWUXduR214MDZqZ3E1?oc=5",
-        "headline": "India's private capex upturn likely to sustain in FY27; stronger corporate profits to support growth: Report",
-        "summary": "",
-        "source": "https://www.irishsun.com/",
-        "published": "12/08 17:25",
-        "published_ts": 1796718300.0,
-        "tag": "Global",
-        "first_seen": 1796736647.2020686
       }
     ],
     "watchlist": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-09 00:31:02",
+  "updated_at": "2026-12-09 00:45:53",
   "yields": [
     {
       "label": "3년",
