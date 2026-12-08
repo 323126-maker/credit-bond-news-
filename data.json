@@ -734,6 +734,16 @@
         "first_seen": 1796612443.5719151
       },
       {
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5lVHdha3NhOVZ2MTlIbURvNl9uM2ZCcUVKTi0zaXluTkFDblJubVRPZjh5UEZLTG5nZHNyUURyQWt0Q2Z0WEUteXFYQ2lsOThwTmxqVS0xendxaDVvZVpfeWFkU1pkbUtHQ3JJcnp3?oc=5",
+        "headline": "[공시] KB금융, 신종자본증권 3350억원 발행 추진…채무상환에 사용",
+        "summary": "",
+        "source": "이슈밸리",
+        "published": "12/07 09:07",
+        "published_ts": 1796602027.0,
+        "tag": null,
+        "first_seen": 1796711436.8282185
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAwcHN5NkVMWTJfVnJQazdoTF83T09WWk5HUDB2N2dPaUtIQ2kwTkZCV2ppM2kySVdKZXpLTWxjczhod1R6QkIwTzlDRnNIUXU0X29FWUpqVEt1OF9ZUTVhZHFXVG5aZ3V2QkVuRDF4LTI5Mms?oc=5",
         "headline": "[개장 전 주요 공시] KB금융·한투증권 최대 1조 신종자본증권 발행…연말 자본 확충 러시",
         "summary": "",
@@ -792,16 +802,6 @@
         "published_ts": 1796574576.0,
         "tag": null,
         "first_seen": 1796634042.2292001
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5jQ01BWkZRV1FOeTdBdEY1aHd2TElvRGtBdFdGY3hRemhrNE43M2lMRU5vME1YdXNodGt6T0NfejBidGFkSDcxWG5NcS0xTWtnckQtZ0dkNnlqd2xva3NlUFlqMFRtZw?oc=5",
-        "headline": "한국투자증권 5000억원 신종자본증권 발행…한국금융지주 인수",
-        "summary": "",
-        "source": "비건뉴스",
-        "published": "12/06 22:30",
-        "published_ts": 1796563844.0,
-        "tag": null,
-        "first_seen": 1796564726.4744067
       }
     ],
     "policy": [
@@ -1610,6 +1610,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQM2xJclVUOTFwWUhod3Uwc2VTT3loRG81X0J3TGVueFc2UmFKSWxfVTVER0szdVBlWGh5dXZFOEpfdU5hMTViMl8tNl9uT1ZqZFRMQmNLTFpUZ1BzN2VmVThtdV9sb2FDaC15Rmp3M3ZPN2ZidElfWm1ZaElRbHdJaU03ZUhlTU9zdmY0YWZqZ3dsdUdZRWhlbUh1cmFEb1V6YXBLUk1USWk4LWtI?oc=5",
+        "headline": "Japan Bonds Rally as Demand for Long-Dated Debt Improves",
+        "summary": "",
+        "source": "Bloomberg.com",
+        "published": "12/08 15:18",
+        "published_ts": 1796710680.0,
+        "tag": "JGB",
+        "first_seen": 1796711436.8282185
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5KVUpmWE4xYW5Zc0RMRkhGclEtQU94RXh2U2pVLWYwU0xOa0tvZG1LR2k2WHFGRkRWVXk0bWluRUdQZVRSck5UejZWNmViX01lQmNudDhoTdIBXEFVX3lxTE5FRThkM2Y4d1p2Z3l3cUJmLVdJMEdoRDUycGtnaUxfZi1lYS03d2ZVcm9oY3ZBTC1HQ0NZdjhYSEo3QUhIdS1OR1lEYnRXVktEa0dlNzZJQXg5M1Ft?oc=5",
         "headline": "일본 재무성, 30년물 응찰배율 4.43배로 상승",
         "summary": "",
@@ -1998,16 +2008,6 @@
         "published_ts": 1796677500.0,
         "tag": "JGB",
         "first_seen": 1796703327.805842
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNV2U5aVFsN0tTNWxnM2kwNnAwcGJ0b0NOUHEyNW1JVHA0NXJiOWxzaTZ0REUxTFphQnk2M0VWV3N5ZExDRDRldzFFUnRoa2lrWkJkMzZCMVF2a0NvNDJFMDJlaEVNMVNNNmpuR0k4WjcySnVuSlV6aFJfUXNJRUtZN0NqRXNhSWdCNk53M2l2SkRkdzBBTVJDd3F3SGc0b3J1WU04eEZkZVFQXzlrMzlueEpHZw?oc=5",
-        "headline": "Japan’s Trillion-Dollar Homecoming Trade Unravels in Six Weeks",
-        "summary": "",
-        "source": "Bloomberg.com",
-        "published": "12/08 06:00",
-        "published_ts": 1796677200.0,
-        "tag": "JGB",
-        "first_seen": 1796684442.770045
       }
     ],
     "watchlist": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-08 15:15:54",
+  "updated_at": "2026-12-08 15:30:59",
   "yields": [
     {
       "label": "3년",
