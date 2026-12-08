@@ -2,6 +2,16 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1ZU2lQSDVVZnRMdWtteFpscFlwZFlJNGtLd0pPS3ZZMklCd2JvYW1aRzU0M0dsY0lXRV9rb1NpcFM1amxJUDNtWjlJUlgwVW8?oc=5",
+        "headline": "빅테크 AI 채권 급증, 국채 금리 새 변수로 부상",
+        "summary": "",
+        "source": "https://www.didimkorea.net/",
+        "published": "12/09 03:11",
+        "published_ts": 1796753472.0,
+        "tag": null,
+        "first_seen": 1796756444.7851446
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAweS1aNjZadTRTUmxaMl8wOXlCaWR6b285dFE5MUlMb3VWOGVKUWxIWVJlU0VEVGtKT01NaTR0MGJiVEhBRllJcE9RZGM3QVgtWi1KbEE1U21nclphd21oZUxWRExkbklKLVgwdUVaa2hrbXM?oc=5",
         "headline": "'2018년 폭락' 판박이 장세…월가 \"이번엔 다르다\" 말하는 이유",
         "summary": "",
@@ -390,16 +400,6 @@
         "published_ts": 1796690540.0,
         "tag": null,
         "first_seen": 1796691641.8999462
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE44SDlOQXVFeFhqaFFVU2s3eWhIOTZhREJVTXpGRW5ubThmYkI0cFFLYzRkbWZTRHE3WWM3azI1em5ORHExcmM0WGlTWk9CUmFEUTlTSERZTEhULTc0V1NZakVGWnFFSXJiNU51NnZwbFRvTUJ0SGZr?oc=5",
-        "headline": "3년 금리 3% 위협 후 상승폭 축소..IRS 역외 손절성 비드에 상승 지속",
-        "summary": "",
-        "source": "TradingView",
-        "published": "12/08 09:18",
-        "published_ts": 1796689118.0,
-        "tag": null,
-        "first_seen": 1796700638.487336
       }
     ],
     "perpetual": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-09 03:45:47",
+  "updated_at": "2026-12-09 04:01:09",
   "yields": [
     {
       "label": "3년",
