@@ -2,6 +2,26 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE53WFI5VWFyUWpGR3pSME5iQ0NtNVdhYV8wU1JPSU1FQ1lvSGFleHhFSV9tWTVOZjZnaF9TSG1tTG9uUUdHQ1RxN1ZTTXBmQ0xoODFjYnNQaVNXQmdWNVFoWVhmc1pDQzhGam9QMEFoN0ZCZw?oc=5",
+        "headline": "[뉴욕증시] 매파적 연준에 휘청…막판 반도체 매수세에 필리 3.3%↑",
+        "summary": "",
+        "source": "KB Think",
+        "published": "12/10 06:25",
+        "published_ts": 1796851510.0,
+        "tag": null,
+        "first_seen": 1796852728.2914
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5EdXdJbE9YSmJkb0d6dVJSV3p3cU9nSTVwRU1CRmNCeFNHRm53eWVBLUpCeExWSjMyd2VIcUpCUXZUWTFzWTluWkh5TUFELW1TbnpJdjdhY0QtV1hmbE12SnVyNUxfRG5yS3NJTldaVVpTdw?oc=5",
+        "headline": "[뉴욕채권] 불 플랫…점도표에 놀란 뒤 워시 발언·성장 우려에 강세",
+        "summary": "",
+        "source": "KB Think",
+        "published": "12/10 06:23",
+        "published_ts": 1796851416.0,
+        "tag": null,
+        "first_seen": 1796852728.2914
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA0d1BER1REbWpJVGRHZkpNQU5DM3RsRV84SVgxR2QtVW9kM1ZBSmt0U2dkUFYyTmQ1LTlkNnZRRzJwVFgxT2gwNE5WR3EzeGNyZmduRGd5d3RuUQ?oc=5",
         "headline": "엔비디아 반 토막에 빅테크 회사채 '경고등'…S&P500 선방은 '착시'",
         "summary": "",
@@ -380,26 +400,6 @@
         "published_ts": 1796783040.0,
         "tag": null,
         "first_seen": 1796783445.2544544
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAxR19YbkI3U1g4Q2NYbnJ0RVcxU1BnVTVyaUlHdU5hN2xJQnY4TWxBbnE2MXJ3WFk0eUFUOWdwSjhtSEtUbC1lSzdlU1RXQkFQRDhaR3F0ZkNoSGNCamlWMA?oc=5",
-        "headline": "코오롱티슈진, 1000억원 유상증자…TG-C 추가 임상 추진",
-        "summary": "",
-        "source": "뉴스1",
-        "published": "12/09 11:22",
-        "published_ts": 1796782961.0,
-        "tag": null,
-        "first_seen": 1796783445.2544544
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9VaGlDN2ROSmZuZEtpRmdWOVRJR252UkZPZ1J2UnYtck82ZWktUzlHUjRkdGdqVVNGdG53ZmxuVnBqU1Z3X2o3d19BR3hDMVJhQmtodnJlTGhqVEVSeW84MFV1aGc3T01ZRk5xREp1X1lKUQ?oc=5",
-        "headline": "발행 단골엔 빠른 상향...한신평 엇갈린 등급잣대 '도마'",
-        "summary": "",
-        "source": "마켓인",
-        "published": "12/09 11:17",
-        "published_ts": 1796782661.0,
-        "tag": null,
-        "first_seen": 1796786139.6506977
       }
     ],
     "perpetual": [
@@ -1610,6 +1610,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORkhtV2RsY1MzQ2tTOFpZeVhkODZaRWtHTlJ5TTdqbWpWZzU0dzkwSHZxRHpRT3Q1Q2xCQWkzQmNMZHdfWHhtM2FxbW5nN1dpUVNVLTh5eFoySGVDdkFrV0JrZ25ZMkRjU3ByM0FjUkZWelZud0xGbEh5TkFQZGJndUxDWQ?oc=5",
+        "headline": "Munis flat to cheaper, USTs gain after Fed hike",
+        "summary": "",
+        "source": "Bond Buyer",
+        "published": "12/10 06:20",
+        "published_ts": 1796851208.0,
+        "tag": "Fed",
+        "first_seen": 1796852728.2914
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOM0REeWl3bC1CWE5MaVhGU1hMdHB2UVFYaGZtdjA2ZXVUOHY2SVpkM1ZLOU1NdWpsVjVtZWQ4dzdncTV3anFEc3BwbHdWcDVZd2lWbklNbHJtTmFuTDB6Mk95SmZ6OWVFMzhYQnplMlJUUFVvamY2U2MtY2JtN2pVNlpYU25EVE9IUDhN?oc=5",
         "headline": "Bond Market Reacts to Fed’s ‘Hawkish Hike’",
         "summary": "",
@@ -1998,16 +2008,6 @@
         "published_ts": 1796821501.0,
         "tag": "Fed",
         "first_seen": 1796823035.069088
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1QRGpDdEpnbU1SSVFwQ3dCNTQyTG5VNFJFZkxibUktRzQzazR6RTQ2bV9rc0s4bUw4NWt2TUw3ODBIWlB3SDRjYUhYekF4Mi1lODZBdHVLRmhqVWZDSWg5VWhmSXU3TmdFQnA0Zw?oc=5",
-        "headline": "Australia bonds outperform on dovish RBA outlook, but bond returns offset by FX",
-        "summary": "",
-        "source": "www.sc.com",
-        "published": "12/09 21:22",
-        "published_ts": 1796818950.0,
-        "tag": "Global",
-        "first_seen": 1796840132.6926708
       }
     ],
     "watchlist": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-10 06:31:03",
+  "updated_at": "2026-12-10 06:45:56",
   "yields": [
     {
       "label": "3년",
