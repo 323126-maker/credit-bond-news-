@@ -1610,6 +1610,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNNkxJVHJJY09jcGhyNFllMzRaSllCdlpuRXNRU3V5bEtKR3haUmFqU09hVU84RkFyN2oteFlzZFVmZnRoLWFGTTA0SVJQaWRaZndZc2hDZjg0eVFZaWllaExlZ01CQWNUWUZBQ1pWVDF5blJkMV8tYUM0NXFsazFFc2pNS0wtT3ltUklKbzc5QWhGTUY0a1N6dDZkaHl2dFU1QWpPeFpWcDlwT29PaXZGMUd0YjVKWFVNLXctNWdMbDBlSnZ4RGcwaTFrT3c?oc=5",
+        "headline": "Wall Street opens little changed as traders await Fed's rate decision",
+        "summary": "",
+        "source": "TradingView",
+        "published": "12/09 23:42",
+        "published_ts": 1796827337.0,
+        "tag": "Strategist",
+        "first_seen": 1796828447.1753032
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSnNncUMyUDJTdXRna19LaGMxcm1HZ2JzSnZ1SEw4bndaYWpEUmtDRkZYMHFZSkdpVldNUUh5SGZGbTI1aW5RcXN4X215cU5WU2x3emRRWWVrQnJDcTExYjdVSDFPRHRBelEwaFcwaFNhRWU2ZnRxbGQwM2t2MWV2REZoOXZWbkRtMEw5cW1RSWRfdEI2REpLclFobDhPN09iMmtsaVRKTFhVcXpyX1N1VlRJTnUwaUNLd1VLbW1FTHpKUQ?oc=5",
         "headline": "COMMENTARY: Not all credit stress events are created equal",
         "summary": "",
@@ -1998,16 +2008,6 @@
         "published_ts": 1796796745.0,
         "tag": "JGB",
         "first_seen": 1796797838.4330924
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQS01zMFhYVGllbXZvSzB2dlg0VG1SUTBlU0hjRDF5dTZPRkwwbWVQVzQza3ZUTzk2TndXV0ROV0VRaDZIU2Y3LUE3ODZHaERtUzQ0X213ZzhtQnRGRi1zSEx6NjNOS1hTSGhMdEF3NEY2WS1VZnN3YUtNMm5JMGpva0VKbkVIMmJEbVM5Z0JFMG4tYmhZdDhCQ1U5M09DdmF3WG5uUmRERjZaYnNnMHhpTXJWOA?oc=5",
-        "headline": "연준 금리 결정 앞두고 일본 엔화 약세",
-        "summary": "",
-        "source": "www.tmgm.com",
-        "published": "12/09 14:44",
-        "published_ts": 1796795063.0,
-        "tag": "JGB",
-        "first_seen": 1796805930.4921708
       }
     ],
     "watchlist": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-09 23:45:54",
+  "updated_at": "2026-12-10 00:01:15",
   "yields": [
     {
       "label": "3년",
