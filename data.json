@@ -1610,6 +1610,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVHdtY1VlS3pmR241UHdzWFh5QU15Z2N1LW5aY2lJZEU5Z3MyQl85UnBSVFhMSkZXcURERDJXN3JHczNfY1ZjWW9ORnlxaXAzR2Jlb3BBbUpBaWlqbDI5TGlpU2hPVndzU2dmSjIwTlhyMnF4aElfUHVKTlFCZzFWbFZiSXVqbGUtRzJtSy1JQTQ2Q2ph?oc=5",
+        "headline": "The Federal Reserve raises key interest rate despite pressure from Trump to cut",
+        "summary": "",
+        "source": "NPR",
+        "published": "12/10 04:05",
+        "published_ts": 1796843141.0,
+        "tag": "Fed",
+        "first_seen": 1796843737.7591867
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxORkNRTHMtc0Y0WWg0WHg0c0dpUm1PR2h3Tk5DZ25uYVZvVWhQRG1qdWY3WVJWVEwwLVNzTTFWcDdSb1BzVERscEdNMUZBWnhFM3RfUnZmZGN2SUpxcGhVSHRNSk5SN3drV2dwdWdoNTkzVnZ3UEhmSkljYklnZ2V1a005cnl3bHc1Y1A3RkJuRV9rUjNFRzk5cG9qUERhUQ?oc=5",
         "headline": "Moody’s downgrades a Dallas County, Texas, issuer 14 notches to junk",
         "summary": "",
@@ -1998,16 +2008,6 @@
         "published_ts": 1796810839.0,
         "tag": "Fed",
         "first_seen": 1796835647.443835
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUXdtVzFZbEdzQ1hvOU4yNlVkZDVQUUpLWnYyR21EV18xVUhGd2pBVWRxY2pfZ2Y0aFlLbFJjekxXUmRLWEFkaFlyVGlfZWRKNzFYUTU4cUM0UF9jbllKMmFyZ1UtblR6NDN6RWNweUM0TGYzaVpkeFR3M0l0SXNXbGJGdTRWZXBnZzdWNWxpZUxQZFFoS2RhX0ZrNC1lMFYtQmpaLVEydWJINVViVXI4YmRR?oc=5",
-        "headline": "Warsh risks Trump’s wrath with Fed poised for another rate hike",
-        "summary": "",
-        "source": "Politico",
-        "published": "12/09 19:00",
-        "published_ts": 1796810400.0,
-        "tag": "Fed",
-        "first_seen": 1796811330.0555913
       }
     ],
     "watchlist": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-10 04:01:05",
+  "updated_at": "2026-12-10 04:16:03",
   "yields": [
     {
       "label": "3년",
