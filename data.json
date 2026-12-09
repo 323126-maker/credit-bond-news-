@@ -2,6 +2,16 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9zZmVLS0lkMEM1OUQ5MlJ6YXlYdW1jbldyb0Q1QUdVU29vWllZLWh6akc2UTJ2SDdsQTdtcE1ZWTg3SFVSZ3duMWsweTFGUmgySWlzQnJlUGM2aXgzcmsyTdIBeEFVX3lxTFBZT3NYNklla2p5QWVTWS13TFhRQlo2eEtvTUVibXZnM2VaSnhTbU5MSl9QNTJqcTF5QWdmMUZpcWc1Szdlam1ZTG14S1FFaXpHcmpRRF9EVmVsNmV3cU0yc1VNMGJtRG5mWkhVWDJPcGNNXzRCeHJybg?oc=5",
+        "headline": "㈜코오롱, 티슈진 1000억 유증에 전액 참여…\"재무 개선용 교환사채도 발행\"",
+        "summary": "",
+        "source": "뉴시스",
+        "published": "12/09 11:56",
+        "published_ts": 1796785002.0,
+        "tag": null,
+        "first_seen": 1796786139.6506977
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBhdGJBUFlXSDJVVlBaaTRpazJOUzRGRmNSaGRoT0tVZFdrWXB5bUM0di02YkNGQmVpOUVsMlVia3hyMnA5VlZKMkRzM1RCeXlJMGVETHowTTF6VUhicDVKZE9zUzVIRVlpOHFnX2JTMHk?oc=5",
         "headline": "BNY \"RMP 재개 확고히 예상…연준 조치 없으면 연말 자금시장 경색\"",
         "summary": "",
@@ -30,6 +40,16 @@
         "published_ts": 1796782961.0,
         "tag": null,
         "first_seen": 1796783445.2544544
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9VaGlDN2ROSmZuZEtpRmdWOVRJR252UkZPZ1J2UnYtck82ZWktUzlHUjRkdGdqVVNGdG53ZmxuVnBqU1Z3X2o3d19BR3hDMVJhQmtodnJlTGhqVEVSeW84MFV1aGc3T01ZRk5xREp1X1lKUQ?oc=5",
+        "headline": "발행 단골엔 빠른 상향...한신평 엇갈린 등급잣대 '도마'",
+        "summary": "",
+        "source": "마켓인",
+        "published": "12/09 11:17",
+        "published_ts": 1796782661.0,
+        "tag": null,
+        "first_seen": 1796786139.6506977
       },
       {
         "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxON3NHQmpyNjNBeThhSXZwN3FCMWRRVzdIQ0hvaUlGZXh2S1RtUk0zZlBkam1yaFNUYzIyaHhkUmwtdC10LXlKR1dsOVhNYXd3NHVCN05VWUwyN3lIWkdUTFF3eUVCT1A1aEhPdFBocEpIbEVqNlF1Y3hsV0NaMXB2Yg?oc=5",
@@ -380,26 +400,6 @@
         "published_ts": 1796716237.0,
         "tag": null,
         "first_seen": 1796725843.1791103
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSGJYSDhvb0ljQjhKMVBldkFHME5uQzA3N1ZSMVdXSkpKc2pKcWZBRjUwQXF3UXkxMlpUa3VWeE41NGVlWkpuM2xXbGM5eEJGWEdsOVRxQ1Fudi1IYkJ2d3AtOHpxc21oeENWVEV1MFpmYWRSdjJHd3ZXSjFTMHFicGk0VVRqVkhyMXJuWA?oc=5",
-        "headline": "(12/08) 장전 데일리 리포트 (급할 필요 없다)",
-        "summary": "",
-        "source": "네이버 프리미엄콘텐츠",
-        "published": "12/08 16:39",
-        "published_ts": 1796715540.0,
-        "tag": null,
-        "first_seen": 1796738443.8774545
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA2M1JZanNDMkFOcE5hU1p1bnRLREFjc3Iyd29JQ2IwNzNWMVRoWkJkM2FPNnJmRTNEME5qM09CQmszdDBxR3dfTDBfN3d3VmRDUEZJRUd6Ry11TTN1aFVMMENuUDhSNmFhSzFqVmR2NEFSajhX?oc=5",
-        "headline": "한기평, SK하이닉스 ‘AA+’ 전망 상향…AI 메모리 호황",
-        "summary": "",
-        "source": "헬스케어N",
-        "published": "12/08 16:24",
-        "published_ts": 1796714685.0,
-        "tag": null,
-        "first_seen": 1796715043.8816226
       }
     ],
     "perpetual": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-09 12:01:08",
+  "updated_at": "2026-12-09 12:16:03",
   "yields": [
     {
       "label": "3년",
