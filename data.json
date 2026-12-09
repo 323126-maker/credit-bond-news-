@@ -404,6 +404,16 @@
     ],
     "perpetual": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1VZnV4djl6SlpNcmE5aGdKdXJqVm1LcDlrcXRLc2xNb2trVFJfOS1DZlpQRjZHTm5SVlJfY2ZobHctVjROSlcyZ1pycFZxNHR3Y1NOMkJlT3NkamFRMFlqTnVoeW9jZWVx?oc=5",
+        "headline": "KB금융, 조달금리 상승에도 영구채 확대…자본완충력 보강",
+        "summary": "",
+        "source": "뉴스포스트",
+        "published": "12/09 16:17",
+        "published_ts": 1796800627.0,
+        "tag": null,
+        "first_seen": 1796801438.2854333
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBMczZjbUN3eWRJZDdQWng0SWFrUXhMS00tbnVWaEFsSFNFNjhRYTMxQkhyUVhPc0lFcUpsTFBVcjJyckE3WWNod0QzQWhoOWN1TVlDOFQwekQ4M1R0Wm9YX0hqOHNWRTJQY0FFZEhYcw?oc=5",
         "headline": "흥국화재, 후순위채 수요예측 또 미달…조달금리 6.30%로 상승",
         "summary": "",
@@ -792,16 +802,6 @@
         "published_ts": 1796666280.0,
         "tag": null,
         "first_seen": 1796672120.7395084
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8wZkE4ZUM0bGZ3M25zeGFvRmxTVkhNTmZYbVQyaXl2a2gxd1BjOEFYQ2VINHNoUFRQV0M0WkRLX0JVZ0o1RmIwbDVUempFX1IxVDBvb0J4MDdha2_SAWBBVV95cUxOZWI3cXFUM2dYYjJNbWlXcDlUbkY2RmkxMmU2ZWh5UFhITm5wWnFFOWZLTFlLRlAya045R3RXMHVqRmZkX2NwRW90RjNzSGFUQ2xjVnU1OWxwTHhxX0M5bF8?oc=5",
-        "headline": "자대위 비판에 유진, 다올 인수 조건 재검토…1천300억 수혈도 불투명(종합)",
-        "summary": "",
-        "source": "연합뉴스",
-        "published": "12/07 16:44",
-        "published_ts": 1796629493.0,
-        "tag": null,
-        "first_seen": 1796630454.7028015
       }
     ],
     "policy": [
@@ -2413,14 +2413,13 @@
       }
     ]
   },
-  "updated_at": "2026-12-09 16:15:47",
+  "updated_at": "2026-12-09 16:31:02",
   "yields": [
     {
       "label": "3년",
-      "value": 3.682,
-      "chg_bp": -2.2,
+      "value": 3.64,
+      "chg_bp": -4.2,
       "series": [
-        3.729,
         3.729,
         3.759,
         3.743,
@@ -2439,15 +2438,15 @@
         3.766,
         3.741,
         3.704,
-        3.682
+        3.682,
+        3.64
       ]
     },
     {
       "label": "5년",
-      "value": 3.73,
-      "chg_bp": -4.8,
+      "value": 3.663,
+      "chg_bp": -6.7,
       "series": [
-        3.81,
         3.803,
         3.841,
         3.83,
@@ -2466,15 +2465,15 @@
         3.838,
         3.816,
         3.778,
-        3.73
+        3.73,
+        3.663
       ]
     },
     {
       "label": "10년",
-      "value": 3.843,
-      "chg_bp": -3.5,
+      "value": 3.776,
+      "chg_bp": -6.7,
       "series": [
-        3.95,
         3.937,
         4.001,
         3.981,
@@ -2493,15 +2492,15 @@
         3.956,
         3.929,
         3.878,
-        3.843
+        3.843,
+        3.776
       ]
     },
     {
       "label": "20년",
-      "value": 3.995,
-      "chg_bp": -1.5,
+      "value": 3.915,
+      "chg_bp": -8.0,
       "series": [
-        4.043,
         4.045,
         4.104,
         4.077,
@@ -2520,15 +2519,15 @@
         4.108,
         4.057,
         4.01,
-        3.995
+        3.995,
+        3.915
       ]
     },
     {
       "label": "30년",
-      "value": 3.97,
-      "chg_bp": -1.4,
+      "value": 3.891,
+      "chg_bp": -7.9,
       "series": [
-        4.015,
         4.015,
         4.074,
         4.05,
@@ -2547,7 +2546,8 @@
         4.073,
         4.023,
         3.984,
-        3.97
+        3.97,
+        3.891
       ]
     }
   ]
