@@ -1610,6 +1610,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBzS3FiOWdOckFqT3I3REQtX25TdjdYVlg3TjhrY1JsamI1di1HVHBBRGJyV2RlYVhERkZaSHdEUF9LSkdKMUxSMkxOSEUzR1oxSjNTdHl2V1UzV2FyaXNDc0t0V2VwajZhaU1UWEVRd3dBNy05VEwwVmxR?oc=5",
+        "headline": "The Fed moved from holds to hikes in 2026 under Kevin Warsh",
+        "summary": "",
+        "source": "qz.com",
+        "published": "12/10 04:36",
+        "published_ts": 1796844973.0,
+        "tag": "Fed",
+        "first_seen": 1796845530.325984
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWkJJZVZHT3NLVGk4SGlsRlYxU3dFQW8zY1UxRGQyVUgxTFhKQl9VNG9DS3VHVS1uYWxJX3ZxTGJJQ0g3eUlKWE5fdjZ0OU9hZzFWaEwtclBHSkJQdlJya21EbUJyS1ZNc2hIYXZ6WDUyMExUTFF1WE1SdjRsckR2UmstQ3RhUVJkZXBTWEhodHFCSGlxM0dQNzVtaEc4ZDJDYlE5WXJkMmduNXotZVRQWGk5VXc3dw?oc=5",
         "headline": "PGIM Absolute Return Bond Fund Q3 2026 Commentary",
         "summary": "",
@@ -1638,6 +1648,16 @@
         "published_ts": 1796840831.0,
         "tag": "Global",
         "first_seen": 1796841928.314375
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9FbGM3dXVGV0JHeHlQUlQ0U2ZFTk9BREhLdzhkdldTenZhNGUybHlrdnpxS0RDVExFSmozQTJXUEJYcXlnRHhFdC00Rzh5cDZITGpYSTVn?oc=5",
+        "headline": "WATCH LIVE: Fed Chair Kevin Warsh speaks after major interest rate decision",
+        "summary": "",
+        "source": "Fox News",
+        "published": "12/10 03:21",
+        "published_ts": 1796840501.0,
+        "tag": "Fed",
+        "first_seen": 1796845530.325984
       },
       {
         "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPY0J0OWRhQ2F1R3IwNkNuYUZrTTFRTXlCU2JNN0xtaG9KbnlrSUJ4TGJJZjk4SHltc0pyWW9lY3doSnY0c3VRdzZfOV8wZGZYemh2ei1kaGZnbTRhUEtUaUhHMkVBRmhiamhWcm9USlVnamtmRlhIeTdvRFpkNUtTRUdWRjI1VzdyWlZQQWVpQzJ4dzVDdldBU0MyRmRxemJrcFJzcnBKY3UwSF9HUWc?oc=5",
@@ -1988,26 +2008,6 @@
         "published_ts": 1796811840.0,
         "tag": "Global",
         "first_seen": 1796813139.0809405
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5XenFpbjVIZGJlZUowZWQ3aVJPa0Fwc1lzQUVjTFQ2U0Z4ZEpQSFB4Y2VIak5mM3B1VUt2ajU5NVhzWEhTbWZQZHRieGtvbHExSWlvQkRUM2xTMllVNFk3dGhVc0JmNVpmb2w0STF0SjNkUnRO?oc=5",
-        "headline": "[亞증시-종합] 일제히 하락…美 FOMC 결과 대기 |",
-        "summary": "",
-        "source": "연합인포맥스",
-        "published": "12/09 19:22",
-        "published_ts": 1796811747.0,
-        "tag": "JGB",
-        "first_seen": 1796836525.7135708
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOaWljSkhzVFVld0Z0Zkd6TTlHT211dmczQjdZZ1VjMldRZnJGeTZKNFZWTXdBVVlWQVd0bjJKRGhQSzM2dDZNOUdKZkIxWmNRMU81Q2h2bVhFcXpjX19HS2x3ejU5NTk2SmRJajl0TzhnMVJwaE9Yalg2MjhPaV8zMHBvNlFoeGROSENsb3R3?oc=5",
-        "headline": "Mizuho Financial Group Inc (MFG) 주식 움직였습니다 하락 3.70%에 12월9일: 핵심 원인 공개",
-        "summary": "",
-        "source": "TradingKey",
-        "published": "12/09 19:16",
-        "published_ts": 1796811360.0,
-        "tag": "JGB",
-        "first_seen": 1796844643.574544
       }
     ],
     "watchlist": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-10 04:31:13",
+  "updated_at": "2026-12-10 04:45:58",
   "yields": [
     {
       "label": "3년",
