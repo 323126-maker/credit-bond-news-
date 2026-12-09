@@ -1610,6 +1610,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUXdtVzFZbEdzQ1hvOU4yNlVkZDVQUUpLWnYyR21EV18xVUhGd2pBVWRxY2pfZ2Y0aFlLbFJjekxXUmRLWEFkaFlyVGlfZWRKNzFYUTU4cUM0UF9jbllKMmFyZ1UtblR6NDN6RWNweUM0TGYzaVpkeFR3M0l0SXNXbGJGdTRWZXBnZzdWNWxpZUxQZFFoS2RhX0ZrNC1lMFYtQmpaLVEydWJINVViVXI4YmRR?oc=5",
+        "headline": "Warsh risks Trump’s wrath with Fed poised for another rate hike",
+        "summary": "",
+        "source": "Politico",
+        "published": "12/09 19:00",
+        "published_ts": 1796810400.0,
+        "tag": "Fed",
+        "first_seen": 1796811330.0555913
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRUx3QTd5NnpjSmJKTTlxSmMxQmxDcFNTTkNZQ0ZXOUgzX2xueDdMNlNKVUhQQVgyVFN5al82VENzSUNBS211MUZDRzg5OEZuaVpJb3VmUjFXOGFCUWdXT0RoN05ndmRqQ2ZnQ01kdV9aeWpoRlZVTWVhekpPRkFBaGdraUt3NFgxX1hfS3ZSOHN0eVdhNGlpSnd0WGVjXzRfNFFNMXBEWTZGR09D?oc=5",
         "headline": "Tradeweb Government Bond Update – November 2026",
         "summary": "",
@@ -1638,6 +1648,16 @@
         "published_ts": 1796807160.0,
         "tag": "Fed",
         "first_seen": 1796807727.6148164
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVkpmcXlwb2RrUjJJRGo1emptMTR5R016T2lmelhkaEFFdDRIQ2Q3VlhPc1RFdEpleWVvRm1meU9MZWRkR004Q0xQQm1WNGxYR3JZLTRIdmxPcVkzdG1ya1ZVaWM0SFVfVHlDUWtyRHJUVHBydDVPRGdvZVgyVEg2dHh3?oc=5",
+        "headline": "Bonds steady after US Treasury comes to the rescue",
+        "summary": "",
+        "source": "DD News",
+        "published": "12/09 17:59",
+        "published_ts": 1796806745.0,
+        "tag": "JGB",
+        "first_seen": 1796811330.0555913
       },
       {
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0waVUyVDJCUGpIUmt0MGVyWkYyY0FWSnA4TERfckZUN0VxWVo2NTBpWDNoUV9FMGlma2p3Z3N4cWFaUUlyalA1VVBzQkNOa190ZFRyWVZGS2xVeXVJQ1VRa1Y3cFM5NXl3bEF1Ng?oc=5",
@@ -1988,26 +2008,6 @@
         "published_ts": 1796770350.0,
         "tag": "Global",
         "first_seen": 1796789729.4575067
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOc1hEYlROZXNSN3lsNlV4cEhyNmJtS0IwWXJmLWtreEZEVU1ZOTA5NFBhUmZCWTFtNHFZNng3bEtIZC1NbjZ6ZzJocnpWQzYtTHMxOWxIb1BOWDFncGhqRUNRWjE0dzBuSDJZLUFyVGF6Z0NtMTV6aDNYNUxISjZqa2VsTDlCOHMzQUtkcw?oc=5",
-        "headline": "US Stock Market today: Tech stocks rebound, Treasury yields top 5%",
-        "summary": "",
-        "source": "Beinsure",
-        "published": "12/09 07:33",
-        "published_ts": 1796769190.0,
-        "tag": "Fed",
-        "first_seen": 1796770843.7710824
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9PY09Hb29YY1IyVExVUmFXTFVpN25CV0tQVGNHX3d5RVlsUVRPSG1OU1ZueWxYN0VISkdLdy0tNTlnN3VtM1RObnRraVp1ZTNJdTBXclVpVjFWcHMzbWI1Y0I0aVJadGdTS2JV?oc=5",
-        "headline": "US stocks advance ahead of Fed decision",
-        "summary": "",
-        "source": "AFP.com",
-        "published": "12/09 07:10",
-        "published_ts": 1796767818.0,
-        "tag": "Fed",
-        "first_seen": 1796768128.4571555
       }
     ],
     "watchlist": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-09 19:01:13",
+  "updated_at": "2026-12-09 19:15:54",
   "yields": [
     {
       "label": "3년",
