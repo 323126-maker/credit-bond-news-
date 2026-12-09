@@ -1610,6 +1610,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPY0J0OWRhQ2F1R3IwNkNuYUZrTTFRTXlCU2JNN0xtaG9KbnlrSUJ4TGJJZjk4SHltc0pyWW9lY3doSnY0c3VRdzZfOV8wZGZYemh2ei1kaGZnbTRhUEtUaUhHMkVBRmhiamhWcm9USlVnamtmRlhIeTdvRFpkNUtTRUdWRjI1VzdyWlZQQWVpQzJ4dzVDdldBU0MyRmRxemJrcFJzcnBKY3UwSF9HUWc?oc=5",
+        "headline": "JPMorgan sees growing sense of urgency in M&A activity, CFO says",
+        "summary": "",
+        "source": "Reuters",
+        "published": "12/10 02:50",
+        "published_ts": 1796838616.0,
+        "tag": "Global",
+        "first_seen": 1796840132.6926708
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE16YmZybngwN0FoUVh4eVpjRDdYdldEeVVXMDFXUFUtWGlGY1pZcTVpQWNsbGplVjdJUS15QTBsY2VNN0Q3NUZPMkcxbjJEUVpOSm9RUDNrVTJEMXp5M1dBeHF6dmc3WXBTdmljdW1jMWg?oc=5",
         "headline": "Stocks diverge, dollar dips before Fed rate call",
         "summary": "",
@@ -1788,6 +1798,16 @@
         "published_ts": 1796821501.0,
         "tag": "Fed",
         "first_seen": 1796823035.069088
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1QRGpDdEpnbU1SSVFwQ3dCNTQyTG5VNFJFZkxibUktRzQzazR6RTQ2bV9rc0s4bUw4NWt2TUw3ODBIWlB3SDRjYUhYekF4Mi1lODZBdHVLRmhqVWZDSWg5VWhmSXU3TmdFQnA0Zw?oc=5",
+        "headline": "Australia bonds outperform on dovish RBA outlook, but bond returns offset by FX",
+        "summary": "",
+        "source": "www.sc.com",
+        "published": "12/09 21:22",
+        "published_ts": 1796818950.0,
+        "tag": "Global",
+        "first_seen": 1796840132.6926708
       },
       {
         "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeUpQdDlDTnkwVEpKa1YzbWV6alJOS1h6b2pUSU9PcG5XTTRnSzZFMTFoR0Rsb21lU3laN2FrQmQwSEJvQmFEYU1UZzRyeGM1b3JJSHd1R3FOdnFmYWI3S3ZWTlAtRHhKa1cyS1l5OGJLM05JSS1LWFl5NWVBNlBBSXNKZTFMRnlYSWhLczRTRGNHdzd6SU0wc1I0d0puMjNJZWc?oc=5",
@@ -1988,26 +2008,6 @@
         "published_ts": 1796808384.0,
         "tag": "Fed",
         "first_seen": 1796816725.3715863
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQdzRLRjdzVEVWTjdUcVFNN0R0U2lFenFzVXBEWV9uVmJyMC1zbUx1dS1HYXc4cUQxbXF2a2dXU01IeFJ1aXRMT0ZtWm9oRWxqNjA2ekVlcWFYVzdBV2swVHluLXZqZHU2TWJfRWFQUjhodEcyYVZ4RE52WlBwQld2TlkxQ2NEWW5CdDl2Q2lTZk5kMFB6azA3WVptX0Y2Z2pmdFdxYVZ1R2FTZE9DcWt2aHY4bzRnRUgxQmRpRDl3eDBpdDZSMjVuRmJjZ3RPR0d0aDhnZnJxU3R5bENrbDRCLVFwZzdBbjVJa1hKZHEzOTlfb2tEY0NSZDdDaXJfQnZjLU9PUy1GMm0wTzl4NVY1cA?oc=5",
-        "headline": "Trump Blames The Fed For A \"Dead\" Housing Market And Demands A \"Giant\" Rate Cut, Before His Own Fed Chair Kevin Warsh Is Expected To Raise Rates",
-        "summary": "",
-        "source": "24/7 Wall St.",
-        "published": "12/09 18:06",
-        "published_ts": 1796807160.0,
-        "tag": "Fed",
-        "first_seen": 1796807727.6148164
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVkpmcXlwb2RrUjJJRGo1emptMTR5R016T2lmelhkaEFFdDRIQ2Q3VlhPc1RFdEpleWVvRm1meU9MZWRkR004Q0xQQm1WNGxYR3JZLTRIdmxPcVkzdG1ya1ZVaWM0SFVfVHlDUWtyRHJUVHBydDVPRGdvZVgyVEg2dHh3?oc=5",
-        "headline": "Bonds steady after US Treasury comes to the rescue",
-        "summary": "",
-        "source": "DD News",
-        "published": "12/09 17:59",
-        "published_ts": 1796806745.0,
-        "tag": "JGB",
-        "first_seen": 1796811330.0555913
       }
     ],
     "watchlist": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-10 03:01:11",
+  "updated_at": "2026-12-10 03:15:52",
   "yields": [
     {
       "label": "3년",
