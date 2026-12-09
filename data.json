@@ -2,6 +2,26 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE40S3Izdlc5NGR6ZVVGZVMtdVd4NGdqbUJNTVJfZXJqVDg0d0laNkJXYXV6NWQwSXdNcnZmRFZvdlFxSmpjU1BsdUZDNkNUMm0xeVYxTzBQRmpqQ1FmRFhFZWN0TVJJZ0tXT2hvdHNoSTI?oc=5",
+        "headline": "라가르드 \"ECB 현재 유리한 위치\"…불확실성 속 유연성 강조",
+        "summary": "",
+        "source": "연합인포맥스",
+        "published": "12/09 23:15",
+        "published_ts": 1796825735.0,
+        "tag": null,
+        "first_seen": 1796826638.4015157
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBLUWJfN3JVSUdqN2VZTHRNZnQ4azRLMVljQlV0T0RXdE1DQWI3QW5zaFlGQlZKa2hVT2w5cWtHLVk4dlFvSnE3ckl4RXhqQVlabF9udFJlYWthWnhEMlRZSUhzQXBGUlB5c3FHZ1dDWDY?oc=5",
+        "headline": "달러-원, 뉴욕장서 1,320원 초반대 거래",
+        "summary": "",
+        "source": "연합인포맥스",
+        "published": "12/09 23:13",
+        "published_ts": 1796825624.0,
+        "tag": null,
+        "first_seen": 1796826638.4015157
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcktubk0xWjNtYmNJMVB5SkJmcmlyZXpNT0pVV0xHcEhKSW8xMFRlUkkwT2xROTdQUXViTldnOEhfaFBVbEFjOHBhZEtJdGZkekN6UDNKOHNoWERRYURPLVpnQUdXWVYwdXgtX1FsY2ROVTlfcFNkbGsyNThtUnNBYktmejZXdWFzZDNtZGRPWmpiLUVqTzVrZGFrWFN1bzVZSUFZTWpLZXk1T1N0cHo0SWZscWJXZnFtYWpDblNmMXBPN2M?oc=5",
         "headline": "급증하는 외국인 직접투자(FDI)부터 신용등급 상향 조정까지: 은행 전문가들은 베트남 경제가 내년에 11% 성장할 것으로 전망한다.",
         "summary": "",
@@ -380,26 +400,6 @@
         "published_ts": 1796773712.0,
         "tag": null,
         "first_seen": 1796774455.3054698
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNTM2YWVLSDFNUjNxZFl2dmhkY00yNDl3SkM4cG1MNlR6MlBzNUFTQkJscnVaQi1UbGhZQUhIWGppdk44RlVzNkxyMmUybmlINUhrQ3hWdmhveUVNaUFMMHJieWRlM0tBaEQwMXAzdnE5TlJ6OTZ6WDUyXzhGQUVoREVB?oc=5",
-        "headline": "[김대호 인물] 젠슨황 때문...엔비디아 신용등급 추락",
-        "summary": "",
-        "source": "글로벌이코노믹",
-        "published": "12/09 08:42",
-        "published_ts": 1796773348.0,
-        "tag": null,
-        "first_seen": 1796773525.9251933
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5MOE4zYUtQcVBTTmdzbzVKbDU4UGVBNnF4amFLTDVUUFo2aTd3ajhaRGxDbUZhb1VfMHBsU3cydzBrT0dNTHRkOGJoemo2OGlFSUlTUHY1eDBkUQ?oc=5",
-        "headline": "젠슨 황 스캔들 후폭풍, 엔비디아 신용등급 강등 위기",
-        "summary": "",
-        "source": "파이낸셜뉴스",
-        "published": "12/09 08:34",
-        "published_ts": 1796772870.0,
-        "tag": null,
-        "first_seen": 1796773525.9251933
       }
     ],
     "perpetual": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-09 23:15:53",
+  "updated_at": "2026-12-09 23:31:00",
   "yields": [
     {
       "label": "3년",
