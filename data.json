@@ -806,6 +806,16 @@
     ],
     "policy": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9mRFU3QmFjZDNmLURDbUFfdzBJaVhsVV9YQ29Zc3B5MXpzTGJ1NGVWRlgyQi1EVFNaYXhfanFhNTJrSENoRnJGZlVZcTRBenphTTFTb1pSUC12RlFmZWJCUHpWR3d0QUU?oc=5",
+        "headline": "신현송 총재 \"K자형 경제\"…물가 2% 확신까지 긴축 유지",
+        "summary": "",
+        "source": "자본시장뉴스",
+        "published": "12/09 13:32",
+        "published_ts": 1796790765.0,
+        "tag": null,
+        "first_seen": 1796791530.8718703
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBIc0tYWUgtcWE0T2pMNVNJWHo4RGR4ZDRoRTd3RDlyenBUQTg0R1piREFhVDNvQy04eUdoYjFCZU1NS3NobjNBWnd0VExIVmVsMUdXdnJyOXltNUNrZHNWNlFRVXZlMHc?oc=5",
         "headline": "연말 채권 ETF 만기 몰려…운용사 롤오버 자금 쟁탈",
         "summary": "",
@@ -1194,16 +1204,6 @@
         "published_ts": 1796600400.0,
         "tag": null,
         "first_seen": 1796654726.6300986
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5LZ3daYUxRbF9vV1Y2dEhkeHN6NmFtSE9wMWNUZVdwSDgwcUd4cGFfdGRzbXpKOGlsWjlIMVN2akVaNXRZeDZVQ0N6RUNMdHhXOHdBVGVxN0Jjd0JtbGk0dXpkbzJsYTFFa2hCeXZzVnI4S0RoQ2M00gF3QVVfeXFMTktnd1phTFFsX29XVjZ0SGR4c3o2YW1IT3AxY1RlV3BIODBxR3hwYV90ZHNteko4aWxaOUgxU3ZqRVo1dFl4NlVDQ3pFQ0x0eFc4d0FUZXE3QmN3Qm1saTR1emRvMmxhMUVraEJ5dnNWcjhLRGhDYzQ?oc=5",
-        "headline": "12월 FOMC, 금리 0.25%p 인상 유력",
-        "summary": "",
-        "source": "스트레이트뉴스",
-        "published": "12/07 08:39",
-        "published_ts": 1796600341.0,
-        "tag": null,
-        "first_seen": 1796605243.1735451
       }
     ],
     "politics": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-09 13:30:56",
+  "updated_at": "2026-12-09 13:46:04",
   "yields": [
     {
       "label": "3년",
