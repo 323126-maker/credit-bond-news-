@@ -806,6 +806,16 @@
     ],
     "policy": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBIOGxncG9qRFgxUEFzUVU4MFQwQ0h5X0MyVEtlNXRzOFlQdFpNSGlMTC1RSWlyN3RGUXFnZG1wZWxpTVB6aEpHRmx3bFFQUlVzbnIySndlVmVuYkJmc1dReNIBeEFVX3lxTE1KYzF1OUVIbmRENXpyR3hOYldWMjdXTVgtcE8zSmcxMVplcGZvS2liNXBrT2dTNlUtelZGYkVxdFdDT1hUZVRUeldnQTVkRWNHMWZJSkhGT1ZHNlhEWjdZT2RBOEJwUDU0VkdkRVpiZDNZREtlQk13Mg?oc=5",
+        "headline": "\"연준이 시장을 따라가는 형국\"…美 긴축 기조에도 시장금리 하락세 전망",
+        "summary": "",
+        "source": "뉴시스",
+        "published": "12/11 00:00",
+        "published_ts": 1796914800.0,
+        "tag": null,
+        "first_seen": 1796916640.0023878
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaEtjaEM1d3VVWlFzbUxjX0tvdHNwdW41NnJuVkx6blJtOVY4Mko1akp5U093aXk5VERCd3pEakxGVDRXUG85Y1RoVEZ1WFE1QjVIV0ZjcmxLRWtja2prVzIwakxzWngzblZpaHM5NGZHQkRFWWlrUlRuSFFmNnVTcA?oc=5",
         "headline": "[마켓인]금리 인상 끝난다는데…회사채 시장 낙관론의 불안한 전제",
         "summary": "",
@@ -1194,16 +1204,6 @@
         "published_ts": 1796702400.0,
         "tag": null,
         "first_seen": 1796703327.805842
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBZZ3FkcjBwNEdaN3JYbENUdmZHbjI0OHlQM2VXZ0RqaGt1RWcwYWVvdG9TcDhPRUFWRUJtcUNtMUZXcXlyWng4YTZtR1JfN2dsVk0waC1ZN1BuVXdRQWNxMnRlSkVRZ1ZfX1E?oc=5",
-        "headline": "채권｜증시 흔들리자 국채선물 강세…FOMC 앞둔 자본시장",
-        "summary": "",
-        "source": "OBC 뉴스",
-        "published": "12/08 11:18",
-        "published_ts": 1796696318.0,
-        "tag": null,
-        "first_seen": 1796722234.4065254
       }
     ],
     "politics": [
@@ -1610,6 +1610,26 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAwSnl6VFo3aWhEVUhWaVhHdDVlUk9LRURhM0dPRmlmNjJTMFIwMmIxOFBSTVNEcVdLSVhaT1BPM0tTUnV6QTFjck1lZmdaMDh6S0lPclgzSmlVQUQwRkFtMUxqOF9GZ1I2QmVZV3Bpd21qb0JwRzlIenJTdw?oc=5",
+        "headline": "Who Broke the Bond Market? The Answer Is Not Inflation",
+        "summary": "",
+        "source": "Securities.io",
+        "published": "12/11 00:23",
+        "published_ts": 1796916191.0,
+        "tag": "JGB",
+        "first_seen": 1796916640.0023878
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9YWG4xUXVlYnhPZ0gta0FKTUhhWDM4VlFENUl3dTlaejJNUDUtUmxLUnI5dnRIWVV6MVZrZC1rYlc0eDloOVFNa3JhbEk3ZGswdEdDVXZJcmZjRFdpcjlISjMySGp3S2t5bzZYdWlyRUdCMlY3aFNTcjlTY0k0d9IBgwFBVV95cUxONktVdDdBM2lhNUZMZW1KYUVVUjRvVVVkWHRWVVZxNHIwZ29IY1FuMlB3dmRmaWN2VjdaVk16dGZiRUNqR2VRajljODBFSzdiVU5rXzh3UTVnUTRqUGdDaXM0Ny1lLXp0c3BUcVp0SG1YM1hPVVQ5Szh6Vl9IZnQ4b1NCRQ?oc=5",
+        "headline": "Trump says Fed Chairman Warsh ‘doesn’t want to take on the board’",
+        "summary": "",
+        "source": "CNBC",
+        "published": "12/10 23:24",
+        "published_ts": 1796912678.0,
+        "tag": "Fed",
+        "first_seen": 1796916640.0023878
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMWhkdExhU2tteWxVLVVIMHgyZzEyQmJqb3BMUWFYNzY3NUFTaFpCZDlGeV9rRjY3S0NYNV93bWxCbUN3ZFA1M21MVThFWXB4Vi1YM2V6TTJqRzFnT2t4bzJjUFI2ZmFpd0lUcDNzMG9JcE5OYm9BVDdBanhDU2FIcUhjSHNvbjh4LTRHOFdDNXVZWWV3UUZRM0ZYUnJyMDhiMmNodVItOFhqcjZ0OUZ4WQ?oc=5",
         "headline": "Trump Says the Fed Is Doing \"Everything Possible to Kill\" the Economy",
         "summary": "",
@@ -1988,26 +2008,6 @@
         "published_ts": 1796887200.0,
         "tag": "Global",
         "first_seen": 1796912130.4935014
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5FZ29lV1QzSEUzVWF5TXlPTGRadG43SjBYSGZRSmUwSEpVVVVpR0tnV21JVDdEWkd2dGpDaE5kSkpfUHFRUXpwNjZHbGVKMkRUdnRSeUtBUlV4cWw00gFcQVVfeXFMTkVnb2VXVDNIRTNVYXlNeU9MZFp0bjdKMFhIZlFKZTBISlVVVWlHS2dXbUlUN0RaR3Z0akNoTmRKSl9QcVFRenA2NkdsZUoyRFR2dFJ5S0FSVXhxbDQ?oc=5",
-        "headline": "日 5년물 국채 응찰률 3.41배, 직전보다 낮아",
-        "summary": "",
-        "source": "토큰포스트",
-        "published": "12/10 16:16",
-        "published_ts": 1796886978.0,
-        "tag": "JGB",
-        "first_seen": 1796894130.7319944
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBLNVgyaHRCQTAzNV9hRk1aRS1LU01pSl9panV5bHNWOFVoSHFZYy1KWXFLS3JfOEtReWpEc3M3cnZLWmlBLUludExwQmV3cF9VZVJHWnFXT2VQQQ?oc=5",
-        "headline": "日, 기준금리 1.5%로 올린다…31년 만에 최고",
-        "summary": "",
-        "source": "파이낸셜뉴스",
-        "published": "12/10 16:09",
-        "published_ts": 1796886571.0,
-        "tag": "JGB",
-        "first_seen": 1796887835.207009
       }
     ],
     "watchlist": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-11 00:15:51",
+  "updated_at": "2026-12-11 00:31:03",
   "yields": [
     {
       "label": "3년",
