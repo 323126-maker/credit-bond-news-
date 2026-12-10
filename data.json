@@ -2,6 +2,26 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBGcXdkUTQyQXU2b2Zrb0VvYTZtY0JydWNGTEhKdm84MWZucVNPZzdpVVZkRmpiY0hlM3A5bE0zSEQ4VE0xc2FpVlNqV3RnVEZGSTFEb1Zrc0pBOUpoYm14cG5JMUFBZWx6R01FVGxTMk1qZw?oc=5",
+        "headline": "[노현우의 채권분석] 델타가 작아 보일 때…BIS도 인정한 채권 매력",
+        "summary": "",
+        "source": "KB Think",
+        "published": "12/11 08:03",
+        "published_ts": 1796943817.0,
+        "tag": null,
+        "first_seen": 1796944526.9906573
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE40Wmc1cWlwcDFIT2J6SkoybjVqRlAtLWV4NHNZRnpIMFNYdzZ3SDU3QUxmTVluR0FPcmtaNGhtV2lZX2c3YWpZdkZHZWRHX0RDQlpzdF9hdnJnWFNjR001SF9XX091MXo0bVdOTG9MR3pFSkE?oc=5",
+        "headline": "칼라일 크레딧 인컴 펀드, 11월 말 보통주 NAV 주당 2.61달러 공시",
+        "summary": "",
+        "source": "데이터투자",
+        "published": "12/11 08:02",
+        "published_ts": 1796943734.0,
+        "tag": null,
+        "first_seen": 1796944526.9906573
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBldDBRS3Z6a01nY2FyYVVQQ2ZiRWNpcm5GM1RXbVBWbXNNS3ptOXZPWlJRYU1HdGs3RXRKbTRIRjFnUW5TVmdHMXZxbHRpTEkyOU5QSkxzQnJRUHhLcURIWWZYb2c4YVBydlZUU1hMb19wZw?oc=5",
         "headline": "[뉴욕채권] 증시 급락 속 플랫 지속…'10년-2년' 스프레드 2년來 최저",
         "summary": "",
@@ -380,26 +400,6 @@
         "published_ts": 1796851510.0,
         "tag": null,
         "first_seen": 1796852728.2914
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5EdXdJbE9YSmJkb0d6dVJSV3p3cU9nSTVwRU1CRmNCeFNHRm53eWVBLUpCeExWSjMyd2VIcUpCUXZUWTFzWTluWkh5TUFELW1TbnpJdjdhY0QtV1hmbE12SnVyNUxfRG5yS3NJTldaVVpTdw?oc=5",
-        "headline": "[뉴욕채권] 불 플랫…점도표에 놀란 뒤 워시 발언·성장 우려에 강세",
-        "summary": "",
-        "source": "KB Think",
-        "published": "12/10 06:23",
-        "published_ts": 1796851416.0,
-        "tag": null,
-        "first_seen": 1796852728.2914
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB4YUN2akRZVVpOOWp2Z2sycEJjdEhDQk13SXBzMVNYNm9MZWI1TGFoQmlnX3NnYlIwZ3JBVG84MFNvVEI3X3BkWXkwcC1SUkQ5T3ptXzUybEZuTnJhdW4zak1VVFhCTWtz?oc=5",
-        "headline": "내년 금리, 전쟁 아닌 빚이 정한다",
-        "summary": "",
-        "source": "한경매거진",
-        "published": "12/10 06:00",
-        "published_ts": 1796850000.0,
-        "tag": null,
-        "first_seen": 1796868927.8459568
       }
     ],
     "perpetual": [
@@ -1610,6 +1610,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5nb2l6eF9SVG1tb2ZpWXlWMnZxbDRkRW5MNzdhTmpOQjRRMWp5SmNvSzAwekdKQlRyUEZvYzRfeXdzYVhyTzk2ME1HdjktZTFxa20yV1YyU0hqa3VmNkpGdW9zOUtySU83UzVGc0JBeEt1LTExWEVodUNDZ3M?oc=5",
+        "headline": "데일리 파이낸셜 브렉퍼스트 2026년 12월 10일: 연준, 기준금리 4.00%~4.25%로 인상… 중국은 완화 시사, 신화통신 보도",
+        "summary": "",
+        "source": "www.tmgm.com",
+        "published": "12/11 08:05",
+        "published_ts": 1796943901.0,
+        "tag": "JGB",
+        "first_seen": 1796944526.9906573
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbFpJSXA2eFhyMC10cmxfY0VSNzZ4VXh6OUhWRW95OWZmaF9ZSjdQTFdxci1obE91emJsdDc2Njl2ZFNGRGVEWWQ0OWk0NkhSQURUWjVwTElGMWNZT1RhV1EwR3NRbndjcGRPNmx3NExKQXpNTXJmaGgtaUxTbE5mNG9icFJGSEZQVW4xYTdqbVN4bmc2U3J4MkdCLU1kVTdDT2ZlTzZmaVNoSVlMdEI1RUpFQjJsUQ?oc=5",
         "headline": "Jim Cramer Says Wall Street Keeps Underestimating Fed Chair Kevin Warsh",
         "summary": "",
@@ -1618,6 +1628,16 @@
         "published_ts": 1796940420.0,
         "tag": "Fed",
         "first_seen": 1796940927.53023
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNa2IyenFCdF8wbmJyc0o0TlBjQXo2U2ZaZFhPSkRiZnFtVUdHcGUwQXh1Rjh1d2MycjRFdTdjTWZoTjlEZFRyMHA3OXhJcFFpMUtNWlJpX1hhTDlDR3E1cUxrSWhJSEV2V0NVODd5dnVDMXBydjVQRDBmY29UR2lyRzFXZkhJNnhxeDhITFNaMVRtUDZGUFhCQkVINzlOdw?oc=5",
+        "headline": "'Not easy for Kevin': Trump takes shots at Federal Reserve, Chair Warsh for raising interest rates",
+        "summary": "",
+        "source": "Spectrum News",
+        "published": "12/11 07:02",
+        "published_ts": 1796940120.0,
+        "tag": "Fed",
+        "first_seen": 1796944526.9906573
       },
       {
         "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVEVpbUdSbkcya2Q2elVsbUJJeGpLSVAwU2h0NXdobWtuUy0xbWx4U3VJbmdWN2c4cjZDYi1nSlpwVEVpaFZTOUZ2OU1YbTQybFlZbVR2LW1vM3AzUWl2REs3Z1V4ei1mT29EeWJZM0hCcVlpalJnZzA3RTlJdmVWUzRkMElmUC1Ta1RMemxUUWFvb3dOYkpiaXB1UkhMeVRvbFhn?oc=5",
@@ -1988,26 +2008,6 @@
         "published_ts": 1796898960.0,
         "tag": "Fed",
         "first_seen": 1796900452.6608384
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1qTF9iTWhVRGtYQWYwc0VyeHFCOUZqdTRlTzlCZmVBYU1qZGdhbU1sVkZKdXZHVE5WNmljb1hDRFhXMUt0VVJBUUQ1dGdsanRVOENqbHZmMjM5UQ?oc=5",
-        "headline": "Inflation outlook worsens after Fed hike as Gundlach flags loan default risk",
-        "summary": "",
-        "source": "www.tokenpost.com",
-        "published": "12/10 19:21",
-        "published_ts": 1796898067.0,
-        "tag": "Strategist",
-        "first_seen": 1796899529.4165423
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8yZXdkdHAzZUlWWFFySDg1bU5tR2VXY1d0SW5VeUEtXzlhOHN5ZGw5SWNNQ3dSOW1rc0FDRDJ2dUpLYS1FZW43dElmUnNoWVlNTy1UWktpXzZtSDJvM2JvY9IBZkFVX3lxTE1waUViNW0zcVZDN3hLNVplaGxVTmhPcTJzMkZpWkR5czF6ZHItMEpsVlN4dFYyU1Q4YjBKLVBMcnU0ZHhtSDdBXzYwYUlQaUY0TENZT2lWUkZ2MGhRNFN6VGlzUGxBdw?oc=5",
-        "headline": "연준 금리 인상에도 물가 전망 악화…저신용 대출 부도 우려",
-        "summary": "",
-        "source": "토큰포스트",
-        "published": "12/10 19:11",
-        "published_ts": 1796897515.0,
-        "tag": "Strategist",
-        "first_seen": 1796897726.80536
       }
     ],
     "watchlist": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-11 08:01:19",
+  "updated_at": "2026-12-11 08:15:50",
   "yields": [
     {
       "label": "3년",
