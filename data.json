@@ -1208,6 +1208,16 @@
     ],
     "politics": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6RURIczlnWjBwYzN2NzVDZzRsRjQ1ZHBTS0VTT1hoTnBmbmw4dnhkQ2lic1AzRmtyTzUyQzJ2SW5Rb2dJWW8yc0R5THk5WHJNMkE1Q1NBdEhEZ03SAWBBVV95cUxQVXFaSkZhLXdXbmo3VHpBNDNhWFVHS0l1LTB4cEVEZXhNZk9HZUFwQ196NjlId1BfMGxHWG9uMTVGLVhzbmdfQ1lJM2kwUF9sQ05sR2VlZkRWN2t5SGFJNFY?oc=5",
+        "headline": "靑, '오전 7시부터 오후 7시까지 초등돌봄' 논의…내년 시범운영",
+        "summary": "",
+        "source": "연합뉴스",
+        "published": "12/10 16:24",
+        "published_ts": 1796887465.0,
+        "tag": null,
+        "first_seen": 1796888732.792453
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPaGx0TkdnajdkRWR6TGFDTEktVXRJdW1YYzdyZzJWTVBSSGRDLTd1TEZFSkU3WHRBZEl1RW9LU1VXVmxBc19Cekx5ZHZHNXpGNlpvWS02ekxZUEdhSWlpYnhkcndxN1lQMjBpSDk2LWczMmRwSC1wbXNRZHZsZ0MyLQ?oc=5",
         "headline": "李, 영유아 보육 재정 효율화 주문…초등 돌봄 ‘7 to 7’ 시범사업 추진",
         "summary": "",
@@ -1596,16 +1606,6 @@
         "published_ts": 1796184301.0,
         "tag": null,
         "first_seen": 1796184926.3755279
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9pa0NZMkV1NHBrRGxTOGZHVlNfSzh1RS1EQ1ZiYjVKOVl2VE96bkJzWmFYb1FINUlDX3g2TWE4RU56b3ZjLXBHZGQ1RkdnX1ZUeFpRVl9mb2NXb3djdzQyekpxaERIX0tHdTc5czZn?oc=5",
-        "headline": "이 대통령, 대구경북신공항 해법 모색…관계기관 공동 대응 추진",
-        "summary": "",
-        "source": "뉴스후플러스",
-        "published": "12/02 12:00",
-        "published_ts": 1796180400.0,
-        "tag": null,
-        "first_seen": 1796244327.7833345
       }
     ],
     "global_bond": [
@@ -1940,6 +1940,16 @@
         "first_seen": 1796868044.4938948
       },
       {
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1iOFRhM3pRelpVbFNFUDRfWEJYd0xaamFJSWhvNUtVNU5jR2lUQ0xSbGc0NjNXdlp6ZWRDMmItZDAwNXZWMEdMaWd2WXJTMXJ2c2ZWY3hoLUtCeTZFbTExQ2p1aVFpcVUxZ2NuUkg1enc?oc=5",
+        "headline": "美연준, 기준금리 4%대로 인상…내년 두 차례 더 시사",
+        "summary": "",
+        "source": "신아일보",
+        "published": "12/10 08:23",
+        "published_ts": 1796858636.0,
+        "tag": "Fed",
+        "first_seen": 1796888732.792453
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSWlwQ1ViZVlnQzZGU0tTeHBMS2ZtZURKRFFUY3psQ0JfckdQakoydFRDM0pDZFdRVkE2SmpmMlR6R01odG5RRS14LUdfVnIyTV9jVVQ0VWhuYWF4dmdGdkRMSENUOHVVUnQwY19NRm5hVUgxQlFlWkgyTUFjODFxN01IOTZWSEdUOGhMMEhvM08wakpVTGd2ZnVkVW5RekJfSjBDU2xRdndUUldx?oc=5",
         "headline": "로이터 설문, 일본은행 12월 금리 1.5% 인상 전망 - 뉴스 및 통계",
         "summary": "",
@@ -1998,16 +2008,6 @@
         "published_ts": 1796855100.0,
         "tag": "Global",
         "first_seen": 1796856328.3877332
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYm1zeERaeTgxcy1oSkRKMVhxRGlVYlBiOFVJZUpuM2VzWWRreW9xZnc2VUpudnExUHpRV2lrd3cwNHUzZUdfaUdmai1qMkNSS2dDTDdTRkR5M0RfcUR1UGdnNDA1X05IVm1zWnVRYVhzSDdic2htVVlYSWlRaE9PdFVTdDVFWU9PVU5pVVl0Uk51bk5zXzg3ajNmaw?oc=5",
-        "headline": "VIEW Fed unanimously raises rates; Treasury yields pull back",
-        "summary": "",
-        "source": "Reuters",
-        "published": "12/10 07:21",
-        "published_ts": 1796854905.0,
-        "tag": "Fed",
-        "first_seen": 1796860845.5622482
       }
     ],
     "watchlist": [
@@ -2413,14 +2413,13 @@
       }
     ]
   },
-  "updated_at": "2026-12-10 16:30:58",
+  "updated_at": "2026-12-10 16:45:56",
   "yields": [
     {
       "label": "3년",
-      "value": 3.64,
-      "chg_bp": -4.2,
+      "value": 3.628,
+      "chg_bp": -1.2,
       "series": [
-        3.729,
         3.759,
         3.743,
         3.725,
@@ -2439,15 +2438,15 @@
         3.741,
         3.704,
         3.682,
-        3.64
+        3.64,
+        3.628
       ]
     },
     {
       "label": "5년",
-      "value": 3.663,
-      "chg_bp": -6.7,
+      "value": 3.682,
+      "chg_bp": 1.9,
       "series": [
-        3.803,
         3.841,
         3.83,
         3.825,
@@ -2466,15 +2465,15 @@
         3.816,
         3.778,
         3.73,
-        3.663
+        3.663,
+        3.682
       ]
     },
     {
       "label": "10년",
-      "value": 3.776,
-      "chg_bp": -6.7,
+      "value": 3.73,
+      "chg_bp": -4.6,
       "series": [
-        3.937,
         4.001,
         3.981,
         3.966,
@@ -2493,15 +2492,15 @@
         3.929,
         3.878,
         3.843,
-        3.776
+        3.776,
+        3.73
       ]
     },
     {
       "label": "20년",
-      "value": 3.915,
-      "chg_bp": -8.0,
+      "value": 3.919,
+      "chg_bp": 0.4,
       "series": [
-        4.045,
         4.104,
         4.077,
         4.083,
@@ -2520,15 +2519,15 @@
         4.057,
         4.01,
         3.995,
-        3.915
+        3.915,
+        3.919
       ]
     },
     {
       "label": "30년",
       "value": 3.891,
-      "chg_bp": -7.9,
+      "chg_bp": 0.0,
       "series": [
-        4.015,
         4.074,
         4.05,
         4.055,
@@ -2547,6 +2546,7 @@
         4.023,
         3.984,
         3.97,
+        3.891,
         3.891
       ]
     }
