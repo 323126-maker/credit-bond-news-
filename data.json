@@ -2,6 +2,26 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9rbEZvNnctdG8zWTh6OVpkNmV5VVA0Q0ltTFJYakRleWliMGFjeVR5VTNHUFFidUtHVTR6Wi1Ga0ZGMzA1Z21zN1lrSHV6WmlrQ2xhcVhZejB3MFlGS0FDcUtFWkVRSXp1QWc?oc=5",
+        "headline": "기준금리 인상에도 장기채 금리 하락···개인, 11월 채권 3.2조 순매수",
+        "summary": "",
+        "source": "서울파이낸스",
+        "published": "12/10 13:55",
+        "published_ts": 1796878555.0,
+        "tag": null,
+        "first_seen": 1796878844.5404587
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Bb3pLcm9oWElrLUxRbnJ6STBhU2tvQTBwcVIyMW1zUWdyeV9HRWJmaFRCVDJvb0wxSWZPVS1QUVFvdy1pdDd2NGRhNlVSUXlBOTRxV3RKLUdEbV90OHEtRXkzdWR1UEJadW1j?oc=5",
+        "headline": "단기로 몰린 돈…18년 만에 여전채·회사채 금리 역전",
+        "summary": "",
+        "source": "한국신용신문",
+        "published": "12/10 13:40",
+        "published_ts": 1796877600.0,
+        "tag": null,
+        "first_seen": 1796878844.5404587
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE01bjVQMGdNdmFmUU4xOHZTckJsMFktajU3MC0wV0RkV0hIcm9UR0dVM1c4N1VzelJxUDF2b3dUOEw1VFRJck9JcktTVng2bjQ?oc=5",
         "headline": "美·韓 기준금리 더 오른다는데…채권시장은 금리 하락에 무게",
         "summary": "",
@@ -380,29 +400,29 @@
         "published_ts": 1796800628.0,
         "tag": null,
         "first_seen": 1796802325.2351038
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1UV2FOOEJDYy1MR2o5a2FObUx3UTRkVDg2RUhBWFhYSFVYRGlyRE1mUnk1WDNhS2RWQ2o3OVpHVWhVOEhNRkJFUlFSWHVpeGItSk1JRlQ2S2pidUZRWXdDQXVUSUx3QURyVEg4cUZDeF9HVU9oeVdJ0gF3QVVfeXFMTVRXYU44QkNjLUxHajlrYU5tTHdRNGRUODZFSEFYWFhIVVhEaXJETWZSeTVYM2FLZFZDajc5WkdVaFU4SE1GQkVSUVJYdWl4Yi1KTUlGVDZLamJ1RlFZd0NBdVRJTHdBRHJUSDhxRkN4X0dVT2h5V0k?oc=5",
-        "headline": "AI 호황에도 ‘신용 양극화’…고금리에 기업·금융사 조달 부담",
-        "summary": "",
-        "source": "핀포인트뉴스",
-        "published": "12/09 16:15",
-        "published_ts": 1796800529.0,
-        "tag": null,
-        "first_seen": 1796805930.4921708
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBNUlBvcWozTWtLaEwtbHVvSnA1X19pTDIzMFVGbXkyS3BDNDF5WldsZmVXYXV6eHZJRFVMWk5rM3E3X1dncXhqYkEtcDdYczRZalZXc0kycll3UQ?oc=5",
-        "headline": "철강·석화 운영자금도 ESG채권으로…전환채권 새 돈줄 부상 [fn마켓워치]",
-        "summary": "",
-        "source": "파이낸셜뉴스",
-        "published": "12/09 15:42",
-        "published_ts": 1796798549.0,
-        "tag": null,
-        "first_seen": 1796836525.7135708
       }
     ],
     "perpetual": [
+      {
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE05YXRkdFhmenROQ0VtZ1BYV2hTTXZEVFFXYVFrUEVvaXNDTEM1TVY4RlpORGR1NVpSMXNZX1lzQko4MjY5N1FpMXZOYUpfanA2ZGx3QXdfbmJlajZqWHF3ZHE1c01keG1KZVdOR1I3X00?oc=5",
+        "headline": "이마트, 1조원 규모 신종자본증권 발행 결정",
+        "summary": "",
+        "source": "데이터투자",
+        "published": "12/10 13:43",
+        "published_ts": 1796877825.0,
+        "tag": null,
+        "first_seen": 1796878844.5404587
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBkQTh6cFNab3U4Q3F6S1hYXzI2aXZFODQ2YXhsNEtGSk5zM3lKOS1tZjBoZTdrNkhsVDc3T1BsWG4taDNYdlpiRloxVDM5UFZGUjV6QjlHaXJmanNRRHhBaFE0dm5XZ0xwdkV4Z29iOGNMS2_SAXdBVV95cUxNa3ZVdTBHYjVyLVVJN09UNmNjeTlfZjVKRW84RkhlWGV5Nm9VQTBCVDBJRlFKUmpZbFM3QW9ER1RoTTJZWFJ0NFF0TU5uTVZ2NWU2aDFXZ2tOOHAzMmt0RnU2UDhqUFBqSHdOR0tMOGh1NkZ0UjlZWQ?oc=5",
+        "headline": "우리금융 품에 안긴 ABL생명…홀로서기 위한 자본확충 시험대",
+        "summary": "",
+        "source": "뉴스프리존",
+        "published": "12/10 13:42",
+        "published_ts": 1796877737.0,
+        "tag": null,
+        "first_seen": 1796878844.5404587
+      },
       {
         "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1ndlB4SHo1Ry1RcjIxdnctRXY4VmlORndzSENUMGNSSnlUYWcyamJfLVVBYUhoMVQ5MmpIbFRJT3FJd3BYaWJIRGhtTQ?oc=5",
         "headline": "소프트뱅크그룹 5%대 급등 마감 채권 및 신용 리스크 뉴스 속 강세",
@@ -782,29 +802,19 @@
         "published_ts": 1796698800.0,
         "tag": null,
         "first_seen": 1796699728.4761689
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE92d0tFQVRkc0l1RTNYWWsySlp0emZndG5lRG1mRm9LXzBPMFBrdURBTEZ0SXNkZVdRa2hSOUZ1RmVyelR6TUNxbVJhY3kzbVY1S2oxeVEySVFhZ9IBWEFVX3lxTE1Fcm9CWEJNQ0VXTHpia3FxS2p0Z2x2eTdOaHA3NUZiQldLVzBqbTRCMmJHTTFxZkllc3EzUTgwMHEtc19hUmVHX3F2RHpvRnRYWjUwVDlzb28?oc=5",
-        "headline": "금감원, 보험사 부채·리스크 공시 확대",
-        "summary": "",
-        "source": "아주경제",
-        "published": "12/08 12:00",
-        "published_ts": 1796698800.0,
-        "tag": null,
-        "first_seen": 1796699728.4761689
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE42aWRiMHJGb3VfdVUzaW5wOVVrTmNYeFJKV2NOOGI3MEl1OGpzdWNsb0l0cmJlOW1fcEozY3d4RUJJVGl4ck1SWlZiVWtkRlhwUGd0Vm82STF5YnEzRE01Tmd0dkMxajVES0dZcg?oc=5",
-        "headline": "HD현대, 계열사에 5,000억 원 채무보증…신종자본증권 자금보충",
-        "summary": "",
-        "source": "파이낸스투데이",
-        "published": "12/08 11:41",
-        "published_ts": 1796697698.0,
-        "tag": null,
-        "first_seen": 1796698845.0816832
       }
     ],
     "policy": [
+      {
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9rbEZvNnctdG8zWTh6OVpkNmV5VVA0Q0ltTFJYakRleWliMGFjeVR5VTNHUFFidUtHVTR6Wi1Ga0ZGMzA1Z21zN1lrSHV6WmlrQ2xhcVhZejB3MFlGS0FDcUtFWkVRSXp1QWc?oc=5",
+        "headline": "기준금리 인상에도 장기채 금리 하락···개인, 11월 채권 3.2조 순매수",
+        "summary": "",
+        "source": "서울파이낸스",
+        "published": "12/10 13:55",
+        "published_ts": 1796878555.0,
+        "tag": null,
+        "first_seen": 1796878844.5404587
+      },
       {
         "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE01bjVQMGdNdmFmUU4xOHZTckJsMFktajU3MC0wV0RkV0hIcm9UR0dVM1c4N1VzelJxUDF2b3dUOEw1VFRJck9JcktTVng2bjQ?oc=5",
         "headline": "美·韓 기준금리 더 오른다는데…채권시장은 금리 하락에 무게",
@@ -1194,16 +1204,6 @@
         "published_ts": 1796690662.0,
         "tag": null,
         "first_seen": 1796783445.2544544
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOalJHOTBVWjZqaTRabl9jMTFsVC1RV2M1S2l5WWhHamFhWTUwekR2Q0N1Z25oSzB5OGNYTnhacTJUbFhISXpfQnlORnNsdzBIalpJVG41MDFXXzdmdEItOTVqTW9INnlNckRySEE4UEROSWhsTC1pN1RYUXB3QTdEcFZuMEgwcUxr0gGcAUFVX3lxTFBPSzZ5LXpIZlFMOXVQTk1wUC1iUTFTMmQwSXhHV0l3NUhuVC0tdUJiTkxIcmRpRkRPckZOUU55WkxHUG5nd0Z1X19Ma2JqYzNYQzAtaFJDRjdaWXl6aUxsYzN0azRWSHBaLVZhWnczdVV6RG83Y2hTVGtrY0lSc1dtT0p0a2pKcHBXblR5MDRra19VdGJuSUxwbFhtcg?oc=5",
-        "headline": "美 금리 인상 확률 94%...채권 투자 어떻게 해야 될까",
-        "summary": "",
-        "source": "Chosunbiz",
-        "published": "12/08 08:56",
-        "published_ts": 1796687760.0,
-        "tag": null,
-        "first_seen": 1796688051.1926816
       }
     ],
     "politics": [
@@ -1610,6 +1610,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9sMTJueU90T3g2X2JDUUE5YVJpY2p0eTd5dG92QkdnTnZmR0Njc0tMTGVfb0oxVnczR0xBY3RQdkVDTHR6TVZCS0RibTI0NXRGYXhHc3pBMzRCZ2dtX3RncmlZQ2tZdVNG0gFuQVVfeXFMTmhHZWI4VGJpelVGNUVEbFJoUk5yRUNCLXIzWHh6bVRFYVVEVlVxQmEwSEMxbVhPNmhMeThwVnBpSG04NHVTTjZrc2FxTW9uTTAzSHBKeVhoVm5EblFMbVJVYnY4c0ZYRWlZV3k4OUE?oc=5",
+        "headline": "美 금리인상 재개, 내년 또 올린다…글로벌 긴축 '경고등'",
+        "summary": "",
+        "source": "머니투데이",
+        "published": "12/10 13:42",
+        "published_ts": 1796877746.0,
+        "tag": "JGB",
+        "first_seen": 1796878844.5404587
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNMTZ1anJad1pUZVg1Y1hfNEZ6TjFNbzRiNnZwN2J6cUZSY0Z5NW1ZTjAtSmd4OGw5N2s4c1JRMmpqdTJfcVV3a2Izank4MWo0SS1oc1lDZWlHMnBNTzRpaXFLbHRWaDZ4djRTVGstcXBNQ2xzVTUzQ1ZiN01xQ0I0cnJyMWdQcHp4YmtZeDZkaUdQNXZoS1ZUSU5INUdUMGN1VXdKQmY2eVVZX0NEdDczcXZRd1dWZE1MMVRLNkJjNHhLVWpUWkR5bzZZdWJSUERqYW9wUjFUOTlWZTNKZGU0VjFFc25VVW15RDltczN4SXFGNk94bUk1dGp1ZW5GWXZTZk1uakVZcUx5X0VaOXF3cmdRWnhQV2dXT21Gc3FQeG5JbUl3RlVMNkVteEJTTW5CVHdiajVld19jZl9TaUE?oc=5",
         "headline": "엔화, 7월 이후 최저치로 추락…미 달러당 161엔 돌파",
         "summary": "",
@@ -1890,6 +1900,16 @@
         "first_seen": 1796868044.4938948
       },
       {
+        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE12MUlaNkp1R19GVG5vZmF2RGpLWk81RmRyYlF3RDF3UnJwczlQWjBYbVZydUIxQ2xPdjd4ajFlZnpZcDY2bjRzdnRNT1d1Y0pLcGhLbU0zS25mbWVWWFUyeWpzY3FGc0FrZC1KZlJCcGo1TlFpaDVjZQ?oc=5",
+        "headline": "The Fed’s Warsh has his say — and it’s not what Trump wants",
+        "summary": "",
+        "source": "AP News",
+        "published": "12/10 06:59",
+        "published_ts": 1796853540.0,
+        "tag": "Fed",
+        "first_seen": 1796878844.5404587
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNR1BKcDktNU5UZExiWmJPM3Axbi1UOFduMjRURG10TXY4MXVSeTdTQ1QtRUVYSkJzTEhmMlBZeFhyLUN5OXROUGF6WUZhMENSOGszY0JjOTl5TzVhNDZrNFJkZDRlZVJfbk1HYlRhNjNaMG5VSGdIcnpNMlN0aEppdVA4SXJtR3FmVTZMZk1DRk45Vmd5dklzSllCcw?oc=5",
         "headline": "US stocks end near flat after rollercoaster sparked by latest Fed rate hike",
         "summary": "",
@@ -1988,29 +2008,19 @@
         "published_ts": 1796850120.0,
         "tag": "Fed",
         "first_seen": 1796850926.9076357
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5XcnpRejI4WkJPc2h2RzVIUGdjc1pqRXRxbkc3bGFNM0ZaLWRvcVRlY1F1cTQ4bnF6MW8td3Z2RTBqTmxXS1Npd2I0WVdnWTNkWkxZV1hRX3g?oc=5",
-        "headline": "Nvidia's Shares Nearly Halve; Big Tech Corporate Bonds Flash 'Warning Signs'... S&P 500's Resilience Is an 'Illusion'",
-        "summary": "",
-        "source": "파이낸셜뉴스",
-        "published": "12/10 05:57",
-        "published_ts": 1796849838.0,
-        "tag": "Global",
-        "first_seen": 1796851836.9336598
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNNzlRMl85U3dWRGFQWDFKS2VFRVlBTTlWaVdwRFBWaklMQThPSDdYdVNKY3pLOTMxV1RieEJHWWhkRmlQX3VSUGlsWHhkdlVJWWtXRHBsVlFCUnIyb0NjT3FFWHNTMmRCNEw0djNIVzc4SjAwTWhLcnlzeXd2WnFoRmNoZHdiVFNaQVRCeDVpTVZoTGMydEVTcmFDeEVSemYySHNXbnVrQmE0UUFncm5YMk44ZnNTaHZjR0lNNnhfME5uVlF4bzBwT3FrVC0yeGxrY2VqdXFwUTBIZw?oc=5",
-        "headline": "Core Natural Resources sell-off creates attractive entry point, UBS says",
-        "summary": "",
-        "source": "Proactive financial news",
-        "published": "12/10 05:37",
-        "published_ts": 1796848620.0,
-        "tag": "Global",
-        "first_seen": 1796849131.6223404
       }
     ],
     "watchlist": [
+      {
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBkQTh6cFNab3U4Q3F6S1hYXzI2aXZFODQ2YXhsNEtGSk5zM3lKOS1tZjBoZTdrNkhsVDc3T1BsWG4taDNYdlpiRloxVDM5UFZGUjV6QjlHaXJmanNRRHhBaFE0dm5XZ0xwdkV4Z29iOGNMS2_SAXdBVV95cUxNa3ZVdTBHYjVyLVVJN09UNmNjeTlfZjVKRW84RkhlWGV5Nm9VQTBCVDBJRlFKUmpZbFM3QW9ER1RoTTJZWFJ0NFF0TU5uTVZ2NWU2aDFXZ2tOOHAzMmt0RnU2UDhqUFBqSHdOR0tMOGh1NkZ0UjlZWQ?oc=5",
+        "headline": "우리금융 품에 안긴 ABL생명…홀로서기 위한 자본확충 시험대",
+        "summary": "",
+        "source": "뉴스프리존",
+        "published": "12/10 13:42",
+        "published_ts": 1796877737.0,
+        "tag": "우리지주",
+        "first_seen": 1796878844.5404587
+      },
       {
         "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5HMzN6X1FtVThlUWsyRE9Rd0lQZmRyOFpJbkNGS3dVTkxBaHBSUEZlemlUbExzeXU1blplRDdIVllCNFBMN2lCdFozZHZlNm45WEtRU2RCWU5tcmxzUDlEbXhKcVpWcDFLcXVUd1pyMA?oc=5",
         "headline": "[금융-라운지] 한화생명 / KB국민은행 / 신한은행 / 미래에셋증권 / Sh수협은행 / 우리은행",
@@ -2400,20 +2410,10 @@
         "published_ts": 1796632457.0,
         "tag": "신한지주",
         "first_seen": 1796633128.0888946
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBiemJJb2Z2YXVkdG1nb05QX3p1NWJSdHV5b25pcXVvSlcxVVlkX0RMb1pSdV83blYyYUE0M0RfQlBOdUdpZHJ6R1JPX0YwSkZuUmQyZV9MY0o5c3lfZjRXaGVfQndpVkpTaVdNaHdn0gFyQVVfeXFMT1NMbUZuX25HQ2FRRWxLX0lUTmlmWlFYTDVobnpsdGpPbHlxVHhCeEdvNWJ2Y3FFQ3NVdVBQQmxDRXdEMTV3aEtUNkdSVWd1OHhOWG1Nalk4TnIzTkFuelhKUy1kbUlkYUhEQzFwMmlzZW1n?oc=5",
-        "headline": "신한금융, 계열사 대여 반토막…신종자본증권 인수 3배↑",
-        "summary": "",
-        "source": "팝콘뉴스",
-        "published": "12/07 16:16",
-        "published_ts": 1796627790.0,
-        "tag": "신한지주",
-        "first_seen": 1796631327.3488953
       }
     ]
   },
-  "updated_at": "2026-12-10 13:45:51",
+  "updated_at": "2026-12-10 14:01:07",
   "yields": [
     {
       "label": "3년",
