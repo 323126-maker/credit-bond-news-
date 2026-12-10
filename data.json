@@ -1208,6 +1208,16 @@
     ],
     "politics": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBwaGt5Z2NhYXN2NHMweXQ5REx1Mm03dnNnMG83YzhKbzdlb1dvZGJYZGVyR0RrdlFXU2xiOFVkbEZ3VXhmeF9ZWjNvV01sNkg4UzBxTWxRV1VZRnlo?oc=5",
+        "headline": "[종합] 강주호 교총 회장 \"역대 정부 중 이재명 정부가 교육 가장 찬밥 대우\"",
+        "summary": "",
+        "source": "뉴스핌",
+        "published": "12/10 13:08",
+        "published_ts": 1796875680.0,
+        "tag": null,
+        "first_seen": 1796876129.066515
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNS19QdmozVUdPOFMyYmVDZUpLeDhLa183SU9Yd29VS2g5X2JrcVEtZDhpRHR2NUNvRTE1anlFVVMzdzZ3UG5OQWllazZoOHk5WXo3U2NnUzgtU2IzMGRFcDBtcXZxTWxjaDgtNEZQTFE2ZUk3Z3JDanc4YzJ0TnZ6VEhLQldyYklWYVZGM0p1cUZJWU0?oc=5",
         "headline": "올해 1~10월 나라살림 적자 14조원…국세 급증에 8년來 최소",
         "summary": "",
@@ -1596,16 +1606,6 @@
         "published_ts": 1796177022.0,
         "tag": null,
         "first_seen": 1796178633.838201
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1Galp2TW1ZRmVMQ3UzQ2kxTWJ1TXlBXzUtZm5NbDNiR2YzOEFDdDgyODQxSDkwVXZTcUlzbDdua1BRaTJ3cFZMUFF3UlZ3NnBRMWlWQ0NrbW5WelR3TmMydUFxRUplX2NWaGVKYnhSb29XSm5N?oc=5",
-        "headline": "[정선미의 돈터치] 호미질의 결실, 재정이 갉아먹을까 |",
-        "summary": "",
-        "source": "연합인포맥스",
-        "published": "12/02 10:37",
-        "published_ts": 1796175440.0,
-        "tag": null,
-        "first_seen": 1796180447.004944
       }
     ],
     "global_bond": [
@@ -1940,6 +1940,16 @@
         "first_seen": 1796851836.9336598
       },
       {
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNTJnLXA5T1NpTGF3X3lFTnJqT0RFdnVkQl9nMm9kUFI3MFM1UDNpcUZybzVvaVpOM05oWF9sQk9SVjdBWE55U3lmaUh1MFJpd0dlZThGdnpUR25JSkJtNFlsNGxxMzdJR0ZPTkp5RWpUWmdfRXkxRTQzYmRhclVBME51RTJBeHpPcjhTaFFhRTZjTmhz?oc=5",
+        "headline": "Fed Raises Interest Rates Despite Trump’s Call for a Cut",
+        "summary": "",
+        "source": "Time Magazine",
+        "published": "12/10 06:10",
+        "published_ts": 1796850608.0,
+        "tag": "Fed",
+        "first_seen": 1796876129.066515
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQlJvZER6RnpXOV85WWJ6YVdHNTNYbVZpUEIxNVphZ3dNR2xXbHpoWUhHcXAwWFhoc0RCMnNuYUk4OG9aM3VybTgxaUx6di1Gdjh0RldSZUZCWHFKMERZa1VNUXRRUmV1LTBTM3d6QUdlVlhsd1lSX3FFeUU2N1dHMk1xTE1ObGxhUmNXWEhQVS1MNkNwTXBSeGxaRHg?oc=5",
         "headline": "‘I heard about it from them’: Kevin Warsh says Fed governors shrugged off Trump’s email and voted 12-0 to hike",
         "summary": "",
@@ -1998,16 +2008,6 @@
         "published_ts": 1796847300.0,
         "tag": "Global",
         "first_seen": 1796853643.8405552
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE91SnpCc3JDQ2J1ek5kNlZqSDNyYWczbWY0ZVJoX2hyNFZDcHREbEZwNjM5REVfdzRoa3pYNXJ1cEhFQjN3d19HRVBzQjgydTR6NzA2YU43WGJSdGgtbFZnb3JEUzRSeG9mXzZybmt0QzcxZW9sVHpwZkJR?oc=5",
-        "headline": "How The Fed's Rate Decisions Move Mortgage Rates",
-        "summary": "",
-        "source": "Bankrate",
-        "published": "12/10 05:01",
-        "published_ts": 1796846505.0,
-        "tag": "Fed",
-        "first_seen": 1796851836.9336598
       }
     ],
     "watchlist": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-10 13:01:19",
+  "updated_at": "2026-12-10 13:15:51",
   "yields": [
     {
       "label": "3년",
