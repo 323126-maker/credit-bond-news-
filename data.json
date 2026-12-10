@@ -2,6 +2,16 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE82U0F3QzJOZGtjUGJQSTJ4eExZZjlHSjlDalI4NERrSHpDaXFwazZydlViTUJmdVczVjE0WDZaVllra3M4a0lyMmJkZk9Lc2dwRVRUMU1TM0xSX2PSAWBBVV95cUxNUWh5dGdOUFVDaUJJMGZRNXNSWVVhMlFBa3pEQWdXWW9YRWxNXzdYX2VRa3FRSmY0aWpwTF85bTNmcGtBSnU2RHpYSWloR09ISHRNQmhqZGVoaS10UE4xeGs?oc=5",
+        "headline": "우정사업본부, 3.2조 보유채 신탁 운용…위탁증권사 8곳 선정",
+        "summary": "",
+        "source": "연합뉴스",
+        "published": "12/10 16:14",
+        "published_ts": 1796886856.0,
+        "tag": null,
+        "first_seen": 1796887835.207009
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5zc1ZrbFZZaWdXY1BOSXU5OHJLbGRxd2l2VkpNa1NOcTUxMlZFN29RamZxR3JoOXU2NjI4ZGRwdGR0TjdSNzU5M0loLTl3dmw5YjQxdXFQa3lXYWluSDVFdtIBeEFVX3lxTE5GNTJhTTEzRjktbWNMWnQxNkR5Zk52OTZWSlEwa194b0oyT2JnUHVRdEhNS3BIZDVEbk9sTk4wc3hLWlV1YVZRYnJlZ0hsbGF1SVk1SDVYWWJ4R05nTEpxWWZkekxTS2gyOEg4UFBWTFA0WlhocVZ0ZQ?oc=5",
         "headline": "한기평, '회생 신청' 엔켐 신용등급 'D'로 강등",
         "summary": "",
@@ -390,16 +400,6 @@
         "published_ts": 1796805920.0,
         "tag": null,
         "first_seen": 1796820326.1136067
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1kM2hUSVYwX1BtRUhCVVJlaVQ1MDgzbkVhNl9DX0MyR0JDYWVRXy0wX2liSlRtckRobjVsMndIWHNZOUZBVTZ2a0Nxc1ZqTHNWMTVWTjA3NHRhdw?oc=5",
-        "headline": "미국 주식 하락세, 기업들 '돈 빌리기' 어려워질까?",
-        "summary": "",
-        "source": "네이버페이 머니스토리",
-        "published": "12/09 17:34",
-        "published_ts": 1796805272.0,
-        "tag": null,
-        "first_seen": 1796832929.317538
       }
     ],
     "perpetual": [
@@ -1610,6 +1610,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBLNVgyaHRCQTAzNV9hRk1aRS1LU01pSl9panV5bHNWOFVoSHFZYy1KWXFLS3JfOEtReWpEc3M3cnZLWmlBLUludExwQmV3cF9VZVJHWnFXT2VQQQ?oc=5",
+        "headline": "日, 기준금리 1.5%로 올린다…31년 만에 최고",
+        "summary": "",
+        "source": "파이낸셜뉴스",
+        "published": "12/10 16:09",
+        "published_ts": 1796886571.0,
+        "tag": "JGB",
+        "first_seen": 1796887835.207009
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBLQXN4cDQzTlZQRXVrMzBRY1pOR3ZLcnBYU1lRY3NZdWhCbC1oeWZOUTVudjZJX2ZNVzY4THNfc3lGWmdZN3ZRYVdUOWJmcHFrRlU3ZHZBWW9GQdIBWEFVX3lxTFBmY21QS0ViOU4wRmVSenM3NlJxaEd1S1BrcW9XM3VuR3l1RWF0VE9xazhQNE9sajBBcFFWVDRvb05LUk83b0xUTm9oZUJRSmR4a2JiRGIyOHA?oc=5",
         "headline": "美 금리 인상에 엔·달러 환율 4개월여 만에 최고…日 BOJ도 다음 주 금리 인상 전망",
         "summary": "",
@@ -1998,16 +2008,6 @@
         "published_ts": 1796854905.0,
         "tag": "Fed",
         "first_seen": 1796860845.5622482
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5uOFBmWklzRHVrc0lpdXAyY01UU2EwaHZtT0MtTUJ4bHhoSUJKRmw3YlkyazhhYmg2c19GbTk0cTFQN2xXOTNuOFhJcUZGT2lFeUx5VFBOVFVJazREVGxuZDlhalpvVlZuNUlpTEczSkFpdw?oc=5",
-        "headline": "[뉴욕 마켓 브리핑](10일)",
-        "summary": "",
-        "source": "KB Think",
-        "published": "12/10 07:20",
-        "published_ts": 1796854824.0,
-        "tag": "JGB",
-        "first_seen": 1796856328.3877332
       }
     ],
     "watchlist": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-10 16:15:48",
+  "updated_at": "2026-12-10 16:30:58",
   "yields": [
     {
       "label": "3년",
