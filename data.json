@@ -1610,6 +1610,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQaEp3YWUxbS1jTHNVMEZ0dzcwQVc1R0U1Q1lUazRLU3BJWGpMWWc3X0c5amNLWV9HZ0Jpajhjbk42RG9ta3JrMF9DazVoRmxIb2tDQmxOMHZLYmhlSmwtMzJVX1poUm9rU1ZsTFk2aVExTnBCdjF4Zkw2YmtTNTNfc0lMSjRTaDdYMlB0NkxwSEJyVzg?oc=5",
+        "headline": "Corning slides 7% amid broad market sell-off (GLW:NYSE)",
+        "summary": "",
+        "source": "Seeking Alpha",
+        "published": "12/11 03:13",
+        "published_ts": 1796926386.0,
+        "tag": "Global",
+        "first_seen": 1796926531.5646706
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVE9KeHZrM0FuTHNMSDh4enZ3YkdCR181SDFRMER5YVJVdWN4Q09YVmswSTluZVlqTmx4a0xMSXVtd2dzMFdZLWtPd1BIc2ozUlQwcWZsUWNoYzlpN1NfbV9paGRDLXNWcDhsMnVIVnVJY1JhWVk3eGo0SnQ1SUc5MWZmeFhqSEd2dFMtOGcwRWQwXzJNVTBiQ195ZlRGQ1BPY3RETzlPWmlZZXhCYUhWN3dFX0F0UVI2ck5HaA?oc=5",
         "headline": "The average US 30-year mortgage rate rises to 7.23%, its first increase in three weeks",
         "summary": "",
@@ -1998,16 +2008,6 @@
         "published_ts": 1796894001.0,
         "tag": "JGB",
         "first_seen": 1796894130.7319944
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1taXBUNUx5VEVDRnIwaHl5LVF0UDhGLWxOVkhPWHVJYnZXUUtlblB2OGxUc1pLOC1jMGlIUS1FRWRxYkpHam5yR1lGdEZtZHJrU2tjV0lSckk5NFE0cUJVbTB4dWg5Nkp5QkNDdlhyaXFLZWZL?oc=5",
-        "headline": "[도쿄증시-마감] FOMC 소화하며 상승…닛케이 장중 한때 6만선 회복 |",
-        "summary": "",
-        "source": "연합인포맥스",
-        "published": "12/10 17:57",
-        "published_ts": 1796893071.0,
-        "tag": "JGB",
-        "first_seen": 1796913938.9211469
       }
     ],
     "watchlist": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-11 03:01:09",
+  "updated_at": "2026-12-11 03:15:53",
   "yields": [
     {
       "label": "3년",
