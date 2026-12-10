@@ -1610,6 +1610,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVjFOS1BRR2ZaNmtmcFIweFdLNTBJZWhpdm1CemJlSnlTRlJzMWVId2czNkx5ZFlNNXBHcDNjNUNLXy1sU1ZZMDMxZHZoaUVRVlZYLXR5eFJTb1VPYmVDOTZ3ajVVZEs0UDVId3EtZkR2U0hUUDFFdnRySHZiZ2xWMFZVeUNKTEw2QnJCR19jcGdpWVU?oc=5",
+        "headline": "Kevin Warsh: FOMC hikes base rate as Americans' housing dream slides",
+        "summary": "",
+        "source": "Fortune",
+        "published": "12/10 22:31",
+        "published_ts": 1796909460.0,
+        "tag": "Fed",
+        "first_seen": 1796910327.8761694
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE40OEtWQXZiT1kzZXZONF9iTFNrdXY2ZXRvUTNSV0liTlItaWp3WGZST3pPMDRUeXFyTjJxT0trRVFqSzVxSG0yM1czUmpvYnZ2MWdJY3hrLW85X2V2LXNHSF9ILVdCRG9YRWRPWlY5NWk1RkE?oc=5",
         "headline": "Fed Chair Kevin Warsh said Fed communications will change in 2027",
         "summary": "",
@@ -1998,16 +2008,6 @@
         "published_ts": 1796881347.0,
         "tag": "Global",
         "first_seen": 1796900452.6608384
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNeGlDN2lQWDloMG9FZUVRSUlqLUFOTG1GZFR1T0FIbDhrdUJKU2ZQWjhuMjAzTVdKWlN0U0VsN0lTZWJHd3U3bldPeTlyeWt6LU16MGxId1l3OGl4WGpOWGIweTlJdEdJY2F1R1VHbmZmNkdDU2gyNFFRb0JDb0pMREZPSmhBZHloT01mWkE4QmJHNEVHVENkUzFiMml6WVpVRF9kazFPb2V3R0tuUmRBbDFWcXZORmFjbXQ3MkpuM3VtMmVySUNEVmFCMzN0aVVRTk1MQV8wbWlZVFZ0QnJDeVVhV1JGU2ZYaHpiaW8xeEx4UdIB9wFBVV95cUxOQ2VvdFdoRUw4VGtrbTQ1a3NPN0g3elFHck16TXI0eWNuYkF1UGhmQjJxUC16VnRlYXJPNFMtUVFZTm1ETjV2MjVNWTdQemVvZUNZbWxZQmExekd5RVRFUy1ELXpxTzNvX3lYQWxwMW5OLXh5by1xNkd0aTlYbW4wMmEyQVpmdWg3elQ4cG5iMlpSRWUwREZ3amtpVlJZandYRktFaHZDVDVDY3JaTGZXaXNwckJmVkhGRnJoaWdGZ2VLVnFydU9Pb3M4c3lpSTdoek1mZ0Roak83MGxPd0ZOMVFJSlVJYnFFZWc1Z29MRE5EVTYyWmJz?oc=5",
-        "headline": "Japanese bond yields rise ahead of five-year debt auction; BOJ rate outlook in focus",
-        "summary": "",
-        "source": "The Economic Times",
-        "published": "12/10 14:01",
-        "published_ts": 1796878906.0,
-        "tag": "JGB",
-        "first_seen": 1796881527.8542545
       }
     ],
     "watchlist": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-10 22:31:08",
+  "updated_at": "2026-12-10 22:45:52",
   "yields": [
     {
       "label": "3년",
