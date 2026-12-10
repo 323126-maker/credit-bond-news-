@@ -2,6 +2,26 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQd25sNTN2RDRQYVJ2SzJJZWtmQ0piSEdKTXpkTGlMWHA5MEZUYklBVGlyRXBaT2lwT3FUcGFTZUdzWHRyNG1BZnpIT1NtdkxKakFYbkx2RjRrSmVaZVZsek5SVnp1a21kd2IxUzh1NUVxRG4yRERvVUZnU0tPSDJleFdYeDZxTzNpS0Z0UVVCSUNGUU9wdFY1d1VVUExLdw?oc=5",
+        "headline": "회사채 시장은 2026년 11월에 다시 활성화될 것으로 예상됩니다.",
+        "summary": "",
+        "source": "Vietnam.vn",
+        "published": "12/10 18:46",
+        "published_ts": 1796895979.0,
+        "tag": null,
+        "first_seen": 1796896843.8490655
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1kSTV2ZWI3WVNuTEI0czM0cnVhbjY2bldBa3laNVJ1RmpTZHJMTU1ZS1huQm5DOTA4bG9jdXZkS1pXUnJTbWEwVHUycURGNmQ5SHNiTlNaVGs4VEs4ckk0VFVFZEFzcFVFTWt1VmlBLTQ?oc=5",
+        "headline": "[외환-마감] FOMC 불확실성 해소 후 양방향 수급…1,320원대 초반",
+        "summary": "",
+        "source": "연합인포맥스",
+        "published": "12/10 18:42",
+        "published_ts": 1796895769.0,
+        "tag": null,
+        "first_seen": 1796896843.8490655
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5lVm1VVkc5TGFCcHlpVE4wX0lLYVBSdFpqRExhdXctYVJUSGd1LW1jTHFFYnAyM0NzbE1LLTZ1ZUF1V1pDdGQxUmZybXBqb1dpRC1VcmM4WG04Wk8tT2NzX2dSampkeng4SWhqZg?oc=5",
         "headline": "우정사업본부, 3조2000억원 채권 신탁 운용…증권사 8곳 참여",
         "summary": "",
@@ -380,26 +400,6 @@
         "published_ts": 1796827200.0,
         "tag": null,
         "first_seen": 1796832051.5773034
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNYlJGWk9yQUMzay03RVdiSW5DRkd3T0t5ZGVzc3QyazBwd09lbWFXeUdHTWFzNUMxck9qWTR1UllHZGVYVE8wbWlmRXFhQk9PcEFPZU5nS182SUlUd1pDY2Q2VVF2QkphNjY4OUFkcGdrWllqV1NsZTNxcEtqWksyeS1OdU9sUQ?oc=5",
-        "headline": "Franklin Templeton, 5250억 달러 채권 플랫폼 출범",
-        "summary": "",
-        "source": "데일리바이트",
-        "published": "12/09 23:39",
-        "published_ts": 1796827140.0,
-        "tag": null,
-        "first_seen": 1796832051.5773034
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1hU25SMTNFTVRiSXZKeHpENjNwZlZCYkZiTGZOdDhvWmEtV0cyMjR6NmxQMDRyMDhhdGVLeGp5ek1KM2hkSUJnSnFNcWRxR3FuamxWdWtuNWNoZVJYTkV5QnJJa1RUdXhGcDZrOVhiZTk?oc=5",
-        "headline": "미 달러화 약보합…기술주 약세 속 FOMC 경계",
-        "summary": "",
-        "source": "연합인포맥스",
-        "published": "12/09 23:33",
-        "published_ts": 1796826835.0,
-        "tag": null,
-        "first_seen": 1796833837.2306242
       }
     ],
     "perpetual": [
@@ -1208,6 +1208,16 @@
     ],
     "politics": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8yUFAwWnBRSkt4RHlreUtXcmNzRDhjdnBaOEl4RUFweTdpR041U2RTQ1RRUXhweTBYUlNVX1RRbm5Kd1JwblRObDNHUGNOYWtzZkQyT2VXSkFRUQ?oc=5",
+        "headline": "추미애, 이재명 대통령에 '재정 분권·국비 확대' 4대 현안 건의...\"공무원 월급도 못 담았다\"",
+        "summary": "",
+        "source": "파이낸셜뉴스",
+        "published": "12/10 18:57",
+        "published_ts": 1796896663.0,
+        "tag": null,
+        "first_seen": 1796896843.8490655
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1MOVc5UzNMS2xqMHpkc1o2Y3dBb3FtUzM0Q2hRcEFISzBRcy04QnFfSERlNFZKdk0wMUw2RUN2b21XZzYwcGsyNi1LRkNTZTV6U2hydk52dHl0YmxlWERVWHZ5ZVlfUDgtamhpdmFjUXVWTUYz?oc=5",
         "headline": "李대통령, 4대 지방협의체에 \"태양광 발전사업 대대적 추진하자\"",
         "summary": "",
@@ -1596,19 +1606,19 @@
         "published_ts": 1796223102.0,
         "tag": null,
         "first_seen": 1796230849.9331212
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1xSDd3Z0FwZFUyYm5OLXN5QzJGOEd3WHR5aHFHU3Boc1R0TXRlcWtfVmNScnJTM19YeTVHdnZQRmVkSS1Vd0hiSUg5T3hmQWVYNWNOMk9KLUNtd2FMcTNEbEM5UjJhLVHSAWtBVV95cUxOOUM1TldfUUI5QWRjMFJKNmdCWHA4b2p1djJXcjhtdGFHYXJkcmFWYXBCdzRBa1NnYndkOE5MWk9Xa213Tjh2NW4yMWtFWWNKMDZqVjB2V1lGMXRnbDRfY0x0b3I3V3ptVmxmcw?oc=5",
-        "headline": "국민연금·조세정책, 세대별 영향 따진다…'세대영향평가' 도입 검토",
-        "summary": "",
-        "source": "민주신문",
-        "published": "12/02 16:14",
-        "published_ts": 1796195654.0,
-        "tag": null,
-        "first_seen": 1796201132.8407247
       }
     ],
     "global_bond": [
+      {
+        "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZWx1MWlMb1pWVzFFUFlsRm1HdEFSY1kzc1BXV1dlQVB6aE5xdURqRlJocG9JaElSYTdqdGdjQ05JbDM4RFdmNk0yazZlb2d5YjNrcWV1T0Z3MVNnd3kyOEh6NGR6ckt4OS1USThKekRIUTNMVHZ5c010MVc2aEt3NjdJWjJNRG1fUzh3QTZuLUpIMGRmSzZaN2JBSzhfeVBEZENrNXBYZ3FzcTNTWkNjZHJ5ZHJzbjE4Ry1yQ0xpM0dDMktkcFhzVDBPN2VCQVhnMDZvNDhHN1dDMkgyTFE?oc=5",
+        "headline": "Emerging Markets Equity Outlook: Earnings Lead, Prices To Follow?",
+        "summary": "",
+        "source": "Seeking Alpha",
+        "published": "12/10 18:38",
+        "published_ts": 1796895480.0,
+        "tag": "Global",
+        "first_seen": 1796896843.8490655
+      },
       {
         "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSzkzckRlclFlRVpZVUg5YW5kdnpJQkNGY1g4ekNJQ3J3cjAydVZ1UlRwT3B2MXpucm5ueUNWbkpBRDB4c2tjemppOXNaT2tsUTVzbGxBZnZULUF2enpJcURwUGlCd25CRDd3QWRPSklVaFpyT2JZcXRiMzRTd1R5SA?oc=5",
         "headline": "미국에 이어 일본도 금리를 인상할 것으로 예상된다.",
@@ -1618,6 +1628,16 @@
         "published_ts": 1796895013.0,
         "tag": "JGB",
         "first_seen": 1796895044.1117697
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPRDFtRXlHYmdoTWpNU3N2ZjBMbGRJa3paVTJXbTNLcElHSGtvYWg0VFdFWFR6c1M3aGZjMjZyanlYYUg1ZnlZMDhQWmxpTVRyNms1Y2ZrN0hHRDdhUjBfYk8yTGFPdVlJcE9jV2dHUWJXbkVQNW5uYTJkbXpBblRNS2VneUdBNHJWcGhRMjhMNFFpWUpBNXhrQ3dtNkZRRFlTQkpOZHpxa1R2aFM3ckszbm9iQ2F1VGpTWUFGdUJZNDI3cVVjcUZoWGMyTzl5N1ZBbkRGdkU4d1NfY0HSAeABQVVfeXFMTVRJdEFhZ0swRzhDMzdfWHdDdEZXQVh0M01fcXlQbHl1elNkQ0plTDUtQlgtdEttSkJiQW1wa1RKUnJfSGJRamt4T0hoTm93cVZlUlZOUGU4dVY5ZlpXWmg2M0JNemFRQlQ4Ykg0YS1FejlfWGRzNmFBV1pueG9xeHBQeDJpZDc2ZGUwTWFEMGNZY0dhNlVvRTA0dmNDLWFMbDFIS0I3VnBITC03UnZNSjREd0xCRWVDWEdic2NJR1VvbUR6OU9EV21jaDRPN2h3VFF3dXlvcUMzSnQ1YnNVQlY?oc=5",
+        "headline": "Beyond AI stocks: 3 investment themes to watch in 2027",
+        "summary": "",
+        "source": "The Economic Times",
+        "published": "12/10 18:16",
+        "published_ts": 1796894195.0,
+        "tag": "Global",
+        "first_seen": 1796896843.8490655
       },
       {
         "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBqa1BUSmtwWlNGSkxaUFptbm1nN21UbWlyYm1ndzNlWjFnOUNnUzUxNENQa2M0cmdHazBzLTRQVWFZQV9rbHZXUk5vc2sxQjNVU3loeDNJTC1sVmVPRzF3Wjh3RDU4MUk?oc=5",
@@ -1688,6 +1708,16 @@
         "published_ts": 1796890145.0,
         "tag": "Global",
         "first_seen": 1796890528.6128366
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNLUFtZ2lNUFlMdnJMY1RYM01MeGc5aW5kMjhuRjhxS0ZleEtOR2sxSnNkNXdXSjlJRW5QR0pWLVdRTmplZ0l6RTJvbzZ5a2xNZS1WUWREY3lmNHNDeXBxM2p2Y0FRWGttc1ViUEZraWtlQUZ2OGNoRUdwd3pEZ2YzYUJqbHM1N2ZWUnNPS2VNdXdwX0RCVlF6cjZjMnVVaThaNjZHcXVmYXFnckpMQjlzVlZiNnhKSEhmdzN0ZEpnNA?oc=5",
+        "headline": "AI-powered cyber attacks threaten the financial system, Fed chief says",
+        "summary": "",
+        "source": "The Washington Post",
+        "published": "12/10 16:40",
+        "published_ts": 1796888452.0,
+        "tag": "Fed",
+        "first_seen": 1796896843.8490655
       },
       {
         "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5FZ29lV1QzSEUzVWF5TXlPTGRadG43SjBYSGZRSmUwSEpVVVVpR0tnV21JVDdEWkd2dGpDaE5kSkpfUHFRUXpwNjZHbGVKMkRUdnRSeUtBUlV4cWw00gFcQVVfeXFMTkVnb2VXVDNIRTNVYXlNeU9MZFp0bjdKMFhIZlFKZTBISlVVVWlHS2dXbUlUN0RaR3Z0akNoTmRKSl9QcVFRenA2NkdsZUoyRFR2dFJ5S0FSVXhxbDQ?oc=5",
@@ -1978,39 +2008,19 @@
         "published_ts": 1796860591.0,
         "tag": "JGB",
         "first_seen": 1796867125.013294
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMlRleTE3bFlYZGpYYzBKdEF0UnY2NUZfbTV3ZXFLalAtaVpfUnNyZHdLN2hSN0lDLWV5Vi1Ba1BGQ2ZRSHV1bTZ1Ri1XWmFMeW85QmIyeW1rNUl5UlJMSEhUSnRzajZ1Wm15VENLUGlWNFQyTnV5cnJCeUg3WUVOeGc2QWZERmtyekhESkRvMkpPM2tGakticE9WbU8?oc=5",
-        "headline": "Why the Fed raised interest rates despite White House pressure",
-        "summary": "",
-        "source": "PBS",
-        "published": "12/10 08:55",
-        "published_ts": 1796860522.0,
-        "tag": "Fed",
-        "first_seen": 1796860845.5622482
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9uQ2NlWjRxRGx1WUM4VUFwN2tzc0dYMDRDZ1NCWVNMSV9ZckhIbFdIa1JMWU9xaEdPNHByLUlNd0tqMFVUeWhtaWlDT0dHWUZQSUhhUDVHTEFEd1Y5UUlkb185ZUhZQVNFNllXeA?oc=5",
-        "headline": "연준 다음 인상은 1월? 3월?…증권가 전망 엇갈려",
-        "summary": "",
-        "source": "뉴시안",
-        "published": "12/10 08:45",
-        "published_ts": 1796859907.0,
-        "tag": "Fed",
-        "first_seen": 1796883325.56597
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE14YTFVcDY3TUtPeC02anR1WEMxbHpWdjBKYmNPYmtTWXdRZVJhcWFMRlhzRUNrc2NnSmVvTGl4RW9fZXh3Mm5BcmlrLVRDRHJob2MyMGttY3pqMEpKZ1E?oc=5",
-        "headline": "연준에 직접 메일 보낸 트럼프…케빈 워시 반응이 '깜짝' [지금이뉴스]",
-        "summary": "",
-        "source": "YTN",
-        "published": "12/10 08:45",
-        "published_ts": 1796859900.0,
-        "tag": "Fed",
-        "first_seen": 1796882441.8812513
       }
     ],
     "watchlist": [
+      {
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Vd0JOSnBCSlNMb2RsN01Ic2FITHRtR3VZdXZ3MWxwejhSM25jejRpUmlTYlZHbUwtVWlIeFkzdk5wWnBTS29qME9wcGRPanRPeG42RGFkTUNOR3RPWk9WNGVIM3VCR2ItTW5LRQ?oc=5",
+        "headline": "[금융픽] 우리금융, 유망주들과 진천선수촌 현장 투어 外",
+        "summary": "",
+        "source": "뉴시안",
+        "published": "12/10 18:50",
+        "published_ts": 1796896201.0,
+        "tag": "수협은행",
+        "first_seen": 1796896843.8490655
+      },
       {
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5LaldmYWZBT0c2YW1iWGVNX1NsTS1mNk9BVVM2N1ZDTXEyTXJkNXpXQlAyS2trRVNySzJWQ3owdXVsRS1ZVExHZ2tSSmM3NmVOMk5ham5DLVVWZw?oc=5",
         "headline": "'제2 홈플러스 사태' 우려… 석화·건설 카드채 유동화 4조",
@@ -2400,20 +2410,10 @@
         "published_ts": 1796692080.0,
         "tag": "삼성카드",
         "first_seen": 1796693436.7601655
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5qWUZoc1RFLU5IdW5BeHRFclBBNU5MTW53eDFld0dNbHkwLXNiVzlkT0FNd1hSRlQ2Vm8xY0tTUEhrTDJnLUdrb29rUlJlZXlxVFhHNlRtdFN3Zw?oc=5",
-        "headline": "고금리에 채권 투자 '쑥'…삼성운용 회사채 ETF 2종 순자산 1조 돌파",
-        "summary": "",
-        "source": "파이낸셜뉴스",
-        "published": "12/08 09:54",
-        "published_ts": 1796691298.0,
-        "tag": "삼성카드",
-        "first_seen": 1796783445.2544544
       }
     ]
   },
-  "updated_at": "2026-12-10 18:45:54",
+  "updated_at": "2026-12-10 19:01:13",
   "yields": [
     {
       "label": "3년",
