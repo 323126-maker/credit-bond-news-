@@ -1610,6 +1610,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVE9KeHZrM0FuTHNMSDh4enZ3YkdCR181SDFRMER5YVJVdWN4Q09YVmswSTluZVlqTmx4a0xMSXVtd2dzMFdZLWtPd1BIc2ozUlQwcWZsUWNoYzlpN1NfbV9paGRDLXNWcDhsMnVIVnVJY1JhWVk3eGo0SnQ1SUc5MWZmeFhqSEd2dFMtOGcwRWQwXzJNVTBiQ195ZlRGQ1BPY3RETzlPWmlZZXhCYUhWN3dFX0F0UVI2ck5HaA?oc=5",
+        "headline": "The average US 30-year mortgage rate rises to 7.23%, its first increase in three weeks",
+        "summary": "",
+        "source": "WRAL",
+        "published": "12/11 02:07",
+        "published_ts": 1796922445.0,
+        "tag": "Fed",
+        "first_seen": 1796922927.2353432
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOS0VCVVNCdWtJdTE2VlBwVmF1c1dxMjJWSGY4NkVuLUVSMkw0N3lNVEYzSGdzUExwaU5QZDVFOVdXOUVJcktZVXVfQWtkTXVsaHlOem1nV1JjeGhrWGtLRThYV2hsRFh0Q1lnazh4NzRaMEZGYnZYdUdleEZjQWJvSUROX2xsRFFFeGxqNTl2UUQ3NXVNbktucQ?oc=5",
         "headline": "Fed's Warsh doesn't want to take on his Board, Trump says",
         "summary": "",
@@ -1618,6 +1628,16 @@
         "published_ts": 1796919583.0,
         "tag": "Fed",
         "first_seen": 1796920235.6470876
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOUllaM0I4aTJObXdtSnNBYngtY3NpQmNoNDlyd2JlN1ZMNHlMZ3Y1TG9YYk5EVV9wa3doT1drODdYeV9uN0pyZlNSYmN3bEszSWR6eWZmeXdaWk03U0I1SllHeFFzM2RtLUdUT0h6NTdYcVVIZzZmT0RqeTdSRHBhVF9jYXRRZFVRd1M2NmhFTXBmeUlOeE85MkkteWlydTBNaG81NGQ2ZlJka09VVldodWNURmpNYXc4UXU4SzhNc0ZyZzJldkprUExfSm9zRU00?oc=5",
+        "headline": "Trump says Fed Chair Kevin Warsh should push for lower rates",
+        "summary": "",
+        "source": "The Detroit News",
+        "published": "12/11 01:01",
+        "published_ts": 1796918496.0,
+        "tag": "Fed",
+        "first_seen": 1796922927.2353432
       },
       {
         "link": "https://news.google.com/rss/articles/CBMixwJBVV95cUxNTGUwaGVlSkdWSnhZcm9vOVA5bjhGanhBN1lLak1nLURndEpuSEtEQVZTR0Z6ZFZzYWFTWV91eWRWd3oxakptakEyZXNyTjhsQmRzYzhEc3g3MHBfQlV6ZzVUYW41THFJWFBsMGl5aGxVZTl5V2JtT2JWWmRNOC01M0NGLXVoeDB1cXVCOEI5SjMzQm1EaUVVOUNvNGdicHMtTkoxY0hfd2U1RkEtdTJvQU84N294cDh4NUVmVW5sUDJUUmM0dzJXTXA0UUtRR05OWHFmcmlPUUE5dGg5WkRhcldTdV9JTHU0bHVmM2ZlczBHb1NtM2xQUVZ0ZnVLUFl1YmUtd3BLa0UzbEpTMFBfZW1maTdadklCdlI1d1Njb2VMWGt2Mk9LNkpWY0dlSHFpZTN6SGhwd29vdm5jWUJ1bUdfTm1oa2s?oc=5",
@@ -1988,26 +2008,6 @@
         "published_ts": 1796891787.0,
         "tag": "Fed",
         "first_seen": 1796900452.6608384
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9WajlRYWhDbDU1QS1hQW1qQ3BGV3REc0R0b0lCa0Y5Wmc4ckE3MVdTd3BzYVhQUXNIeGxBcDI5ZTk0WUdSOFVFcmpHMUs1ZzM5OVZWVl9nbHY0S0lSY04xdkJ3Z2YzNE5vUTVEMHZxOUwwZENaeFE?oc=5",
-        "headline": "Fed Chair Kevin Warsh Says He Doesn't Focus on Stock Swings, Throwing Cold Water on Wall Street's 'Fed Put' Hopes",
-        "summary": "",
-        "source": "BigGo Finance",
-        "published": "12/10 17:25",
-        "published_ts": 1796891100.0,
-        "tag": "Fed",
-        "first_seen": 1796892333.9602027
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQ0pzTmNRT2dGMUVsVzgtQ0JzNTRoenhpVmk1bXh5ZEJva21OYVU1M3UwZGZTYUxoajdKb1l0TFRsdGtpWHpSTTZPbUFLbTNJYlNOcTN3a0dzejQxUDlUNjFMUHB5Rjg5UnpLYm9ScFJPY3AybDQzZC1zTVhUNDZIaUYzMFMzMUFRVjdmd1NNdS05ZjlMcnNHYnF6R0dBeWxYRUxuVFhR?oc=5",
-        "headline": "Partner Insight: Charting the Year Ahead - Investment Ideas for 2027",
-        "summary": "",
-        "source": "Investment Week",
-        "published": "12/10 17:24",
-        "published_ts": 1796891048.0,
-        "tag": "Global",
-        "first_seen": 1796922049.2549188
       }
     ],
     "watchlist": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-11 02:01:12",
+  "updated_at": "2026-12-11 02:15:51",
   "yields": [
     {
       "label": "3년",
