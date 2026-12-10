@@ -1218,6 +1218,16 @@
         "first_seen": 1796901328.996965
       },
       {
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA3X1F5R0IzMzJqdTNvN2x0OUpRdzJKQjdXNExYQ056WjNNSVlqQS04VHgyY05adWp4bGxnUmJvanFCR0dBLUxyTWVrdEtHaFliYjhKTVJZNXJabVVZV2Q1OdIBeEFVX3lxTE9nSGNUTDJRVFF6QlBVOVM5ZXU5ODMtMUtCb3pPTUttN09Jby0ySlR0V0tpajhFYTJRVmFFMC1EbkxxZXJ5SHQzekgtMGVwR2puQkUzd0JzSUdBOVFvWV82cWhvQ0VxWEpzOHlISEpJOFNhTHJfOHlGUg?oc=5",
+        "headline": "추미애, 이재명 대통령에게 재정분권·국비 지원 확대 건의",
+        "summary": "",
+        "source": "뉴시스",
+        "published": "12/10 20:02",
+        "published_ts": 1796900548.0,
+        "tag": null,
+        "first_seen": 1796902244.060343
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBHWDBJM3VsZUJMVmppU25uTkFGTWk3ODhIbGNCMFVYZnRiZk1TR0xDcERkUzVsenpwUlczRWxEelhzYWN6aUNzX0laLXc0N2NKMTdOdWI2Uy13bEw2MGx6RTdn?oc=5",
         "headline": "추미애 지사, 이재명 대통령에게 지방재정 위기 극복 위한 4대 현안 건의",
         "summary": "",
@@ -1596,16 +1606,6 @@
         "published_ts": 1796274978.0,
         "tag": null,
         "first_seen": 1796504438.9074142
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBSOU8wdTVoY1FZRWJ6SGFxME5ocTJNOVRaSV83NHc0cFp0cGNfTnZkbDhSUzNpcDJqNWVTZHI3QXVFdjZ0ZG9Hc2hYRQ?oc=5",
-        "headline": "이재명 대통령 발언 듣는 위성락 국가안보실장",
-        "summary": "",
-        "source": "뉴스1",
-        "published": "12/03 14:15",
-        "published_ts": 1796274932.0,
-        "tag": null,
-        "first_seen": 1796373337.0985475
       }
     ],
     "global_bond": [
@@ -1940,6 +1940,16 @@
         "first_seen": 1796886925.961138
       },
       {
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE91SnpCc3JDQ2J1ek5kNlZqSDNyYWczbWY0ZVJoX2hyNFZDcHREbEZwNjM5REVfdzRoa3pYNXJ1cEhFQjN3d19HRVBzQjgydTR6NzA2YU43WGJSdGgtbFZnb3JEUzRSeG9mXzZybmt0QzcxZW9sVHpwZkJR?oc=5",
+        "headline": "How The Fed's Rate Decisions Move Mortgage Rates",
+        "summary": "",
+        "source": "Bankrate",
+        "published": "12/10 13:45",
+        "published_ts": 1796877905.0,
+        "tag": "Fed",
+        "first_seen": 1796902244.060343
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9sMTJueU90T3g2X2JDUUE5YVJpY2p0eTd5dG92QkdnTnZmR0Njc0tMTGVfb0oxVnczR0xBY3RQdkVDTHR6TVZCS0RibTI0NXRGYXhHc3pBMzRCZ2dtX3RncmlZQ2tZdVNG0gFuQVVfeXFMTmhHZWI4VGJpelVGNUVEbFJoUk5yRUNCLXIzWHh6bVRFYVVEVlVxQmEwSEMxbVhPNmhMeThwVnBpSG04NHVTTjZrc2FxTW9uTTAzSHBKeVhoVm5EblFMbVJVYnY4c0ZYRWlZV3k4OUE?oc=5",
         "headline": "美 금리인상 재개, 내년 또 올린다…글로벌 긴축 '경고등'",
         "summary": "",
@@ -1998,16 +2008,6 @@
         "published_ts": 1796870368.0,
         "tag": "Strategist",
         "first_seen": 1796870729.475202
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0xZkV2dkwtRV9GdVc3dTI5aExVLVFoYUM0Z3lXOHdSR0dXSEFSOXRGX0ItTXh0SldwNEVIaFdjbXZieXI2UW95MF84cHdEN0NNcEFMWXVnZkVCZHZXazZ1TVdYaw?oc=5",
-        "headline": "다시 긴축 페달 밟은 美…한은도 추가 긴축 무게",
-        "summary": "",
-        "source": "쿠키뉴스",
-        "published": "12/10 11:33",
-        "published_ts": 1796869997.0,
-        "tag": "Fed",
-        "first_seen": 1796885128.2681386
       }
     ],
     "watchlist": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-10 20:15:52",
+  "updated_at": "2026-12-10 20:31:06",
   "yields": [
     {
       "label": "3년",
