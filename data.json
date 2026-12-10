@@ -1610,6 +1610,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbFpJSXA2eFhyMC10cmxfY0VSNzZ4VXh6OUhWRW95OWZmaF9ZSjdQTFdxci1obE91emJsdDc2Njl2ZFNGRGVEWWQ0OWk0NkhSQURUWjVwTElGMWNZT1RhV1EwR3NRbndjcGRPNmx3NExKQXpNTXJmaGgtaUxTbE5mNG9icFJGSEZQVW4xYTdqbVN4bmc2U3J4MkdCLU1kVTdDT2ZlTzZmaVNoSVlMdEI1RUpFQjJsUQ?oc=5",
+        "headline": "Jim Cramer Says Wall Street Keeps Underestimating Fed Chair Kevin Warsh",
+        "summary": "",
+        "source": "24/7 Wall St.",
+        "published": "12/11 07:07",
+        "published_ts": 1796940420.0,
+        "tag": "Fed",
+        "first_seen": 1796940927.53023
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTjNMaFpIcmhFYXh1U21iZUlwZENMZVcwemFleC1jMDFiWGtfczFBS0xvaE05cTQtUUpTY3hnTERDVVhXM0dIWlBUSkc3WHNhRU5FRTdWdmFaYVByN3pXakIwR2ZZMnlsbWNxUmJTS1h2NGF1QUZsLVYza1BEQXRQQTZoQkY2LWxyNDdrejRRcF9fdUlkci1QVDVwbW00eXM5NUpB?oc=5",
         "headline": "Wall Street sell-off deepens, erasing $1.5 trillion as Fed and AI funding fears bite",
         "summary": "",
@@ -1998,16 +2008,6 @@
         "published_ts": 1796896056.0,
         "tag": "Global",
         "first_seen": 1796898635.6794786
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRVhqRS1ROUF3X2oxNUEydU5JLVJDai1hMkFQOExxNXdkZ3RmNGFNMVVSOVZ4TURDanV1OVY0VE9WVkw2TEJMNkQtbUtOWXE1MlczYVhRbVdYZ04xYVJwMlFyclo4Wk1kR1JZUVFMUXNZUW05WFZORnFrX0c2WjNLRXFCbHcxUXgwX3NJ?oc=5",
-        "headline": "Global shares, bonds rally as markets await signals for Fed rates",
-        "summary": "",
-        "source": "DD News",
-        "published": "12/10 18:45",
-        "published_ts": 1796895927.0,
-        "tag": "JGB",
-        "first_seen": 1796921132.4565547
       }
     ],
     "watchlist": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-11 07:01:08",
+  "updated_at": "2026-12-11 07:15:51",
   "yields": [
     {
       "label": "3년",
