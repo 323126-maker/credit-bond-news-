@@ -2,6 +2,16 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBaM3JrajIxdGlYR1ZlZ01PdVpiSHZmUDFoTmxXdHhLZThOcHZ6X1hTM3VjdFR4ZFB5eGVYMFdlY3N0NlFhLVJLSHpuWHlpa0VZUlBJa1o3M3dZVkhxQXI1S2FEVFcyb2M0b0liSGhJSmg?oc=5",
+        "headline": "[외환] 달러인덱스 21개월만 최고…1,330원대 급등 마감",
+        "summary": "",
+        "source": "연합인포맥스",
+        "published": "12/11 09:29",
+        "published_ts": 1796948964.0,
+        "tag": null,
+        "first_seen": 1796949928.7121263
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBGcXdkUTQyQXU2b2Zrb0VvYTZtY0JydWNGTEhKdm84MWZucVNPZzdpVVZkRmpiY0hlM3A5bE0zSEQ4VE0xc2FpVlNqV3RnVEZGSTFEb1Zrc0pBOUpoYm14cG5JMUFBZWx6R01FVGxTMk1qZw?oc=5",
         "headline": "[노현우의 채권분석] 델타가 작아 보일 때…BIS도 인정한 채권 매력",
         "summary": "",
@@ -390,16 +400,6 @@
         "published_ts": 1796858628.0,
         "tag": null,
         "first_seen": 1796947252.5314145
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1RQkVpNmFSazRFM3JIVXEwdDJqa01CTXVzdVZxVy1LUXRlZXJHVmV3bG4xT3ZZZXpMMmFrQVdzbDJ6aUFBWmZyaEh6cEhBSzgxZnNCRzgtM2lGMWZldFlqWW00elNBdFNzVlRuMk9sS2s4QQ?oc=5",
-        "headline": "국채선물, FOMC발 美 국채 강세에 동조…10년물 10틱↑",
-        "summary": "",
-        "source": "KB Think",
-        "published": "12/10 06:52",
-        "published_ts": 1796853171.0,
-        "tag": null,
-        "first_seen": 1796890528.6128366
       }
     ],
     "perpetual": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-11 09:31:13",
+  "updated_at": "2026-12-11 09:46:03",
   "yields": [
     {
       "label": "3년",
