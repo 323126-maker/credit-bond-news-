@@ -168,46 +168,6 @@ def render_yield_panel(yields) -> str:
     return grid + live_link
 
 
-# 트레이딩뷰에서 "국고채 금리(%)" 심볼(TVC:KR03Y 등)은 임베드·직접접속 둘 다 막혀있지만,
-# KRX에 실제 상장된 "국채선물"(파생상품)은 막혀있지 않아 무료 위젯으로 임베드 가능함.
-# 단, 트레이딩뷰에 심볼이 있는 건 3년물·10년물뿐 (5년·20년·30년물은 심볼 자체가 없음).
-TV_KTB_FUTURES = [
-    ("KRX:FKTB", "3년 국채선물"),
-    ("KRX:10YFKTB", "10년 국채선물"),
-]
-
-
-def render_tv_futures_panel() -> str:
-    """국채선물(3년·10년) 실시간 시세를 트레이딩뷰 무료 미니 위젯으로 임베드.
-    위 ECOS 패널은 전일 종가 기준이라 장중엔 값이 안 바뀌는 반면, 이 위젯은 진짜 장중 실시간(호가 반영).
-    다만 이건 '%금리'가 아니라 '선물가격/지수'라서 값이 오르면 금리는 반대로 내려가는 구조 —
-    그래서 방향(↑↓) 참고용으로만 쓰고, 정확한 %금리 숫자는 위 ECOS 패널을 기준으로 보는 게 맞음."""
-    boxes = []
-    for symbol, label in TV_KTB_FUTURES:
-        boxes.append(
-            f"""<div class="tv-widget-box">
-  <span class="tv-widget-label">{label}</span>
-  <div class="tradingview-widget-container">
-    <div class="tradingview-widget-container__widget"></div>
-    <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-mini-symbol-overview.js" async>
-    {{
-    "symbol": "{symbol}",
-    "width": "100%",
-    "height": "180",
-    "locale": "kr",
-    "dateRange": "1D",
-    "colorTheme": "light",
-    "isTransparent": true,
-    "autosize": true,
-    "largeChartUrl": ""
-    }}
-    </script>
-  </div>
-</div>"""
-        )
-    return f'<div class="tv-widgets">{"".join(boxes)}</div>'
-
-
 def normalize_watchlist(raw) -> list:
     """watchlist.json 항목은 문자열("삼성카드")도, 객체({"name":"삼성카드","rating":"AA+"})도 지원.
     rating은 자동 수집이 아니라 직접 적어 넣는 값 (무료 공개 API가 없어서).
@@ -283,7 +243,6 @@ def main():
 
     total_count = sum(len(v) for v in categories.values())
     yield_panel_html = render_yield_panel(data.get("yields", []))
-    tv_futures_html = render_tv_futures_panel()
 
     watchlist_items = categories.get("watchlist", [])
     watchlist_sidebar_html = render_watchlist_sidebar(watchlist, watchlist_items)
@@ -413,34 +372,6 @@ def main():
     padding: 4px 12px 6px;
   }}
   .yc-live-link:hover {{ color: var(--accent); text-decoration: underline; }}
-  .tv-panel {{
-    background: var(--panel);
-    border-radius: 12px;
-    box-shadow: var(--shadow);
-    padding: 10px 14px 12px;
-    margin-bottom: 16px;
-  }}
-  .tv-note {{
-    font-size: 11px;
-    color: var(--muted);
-    margin: 0 0 8px;
-  }}
-  .tv-widgets {{
-    display: flex;
-    flex-wrap: wrap;
-    gap: 12px;
-  }}
-  .tv-widget-box {{
-    flex: 1 1 220px;
-    min-width: 200px;
-  }}
-  .tv-widget-label {{
-    display: block;
-    font-size: 11px;
-    color: var(--muted);
-    margin-bottom: 4px;
-    font-weight: 600;
-  }}
   .chips {{
     display: flex;
     flex-wrap: wrap;
@@ -671,11 +602,6 @@ def main():
     <div class="yield-panel">
       <div class="yield-panel-head"><h2>국고채 금리 (KTB) · 구간별 · 당일 변동</h2></div>
       {yield_panel_html}
-    </div>
-    <div class="tv-panel">
-      <div class="yield-panel-head"><h2>국채선물 실시간 (참고용) · 3년 · 10년</h2></div>
-      <p class="tv-note">국고채 %금리가 아니라 국채선물 가격/지수예요. 값이 오르면 금리는 반대로 움직이니 방향(↑↓)만 참고하시고, 정확한 %금리는 위 패널 기준으로 봐주세요. (5·20·30년물은 트레이딩뷰에 데이터가 없어서 3·10년만 제공)</p>
-      {tv_futures_html}
     </div>
     <div class="chips">
     {''.join(chips)}
