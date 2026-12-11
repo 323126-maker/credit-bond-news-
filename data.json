@@ -32,6 +32,16 @@
         "first_seen": 1796949928.7121263
       },
       {
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9RTVhRcnAtSTR1WGpnWERrTG5qUFRVWGdqdUtRM002ejM2MmRuaGt4SVFDN0ZJbkdlNElQMXZYLV8tcUJfRTZ4UFdwSnRGYjlud3lxNl9fSHc3NXA2b0E?oc=5",
+        "headline": "글로벌 채권시장, 내년 사상 최대 발행 예고…자금 조달 경쟁 심화",
+        "summary": "",
+        "source": "더구루",
+        "published": "12/11 09:26",
+        "published_ts": 1796948783.0,
+        "tag": null,
+        "first_seen": 1796953529.2256508
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBGcXdkUTQyQXU2b2Zrb0VvYTZtY0JydWNGTEhKdm84MWZucVNPZzdpVVZkRmpiY0hlM3A5bE0zSEQ4VE0xc2FpVlNqV3RnVEZGSTFEb1Zrc0pBOUpoYm14cG5JMUFBZWx6R01FVGxTMk1qZw?oc=5",
         "headline": "[노현우의 채권분석] 델타가 작아 보일 때…BIS도 인정한 채권 매력",
         "summary": "",
@@ -390,16 +400,6 @@
         "published_ts": 1796866814.0,
         "tag": null,
         "first_seen": 1796868044.4938948
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5GdWR5UXAxN3JoRFk0YzExMlVWWFZGUzVmcWN2WU1Vb1B2ZVRjSnVuMGNHVThDR1hoSE9zaV9qZ2puYjlkUjVrcHlMMHNReDN6OFVvVWxKWWtXTE9PSDRlaGRlMHlxVFk1MTJz?oc=5",
-        "headline": "누빈 \"내년 글로벌 경제 견조한 성장세 지속 ... 美 근원 인플레이션 2.5%까지 둔화할 것\"",
-        "summary": "",
-        "source": "파이낸셜신문",
-        "published": "12/10 10:18",
-        "published_ts": 1796865480.0,
-        "tag": null,
-        "first_seen": 1796875242.9182591
       }
     ],
     "perpetual": [
@@ -1610,6 +1610,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE14TUJBaFBSQmh3dWhtSTl1ZWlicXFOQVp2QlNiTm5SMGY0MTVfenhDOTJjYWswZnFQMmZKSFhqaFdkcU9zY25BbGRrV3JTaHdmYWJOYncwOEwxRDhfRjN3ZDQyVHk1TjUwZUE?oc=5",
+        "headline": "일본은행 기준금리 1.5% 인상 초읽기",
+        "summary": "",
+        "source": "OBC 뉴스",
+        "published": "12/11 10:16",
+        "published_ts": 1796951793.0,
+        "tag": "JGB",
+        "first_seen": 1796953529.2256508
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5uSThkdTZNYWoyRnJ0dkpvcm44NFpCdFVBQmUta3M2OGwxVlhXNnN1NWFlMkJPZGpUYjI5ZzV3TDU3MVhQZlMxRWYwcUhxSWRsRktzLVBiQ2lPRndj?oc=5",
         "headline": "BOJ, 12월 금리 1.5%로 인상...내년에도 추가 인상 예고",
         "summary": "",
@@ -1997,16 +2007,6 @@
         "published": "12/10 20:05",
         "published_ts": 1796900700.0,
         "tag": "Global",
-        "first_seen": 1796901328.996965
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaGdOb1V4Mk5uc2QxU20zM2c4eHJIQ2xTNUVBcnpRclI3TlpaSnJ1bk9FUnVuWHpFdl82MTdhdFVhUEhjYVZ1NVpPM3dETzRKVExseXdUWWszQk16VWVNNW85bmFRbXVUemxBWkZVb3c3SC1kNkZSNWk4ZGI2U0J6Tm04bW40aFJ0VHB6dlQxd0pWSDZXblBJMnBjSGw5MmhBY1lqNG81R0dVVGpfRDllNg?oc=5",
-        "headline": "Don’t Count on Kevin Warsh to Stop This Selloff in Stocks",
-        "summary": "",
-        "source": "Bloomberg.com",
-        "published": "12/10 20:03",
-        "published_ts": 1796900630.0,
-        "tag": "Fed",
         "first_seen": 1796901328.996965
       }
     ],
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-11 10:30:58",
+  "updated_at": "2026-12-11 10:45:49",
   "yields": [
     {
       "label": "3년",
