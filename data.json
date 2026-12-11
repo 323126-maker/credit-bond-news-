@@ -2,6 +2,16 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9rN0dPSmtvLVZBRVo1cTE1b1RGNTlBcVMwdlNlclpPaE1Ma1IwNEkyVlFaUDdhd2pmdHl0U0haVXc1SUlzODN1TlloUGR6dUdvN2p0NV9xX0NXbS1VcS1HbTJYYTVDU1VZUFZV0gFvQVVfeXFMTk1RY1Axc2I3UFdtbk5lOE5YbGhZYzlVZ1JaTUUxcUE0U0pxV2tKYzRvOWlrMmduLUJ1ZWZFLUlCYm1yeXozdHZCS3dBZm1wNlhUSHFhQTN1c2pBLUZzNjZsSUh1VHBlcERKS2R6djM0?oc=5",
+        "headline": "기업대출 11월에만 11조원 증가…회사채 갚고 은행서 빌렸다",
+        "summary": "",
+        "source": "뉴스로드",
+        "published": "12/11 10:21",
+        "published_ts": 1796952115.0,
+        "tag": null,
+        "first_seen": 1796952638.0556056
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Pel9JbV9KVENKa1lWRUVzM1YyYnVSZnFFY2l1N29tVVBJMFQzZU1EOGZid3Y3dVpKaFlOOU8wUzc1U0dwekxhOVVZVWYydHBtYTYwaldnVFBaNUNCSVpFdnd1ZkF3ZFVCbHMyYQ?oc=5",
         "headline": "한미 통화긴축 후반부 진입 전망…시장금리 선제 하락 관측",
         "summary": "",
@@ -390,16 +400,6 @@
         "published_ts": 1796865480.0,
         "tag": null,
         "first_seen": 1796875242.9182591
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9xUFJ0M1c3MVRVR1Q5UkFDVS1XUjlFSDZuYVNQd3RjZXN3bWdXRGRmd1VmdERXUUppWjJ5WWRNdzA1b2xyU1p6TDFic0d1X2hXWWZ2ajM3ZlQ2SFpPQ1kzUURJQlVqN3RTak1jaFotSFI?oc=5",
-        "headline": "서울채권시장 \"12월 FOMC 매파 점도표 금리에 덜 반영…국내는 주가가 중요\"",
-        "summary": "",
-        "source": "연합인포맥스",
-        "published": "12/10 10:08",
-        "published_ts": 1796864905.0,
-        "tag": null,
-        "first_seen": 1796941837.1138203
       }
     ],
     "perpetual": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-11 10:15:52",
+  "updated_at": "2026-12-11 10:30:58",
   "yields": [
     {
       "label": "3년",
