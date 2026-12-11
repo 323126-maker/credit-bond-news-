@@ -1610,6 +1610,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB1bm53dG1FWTNQZGpqbTc5ZU9fb212S3Q2LTdQTUtYS1g0TXlzS1J6WHFvMzZJaU9iX2Fzb0ozWmtYcXotRUUzaHV0QWNoZ1dEWE0wTVN3T1JTWjQ4?oc=5",
+        "headline": "미 연준 월러 \"백악관 이메일, 읽고 지웠다\"",
+        "summary": "",
+        "source": "뉴스핌",
+        "published": "12/12 05:53",
+        "published_ts": 1797022380.0,
+        "tag": "Fed",
+        "first_seen": 1797022846.751423
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNFRLcl9td01DdmhiY0cyb284Z0RZVnljLUREM05QQTVlTEpweUdKTktPRThFQkRfdGJPelo4NmJUc3p5MVVKMmZxdnhKQk5xbE5NREhFUFVWWkFfU0VVdms5c0J6WlgwQVNtUEVyQWM3bUZXQ0thVUZjdTJjQWlCeUUzNG41bmh3YWdISGc5aVVYa0xhTVRwQnQ2bmpkZVpZTFprOVZ6NkVWUnJfQjFSMjFOSDNjOFIteFdQcllZWHF6RTdWVFlaeFV0aHlPSkE?oc=5",
         "headline": "Fed's Waller says he read rate-demand email from Trump, 'deleted it'",
         "summary": "",
@@ -1998,16 +2008,6 @@
         "published_ts": 1796985604.0,
         "tag": "Strategist",
         "first_seen": 1796994045.3149023
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE93aXNObWlVemwyRk5iVFNOUWJvRUpEcjlfRGxkOTFJTS1HdGQ4RTk2LWZUSFUzRkE1S3dpZDN4NGliaVNHMzB3Y0NaQVpvY2w3QmN1c1doamFrTVZGUmVIdS1leXZTSmRZYnBDZF8zdlJkckY5?oc=5",
-        "headline": "[亞증시-종합] 美 AI주 급락 여파에 일제히 하락…臺 5%대↓ |",
-        "summary": "",
-        "source": "연합인포맥스",
-        "published": "12/11 19:29",
-        "published_ts": 1796984945.0,
-        "tag": "JGB",
-        "first_seen": 1797008445.9977784
       }
     ],
     "watchlist": [
@@ -2815,7 +2815,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-12 05:45:55",
+  "updated_at": "2026-12-12 06:01:09",
   "yields": [
     {
       "label": "3년",
