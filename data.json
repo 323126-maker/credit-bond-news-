@@ -1610,6 +1610,26 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYURfdnlUcWpXYTRzTlZ6RFpqOEVaU3FmTHJkcUprcUZnbGFVWUJkQWktUEF0MDVXR244bVFCQWVkZmpZbHFSSmNrWFlsQWtZMDByNGRpc242SS1NbXlFZlVmZG8zSy1IaklIS2sxZGZzbzVHX1ZnQ2pUV1dLc2lWYk5GNko4aEIyTTJndXN1eWlFd3JOeFJWSFlXUFljMVNYR1pQNEZTTzBvenZBaVRETg?oc=5",
+        "headline": "EM Stocks, Currencies Drop on Worries Over AI, Higher US Rates",
+        "summary": "",
+        "source": "Bloomberg.com",
+        "published": "12/11 12:31",
+        "published_ts": 1796959860.0,
+        "tag": "Global",
+        "first_seen": 1796960728.3530583
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQzR6QXlVSzIwcnN0XzB3clFzOXNIcXFJeGFiU2xoZ1pUX3hwdmprNU5KLTFhc3YxaWstNFVRaXYya09FRHRjaExhVmZwUVhjTlN5VlFPVGpBLVpvS1VnWkRCLXoyeVp2SFc1SHhEazdneTA2NkRBMlZZcXFabkVCWHdCSXJXNGllMzdpclVyZVVTNXB6bmtkRlZrd1BMVF9XNHlEUS1aQUI5RzZodkVjVnFoeTBITTRsM0szMQ?oc=5",
+        "headline": "Japan wins new foreign bond buyers, but loses some shelter from global shocks",
+        "summary": "",
+        "source": "Reuters",
+        "published": "12/11 11:53",
+        "published_ts": 1796957584.0,
+        "tag": "JGB",
+        "first_seen": 1796960728.3530583
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBHVmwxLW0xRXh3Vzg0WG1paklZRDM1ZGFURVYxZm1xdENqcVF6NWtEOUstcndvTThSOF9oVnhwTHpQbmlJb01leVVDbE4ySXQ5VXY2dGVadEJmaVljVmdTdm1CdzBDVzZ0MzV4WFVyQ1PSAXRBVV95cUxNTDJnSXRSM3htdmFZWi1kSEUteVBSS0NOMVpFa196UlZRWmJUamNrU2lMUjRPNGNpNGRVTGN3MkJjSjFwaENwZmxELUFxRWVhbU95ckRlcE12OTdOMVlIY2pxak45dFNITVB3MFVEcGVZTzRiZg?oc=5",
         "headline": "일본 국채 금리 낙폭 확대…10년물 2.5635%·7.56bp↓",
         "summary": "",
@@ -1658,6 +1678,16 @@
         "published_ts": 1796951793.0,
         "tag": "JGB",
         "first_seen": 1796953529.2256508
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0zWFpsQ0xndFBVeFkxakVrWDVZUFpwNmRSdk9jLWQ3WTlUYXhBOWtnTjE1RXhaN0xPMEQyZGFfd1pRVTlYOF9hZg?oc=5",
+        "headline": "Top Tokenized ETFs by Market Cap",
+        "summary": "",
+        "source": "Coingecko",
+        "published": "12/11 10:08",
+        "published_ts": 1796951328.0,
+        "tag": "Global",
+        "first_seen": 1796960728.3530583
       },
       {
         "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1wbnhZOFJWc05EM0JZQmkxbV9VdTB0VU5VN3J1aDZIUGs3V0h1bDZoUk5Sc0pyMDlPVTVwelQ5dzZ1S094Y2RHcWlEVmxKT250c05BT2NZNW5aYkdWT0c5SG1OTXNGQQ?oc=5",
@@ -1978,39 +2008,19 @@
         "published_ts": 1796909556.0,
         "tag": "Fed",
         "first_seen": 1796911249.3115885
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVjFOS1BRR2ZaNmtmcFIweFdLNTBJZWhpdm1CemJlSnlTRlJzMWVId2czNkx5ZFlNNXBHcDNjNUNLXy1sU1ZZMDMxZHZoaUVRVlZYLXR5eFJTb1VPYmVDOTZ3ajVVZEs0UDVId3EtZkR2U0hUUDFFdnRySHZiZ2xWMFZVeUNKTEw2QnJCR19jcGdpWVU?oc=5",
-        "headline": "Kevin Warsh: FOMC hikes base rate as Americans' housing dream slides",
-        "summary": "",
-        "source": "Fortune",
-        "published": "12/10 22:31",
-        "published_ts": 1796909460.0,
-        "tag": "Fed",
-        "first_seen": 1796910327.8761694
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE40OEtWQXZiT1kzZXZONF9iTFNrdXY2ZXRvUTNSV0liTlItaWp3WGZST3pPMDRUeXFyTjJxT0trRVFqSzVxSG0yM1czUmpvYnZ2MWdJY3hrLW85X2V2LXNHSF9ILVdCRG9YRWRPWlY5NWk1RkE?oc=5",
-        "headline": "Fed Chair Kevin Warsh said Fed communications will change in 2027",
-        "summary": "",
-        "source": "qz.com",
-        "published": "12/10 22:14",
-        "published_ts": 1796908473.0,
-        "tag": "Fed",
-        "first_seen": 1796908528.9740384
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQa3l0WWFvRlNnNTl2ZUEwVWgzOWs5TEVscGFvV0s1bEwtNGVPVF9ZYVU2MW5kS1Y1ME1KQmpwT2ZiOGh4NnEyLVJTcGhMQmJaa1dsb1pIUnRpWGw0LVVKeXB4S2JPV0drX01PaHJTMnA2SGxJRnpiUElmVEkycExVZGhWUlNUdEYwS29RWGJtV3lHOVU?oc=5",
-        "headline": "Kevin Warsh’s New Challenge at the Fed",
-        "summary": "",
-        "source": "The New York Times",
-        "published": "12/10 22:00",
-        "published_ts": 1796907638.0,
-        "tag": "Fed",
-        "first_seen": 1796909445.9023824
       }
     ],
     "watchlist": [
+      {
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0wOVlpOFZCUkFPRnNVMElNX1A4aHhKZWlwZFlaSjRNQTc0bXpaZ3VwSS1lVjh0YURfVXFJTXVucS1STE9CTTYyY0JTaWRRUEVwOHRR0gFYQVVfeXFMTzE3elBfeW5ETC04cWJReThFNFRCVjNwUWE1ZWVKRWpyS01jcVlrS0plRmJmcktkdmgyeTFjdEpZbHNreUxKem5LU3BCNjdvZEtXUTN4M3hPZA?oc=5",
+        "headline": "산업은행, 산은캐피탈에 5000억 신용공여 1년 연장…유동성 안전판",
+        "summary": "",
+        "source": "SBS Biz",
+        "published": "12/11 11:34",
+        "published_ts": 1796956440.0,
+        "tag": "현대카드",
+        "first_seen": 1796960728.3530583
+      },
       {
         "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE51ZzNnaXNkb3NQcEl1dHRQMGhUc19HbHBwZGlvalFhR0xYa08zRGJhcEpjVGE3WllaOFpQWVFsanBqTnVBZ1FURko0Qno1MTBFSTVuSDNIYVAxSWpyYnZ0anRBME1TRm130gFsQVVfeXFMTW5ST0tCdFFGR3RncE1Tb3ktU2lwVzlqZG9lZlZfZWhaVTJwc1VoZlJ4NHZ6aE55RFFjVTRDc2k5WkR0VE8xRmtFdkdzaWRrUThkZWptTW9wc0s3MHRLVjhLaGs2M3lRYjlmMm43?oc=5",
         "headline": "우리투자증권, 지주 지원업고 자기자본 3조 코앞…11호 종투사 '속도'",
@@ -2400,20 +2410,10 @@
         "published_ts": 1796719448.0,
         "tag": "삼성카드",
         "first_seen": 1796720441.2224672
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB2WjhDa0ZOQ0Z0SXdKaUJLSEU2NmtBVkJNRUZfYi1KTlpEd05pbEV5YVBiSm5PRC1CX2ZCRkYxYXhLX0lWemNJNzF1d1lBSWZxbGx6VWpLaUU4VkV5b1FlUlB6S1JDaFhZNFE?oc=5",
-        "headline": "연말 채권 ETF 만기 잇따라···운용사, 재투자 수요 확보 나서",
-        "summary": "",
-        "source": "서울파이낸스",
-        "published": "12/08 17:31",
-        "published_ts": 1796718660.0,
-        "tag": "삼성카드",
-        "first_seen": 1796721327.78401
       }
     ]
   },
-  "updated_at": "2026-12-11 12:31:00",
+  "updated_at": "2026-12-11 12:45:52",
   "yields": [
     {
       "label": "3년",
