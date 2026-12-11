@@ -382,6 +382,16 @@
         "first_seen": 1796889643.9731362
       },
       {
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5VZnBld01QaUhjRHpNaTcwNEZpNTZGdWtscEFnSzJkRm1LN3FIeWNRSjNFdFlYRUYwU3JrN1c1YXFFMUxheGhrT1puZk81SWQtdzVBM1dzY1VfeXExSHktQ0hKTE9FNUlqQkg4TURrSVY?oc=5",
+        "headline": "[뉴욕채권] 불 플랫…점도표에 놀란 뒤 워시 발언·성장 우려에 강세",
+        "summary": "",
+        "source": "연합인포맥스",
+        "published": "12/10 08:23",
+        "published_ts": 1796858628.0,
+        "tag": null,
+        "first_seen": 1796947252.5314145
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1RQkVpNmFSazRFM3JIVXEwdDJqa01CTXVzdVZxVy1LUXRlZXJHVmV3bG4xT3ZZZXpMMmFrQVdzbDJ6aUFBWmZyaEh6cEhBSzgxZnNCRzgtM2lGMWZldFlqWW00elNBdFNzVlRuMk9sS2s4QQ?oc=5",
         "headline": "국채선물, FOMC발 美 국채 강세에 동조…10년물 10틱↑",
         "summary": "",
@@ -390,16 +400,6 @@
         "published_ts": 1796853171.0,
         "tag": null,
         "first_seen": 1796890528.6128366
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE53WFI5VWFyUWpGR3pSME5iQ0NtNVdhYV8wU1JPSU1FQ1lvSGFleHhFSV9tWTVOZjZnaF9TSG1tTG9uUUdHQ1RxN1ZTTXBmQ0xoODFjYnNQaVNXQmdWNVFoWVhmc1pDQzhGam9QMEFoN0ZCZw?oc=5",
-        "headline": "[뉴욕증시] 매파적 연준에 휘청…막판 반도체 매수세에 필리 3.3%↑",
-        "summary": "",
-        "source": "KB Think",
-        "published": "12/10 06:25",
-        "published_ts": 1796851510.0,
-        "tag": null,
-        "first_seen": 1796852728.2914
       }
     ],
     "perpetual": [
@@ -1610,6 +1610,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5uSThkdTZNYWoyRnJ0dkpvcm44NFpCdFVBQmUta3M2OGwxVlhXNnN1NWFlMkJPZGpUYjI5ZzV3TDU3MVhQZlMxRWYwcUhxSWRsRktzLVBiQ2lPRndj?oc=5",
+        "headline": "BOJ, 12월 금리 1.5%로 인상...내년에도 추가 인상 예고",
+        "summary": "",
+        "source": "뉴스핌",
+        "published": "12/11 08:45",
+        "published_ts": 1796946300.0,
+        "tag": "JGB",
+        "first_seen": 1796947252.5314145
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5nb2l6eF9SVG1tb2ZpWXlWMnZxbDRkRW5MNzdhTmpOQjRRMWp5SmNvSzAwekdKQlRyUEZvYzRfeXdzYVhyTzk2ME1HdjktZTFxa20yV1YyU0hqa3VmNkpGdW9zOUtySU83UzVGc0JBeEt1LTExWEVodUNDZ3M?oc=5",
         "headline": "데일리 파이낸셜 브렉퍼스트 2026년 12월 10일: 연준, 기준금리 4.00%~4.25%로 인상… 중국은 완화 시사, 신화통신 보도",
         "summary": "",
@@ -1998,16 +2008,6 @@
         "published_ts": 1796900340.0,
         "tag": "Global",
         "first_seen": 1796901328.996965
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQW56eG9kaVRUZ1JOcUlZZWhyNTNXeVEzbmJ3XzNvVFczTk1CVEJ5TnpudVNJWkRZelJEZFJNZFhlc3NxWldWNEd4YXdYLWRzVVBxWHRIUW0tOFhsYVlvZ1NldnNKRWtfNlpySHZUR2pOaHJlSHdYcUMzaU40YnpOX3pmWDdiYnhHZzl2aFBhU1A3S1ZRcU1KRFFLMFlrdFhpVUE?oc=5",
-        "headline": "Allspring High Yield Municipal Bond Fund Q3 2026 Commentary",
-        "summary": "",
-        "source": "Seeking Alpha",
-        "published": "12/10 19:45",
-        "published_ts": 1796899500.0,
-        "tag": "Global",
-        "first_seen": 1796900452.6608384
       }
     ],
     "watchlist": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-11 08:45:51",
+  "updated_at": "2026-12-11 09:01:16",
   "yields": [
     {
       "label": "3년",
