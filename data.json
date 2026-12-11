@@ -1610,6 +1610,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQWlAyTVZ1VDFueldiekVWNDNTV25QRHVtejVHTmZRWHdEVXN5QUptQ29WS1JDMzg4Yk1FTkJqajdkS1BnUzFNSG5lSHpudHMyVllHU2FpUkpZVVhZbUhwX1htSTRQbzROdlNfOTBjOVhRSTJtTWhybThwMXFkaXNiYlNwRTVLVHZTVFl0cGk4YmJpdWNBRVkyNWNibU9OcmN0REZwR0R0LTRGY2twUVdtQmRLRHUycFV3MHdVQTdzaGFDVVVUM2hrREtjbmdSamVaUDF0bVJtdnMwLXNsaThSQjYzSGZuZHBQSmVUa3ZmcFVHZ9IB9wFBVV95cUxQRENac0RwYkpHUTZPVzdSTFFRbERYRFlheGJhUi1IaW1id2k2clRXV1BHTUstbEZUcFptYTFIUUFJNFRJM2tmWVg3SDdOWTB5U2xvekR5aTROSFNUWGRmZzdVSFhrWktPakR0UC1NYTJOWXhxdnFlRld4RXF5MTd3UFZTUDBWYjE1Vmw5VVE4WU5LY05ZSGkxVC15SVg0elZpeHI0a0FqOTltMzJuU2RJZzh5YzFTSDF2VHJkRXM4dl9vTk83dF9LQmFNaGtrOVptQXBLUHR1R2RBSUl6TmllU2xuQXpJUzJnTXJ4dkY5MGM4QndYXzBv?oc=5",
+        "headline": "Japanese government bond yields fall to near six-month low as global yields decline",
+        "summary": "",
+        "source": "The Economic Times",
+        "published": "12/11 13:39",
+        "published_ts": 1796963982.0,
+        "tag": "JGB",
+        "first_seen": 1796967997.8003845
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOYTRHdm45SGwxUTZWTXROcU4xbndQUXlkT0p5TGxqTWhZSy1jcjRDWFhFQ0wtNmxyV0p3VDlTTkNLenJqRVJYMXotY3c3eG1EOFktaXpRczlUdzlBamM3QXl0WnQ0TVQ1S0t0VzlGTWl4QkFJZTExV25OMzZnMjlkNDFlWmFUMTZTUzhNcEhtZ2dZc0pXc0FTT3ZmNl9Bc0pNZjlBeFNRYnhINFVkbXRqTkZaRF9GOGdBMUo5N2FweVpLamgwS0FtaFFIcjBjN2R3dy0xcWxpWEpCdVdDNkdQcHMwbVbSAeoBQVVfeXFMTnB0YnNqekRpd1RXQ2w0UTB1V3FSajZmbG9taS1CZ2lNeFo0S01FdUtPTURzd29RbzJ3Ml9TZGRuNVFVSFY0c0Q0cUE0MUFfN21SOTZNT0tqeUpOUlZ4M0prU202dTZ1MXJMOElJbkl6emFqc2tFX1pDMTJDV0IxcHRsLUxPY3NxYnk5bEJvZXhhV2JOOHZ5TUF4Ymkwd0dJT2Ntb1E4eURYR28xaUpwYVp4QWVESVNsZ3dGeDA4OGRBdjVnVG5QclNIMlFkaHBlR29vYWRxVHlBM1pKU2tLRGpOcVBpdVREWjRn?oc=5",
         "headline": "Japan's Nikkei falls over 3% as global tech selloff deepens; AI stocks slide",
         "summary": "",
@@ -1998,16 +2008,6 @@
         "published_ts": 1796916180.0,
         "tag": "Fed",
         "first_seen": 1796967036.7935174
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRTMyN3lBT2tRQ0t2ODBkeVExRkxwRFhzVFdhb3hFeWhHYk1JNkZHWGJNU0NVYWlKZ200Ymh1TnBZcUNhVVk2RDFJcTlwYTB4dk5fdDMyNkFmdGR5bE5qR1IxNlZOdnhiRlB2ajBkRDBZQmJMazlFNVVDLU91Y3UzcHZ6Ty1RTzZ0NTZmamM2blBHd3daUXc?oc=5",
-        "headline": "The U.S. \"junk\" bond market has split. What should investors do?",
-        "summary": "",
-        "source": "Oninvest",
-        "published": "12/11 00:13",
-        "published_ts": 1796915591.0,
-        "tag": "Global",
-        "first_seen": 1796959837.8081272
       }
     ],
     "watchlist": [
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-11 14:45:52",
+  "updated_at": "2026-12-11 14:47:00",
   "yields": [
     {
       "label": "3년",
