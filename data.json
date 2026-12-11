@@ -404,6 +404,16 @@
     ],
     "perpetual": [
       {
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBsMlZrWG1BZmdpNVRWZnBpcnAtUVdHLVotMng2bmREQ2xHNXJtS2M1TXFNNHlFR0tQcEViQmNSZ0Yya0hpb2F0eFhxZ2ZIY054dThsLWRiMW90NTcySWpNbElXUVU0VlVLMVFlc2JMS0hjUQ?oc=5",
+        "headline": "'우리금융 후광' ABL생명, 700억 후순위채 수요예측…'미매각 고리' 끊을까",
+        "summary": "",
+        "source": "중앙이코노미뉴스",
+        "published": "12/11 08:57",
+        "published_ts": 1796947058.0,
+        "tag": null,
+        "first_seen": 1796951728.9231496
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBENnRwdkxnMkJNNXl6U0pSN2hLWlM3ZW53V2ZObDR3cmo2VTI1Q25TOTI3TXF3d0RXZ2dlTHZkeWpNYjFlcHN1bzg0Mjl0MmlRa0REOTdrcG1mUEh3VkctVHFUMERMUGlEY1F1SUVYUjEyM2fSAXdBVV95cUxOU1RNVjVQcjRvUVZGZVA5TV83VnhmbDRtb0JwQmRMbkc5ZTh3bjhQMmVrOHVPejRxTG5KakJud0lIV0pQb0hEVFJCZF90ckI5N0JfMjdNUHN4MG5rcU9MVFdsTk15RU9KZUFjOXR6cURscC1mZEVlOA?oc=5",
         "headline": "흥국화재, 후순위채 수요예측 ‘흥행 부진’… 발행액 800억원으로 감액",
         "summary": "",
@@ -790,16 +800,6 @@
         "source": "연합인포맥스",
         "published": "12/08 12:00",
         "published_ts": 1796698824.0,
-        "tag": null,
-        "first_seen": 1796699728.4761689
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ZWWFITWlfcE9KWG8xUUdDM0xlRzRwSGU4TnEydVhqYWx0UlJQTHNZT0hTalh2WVdqUEI5Nk5Od2ttRGxXdXdITEZVaEtBYXBranhZc0VlQXl3Rm_SAWBBVV95cUxOUkJBT3lKeHdHTldTaUFIczZVS3hNRmpQLVF0SlA5SUMwT09PR3pXd25KYUdRQVJYWDNxQnphZWJxaWxSb1hIWk1TOV94ZWM5Q1NVUGd3eWxuQWR5eVZqU1o?oc=5",
-        "headline": "보험사 경영공시 대폭 강화…금리위험, 주가민감도 공시해야",
-        "summary": "",
-        "source": "연합뉴스",
-        "published": "12/08 12:00",
-        "published_ts": 1796698817.0,
         "tag": null,
         "first_seen": 1796699728.4761689
       }
@@ -2413,7 +2413,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-11 10:01:08",
+  "updated_at": "2026-12-11 10:15:52",
   "yields": [
     {
       "label": "3년",
