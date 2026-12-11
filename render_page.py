@@ -11,6 +11,7 @@ CATEGORY_ORDER = [
     "credit_issue",
     "perpetual",
     "policy",
+    "ktb_supply",
     "politics",
     "global_bond",
 ]
@@ -22,6 +23,7 @@ CATEGORY_META = {
     "credit_issue": {"label": "크레딧·채권", "color": "#d1553d"},
     "perpetual": {"label": "신종자본증권", "color": "#c2790f"},
     "policy": {"label": "채권정책 · 추경", "color": "#1a7f4b"},
+    "ktb_supply": {"label": "국고채 발행·입찰·매입", "color": "#2b6cb0"},
     "politics": {"label": "정책 발언 (대통령실 등)", "color": "#7a56c9"},
     "global_bond": {"label": "글로벌 채권이슈", "color": "#0f8f85", "full_width": True},
 }
@@ -31,6 +33,9 @@ TAG_COLORS = {
     "JGB": "#c23e72",
     "Global": "#3f7ecf",
     "Strategist": "#b8590f",
+    "입찰": "#2b6cb0",
+    "매입·교환": "#1a7f4b",
+    "발행계획": "#c2790f",
 }
 
 YIELD_UP_COLOR = "#d1553d"     # 금리 상승(전일比) 색
