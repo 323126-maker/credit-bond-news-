@@ -2,6 +2,16 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8zNnVFS3hjYlZienY0MnVXbEJCOEtCSWVMX1lZU011RTdmNTR0LWhadHRIT3I4Vm8wUC0tWi1NMVVzcGdCcnhBSXpxR2kySll0aXpHMFhUUnNCZDduNUhMZNIBeEFVX3lxTFAtX3gtXzQ5QXN4Y1RpVXotY0ZGZ2xKbkdYZDMxSm56RnRCcmItdmozX1NoT1JiVnBuM2lCZElobEk2cjBpSWhHZmU5WTF0NlBPNVJsOUpRR3hhdVpqU1owUkxfek92N04zRm1zdmFVbmhJRXVwYmJrZw?oc=5",
+        "headline": "AI 빅테크에 '웃돈 더' 요구하는 채권시장…엔비디아 회사채값 하락",
+        "summary": "",
+        "source": "뉴시스",
+        "published": "12/11 11:34",
+        "published_ts": 1796956479.0,
+        "tag": null,
+        "first_seen": 1796957130.9795322
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9rN0dPSmtvLVZBRVo1cTE1b1RGNTlBcVMwdlNlclpPaE1Ma1IwNEkyVlFaUDdhd2pmdHl0U0haVXc1SUlzODN1TlloUGR6dUdvN2p0NV9xX0NXbS1VcS1HbTJYYTVDU1VZUFZV0gFvQVVfeXFMTk1RY1Axc2I3UFdtbk5lOE5YbGhZYzlVZ1JaTUUxcUE0U0pxV2tKYzRvOWlrMmduLUJ1ZWZFLUlCYm1yeXozdHZCS3dBZm1wNlhUSHFhQTN1c2pBLUZzNjZsSUh1VHBlcERKS2R6djM0?oc=5",
         "headline": "기업대출 11월에만 11조원 증가…회사채 갚고 은행서 빌렸다",
         "summary": "",
@@ -390,16 +400,6 @@
         "published_ts": 1796867759.0,
         "tag": null,
         "first_seen": 1796881527.8542545
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DcVVGV1hQMHlHQjhUN1draTF6NktrVFlsc0tOODM2RUp1TkJhUi16ajhJbVUySUNpVUVIejlMY1FyQ1NVNnd0Y3lyM0dGOExSQnp5ekRQSGlDSlnSAWBBVV95cUxQTjhtdkNRN3J2VjVpTHAyam5QYW9SZHFBNkxsaExmZjliem9tVHJMRHk3WGNHMjdCSFF2X25fb3pUb1NKOXpZQW5sdDBzQlZzcHY2ckF3MmtINkdxcVNXX1g?oc=5",
-        "headline": "연말에도 크레딧 '훈풍'…단기 여전채 쏠림 속 연초엔 완화 기대",
-        "summary": "",
-        "source": "연합뉴스",
-        "published": "12/10 10:48",
-        "published_ts": 1796867319.0,
-        "tag": null,
-        "first_seen": 1796868044.4938948
       }
     ],
     "perpetual": [
@@ -1610,6 +1610,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBHVmwxLW0xRXh3Vzg0WG1paklZRDM1ZGFURVYxZm1xdENqcVF6NWtEOUstcndvTThSOF9oVnhwTHpQbmlJb01leVVDbE4ySXQ5VXY2dGVadEJmaVljVmdTdm1CdzBDVzZ0MzV4WFVyQ1PSAXRBVV95cUxNTDJnSXRSM3htdmFZWi1kSEUteVBSS0NOMVpFa196UlZRWmJUamNrU2lMUjRPNGNpNGRVTGN3MkJjSjFwaENwZmxELUFxRWVhbU95ckRlcE12OTdOMVlIY2pxak45dFNITVB3MFVEcGVZTzRiZg?oc=5",
+        "headline": "일본 국채 금리 낙폭 확대…10년물 2.5635%·7.56bp↓",
+        "summary": "",
+        "source": "연합인포맥스",
+        "published": "12/11 11:29",
+        "published_ts": 1796956188.0,
+        "tag": "JGB",
+        "first_seen": 1796957130.9795322
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBIZ1dYYWNUYUJWYTFVV0hiZl92eEtMY1VnUjhQQ2I0cEtaWm9mckRZcHRCNW5YdVpTMHJGZ0pRS19LWWdDWWpCWEF2TWpRQXRCeFBnU1JHaWNkam9sa2ZFWnB3Z255YS00MjBHa2Nn?oc=5",
         "headline": "일본은행, 기준금리 1.5%로 인상 추진…31년 만에 최고 수준",
         "summary": "",
@@ -1618,6 +1628,16 @@
         "published_ts": 1796954916.0,
         "tag": "JGB",
         "first_seen": 1796955330.7445717
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWjdDbVhSMU1hcnBqd1N5WlUzRm9RcWtrUUR5Z20tTmloa0UxWDdwbDE0ZlJ4Y1lYb1lYWGNuNjE3VUJiWHl1ZW1iMl9jN0Z6MFFqMUFFeVJrbVBwOXVoWWlmUEM0YXJRY0hnUVRWcHNqRXpnTVA0Qm1mWmVDN0tuMw?oc=5",
+        "headline": "엔화 161엔대에 日 미무라 \"과잉반응\"…개입 경고",
+        "summary": "",
+        "source": "이데일리",
+        "published": "12/11 11:04",
+        "published_ts": 1796954661.0,
+        "tag": "JGB",
+        "first_seen": 1796957130.9795322
       },
       {
         "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE14TUJBaFBSQmh3dWhtSTl1ZWlicXFOQVp2QlNiTm5SMGY0MTVfenhDOTJjYWswZnFQMmZKSFhqaFdkcU9zY25BbGRrV3JTaHdmYWJOYncwOEwxRDhfRjN3ZDQyVHk1TjUwZUE?oc=5",
@@ -1638,6 +1658,16 @@
         "published_ts": 1796949900.0,
         "tag": "Fed",
         "first_seen": 1796956247.6390944
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBpUTNPU3ppNGZCaUFKU1YzSFlKWXY5VjJJUi1pOXZVMDEzTHM0b1hVTlllMDExR3prNFE1U29zZ3E5Z0dDeUdiemowTmVZT2FNZFFudzVid1QwTTk2c3c?oc=5",
+        "headline": "트럼프, 금리 올린 워시 연준 의장 정면 비판...\"실망...용기 없어\"",
+        "summary": "",
+        "source": "YTN",
+        "published": "12/11 09:42",
+        "published_ts": 1796949720.0,
+        "tag": "Fed",
+        "first_seen": 1796957130.9795322
       },
       {
         "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaWlGZS1MZ1R3SjBnc1pvc0dpRE1ERjEzcDhPb0tkdGxhVHJKb0FEclM2WURsdjJ5UDRLbmJDMWlSdTF4TFRrOEpFWUdnWVhZelVORklyeUZvRGwzbGV5YmtnZWVycjc5amRzSjFnR01sQXduZXBqMVlhYzJERHVadzJlSDdSbWhqQlBoUFlFN2hSZTdG?oc=5",
@@ -1978,36 +2008,6 @@
         "published_ts": 1796906277.0,
         "tag": "Global",
         "first_seen": 1796948127.9558249
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNb1pjUGxvRnJtUVdlWHNTSmRkN20xTjFBbUszWDMyeVRlcHl3Qzg2dnMzOVlzXzFwZkZzUWZRTzRZblhpTEV2SUg5V2N5RVctUUY1dUx0czFLVzFYcE1BNHYzVDhFM2hPUGZ4MDRJMkdTaFV5OUV3QmcxVTlUcUllc2poOFg?oc=5",
-        "headline": "Triple-C Contagion Is on Everyone's Mind — and If It Isn't, It Should Be",
-        "summary": "",
-        "source": "The Dark Side Of The Boom",
-        "published": "12/10 21:31",
-        "published_ts": 1796905894.0,
-        "tag": "Global",
-        "first_seen": 1796906728.1310894
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE90Y3o5aU5lOUJUU05URm13ZUc5N1hVdHFSRDVraWNBdlBlWkZRRExCa3c1ZWdpQ3pfTDVxMEtQemtyOFFYN2syTkdEOUVOZDB5REE?oc=5",
-        "headline": "US Stock Preview | Major Index Futures Fall in Unison; CPI…",
-        "summary": "",
-        "source": "Longbridge",
-        "published": "12/10 21:28",
-        "published_ts": 1796905680.0,
-        "tag": "Strategist",
-        "first_seen": 1796918445.6486046
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNMVhoUTdjVDA1YXVZZkxXUUJCaWd5TjJFa1ZWZ0JIUzZxczBsVHRvOGZVOU1QQ0pKa0xGQ0NKOVZxaVpGSWZpaGg5eTY5MEhmV0ZBdUJqY2FJMTlTWC1ZbUo4S283WFEybVAwLXVia0hHZy14OU8wZ2QxellKMHJWYmVxZDc1Y0V2UTdfZGJFMUR6eHY2Tl9NckdBeHJSdEJ6c2NmRVZFeVg3OWo5SmM3b2Vyb05ibjZJSVNUcEpCbUtsQmlGWHc?oc=5",
-        "headline": "Trump-Warsh tensions rise along with interest rates",
-        "summary": "",
-        "source": "The Hill",
-        "published": "12/10 21:19",
-        "published_ts": 1796905140.0,
-        "tag": "Fed",
-        "first_seen": 1796905840.339581
       }
     ],
     "watchlist": [
@@ -2030,6 +2030,16 @@
         "published_ts": 1796954760.0,
         "tag": "한국항공우주",
         "first_seen": 1796956247.6390944
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5VcUFWMlZTUlVHdTdRV3A5and0U1Yzd3ZMZlBxaE9DTDNCSDBIQkRoWms3c19GRHkzWlIzQVRoN0EtNlRDcnpjeUtmQ3h6V1VhNXZIYy1xVGJHUGxaUnlET25hc0VKYS0xWHdGQ0UzNNIBckFVX3lxTE5ONy1SekR5SkphWlhXM29vaVlXa1h5OWU3UW9LeWFFUnRDOGlpYTFpMjNVV3poYks0TURmZTRDakk5cWJDUzlZN2l3bGgxWjI5RzE4TS1icHZpaG1sQWdOLXdlcUVxV3hHUEhobzhPQTNFZw?oc=5",
+        "headline": "회사채 발행 그대로, 주주환원 늘린 JB금융...계열사 배당의 힘",
+        "summary": "",
+        "source": "팝콘뉴스",
+        "published": "12/11 10:58",
+        "published_ts": 1796954312.0,
+        "tag": "우리지주",
+        "first_seen": 1796957130.9795322
       },
       {
         "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9DZUtHcWdMc09Ob1ItWHBhUDQ1Z1BnZVViVlNOMXNuY1MxMmpWTk1HdG9LZm9WMlZDR2RpZFV2Q2JUX3pWZUVUMUthZnd2MGl3dERMRnRfMkt1dTJSSWU5dVVnekd2elJiZjhv?oc=5",
@@ -2400,20 +2410,10 @@
         "published_ts": 1796716800.0,
         "tag": "현대카드",
         "first_seen": 1796905840.339581
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9YeEc5XzJ3NTcwYlNqWHBZSk5TakNGZ2VtZFlQRWkwZ1lXYXJSVDlsdmtfX204aW91YmllTXo0VjFZWmVCTy1NRjRVZl9ydkxoN3I5ZDBlRXk2YldjODVZdTlJdXhZeVpnNU9STDRpVkk4emtYVmZr0gF3QVVfeXFMT1h4RzlfMnc1NzBiU2pYcFlKTlNqQ0ZnZW1kWVBFaTBnWVdhclJUOWx2a19fbThpb3ViaWVNejRWMVlaZUJPLU1GNFVmX3J2TGg3cjlkMGVFeTZiV2M4NVl1OUl1eFl5Wmc1T1JMNGlWSTh6a1hWZms?oc=5",
-        "headline": "정태영 현대카드 대표, 빠른 '해외 자금조달'로 고금리 파고 넘는다",
-        "summary": "",
-        "source": "인사이트코리아",
-        "published": "12/08 16:51",
-        "published_ts": 1796716279.0,
-        "tag": "현대카드",
-        "first_seen": 1796718637.6993022
       }
     ]
   },
-  "updated_at": "2026-12-11 11:31:09",
+  "updated_at": "2026-12-11 11:45:54",
   "yields": [
     {
       "label": "3년",
