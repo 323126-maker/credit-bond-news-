@@ -2012,6 +2012,16 @@
     ],
     "watchlist": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE53dTJacWllZmRsVkdLZ0pxQTBmbm9ocDZIUVZhdnY2OVlIVjcwbmx5cHFFY2M0RElYTlpTQ09wVnQ0aGdNaGdRNXR6SS1jV0pHenBoZg?oc=5",
+        "headline": "‘빚투’가 휩쓸고 간 흔적…올해 신용대출 4조7000억 늘어, 5년 만에 최대 폭",
+        "summary": "",
+        "source": "매일경제",
+        "published": "12/12 10:56",
+        "published_ts": 1797040589.0,
+        "tag": "신한지주",
+        "first_seen": 1797041728.5376277
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5qbmd3WDYtcnZ5UktBVG9PYW9OX3MxcnRHVmZET1ZFeU1nM3B5TjhSWjhuMC1QWkNYWkFvTjM0MDRjczNLc1pwVGNhS2lOSXlYUVF3a3hFWlhuVUltVE5yNEF5ZEw2QdIBZkFVX3lxTE5qbmd3WDYtcnZ5UktBVG9PYW9OX3MxcnRHVmZET1ZFeU1nM3B5TjhSWjhuMC1QWkNYWkFvTjM0MDRjczNLc1pwVGNhS2lOSXlYUVF3a3hFWlhuVUltVE5yNEF5ZEw2QQ?oc=5",
         "headline": "미래에셋컨설팅, 차입금 9개월 새 57.7% 증가",
         "summary": "",
@@ -2400,16 +2410,6 @@
         "published_ts": 1796783220.0,
         "tag": "삼성카드",
         "first_seen": 1796995849.649303
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE45ZFNVSFlQUXh6SzhKQWhHSmRLYXprYk5zRVhRUENnNjB1U3p4eFZQeXZfLUtqM3RIbElWbnQwMFdNT2tnb1pzOGRyejlRdDB4Rmc?oc=5",
-        "headline": "한화오션, 3.2조 LNG선 계약 창사 이래 최대..원가 부담 여전",
-        "summary": "",
-        "source": "한국정경신문",
-        "published": "12/09 11:24",
-        "published_ts": 1796783089.0,
-        "tag": "한국항공우주",
-        "first_seen": 1796783445.2544544
       }
     ],
     "ktb_supply": [
@@ -2815,7 +2815,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-12 11:01:18",
+  "updated_at": "2026-12-12 11:15:55",
   "yields": [
     {
       "label": "3년",
