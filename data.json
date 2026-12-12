@@ -404,6 +404,16 @@
     ],
     "perpetual": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9iaE5aWkd2a25TWWRsSXZqcDVXek9qQW5yVkJSUnFiaEFDVTdOQkNaMkpKTU0tUWVibFQ4YnNhbzRIODJ4aEYtZ2pUT3lKVVl2UXVsa2gtQS1WTU54SE96V0dfUG1JbGVa?oc=5",
+        "headline": "비슷한 킥스, 다른 자본조달…롯데·ABL 희비",
+        "summary": "",
+        "source": "보험매일",
+        "published": "12/12 15:18",
+        "published_ts": 1797056281.0,
+        "tag": null,
+        "first_seen": 1797057037.2155569
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOFp4MnBxRWhUUGNkRUZOUzhzTWo2eGoxcmNYUDFVSG5FMnFIVEpxNnNQUnh5N3BQUUVXOUdCTU84OFdaZ1ltV2dCT0RsZEIzSkJNakh4ZHpFRXBGZ3FQTmQ3V3NTZjM1M1FlaEN5S2VwWnlwZGFHYUx0RDZJMHV0NmwxY1FENF9RakpfeS15S3RmUWxS?oc=5",
         "headline": "알파벳, AI 검색 위협 경고에 주가 2.5% 하락",
         "summary": "",
@@ -790,16 +800,6 @@
         "source": "블로터",
         "published": "12/10 15:01",
         "published_ts": 1796882484.0,
-        "tag": null,
-        "first_seen": 1796883325.56597
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE54ZVZRcnA1QkptQlJzTVo4RU4zZnVXM05KVmxLbGNheGV5cm16M1p0czhWUWFGZUE1VjdyeS1iaW1zT0VMcThKc0h1U1I2Z2lINTBRdEJYdlY3MUVRSEpKQWI4VjNlS015a1c0QVZBRGNJNmc?oc=5",
-        "headline": "[속보] 이마트, 1조 원 규모 사모 신종자본증권 발행 결정...삼성생명 주식 5,395,684주 담보 제공",
-        "summary": "",
-        "source": "Investing.com 한국어",
-        "published": "12/10 14:32",
-        "published_ts": 1796880720.0,
         "tag": null,
         "first_seen": 1796883325.56597
       }
@@ -1920,6 +1920,16 @@
         "first_seen": 1797007527.2255955
       },
       {
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOazVkWlktSEZySVJleVlqRHBOR2IzUEVtV2diWVlLRi1CZmthT1hXd2tGel9abGlwVmljcHo4SGNydTBvVGtENDFsTUp3OGd4VkhMYlRxTDdlbGVXYmE2Wlc0MTd3c2lSa0NxNkowWWJ6Ty1GcHpSeUJid0NSOWhtOUJucEMzaHpZY3RCTE9NVjR1SVBnM00wVFR2U19NTDc2UGFrSUo2enJaNE1UemtQRndaTEJ6NVE2?oc=5",
+        "headline": "Japan Plans $410.5B In Defense Spending, Targets 3% Of GDP For Security",
+        "summary": "",
+        "source": "Forbes Middle East",
+        "published": "12/12 00:15",
+        "published_ts": 1797002145.0,
+        "tag": "JGB",
+        "first_seen": 1797057037.2155569
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4xcGRjSXg5UjFIZXhvWUsyQlgzQlZGc2ptUlRFdVJZTi1OTEMzcnF6ZVZIRjNoSkFqb05UdElqbDZlblh5ZDZDc1Ntc0pwRUgzQmd5U3lodU1qa3RkWVB4RFVBOXpSM1QxMm5NblIyd1lHNHJXc0dv?oc=5",
         "headline": "Global Outlook 2027: Resilience, with a catch",
         "summary": "",
@@ -1996,16 +2006,6 @@
         "source": "Seeking Alpha",
         "published": "12/11 23:18",
         "published_ts": 1796998727.0,
-        "tag": "Global",
-        "first_seen": 1796999439.6168554
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPcm5ReVJ0YVg2YnBsbXZKTjlpelNDZm5QUkVWRXN5Wk1iN19zWEs4SW41LXZFdHFNRktabkxzeXFWNVNBM2xnNVhNS1RzeXhZSVhiQjNJLV92a3AzZVJ4cEtLMU5oamxlY09BTFRtSHQwLUpEcTdIdnZGdmQyVU9NaVhxaTF4dGt6ZFZKbXBOSHVWcDQtRDZNaDJLQ2FjeUlGYVNySVFJRW84ZEpjREN1d1FoX3pjWHo2dU9kTU1SV2JQUFk0Vkl2Mk93?oc=5",
-        "headline": "Tech selloff is nearing its end with opportunities within next 12 months – Fundstrat’s Tom Lee",
-        "summary": "",
-        "source": "Seeking Alpha",
-        "published": "12/11 23:16",
-        "published_ts": 1796998587.0,
         "tag": "Global",
         "first_seen": 1796999439.6168554
       }
@@ -2815,7 +2815,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-12 15:15:53",
+  "updated_at": "2026-12-12 15:30:59",
   "yields": [
     {
       "label": "3년",
