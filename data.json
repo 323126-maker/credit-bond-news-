@@ -1208,6 +1208,16 @@
     ],
     "politics": [
       {
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1GSjBkNG1nUFgtLWFsSS1CX0RiblVTZWxDcDN5aDM5bTB6SUswQnM3Q0Z6RXYxQy1IRG16ZE0xY1MxbVFCdHFRWnJzNFhiS3o1d0d5VGwyR2NFcU1qNUdtbmtXV0dQSVJGY2E40gFUQVVfeXFMT0FseTZBX0J3RTRXN3ZNcFRyQUt5SUdvdVdqaDRmT3VLdG5LMTVRMnpybXRueEFDSFlvOWZOX2FsdVVfVGRpbEQ1anR3M1Bfd1o0ZEdG?oc=5",
+        "headline": "추미애 “국회, 총선 앞두고도 道 재정난 무관심…도민께 송구”",
+        "summary": "",
+        "source": "세계일보",
+        "published": "12/13 06:18",
+        "published_ts": 1797110293.0,
+        "tag": null,
+        "first_seen": 1797112841.6658921
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE05TUV4WkhSOU8wVzBnRjlURTRoU2Q1a0MzeWhGaFpXb3dRM0hJQVd3NFFWRmUxbE1iY2gzcjlKeThrSnNoX2tfZkd4ejFVRENUeGRadU9zZG9ZRGlwWFYyU2xEcWhYVHdnaTdqTw?oc=5",
         "headline": "추미애 경기지사, 보육·돌봄 재정 부담 완화 촉구…국회에 제도 개선 요청",
         "summary": "",
@@ -1596,16 +1606,6 @@
         "published_ts": 1796360567.0,
         "tag": null,
         "first_seen": 1796361327.3890224
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9xN3RISmdJa0thamxyM2gxR0VtOWI5S2RwUElJWTc2bEtPeFVaSlFVUkJnbFBqeTR5bzJtdXdwQjB4cFF1U08yRzZQSQ?oc=5",
-        "headline": "윤호중 “유시민 발언, 한 시대 풍미한 진보 지성의 몰락” : 정치",
-        "summary": "",
-        "source": "재경일보",
-        "published": "12/04 09:42",
-        "published_ts": 1796344926.0,
-        "tag": null,
-        "first_seen": 1796382044.998956
       }
     ],
     "global_bond": [
@@ -2815,7 +2815,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-13 06:45:52",
+  "updated_at": "2026-12-13 07:01:07",
   "yields": [
     {
       "label": "3년",
