@@ -724,6 +724,16 @@
         "first_seen": 1796946327.8454459
       },
       {
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRFdvTVRBS3lzTlNqUVgxeWxvaVFrMkc5UERiMjlXT0QyeHBDZWtPblpuMld3dDkxaHQwc1N3MkZaZG03Nm5nZzhqT29rTlo4b1VrazBIYmcwNHZVZUZ6TzdEVG9PQy00RUVJZXJuOU9rU09SZFN4VVRWTloxRkxBbDZHeG12TmR3bXRRNEdDRDRMaXZJcl9QTQ?oc=5",
+        "headline": "트럼프, 워시 연준 의장 금리 인상 속 직접 비판",
+        "summary": "",
+        "source": "데일리바이트(DAILY BYTE)",
+        "published": "12/11 06:47",
+        "published_ts": 1796939272.0,
+        "tag": null,
+        "first_seen": 1797052526.9853685
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5sdXpMczc5NEtscktwT01KWDE5ODFVRkZMekNja3g5UFFPWmY5bDhyOVhtVDlVX09NNkl6ZkZLc3YxbF9NQ0RHMGdXc2ZCS0JBaTI5QUpHd01CdTlRY3RSZ0JQbFduZ2gtN0ZBdnFadWpIUzg?oc=5",
         "headline": "정용진 복귀 이마트가 찍는 '30년 자본' 1조 영구채의 속내, 삼성생명 지분 '볼모' 삼은 3년 후 콜옵션",
         "summary": "",
@@ -792,16 +802,6 @@
         "published_ts": 1796880240.0,
         "tag": null,
         "first_seen": 1796881527.8542545
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE05YXRkdFhmenROQ0VtZ1BYV2hTTXZEVFFXYVFrUEVvaXNDTEM1TVY4RlpORGR1NVpSMXNZX1lzQko4MjY5N1FpMXZOYUpfanA2ZGx3QXdfbmJlajZqWHF3ZHE1c01keG1KZVdOR1I3X00?oc=5",
-        "headline": "이마트, 1조원 규모 신종자본증권 발행 결정",
-        "summary": "",
-        "source": "데이터투자",
-        "published": "12/10 13:43",
-        "published_ts": 1796877825.0,
-        "tag": null,
-        "first_seen": 1796878844.5404587
       }
     ],
     "policy": [
@@ -1760,6 +1760,16 @@
         "first_seen": 1797030932.6664033
       },
       {
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5iQ1Jud0MtbE5zNTBhWlpzYzMzS3l2VWlPb2tFaVpBZnVFXzlaa1p2LU00Tk9haVpaN0JvbmdYZFZIZlBoWHMyay1aMmlGdU52ZDVkM21JWWZiWEJCVkpPVkRTeDA3SW1fcFJLZXcwcTltVUxBb0pJQWt5UQ?oc=5",
+        "headline": "Fed Chair Kevin Warsh Views Strong Dollar as Key Inflation Curb",
+        "summary": "",
+        "source": "FF News",
+        "published": "12/12 03:22",
+        "published_ts": 1797013359.0,
+        "tag": "Fed",
+        "first_seen": 1797052526.9853685
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbWFTUWNROXVTYUExbjdtZjlFa2lKczdqOFBUUWlsSHg4bVpXSDBsMTJ0YTRHcTZkeUpZeGhPb2poOVFPaDVNNUtTZFJuS2NFT3g1U3NSWjdVVTd2Xy1XSjIxTFhQWnczTDlQTjhwenM4TUxROUJaamg4RGdJVHpzLU96MkhJQQ?oc=5",
         "headline": "Opinion | The Working Man’s Interest Rate Hike",
         "summary": "",
@@ -1998,16 +2008,6 @@
         "published_ts": 1796997960.0,
         "tag": "JGB",
         "first_seen": 1797001247.7184575
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4tYkxteklnRWRDamVBY0l0cjh5UXNiMm9rMm9IMzNNSEdYb2JiZmRSSEYyNTVIUHJPXy15Zmtja0tlbVM5RWdZUVJ2R1F6blFXWnFCYXFuX3HSAVRBVV95cUxOTGpFNm9naDh6TE5lQTlDb3NZMDRRTXJzSGh4WUt1d3RHUGtDYWVONV9DaWxHZ3VWdUNGR0FFazAwbXNqLWxkQklQN3JDNXpoM1JYeVE?oc=5",
-        "headline": "11월 한달간 한국 국채금리 -0.24% 내려… 선진국 중 가장 큰 폭 하락",
-        "summary": "",
-        "source": "세계일보",
-        "published": "12/11 23:05",
-        "published_ts": 1796997900.0,
-        "tag": "JGB",
-        "first_seen": 1797003929.7400248
       }
     ],
     "watchlist": [
@@ -2815,7 +2815,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-12 14:01:08",
+  "updated_at": "2026-12-12 14:15:51",
   "yields": [
     {
       "label": "3년",
