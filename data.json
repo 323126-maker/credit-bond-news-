@@ -404,6 +404,16 @@
     ],
     "perpetual": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5TRms2YTdNQWxmaENlUkVqSVd0MWVkQmVOQnlWVVNnTmNnalZJaHg0X1NRMi1pYXByMmtaa3dibFozbTV4aEhKNHFoX01EZHc2RUxVWlFldk1ZbUk3ZFI0UWxVcE1NbTVr0gFsQVVfeXFMUEtCR2RDLUIwRlgzS1JxNFZ2WVRxbHNqaHlIVG1wVVAyU2MtZzd2QXlYVDhhZlZUaEtTeXVna3RwVUxKVUJlelhSbGtYd0p1NkZvbkxQR2NQQWstclo3aDhWcmJUMlhrXzVNMTlh?oc=5",
+        "headline": "ABL생명, 700억 후순위채로 자본 보강…지급여력비율 관리 고삐",
+        "summary": "",
+        "source": "블로터",
+        "published": "12/13 17:00",
+        "published_ts": 1797148800.0,
+        "tag": null,
+        "first_seen": 1797149728.2879138
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBGQ0UtdWh6N1FzS19tRm9hblZGUkxEMUU2TW1zZmh3bGtkWDh1cEFoMG5NSTFpdmRZd19fdVNScVI5VjNESFNkcUJQdzhnRV9CZ1dXQmEzQnRsTmZ0QWJWadIBb0FVX3lxTE5kRHdJMFBESnNINXltdFpXRVdKMlpRQkgtZjc3ZklmanJ3anJrSmphT0hva2ZzUFc0RTNJeFZXY3N1VGFubGZtOGZIWnBnYVVYc2QwVVBwY1lUX0s3SHQwNnJpVHpUaFAyQkpuQmRtNA?oc=5",
         "headline": "롯데손보, 400억 신종자본증권 조기상환 미행사…자본확충 과제",
         "summary": "",
@@ -792,16 +802,6 @@
         "published_ts": 1796891882.0,
         "tag": null,
         "first_seen": 1796892333.9602027
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4xb0RxOW5UWlBxa0tQTVFrV2hMcW1WTGg2bjRSTUtMZ0xSYl9PMkJpbnRyX2V2bktubUp2YWxEODhkLWVxSkNRRmlRN3pfWGZtRlVsQWllNUdJbXNsRTl3SnFkQkM3QWkyeGMw?oc=5",
-        "headline": "이마트, 1조원 사모 신종자본증권 발행 결정",
-        "summary": "",
-        "source": "www.numbers.co.kr",
-        "published": "12/10 16:48",
-        "published_ts": 1796888901.0,
-        "tag": null,
-        "first_seen": 1797053435.4732752
       }
     ],
     "policy": [
@@ -2815,7 +2815,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-13 17:01:04",
+  "updated_at": "2026-12-13 17:15:51",
   "yields": [
     {
       "label": "3년",
