@@ -1610,6 +1610,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdS01Y3ZvQWRWVjVXUlhwNmhDRU1lUTVmTWdMbFc5Q1JZT0dKRVV1ODZqcDlRSldTMHI0UUJXM1dvb1ZVNHVPaU13UzJuQ0VqVGJtcUczellsS1Z6ZjUySmtZdG80cVQ1VWJnelZhTF9icGlRT1V1QlJ6U1QzSlMtT0NqYnk0NVF5UUHSAY8BQVVfeXFMTnRCWXdQVDBLczI0c256dXVZeEtFU1E0a1JTOGxmZTQtVGh2emR6bmFEQU1ZSHZlLWxXVnFLS0RsZXFqbGFHQ1J2Q0p5M0ZoTVhqTklHUC05SzFraWJqZUlNVTdYeWU0dmljLVlTTkZIay1GUG9KT2RjQktyNEYxWEdmNDItVFNOSzZPUTdPVEE?oc=5",
+        "headline": "Fed's Warsh may not be able to avoid the Cook case much longer",
+        "summary": "",
+        "source": "CNBC",
+        "published": "12/14 07:47",
+        "published_ts": 1797202051.0,
+        "tag": "Fed",
+        "first_seen": 1797202846.0930896
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONDhOSG9wbUpXTnBoRU1FQ0FpUnNkeDZaWk42enlkMGNnb2RCOWxIMG5VUmVMWGZ5azZyUDhQZUVzdGVtNmdBQ3ZIb3R0YkkwbmpFSWxRV1daUkthMndjVmFoM0UxdVhpOTRKZU0tQzhnbk1qdGlCaXRyLUJLbXVmaWtR?oc=5",
         "headline": "Morgan Stanley’s Nick Savone Goes Rummaging Through the Year-End Clearance Bin",
         "summary": "",
@@ -1998,16 +2008,6 @@
         "published_ts": 1797122556.0,
         "tag": "JGB",
         "first_seen": 1797122727.2615023
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9CaXFSY3p6SUctWDcwYVVrbmZPeWFIM0RUZjViLTVDclVqeFQ4ZmUyUFRzMFVObGZjRkIyUm5TcVN1Q2ZGNDY0WW5GekhYTE8tSzB5dEd3?oc=5",
-        "headline": "주간 금시세(금값)... 엇갈린 12월 셋째 주 금가격 전망",
-        "summary": "",
-        "source": "위키트리",
-        "published": "12/13 09:39",
-        "published_ts": 1797122340.0,
-        "tag": "JGB",
-        "first_seen": 1797128129.5595324
       }
     ],
     "watchlist": [
@@ -2815,7 +2815,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-14 07:45:56",
+  "updated_at": "2026-12-14 08:01:13",
   "yields": [
     {
       "label": "3년",
