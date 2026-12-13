@@ -1610,6 +1610,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTTdKMWpCQWROZUR5WVgtOG1CelZreGU0RU5vZGdSbU1XWUFILVdsV25PN09XUlNIcE5ZZjE5VEdWV0d5NDdZM3hfcV84Y3VzOGJfbDdYQjZ1VjFWVndSa3RXUFNEVlhpZ0piUVByb29aa1dWS2F4Y1hWRmc2dWlpREVHc0xtUjZoS0o0Z194cDdURFRMdnpmcXNYMkFpcEpIZnVmWGpoVEFvT2JEdUJSUQ?oc=5",
+        "headline": "Global Markets Face Turbulence as Artificial Intelligence Trade Cracks",
+        "summary": "",
+        "source": "Sharecafe",
+        "published": "12/14 08:30",
+        "published_ts": 1797204641.0,
+        "tag": "Global",
+        "first_seen": 1797205529.8992198
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Fa1RtOFBOTnRtaDhudlBYMHVoR3BrTnl4dE80NU1KR1A2dEYyQlY3UHREVDlCOEI0eWZIVlM5WG9vVmpCd2U4NG9wVnlLUWxSWU5NTXdxTEdBbzhuUTJFZExpUjY?oc=5",
         "headline": "Global Asset Managers: \"Korean and Asian Stocks Are at Record-Low Valuations; Now Is the Time to Overweight\"",
         "summary": "",
@@ -1996,16 +2006,6 @@
         "source": "기독일보",
         "published": "12/13 10:20",
         "published_ts": 1797124830.0,
-        "tag": "JGB",
-        "first_seen": 1797125441.1298742
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOczZQZmVHbDJ6RVplRUpZczRWTUVmaHpxanpBTFd4ZjdVcE1adXlLUHpPOWdNalJzd1RQWW0yRE11SFR4RkQ4QmVyemNyV0RHd1dRakM2WGRnZHFDdV81bENJOVFzZXhxU1h2VS1LdVMyVER4OXV5NHVhMmtMWXp6cy1PVHYwQW9adF9rWjJteVlIX2xRWVVkQ0JUdldXXzg?oc=5",
-        "headline": "주요 중앙은행들은 2027년에 통화정책을 긴축할 가능성에 직면해 있다.",
-        "summary": "",
-        "source": "Vietnam.vn",
-        "published": "12/13 10:18",
-        "published_ts": 1797124733.0,
         "tag": "JGB",
         "first_seen": 1797125441.1298742
       }
@@ -2815,7 +2815,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-14 08:31:06",
+  "updated_at": "2026-12-14 08:45:55",
   "yields": [
     {
       "label": "3년",
