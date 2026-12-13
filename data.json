@@ -1610,6 +1610,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQjdtRGt0aDVPSFRlZWZSY0tiMGw1STA4dnVManh6S0oxU0FfUDU4eVFGZlA2eFFSaWN3bHhFbFJhR0ItQXVZSEJhR29ubURQTWFJRjhSMkJOREMxbUx2M2lpWkFpZVBEV1N4b3MxRDdZZDRGajJka3VQRkxNcHh3UHlXcFMzd3Bla284RnpXajhzeDdaSGsyN3dBbHA4ajJWV2ZtejcyZlBKV0F0Sld6dEhaYnBHZURpeWRjRlE0Qi1mRzVHdTRTVGdaTDlrMW9tTEx1NTB1dTM?oc=5",
+        "headline": "Markets fear tighter Fed policy will choke economic growth. These gauges show it’s already happening.",
+        "summary": "",
+        "source": "MarketWatch",
+        "published": "12/13 23:00",
+        "published_ts": 1797170400.0,
+        "tag": "Fed",
+        "first_seen": 1797174054.9486752
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMlRBY1dWSUtsdFRYajJDcG01YzFIblZ3NDQ3Tm9GUm53LU8yTE5USUdsX0JyNTIxWTgwWWZtUXFidmluYmZOUW1GNU1vaF9adWk1TUg1UDI0RjZ5ekloQ3FCcHh2N3lnd3lpbTVpVnI3RVAzN2pGUWhIM3dMYm02Nm0xa0JoM3FkR3E2LXBEMTV3eEtuQnBfamZ2Q1NsYmxrbjhXcm94VGduOUQx0gGyAUFVX3lxTE96ZWhfcXpjZkJzcF9uU0hGOGhGMGlXc1MxQ2FxOVRfcjBSOW42QTY1Z2g4VWZBQ09sUDlybmtpcWxsSGNBMjZ6b0VKQVQ3cm1zcnpNX1NuUTNVX1B1Rmk5TlJ5SzJjMUt1STZNa2JLTEREeXplV2ktc3oxZHB4bjhRVUU2TzJ5eWRybmNoYzRFRmJUTFI1aTdBTnhCQjdGakM0TF9Ib3lGbi1RRkstSUdINWc?oc=5",
         "headline": "Fed Chair Kevin Warsh says rate hike aims to protect Americans’ buying power",
         "summary": "",
@@ -1998,16 +2008,6 @@
         "published_ts": 1797070209.0,
         "tag": "Strategist",
         "first_seen": 1797070527.0279121
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMllNOElyd2pxemF1NU5sUEJybkU4NkxTZWFCeW00V0V4SFlLQVhPLWI1eDJKV1BhNloyck55WWhRSDc2Vnlzb21zVHZqenlXcVFEVEZKOElETElkMGtTVHBmaXJVNHhmbFEwOWdnLWROcG1sUF9mQVJoRk45enhNYzdWTDliM3p4c2F5VFVsVQ?oc=5",
-        "headline": "다음 주 글로벌 금융 시장에 영향을 미치는 요인들",
-        "summary": "",
-        "source": "Vietnam.vn",
-        "published": "12/12 18:19",
-        "published_ts": 1797067196.0,
-        "tag": "JGB",
-        "first_seen": 1797108327.512263
       }
     ],
     "watchlist": [
@@ -2815,7 +2815,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-13 23:45:53",
+  "updated_at": "2026-12-14 00:01:17",
   "yields": [
     {
       "label": "3년",
