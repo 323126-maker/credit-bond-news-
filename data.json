@@ -1610,6 +1610,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9OR1A5OUFIOENGZllRQ3lNdjl6M2ROdW1PWHRDNThQb0pkUzZTSFNfNTRILW1SbkNBQy1FaTdzTUMtMHNOZDZOWmpxYUFFRGF4?oc=5",
+        "headline": "영국·유럽·일본도 이번 주 금리 인상 전망…G7 통화긴축 기조 강화",
+        "summary": "",
+        "source": "블루밍비트",
+        "published": "12/13 09:42",
+        "published_ts": 1797122556.0,
+        "tag": "JGB",
+        "first_seen": 1797122727.2615023
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBjUHF3VG1rZ0NyeGt5WkdoWkI1OWNRUDhiQkZvczEzQ3NrVDRZam94bDJQdW53TW5UdThBS1hzYWkyOXdJRUQ3RG5YMjJULXp5MUFuanY2cFA1T0ty?oc=5",
         "headline": "[주간금융이슈] 美 이어 유럽·영국·일본도 금리 인상 전망…한은 고민 깊어져",
         "summary": "",
@@ -1996,16 +2006,6 @@
         "source": "WSJ",
         "published": "12/12 03:20",
         "published_ts": 1797013248.0,
-        "tag": "Fed",
-        "first_seen": 1797013839.7000144
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5UTnVYZkNjblgxV1dFLVBoc3lYWXRwNWF0VmZNZ3g2eTFQZkxYZ3MtZ0VYWUE0cHNJRGhraVcwRmdRQUsxTGd0djlhb0JiMnFuRFZXWnJCaXFndzA?oc=5",
-        "headline": "Fed Chair Kevin Warsh's message to consumers",
-        "summary": "",
-        "source": "Fox Business",
-        "published": "12/12 03:11",
-        "published_ts": 1797012663.0,
         "tag": "Fed",
         "first_seen": 1797013839.7000144
       }
@@ -2815,7 +2815,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-13 09:30:59",
+  "updated_at": "2026-12-13 09:45:52",
   "yields": [
     {
       "label": "3년",
