@@ -1610,6 +1610,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9WT004NXpBckp1ZWZWRXBzXzJqOG56RThVVjhucExhVEpUQUFwUFVaYVdaSzFEVjBfUG81ZF8zRjE0TkZyY1RfTmt6ZXdjbEk0WmFGWFg2d9IBXEFVX3lxTE15anFVbkRyamk1MHcyZ1ctakloM3RTX0xubGRwNVFUQlFkakRDYk9ULUdrVVhEZE5wY3JaX0tWalp1ZG82RkZOZkxzU1hvM3BTZGVUUi0yN2JneWtH?oc=5",
+        "headline": "영란은행·ECB·일본은행, 연말 금리 인상 전망 엇갈려",
+        "summary": "",
+        "source": "토큰포스트",
+        "published": "12/13 13:11",
+        "published_ts": 1797135062.0,
+        "tag": "JGB",
+        "first_seen": 1797136235.3086312
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5QZV91QmZmUFIwNjNyZ0doTGZCLWljM3Jad1I0MlRCdVFXX2Z0bTZlNm53NjB3bkwwb0MweFg2NDJyWlBtcndIaGtPM2FPV1RZa1dfWVFxQjM2ZGJzNXQxM0ZNZjF5N0xDUUpxc3BZdVVCdw?oc=5",
         "headline": "[채권-주간] 연말 장세 가운데 맞이한 한은 물가 설명회",
         "summary": "",
@@ -1998,16 +2008,6 @@
         "published_ts": 1797033428.0,
         "tag": "Fed",
         "first_seen": 1797051643.1498325
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8weFQ2RjZIYldkdUVCQm1iMVVQc0dKNjBHTS1TeTBNUVJidHVxaHN1dG5tLW55bmlBVUdwLThsemFkbWFvUjZVR09zZGFxYXJtM0twN3JnakcxcldwLXBXVmZoc3BaVjJ0MzlIb2UzWdIBc0FVX3lxTFBkQ2xUbVk1Y2I2Q0YtcTRZY2lhaHRtVnF0bDU2RnRjTm96UlBheWNKeno5M2FSeEM3SjdJRmc3MmZreXJNeGJURDROM2tzQVpkdzNJbjg0cndwRzBPeF96T1d5R3Z3dVdWbWNHQWdMVlBmNEk?oc=5",
-        "headline": "다음 주 歐·英·日 금리 결정…美 따라 줄인상 나설까",
-        "summary": "",
-        "source": "뉴스웍스",
-        "published": "12/12 08:00",
-        "published_ts": 1797030000.0,
-        "tag": "JGB",
-        "first_seen": 1797069641.4032881
       }
     ],
     "watchlist": [
@@ -2815,7 +2815,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-13 13:15:59",
+  "updated_at": "2026-12-13 13:31:00",
   "yields": [
     {
       "label": "3년",
