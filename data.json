@@ -1610,6 +1610,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZmwzdE9tbVFZTjhMNkl6NVJpNE1ublZRU2hUNGdjSHhkMWU2eTM1NDYzOWt4ZW9nVG9FaEQzTGNzTnRzazBWNHFjNTNZb3cwWWZuek9uTjdDMnc0aG5ubm84ZVQ1MDBiQUFaYktDZWRacnpKdEdydklZclBFd1g4Ui13?oc=5",
+        "headline": "Watch: Goldman Sachs’ Trading Boss Says AI Selloff Is “An Opportunity,” Not a Reason to Sell",
+        "summary": "",
+        "source": "The Dark Side Of The Boom",
+        "published": "12/13 12:30",
+        "published_ts": 1797132628.0,
+        "tag": "Global",
+        "first_seen": 1797133532.7685966
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBTZW1zb3BiT0NkdHNFNlQ5N05xZ2YyWkU1Vm9uZEJzblFjWmR3NzRrbUhXQTVOMEJHVDVfbmhfLVVVbnh4ejVmX0RwSTdnaFFuMklKWU81U3ZaT1RTN0ZDc213SF9rcGU5TVkyU0I5NGV3QQ?oc=5",
         "headline": "[뉴욕환시-주간] 올해 마지막 통화정책 결정 봇물…BOJ '하이라이트'",
         "summary": "",
@@ -1998,19 +2008,19 @@
         "published_ts": 1797030000.0,
         "tag": "JGB",
         "first_seen": 1797035435.3390923
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9jMXpWX2NtbFZOZ20xQnhuYnU4LXlpTzVnUU9fT3BJbzRwSEw5dFVZOGVqbUhPOFpDVUJsclNYWDZmM0h5VFFoU1d4ckVKMmZuV1k4SndaWU5KZURyVnZYVnE1ZktpbnBsaGd4WUM3a05NUdIBd0FVX3lxTE9uNmN1Q3JNd3JxMTZ6UEo3ODJwTUMzS0pyRF9RLUp0X1dQb2xaRGNtalhpS1VBZ3JaVngtak9aeTBpaW9pdnY0UFRCdUFNV3BVZHhEVWhyZXNtczFGNk9MdktPYjF0Rm9DY3Y1MDFVRmVEelRqLTJJ?oc=5",
-        "headline": "Fed governor on Trump’s email: ‘I read it and deleted it’",
-        "summary": "",
-        "source": "The Hill",
-        "published": "12/12 07:55",
-        "published_ts": 1797029700.0,
-        "tag": "Fed",
-        "first_seen": 1797043532.9081173
       }
     ],
     "watchlist": [
+      {
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9lX3U5WGZPbEdCdzhlTzI5ZXFuMjMzUkFVRk1hMlFIU3E1bWdTRXJnVWJXQzJpNzVWR3hRbVhYX0hGS3ZXdlF2Z3VTbHFpRGItUzJ6aTljWkphZ0pmV0JzMC1LYlNFR2Nu0gFsQVVfeXFMTUZsM19zUDBNUzA2QzNJUGVZSnpWckkzSFQ1VjRHNTQ1MWk0Tjd3dFFuZzItRmVtY2tIZHZvMGdlMlJZb0FVV0l3UVpaVVlnVHdORUJqSHZXNXZLM1ROSTgzcmxleUdyTzBDVjAz?oc=5",
+        "headline": "신평사가 본 이마트 영구채…부채비율 낮아져도 실질 부담 그대로",
+        "summary": "",
+        "source": "블로터",
+        "published": "12/13 12:31",
+        "published_ts": 1797132699.0,
+        "tag": "삼성카드",
+        "first_seen": 1797133532.7685966
+      },
       {
         "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBzY2FhQ3BxTk9FRHF4NFFoemRud1N4dkRMN3o2WlBIYkpQQVVDa3FhUVVkdDV4OVFYbkVrZTZxZ1hab0pzNlpWcnJMUjZHX0pJZk9xbERXX29XdnNvRkNQb3ZaYlo?oc=5",
         "headline": "[기획] 우량 기업대출 좋지만…‘양날의 검’ 우려",
@@ -2400,16 +2410,6 @@
         "published_ts": 1796861580.0,
         "tag": "우리지주",
         "first_seen": 1796862648.461551
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE11STRYZUx4S05ocHhMNEtwVkt1WlJ5dTlCdThBOTJpSWdMTDMzM05wVDg4YTJlTndjVERVTTIzb0hYQkNKVTBXU0hDMkt4Mlk?oc=5",
-        "headline": "[DCM 레이더] 신용 떨어진 롯데·LG…내년 만기 회사채 돌려막기 비상",
-        "summary": "",
-        "source": "딜사이트",
-        "published": "12/10 08:00",
-        "published_ts": 1796857200.0,
-        "tag": "신한지주",
-        "first_seen": 1796859929.7290168
       }
     ],
     "ktb_supply": [
@@ -2815,7 +2815,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-13 12:30:59",
+  "updated_at": "2026-12-13 12:45:56",
   "yields": [
     {
       "label": "3년",
