@@ -404,6 +404,16 @@
     ],
     "perpetual": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE80RmpaMG01OU9uRUZ5MjMtRDV0YmNMMU5SSVo3N1dOOTBPem4wZ3FhR2RVdzZ0T01DNTNiMll2S3BiLXQwb21iOF9XbUU5cGo5a2dITmlZdnRCTjVKVXVYcjQwekQ2MVFxdFE?oc=5",
+        "headline": "롯데, 연말 1.2조 만기…등급 하락한 케미칼에 쏠린 부담",
+        "summary": "",
+        "source": "IB토마토",
+        "published": "12/14 09:00",
+        "published_ts": 1797206400.0,
+        "tag": null,
+        "first_seen": 1797221729.4624865
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9td0I1N3NyZktVcjdSS3ptWDNKTm9makdZQ2dRZFZ1ZkxiM3BtZkRNbXF5UFJVUWpUMzdoR0p4SXRqQjNSQ3QxcnhLblhxa3poWmN6N2VBYXllb3BHRjBBT2RtTm9DemVQZTNhWVpn0gFyQVVfeXFMUFlkZnRmQkRienpvYWVqU0FtY21VUjIxUlEtaGVPbWc2MVZFVmM4Tk5nWFpSWVQyVmV0ZTBXNUZEN3dNck1wQ1ZwV0tsUUJVZTF2UmJ2MEx4WnlmdEQ5VVdZYjBvTndYd285a25kT25aSnZn?oc=5",
         "headline": "1.7조 수혈받은 KB증권, 배당보다 자본성장 무게…IMA 진출 채비",
         "summary": "",
@@ -422,6 +432,16 @@
         "published_ts": 1797205393.0,
         "tag": null,
         "first_seen": 1797219929.0335593
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9OMHM3dUZ6QjBUNF8wOXhPM2d6TEdtNnlLdlNBdU5qVUVZZjJUUUVjNHRFZF9sVlY0UzBSaXJjU2ExdVNlbGJfVkNOYUtoVy1kUXpwR0w5VEFobjRQdUVsbHN1WnNRZUp6?oc=5",
+        "headline": "보험업계, 건전성 관리에 내년 이자 부담 또 ‘눈덩이’",
+        "summary": "",
+        "source": "보험매일",
+        "published": "12/14 06:25",
+        "published_ts": 1797197119.0,
+        "tag": null,
+        "first_seen": 1797221729.4624865
       },
       {
         "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1LMFVYYUpETDNrM19LWThybmhCX2pmb0EzZjF5S3kyRE8xNGZZOVRWYkpzTGVlUXJpMWlkVDFtSlg5TWV2eU9SWGJrMWpZWmRlOTg1cng1REh0M01GTXc?oc=5",
@@ -782,26 +802,6 @@
         "published_ts": 1796960700.0,
         "tag": null,
         "first_seen": 1796961644.484986
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1TbjNWUkowRExFZk1KYkZZTGVyZVdqcGdoYndOdFpWZ05GVXZFY25jdWhCVlVmOTJWR1J6eHRJcUk5T3FyNEZuU3BhTV93TThJSU5wZEl5YWV1dDF0TEtfZlNtNVFYMlIwQXduSEhrZGlna0NZeFA3My0zaW0?oc=5",
-        "headline": "[DCM] 흥국화재, 후순위채 또 미매각…금리 올려도 응찰 2곳뿐",
-        "summary": "",
-        "source": "한국금융신문",
-        "published": "12/11 12:07",
-        "published_ts": 1796958462.0,
-        "tag": null,
-        "first_seen": 1796958931.9309967
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1uUk9LQnRRRkd0Z3BNU295LVNpcFc5amRvZWZWX2VoWlUycHNVaGZSeDR2emhOeURRY1U0Q3NpOVpEdFRPMUZrRXZHc2lka1E4ZGVqbU1vcHNLNzB0S1Y4S2hrNjN5UWI5ZjJuN9IBbEFVX3lxTE1uUk9LQnRRRkd0Z3BNU295LVNpcFc5amRvZWZWX2VoWlUycHNVaGZSeDR2emhOeURRY1U0Q3NpOVpEdFRPMUZrRXZHc2lka1E4ZGVqbU1vcHNLNzB0S1Y4S2hrNjN5UWI5ZjJuNw?oc=5",
-        "headline": "우리투자증권, 지주 지원업고 자기자본 3조 코앞…11호 종투사 '속도'",
-        "summary": "",
-        "source": "블로터",
-        "published": "12/11 11:08",
-        "published_ts": 1796954919.0,
-        "tag": null,
-        "first_seen": 1796965256.0666494
       }
     ],
     "policy": [
@@ -2815,7 +2815,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-14 13:01:17",
+  "updated_at": "2026-12-14 13:15:53",
   "yields": [
     {
       "label": "3년",
