@@ -1610,6 +1610,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8yVmh4bWZ4aHZadEY5RjFmbXVTcTdfTmtJYlAwNmg5RkRfQVNMb1NrdkNOZi1WWlV3MUhadkNfTS1KRkh1NVByWlA5RllGNlhwOGpqWFRYV20?oc=5",
+        "headline": "[뉴욕 금·채권·달러] 미 국채금리 하락·달러 고점 유지…금값 1.8% 하락",
+        "summary": "",
+        "source": "블록미디어",
+        "published": "12/15 06:50",
+        "published_ts": 1797285030.0,
+        "tag": "JGB",
+        "first_seen": 1797285644.8521054
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOOWZlR090QkdfaGlyeVRGNHNqOWxTU1BNcXZQakFmQkRzd0JWcV9ReHVTcWZON3VkLTNrR3Z6cm9iZC1IbC1udzEtdUVvTzZ4eWZuX09yX2JqdEFZVGk3X3Q5aGZjWXRZX3V3LVVGOGp6djdRajZlTWJQR3hhaVV3RkJxOVlySDQxRGpQUVNhUHhEazZRT1R4dA?oc=5",
         "headline": "Peter Schiff: The Fed Has Already Lost the Inflation War",
         "summary": "",
@@ -1996,16 +2006,6 @@
         "source": "Morningstar",
         "published": "12/14 21:00",
         "published_ts": 1797249600.0,
-        "tag": "Global",
-        "first_seen": 1797250531.336159
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0VTItOUhhaDd3NG4zQ05fVldsZERvQmNfS2JMNTlWQVNvTGVKazBXRTFyVmJhMDRmX2ZGRDVLQWotSF83TmwzU29ta21MaklHRURtU19fZzB4WV9IVXF1cDhqMVI1STBaMlhDWmNmR3I3RTI1bzU1YXBPMmZFRHM?oc=5",
-        "headline": "Full AI Crash, Sovereign Debt Crisis, a Cyberattack Storm… Ten Potential “Black Swans” for 2027",
-        "summary": "",
-        "source": "PANews",
-        "published": "12/14 20:54",
-        "published_ts": 1797249240.0,
         "tag": "Global",
         "first_seen": 1797250531.336159
       }
@@ -2815,7 +2815,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-15 06:46:10",
+  "updated_at": "2026-12-15 07:01:06",
   "yields": [
     {
       "label": "3년",
