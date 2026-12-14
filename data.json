@@ -2,6 +2,26 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9yU2FRNGc2VDB1TkFFUEd0WTg3LU9XVXg5ZlVVeWFWb2Vpd2pYaWlwY19fYkI3RkdNYVZYRW1qNHI3Z09obUF2SmxLckdLSVdqRUp1UUp2WlNUbkpEdmN5UGdGRHFYZ3o2cnNoc1VDdGM?oc=5",
+        "headline": "뉴욕증시, 기술주 강세 속 상승 출발",
+        "summary": "",
+        "source": "연합인포맥스",
+        "published": "12/15 00:09",
+        "published_ts": 1797260958.0,
+        "tag": null,
+        "first_seen": 1797261336.1122403
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA5cjFmUEoxV0drTU5aUHpHNzA4RXZRZElvbXBCcWxJM2IyemJFWUVfNkJjdFBzYkpwY016Yl9RYnp0T29sejd2ZjA3NjBRb2x6SmRZak9rNUFwdldTWkJzSDBWaDNyRXJPa0RMazdXS3RQdw?oc=5",
+        "headline": "세인트루이스 연은 총재 \"몇 차례 추가 금리 인상 필요\"",
+        "summary": "",
+        "source": "KB Think",
+        "published": "12/14 23:50",
+        "published_ts": 1797259850.0,
+        "tag": null,
+        "first_seen": 1797261336.1122403
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBhM18xSjh0NUJRZFdfQXN5ZHlkZndtWWNpRDgwaFQ2cENRS1ZDM25jb01BX2N6M3p4d0hGOF90N280Mjl1cDdtbEZVa3pGZ3A2?oc=5",
         "headline": "스트래티지, 비트코인 500개 추매…STRC 3억700만달러 자사주 매입",
         "summary": "",
@@ -380,26 +400,6 @@
         "published_ts": 1797214194.0,
         "tag": null,
         "first_seen": 1797214530.054312
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBtZ1hnT1U2Q1FpWjBTTTYzbFprR1BMRU91VDhDVnp1U05wT0UyLTVEYlladlJEaWJMMkFtWjdLaGVBVUJqR1k4TFFKc0s1VU5JamFiQkxYV3h6N0w1aXlsN1k4SkpmdkhRb05v?oc=5",
-        "headline": "부동산 대출 50% 묶고 렌탈 푼다, 내년 캐피탈 실적 양극화",
-        "summary": "",
-        "source": "한국신용신문",
-        "published": "12/14 10:36",
-        "published_ts": 1797212160.0,
-        "tag": null,
-        "first_seen": 1797212729.0142076
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5TUlZjTGFfa1VtSHNqanA5am1fcWFYTWdHbVRHMzJoeXh2QVZkSkRwdnhDOXFwbjhVcTAxQkZjS0ViaE9FVWF0ZmlXQWpKZ05SQ2c0RlpNeC1nUTlm?oc=5",
-        "headline": "삼성자산운용, 'AA-' 이상 회사채 투자 ETF 15일 상장",
-        "summary": "",
-        "source": "뉴스핌",
-        "published": "12/14 09:50",
-        "published_ts": 1797209400.0,
-        "tag": null,
-        "first_seen": 1797210043.7081187
       }
     ],
     "perpetual": [
@@ -2815,7 +2815,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-15 00:01:15",
+  "updated_at": "2026-12-15 00:16:01",
   "yields": [
     {
       "label": "3년",
