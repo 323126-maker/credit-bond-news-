@@ -806,6 +806,16 @@
     ],
     "policy": [
       {
+        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5YSjA2WDJ1YU1UVXpCckYyWmZPalFWR2hPR0NZdV9iNkk5SnEtLVFMSnluazl2T1d2SzNGNnA4MzhXY1gwYVUwS2ljZnptS3RoekYxRlZJRVhxRmhkRFZlamN1OF9qNkdpbGkxSlIxdnQ2VHV2TG45Sk5sakk?oc=5",
+        "headline": "[KFT 모닝 브리프] 2026.12.15 — 오늘 꼭 알아야 할 국내외 경제뉴스",
+        "summary": "",
+        "source": "한국금융신문",
+        "published": "12/15 07:27",
+        "published_ts": 1797287260.0,
+        "tag": null,
+        "first_seen": 1797288326.6074333
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBGNkdoUnoyWXhjWTVoWno3c2xONkhyTmFUZ3JZd08zUnB5bmNCcUl5MkNjTU5ZaHM3WkNuZ2dZNXNlMU5PcjZONG4wbVpKc0RHOG1VX1lIdTVWV3doQmszSHBIOXRUZ0l4UFVv?oc=5",
         "headline": "국고채 장단기 금리차 6.5bp로 '뚝'…2년물·10년물은 이미 역전",
         "summary": "",
@@ -1194,16 +1204,6 @@
         "published_ts": 1796908992.0,
         "tag": null,
         "first_seen": 1796964328.6722813
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaEtjaEM1d3VVWlFzbUxjX0tvdHNwdW41NnJuVkx6blJtOVY4Mko1akp5U093aXk5VERCd3pEakxGVDRXUG85Y1RoVEZ1WFE1QjVIV0ZjcmxLRWtja2prVzIwakxzWngzblZpaHM5NGZHQkRFWWlrUlRuSFFmNnVTcA?oc=5",
-        "headline": "[마켓인]금리 인상 끝난다는데…회사채 시장 낙관론의 불안한 전제",
-        "summary": "",
-        "source": "이데일리",
-        "published": "12/10 19:57",
-        "published_ts": 1796900225.0,
-        "tag": null,
-        "first_seen": 1796900452.6608384
       }
     ],
     "politics": [
@@ -2815,7 +2815,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-15 07:31:04",
+  "updated_at": "2026-12-15 07:45:49",
   "yields": [
     {
       "label": "3년",
