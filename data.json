@@ -102,6 +102,16 @@
         "first_seen": 1797208240.2564483
       },
       {
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA0N0FhR3pGNUlua25vb3NFQ1oyck9HUFExMS00YmNpVHFSTF95Z052cWJicTkyN2V2ZzZFaDBXZUZacHM0SzRKendraUtPZWVVaDV4aThhTFlMX1ZKSHI5YVZFeEVHQlp4d0JCcw?oc=5",
+        "headline": "[토큰증권 시대①] 빌딩·미술품부터 주식·채권까지…자본시장의 경계가 무너진다",
+        "summary": "",
+        "source": "굿모닝경제",
+        "published": "12/14 08:24",
+        "published_ts": 1797204286.0,
+        "tag": null,
+        "first_seen": 1797218129.3295875
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1zTFBDR1BSZl9kXzd5MWlhbnVTT0Y4NFU3RVZITVNSbnFRRHB6cnJWTXM2ZHdCdTZJQzdfNU1TbG12QjA2TzNCYXhxUE03TzZWNUNEZ1NwYl9SOTROeVluaENQa3BwV29NQVNmVjNzNHZ6Zw?oc=5",
         "headline": "[노현우의 채권분석] '빨리 강렬하게' 뒤집힌 커브…1년 전과 다른가",
         "summary": "",
@@ -390,16 +400,6 @@
         "published_ts": 1797062400.0,
         "tag": null,
         "first_seen": 1797181253.403693
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdHRKekY2T0VVNFZpYjgwTDZBR1BoNGZIcmJXSnZBQW55STlLMUZSU0NpS1h1TVBJMmhVd1RCYlFQNEdOdndjQ29DV3ZwRllVdHZtcmdtU3IybnVmNEJlWVVuMkRzNnppeTk5VjRUUFBSTUlJMGhQcElHRzRWdm1IRC1qRQ?oc=5",
-        "headline": "무디스는 OCB의 거래상대방 위험 등급을 Ba2로 상향 조정했습니다.",
-        "summary": "",
-        "source": "Vietnam.vn",
-        "published": "12/12 16:51",
-        "published_ts": 1797061906.0,
-        "tag": null,
-        "first_seen": 1797062447.6073818
       }
     ],
     "perpetual": [
@@ -1610,6 +1610,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYlJjWmYtdHpyUG4tcGczZEkyMkRZQi1zU2tjWlQ2amt3dHltTXFWZTF1NGhrdkVUNDBjdWRKVHNYbEZlS2pVT1JtdHpiSHJQcTV4NnQ4cC1udlAyVENoUE40ZkQxSm1wYTFhR0dFa05aNUpodkN3UUM0WlJ3T29GaUVGbTRUbWROSGRkQjhndEJZT2ZSUzBCMkYzMDlWZXBpV0E?oc=5",
+        "headline": "Invesco Emerging Markets Local Debt Fund Q3 2026 Commentary (OEMAX)",
+        "summary": "",
+        "source": "Seeking Alpha",
+        "published": "12/14 11:55",
+        "published_ts": 1797216900.0,
+        "tag": "Global",
+        "first_seen": 1797218129.3295875
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5ZSnl6d3k0ZmttYkI5T0V5dU8tX2FNOFB3R1lfbnRVNDZWOG1VOTFDWnZyMV8yU2RSUFFfYTRwUGpjODNEN0thSS13?oc=5",
         "headline": "한·미 증시 동반 하락…연준 금리 인상에 외국인 5.7조 팔았다",
         "summary": "",
@@ -1998,16 +2008,6 @@
         "published_ts": 1797159606.0,
         "tag": "Strategist",
         "first_seen": 1797160527.810825
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5JNDlMaFdTY3J4UV90YjByTDJOZENYcDQxRkNGSVdocnRCLWZ6WjFUSmNLSzZnb3hmcG01blMyeHZKUmZYQlBadmRxS04tWW9EVm90RHdPMUZjOTRCNU1XejhNWVlDVE1IZzVsQm9B?oc=5",
-        "headline": "SK하이닉스 20조 자사주 매입 끝나가는데…18일 일본 금리 결정, 삼성전자도 촉각",
-        "summary": "",
-        "source": "데일리25",
-        "published": "12/13 19:25",
-        "published_ts": 1797157500.0,
-        "tag": "JGB",
-        "first_seen": 1797161435.651111
       }
     ],
     "watchlist": [
@@ -2815,7 +2815,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-14 12:01:07",
+  "updated_at": "2026-12-14 12:15:50",
   "yields": [
     {
       "label": "3년",
