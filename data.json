@@ -926,6 +926,16 @@
         "first_seen": 1797214530.054312
       },
       {
+        "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1qYXZELU5CQ19OeXRQczU0QmNlSHVhRWM3MWRScG82UkE2UG0tdzQ4M1ZZb205blA5VHd2YVJmVm9WUGxV?oc=5",
+        "headline": "연준 금리는 올랐는데, 유가와 국채금리는 떨어지는 연말",
+        "summary": "",
+        "source": "브런치",
+        "published": "12/14 10:19",
+        "published_ts": 1797211198.0,
+        "tag": null,
+        "first_seen": 1797274846.4249356
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA0Z0pJNkJLWkh3Szc5S1IxWXB5TXJXTDhSSHpJR091bXJLbVBqbnVxdDYyZ0JzM3hoVlNJZFdHZXNpeU1IbG5pX2U5bTVVUk9McHRJNU1IRFM?oc=5",
         "headline": "왜 지금 우리는 국채 금리를 봐야 할까?",
         "summary": "",
@@ -1194,16 +1204,6 @@
         "published_ts": 1796900225.0,
         "tag": null,
         "first_seen": 1796900452.6608384
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE05eW95LVNkNjkwM1d0aXNmVGtiby1tNTFzRGdkakRWNnRKZjRvUWN5aXYxM1lCZkxkZ3BhWWdxa2RvaXVnS1kzZGw3TlYyckFWLU5CSGpyN2VDUm5jVXdVOURvcXlXeEFtZXpnZmxUUDFETWM?oc=5",
-        "headline": "국고채 금리 대체로 상승…FOMC 결과·코스피 상승 소화",
-        "summary": "",
-        "source": "스페셜타임스",
-        "published": "12/10 17:36",
-        "published_ts": 1796891816.0,
-        "tag": null,
-        "first_seen": 1796893242.9370956
       }
     ],
     "politics": [
@@ -2815,7 +2815,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-15 03:45:52",
+  "updated_at": "2026-12-15 04:01:12",
   "yields": [
     {
       "label": "3년",
