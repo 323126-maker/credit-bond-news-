@@ -1610,6 +1610,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdHpyUGxhOVhRNXZSZm1oLUhKNk1RU3N3YWlHcVpSWjBPN1lIOE5pT1BzOEZaSkFmZFJVTFZiUnoyUnRSZkl4U2dtWkJxTnVJclllamRFdUJHbk5DZHlkMzd0TW1pWnMwdjltNFJqbUQyeXZobENSR3pYNlpUcm9oN256RXJta24yNjNld1RCUl80cXVHdVF0ZjZR?oc=5",
+        "headline": "S&P Global Takes Majority Stake in African Rating Agency Agusto",
+        "summary": "",
+        "source": "Securities.io",
+        "published": "12/14 21:38",
+        "published_ts": 1797251882.0,
+        "tag": "Global",
+        "first_seen": 1797252328.6538363
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPODRJQW5RclZ2M0h6VXNqVkxvblVxRnJNREprRDhfTHlpQWdCRWRRdmE1dmR0VDRvaERpMTFvUTNMYTgtSVloQTdEak8xU0h6dFlsU2NRS3FoUmZ2TEwwOEJvZWQySmVRejlFRGttc2VCS3h6aHhuaHNka0EtaXQxbmhwc29NWmZMbnpGVmpfQ1JNOEw1M0poOEtTVWItdTg?oc=5",
         "headline": "Deutsche Bank says market selloff falls short of past crises",
         "summary": "",
@@ -1708,6 +1718,16 @@
         "published_ts": 1797245049.0,
         "tag": "Global",
         "first_seen": 1797249645.3299766
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5Tb0hYLUN2TWFjZnd2VnFnWW9WMGMzbnJzZks4LTAxRERSbE1DVzdIMGFYQVVkV1puTDVHN2dpMzV6TDVHWmI5Yi02My1NR21pOUxoWWN2dm9HVDNndnkteGw2Sk9iUWk0NXlXY2t0S210NEFQWmxBTVpFY016dw?oc=5",
+        "headline": "Bond reopening to test investor appetite",
+        "summary": "",
+        "source": "Business & Financial Times",
+        "published": "12/14 19:40",
+        "published_ts": 1797244856.0,
+        "tag": "Strategist",
+        "first_seen": 1797252328.6538363
       },
       {
         "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQOXJpQ0J2Ty1GWUFJWUYzNjBqUmE2NC1IM3RXNkFEUFFKaV9WOHBjMUtMdjJVTHJEeWZWemZGNkF3OElFUy13STVZOVJIRmQ4WFk1SXI1Z1ZSd2F0ZlA5VjZscjllSkhrOTFDX213NkFFOEdBeUtsRXk1eWpSYTRNVDgyYXhJcGl2NDh3?oc=5",
@@ -1988,26 +2008,6 @@
         "published_ts": 1797231600.0,
         "tag": "JGB",
         "first_seen": 1797232528.254331
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9KcGIzQTlmSWlGUjB1czFSVVEzVFhYUVZSQ21YMGJ3YjdBalVoZWhuTXZpdFd0eERobjVvZlZkSzFDVGp3SUs0TEtEV21XdnY4dDhUNmhWX1lPU0ptOVVHblk0NzlNdHE4WFlsbm1YM1gxQQ?oc=5",
-        "headline": "[도쿄증시-마감] 닛케이, AI·반도체주 강세에 2% 가까이 상승",
-        "summary": "",
-        "source": "KB Think",
-        "published": "12/14 15:48",
-        "published_ts": 1797230913.0,
-        "tag": "JGB",
-        "first_seen": 1797231646.183402
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQenJmM1R3VFJ2ZlFKMmNScE9HNUZDOHZoUjA5ZjFvemtVb0ZRN2xrMWlTRlpsamIzLVJmVzZWYmh1WjlaN0E4T0hybHBNdE9kWG55d1Y4ZWFTdEdRSnVvNTZNV3dybFZnWEdpSGNlalRhbHZVY1Jjb0czTDRvVk03dHFILTg5SnhNczNSMVlIYndfd19s?oc=5",
-        "headline": "White House Closed-Door Hearing Re-examines Cook Again; Fed Chair Walsh May Struggle to Remain Uninvolved",
-        "summary": "",
-        "source": "深潮TechFlow",
-        "published": "12/14 15:16",
-        "published_ts": 1797228966.0,
-        "tag": "Fed",
-        "first_seen": 1797229843.3791652
       }
     ],
     "watchlist": [
@@ -2815,7 +2815,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-14 21:31:02",
+  "updated_at": "2026-12-14 21:45:55",
   "yields": [
     {
       "label": "3년",
