@@ -2,6 +2,16 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBBMEI2alNza1l5TzcyTTF2c3RIVVVHSkk2WUdlQ1dKWkE3M245dGZRV3dfWUJGaFJMTUxGbTJvdHpSdmoxZFVDME9nNThLc09ORXpfbk1KcEpYMzZXUzFwSW1yM3JaR19KbHNOUA?oc=5",
+        "headline": "KB증권 \"내년 초 회사채 발행 늘어도 공급 부담 제한적…금리 하락 기대\"",
+        "summary": "",
+        "source": "이투데이",
+        "published": "12/15 07:19",
+        "published_ts": 1797286740.0,
+        "tag": null,
+        "first_seen": 1797287437.4934986
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8zOTRDNWl4eHJvYlZrbjdBUHhxZVhSd0FteU03X2taOXA3ejMxRUVEaUQzRldOM1p6azJidkM2bTRTRW5WcURBcy1zbWlidndxdHlhaU0zY0xBQQ?oc=5",
         "headline": "요동치는 채권 시장…내년 전망과 최적의 투자전략은",
         "summary": "",
@@ -390,16 +400,6 @@
         "published_ts": 1797234651.0,
         "tag": null,
         "first_seen": 1797235243.6623552
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1xMDl5eXZKT2RZdndRMEdkWXdyX2F0NE12dDZaVm53MHlPdmdpNGVnWlVCQUxwbmQyQjZmUTRUMVJ5Vk5oNGxoSnpBWTF6dmlDak5DUQ?oc=5",
-        "headline": "기업 부도여신 반년새 1조·가계부채 8천억 급증 … K자 양극화에 금융 부실 눈덩이",
-        "summary": "",
-        "source": "매일경제",
-        "published": "12/14 16:25",
-        "published_ts": 1797233153.0,
-        "tag": null,
-        "first_seen": 1797233443.7951503
       }
     ],
     "perpetual": [
@@ -2414,6 +2414,16 @@
     ],
     "ktb_supply": [
       {
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBBMEI2alNza1l5TzcyTTF2c3RIVVVHSkk2WUdlQ1dKWkE3M245dGZRV3dfWUJGaFJMTUxGbTJvdHpSdmoxZFVDME9nNThLc09ORXpfbk1KcEpYMzZXUzFwSW1yM3JaR19KbHNOUA?oc=5",
+        "headline": "KB증권 \"내년 초 회사채 발행 늘어도 공급 부담 제한적…금리 하락 기대\"",
+        "summary": "",
+        "source": "이투데이",
+        "published": "12/15 07:19",
+        "published_ts": 1797286740.0,
+        "tag": "발행계획",
+        "first_seen": 1797287437.4934986
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBOTDJ6czJvM2RmaWFYejY0bzluZVN2YUNiT1NlZmhNejFvREwzQXJ5M1Jwd214Um0tU0tfNlB0c1Z0Y1JYTW9ja21iUQ?oc=5",
         "headline": "한은, 국내산 금 350㎏ 첫 매입…보유량 104.75t",
         "summary": "",
@@ -2802,20 +2812,10 @@
         "published_ts": 1796876886.0,
         "tag": "입찰",
         "first_seen": 1796969068.2423236
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB4WlBVTmZXVll4QTlSYVdyTlgwWEo3OTkzUWR3UGFXcTJ6aG9hdm4yd002UVV3NDVwbE5aNm51NEpENTEwc2U2SHhjZmx0ckR0b1FPOFhMck1fS3hxQUNEd3R1RlZwMW1GZ1l30gFrQVVfeXFMUHhaUFVOZldWWXhBOVJhV3JOWDBYSjc5OTNRZHdQYVdxMnpob2F2bjJ3TTZRVXc0NXBsTlo2bnU0SkQ1MTBzZTZIeGNmbHRyRHRvUU84WExyTV9LeHFBQ0R3dHVGVnAxbUZnWXc?oc=5",
-        "headline": "신재욱 NH투자증권 대표, 국고채 담합 고발에 미공개정보까지",
-        "summary": "",
-        "source": "CEO저널",
-        "published": "12/10 13:28",
-        "published_ts": 1796876885.0,
-        "tag": "입찰",
-        "first_seen": 1797054326.408946
       }
     ]
   },
-  "updated_at": "2026-12-15 07:15:58",
+  "updated_at": "2026-12-15 07:31:04",
   "yields": [
     {
       "label": "3년",
