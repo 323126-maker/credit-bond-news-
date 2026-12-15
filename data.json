@@ -474,6 +474,16 @@
         "first_seen": 1797322530.66191
       },
       {
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE52UkJsZUZhSXVjdVlXSzR3UGZfUmZFLWs5N0ZNdlhWa3hoU0FfMGMtdWFfTlo1S2lhQzdjeU11WXlmc0N6WGhUWk9BYmdVOXU1dUxjRU5MZXJEWUNhX2x5eEFkREdZNFhNZF9r?oc=5",
+        "headline": "iM라이프·흥국화재, 신종자본증권 콜옵션 '딜레마'...상환도 미상환도 난감",
+        "summary": "",
+        "source": "뉴스포트",
+        "published": "12/15 09:11",
+        "published_ts": 1797293497.0,
+        "tag": null,
+        "first_seen": 1797341438.323464
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE81NVFyYWlTNG94ODVnc1VGck1SWkotMHA3R2puaV82R0JBNkN4SFQ4Ymx1bXNlRjA1eWtjMFF4dVdBci1KUlJpMjhXd0haLV9UM3lHTDdjYzNab2ZET3NxcFNheDRGMXBa?oc=5",
         "headline": "ABL생명, 1000억 원 후순위채 확정…기본자본 해법은",
         "summary": "",
@@ -792,16 +802,6 @@
         "published_ts": 1797003251.0,
         "tag": null,
         "first_seen": 1797009330.9194458
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObEIxckp0YzdyQmJSZV9kT0xlelhTRThLa0ZrUmk2N3JNeUprMXVoa1ZBSFVqSThrRkJfcEZpT1gzcVhZemQwbTRhOVIzeFpHNm1iV1Y0a1pwUFhUaUx4Szd1eWg0dERQcTRpMVhvQXVmR0JSRzlfVVFnTlZHcERkanVhb01jREtFZkM2MTJMdk9Nd3c?oc=5",
-        "headline": "젠슨 황 스캔들·AI IPO에 엔비디아 주가 하락",
-        "summary": "",
-        "source": "데일리바이트",
-        "published": "12/12 00:18",
-        "published_ts": 1797002292.0,
-        "tag": null,
-        "first_seen": 1797007527.2255955
       }
     ],
     "policy": [
@@ -1610,6 +1610,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQOFE4aTdrbmI2d1JYdWMyc2d3N2xIYjZPeDlLdllWeTI0NUxpaU4yQVdHOHBDTlhnRGZrU2wzUUQwR29KVUtmbHZmVXQ5T0xsMk9yLWZ4YU1HUVhxT002RDluQjdsSHdJWkNFOS0tcmZJdDVEbFcxVlE5RzBkRVN6SGVCYkR3Z3BEWU1qRWE4TklqQzlWcTB0MF9BdnFZUjZWbzFtNE0zTVVYUG1lbWV2TmVqYTFtalBMUWc?oc=5",
+        "headline": "Franklin High Yield Municipal SMA Q3 2026 Commentary",
+        "summary": "",
+        "source": "Seeking Alpha",
+        "published": "12/15 22:13",
+        "published_ts": 1797340380.0,
+        "tag": "Global",
+        "first_seen": 1797341438.323464
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMmV2cktjSFcwVjRYRzRnX3NFM0kwMlZjWUh1SzNydzNKbFh6V1dXdkh3QXhwN1FMVGpkXzc0aUI3TUZ2dzBab3VuY0dvbTJmaFhBQW9TQ3FReG1HNDMzeUptcGY4bUF2dm5hWS0yVEVCQlQtbU80RE9pOWJFM3NGMjVUMG1CUQ?oc=5",
         "headline": "EM Bonds: 'Macro Is Back'",
         "summary": "",
@@ -1998,16 +2008,6 @@
         "published_ts": 1797307248.0,
         "tag": "JGB",
         "first_seen": 1797308131.6652906
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcHNxU3R2RFNRSk1wN2ZXWlFmX3dpSHhYM1J6Rm1IaVVWZUR1Q1Z5dW8wWXpTTmk1TXF1VXZxMmU3S0RzOFhCaDZMcWhJdWxkamZuNjlEcXNud1gxTjZGZGNDMXEyY19hZWRXQ3YwdnI1V1BSb3hIelBrT1ZGeFBSZmdDSTJkQ25TYmQ2N0tBaWtxV3ZIOEh4X3ZpaFIzdkF0aWQwNXh4UnNVVWt0UjhSeHFIUGk?oc=5",
-        "headline": "John Hancock Multimanager Lifestyle Balanced Portfolio Q3 2026 Commentary (JALBX)",
-        "summary": "",
-        "source": "Seeking Alpha",
-        "published": "12/15 12:40",
-        "published_ts": 1797306000.0,
-        "tag": "Global",
-        "first_seen": 1797313527.7324543
       }
     ],
     "watchlist": [
@@ -2815,7 +2815,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-15 22:16:02",
+  "updated_at": "2026-12-15 22:30:59",
   "yields": [
     {
       "label": "3년",
