@@ -2,6 +2,26 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdDBjaDl6UF9tejVTWGJBNS1iSUVhcTVUWk1TNUNyUkpuSzllYVR5OXpqVlVGMnE4Yl9kRGZ6cXJLblF3dlNmZzVsQURJbWsybVRpNTBsczVOUWR5b3BsUFlVYmF5UWI3b2ZRdFNiSF9ibklyMmZLZjFPWHd3eFloaA?oc=5",
+        "headline": "[마켓인] 케이캡 업고 영업익 두 배…HK이노엔, 신용등급 전망 ‘긍정적’",
+        "summary": "",
+        "source": "이데일리",
+        "published": "12/15 16:46",
+        "published_ts": 1797320762.0,
+        "tag": null,
+        "first_seen": 1797321645.5669804
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ld3NHUzItRDNrWGpOS3FkV0NqdmxiU3doMWdlUkJ3a21VMVEzUGs2Q3NDSmFfcHE0dXRNSjlXcjVTSDhHR0hnOXVVSm02dHV1bWZrZXJZbEJJZw?oc=5",
+        "headline": "수천억 적자인데…'주가 왜 오르지' 엇갈린 전망",
+        "summary": "",
+        "source": "한국경제",
+        "published": "12/15 16:30",
+        "published_ts": 1797319837.0,
+        "tag": null,
+        "first_seen": 1797321645.5669804
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9MOXRWYk5TaFZpYVN6c0k4U2NPWFpnTlNKdXRfenprQUlXNlJIZGkxaGZCblBSZ0VlN3dkOGFDQWY2clZlY0RZaG1XZDRoczRGWFhBS1VQNFFMbUYtWXQ2TFlvbC1VeXpE?oc=5",
         "headline": "국채선물 내년 6월물 기준채권 확정…3년물은 3종목",
         "summary": "",
@@ -380,26 +400,6 @@
         "published_ts": 1797276603.0,
         "tag": null,
         "first_seen": 1797277529.014762
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdGUxUzN5SXdwYTVudUQ5Vlh4VVctVzU5cnUwdHphMVlLTzRmcUVHRUp5MFNZVXROYjRZemxEN0xpYXdmZUFRcHlJTkc1eDFfamRZdzU4M2txZjg1YnVuQXp1d19RYVRveEJYWXVLeHpCWFR3MjFHMVFXejBmTVJ1a2VYUVU?oc=5",
-        "headline": "테크콤뱅크는 '2026년까지 베트남에서 가장 강력한 은행'이 될 전망입니다.",
-        "summary": "",
-        "source": "Vietnam.vn",
-        "published": "12/15 03:12",
-        "published_ts": 1797271922.0,
-        "tag": null,
-        "first_seen": 1797273038.1514523
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5kN2N0cGk4bmJ4dFhvZlQ0NDRkcVVtOTJuV0FSZHR1YzMyVDVQUHhQbUFZalZFZmtnR3hEQU1OZW9TVUVxRjJFSVR4Zkt6elF4Yks4aFJuSVAxNTItQUpCOUg4anpHZ2JD0gFuQVVfeXFMT3NERjB6RDJRUTlDbG51ODNnLU9rckFCcDBXeHNRX3RjbXRBcS0wZmQwNW5aOXBCNWh2bnAxUG1aR056b1k1aS1tUUtsZ1Y1Z2VlR3ZnN29iUFVSaG5QWWxMYzVUbmdjcVBKSVAwUnc?oc=5",
-        "headline": "SK하이닉스 신용등급 AAA 오를까…신평 3사 중 2곳 '긍정적'",
-        "summary": "",
-        "source": "머니투데이",
-        "published": "12/15 01:54",
-        "published_ts": 1797267280.0,
-        "tag": null,
-        "first_seen": 1797299127.1929002
       }
     ],
     "perpetual": [
@@ -2815,7 +2815,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-15 16:45:54",
+  "updated_at": "2026-12-15 17:01:13",
   "yields": [
     {
       "label": "3년",
