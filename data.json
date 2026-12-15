@@ -1610,6 +1610,26 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNDk0WU1SWHV0Y1pDWE4ya2FsQmdZSTYwdXh5bkVkcnlOV1o5NTN2VVVUQkszUXB3SmVlNUNoZ2dVRG14bF8wd1hFM3VjaVFGeEJNM0E5S1l1VWhMWmtKYmw1R2xEdngzNXVta3BmNW91djhHbzdOX1NtLS1vSE1ZdFBZVUhzUjV1RzhOaEhkdThXV2hmejREbFo1WGZTUUVDUVRxcXZENDhRRUE3U0xIai1SZEVvUUR6LUdBTEJBQmxWbHRPckczY3pn?oc=5",
+        "headline": "Financial system lacks capacity to bail out tech industry if a crisis is triggered – Allianz’s Mohamed El-Erian",
+        "summary": "",
+        "source": "Seeking Alpha",
+        "published": "12/16 02:00",
+        "published_ts": 1797354003.0,
+        "tag": "Strategist",
+        "first_seen": 1797354928.8692198
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZzRKQ0h1Y1ZmbUw0NVplRS1uZDNIejZRb3IxcmlIdFdfdHJnNFI3Q3ZMTEtvaU5Za24tZVRmeV92eEY0bkpSWURXRDNwdXBNZ21fS1N1QzZtZFZsSXJ3Q21aYlkybXE0QlR5TDJWTDVvVHlieEVhZ0VobWZUN1llUV80SWh6ZWJHeXBqZ3FRR0VpRTN3VjdTT21fS21sdjc4cElLR3JBeHRhZzJQbnc?oc=5",
+        "headline": "Michael Burry Is Shorting a Life Insurer Over AI Data-Center Debt",
+        "summary": "",
+        "source": "24/7 Wall St.",
+        "published": "12/16 01:42",
+        "published_ts": 1797352920.0,
+        "tag": "Strategist",
+        "first_seen": 1797354928.8692198
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQVAyY09kd1lwNDdwcGJNc3pRUmFUN1oxVVAyRmtGVUtxVnJtQVZvVUQteUlpNFhXRXpNVmlVR0w3eC1nZXQ0NVVXajRnbnRYV1VFbW9QSWtRRm5YUTVnMjB6VUNkTllBclA4TkhsWjZldXkxcTQtSnlrTUU4S25yTVIxdjI1d1N3OUZYMFdJajdudWhyOGRtM2ZUY1kxeWtiZUlVeUJ3WWZfSTF4UVI2TFNRWXZpU2FXUUZ6VElaOUJmVmdYenJtU1N3?oc=5",
         "headline": "Comfort Systems initiated at Overweight by Cantor as data center selloff creates opportunity (FIX)",
         "summary": "",
@@ -1988,26 +2008,6 @@
         "published_ts": 1797319929.0,
         "tag": "Global",
         "first_seen": 1797320731.9007165
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUURLenhwZUIxeGFiVGQ5TEdvVkx5M2FEVnhLV3pJcDU1UW1zY3FRcmhmWjYza0pnaXc3cVgzY053WGY2blZhZE9JTUZiRkczbVZCZ0JQcllBRlVJWE1pSkcyNGQ2dW5YWWtidDBPdDl2OXU3cklRWVZXdmh3S2h4YUZWejUxdW9zUk44bnZiWlJBU0FxcTMtaml3S1hrMG45bHcxS3JURFhMV2JFQ3lTRXpxVjJKeVlVZ2wya1J6NzVWQndKN3F2MllSN2lkZ01NTXQxYjg1dU92N2c?oc=5",
-        "headline": "Partner Insight: Fixed Income Outlook 2027 - higher yields strengthen the case for bonds, but challenges remain",
-        "summary": "",
-        "source": "Professional Pensions",
-        "published": "12/15 16:14",
-        "published_ts": 1797318885.0,
-        "tag": "Global",
-        "first_seen": 1797319845.5430288
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWnpKdDVSMU0wbURlYThhVUxGeGxZVVpOZ0xadklpeWEzd1JHM1FJenhRMVA2eDZiR3Q3ZFdWVkdwMHlUQXJEdjhacUJabHVRdWUzeG5ZUzRqYlpWM2wtOTVDa2YxLTg0RGVuZkpVdWJTRHdVUVVpdGk5czd6MUJMMjBfOWw2Y3NYNVY2T1ctUEZhak44ekdxYg?oc=5",
-        "headline": "Fundswire article",
-        "summary": "",
-        "source": "Trustnet",
-        "published": "12/15 16:02",
-        "published_ts": 1797318158.0,
-        "tag": "Global",
-        "first_seen": 1797318928.0591118
       }
     ],
     "watchlist": [
@@ -2815,7 +2815,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-16 02:01:18",
+  "updated_at": "2026-12-16 02:15:54",
   "yields": [
     {
       "label": "3년",
