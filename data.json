@@ -32,6 +32,16 @@
         "first_seen": 1797290129.009665
       },
       {
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBPTU1lb1VBNHNqUTBja0hNSDZya3JKTDIyZ1YyZkFGY3V2WUd6SmJWWXdlV3B3U3FBb2F3LUZQSS16bEdfeUNWbExOMTRHQmpuTVkya295RkJuZWFLZlVz?oc=5",
+        "headline": "뉴욕증시, AI 투자·고금리 우려에 하락 마감...오라클 '호실적' 시간외 상승",
+        "summary": "",
+        "source": "조세일보",
+        "published": "12/15 07:56",
+        "published_ts": 1797288960.0,
+        "tag": null,
+        "first_seen": 1797292847.948443
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBBMEI2alNza1l5TzcyTTF2c3RIVVVHSkk2WUdlQ1dKWkE3M245dGZRV3dfWUJGaFJMTUxGbTJvdHpSdmoxZFVDME9nNThLc09ORXpfbk1KcEpYMzZXUzFwSW1yM3JaR19KbHNOUA?oc=5",
         "headline": "KB증권 \"내년 초 회사채 발행 늘어도 공급 부담 제한적…금리 하락 기대\"",
         "summary": "",
@@ -388,16 +398,6 @@
         "source": "Vietnam.vn",
         "published": "12/14 17:16",
         "published_ts": 1797236197.0,
-        "tag": null,
-        "first_seen": 1797237928.194023
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE90bXBRazlzdHg1SFQzOWVtQXlhMGcwWVFlbDV5VDJKUTdjMjVUcEo1cmdlRmxnVUtpcnZ2QWdJcjltTjFxOWxDS3oyYzI5WEw5TVBXbG9SNDhSZ0I4eUM5ZFhUR0Q?oc=5",
-        "headline": "코스피 1.32% 반등에도 외국인 매도세 지속…국고채 금리 장기물 중심 하락",
-        "summary": "",
-        "source": "www.ppss.kr",
-        "published": "12/14 17:13",
-        "published_ts": 1797235985.0,
         "tag": null,
         "first_seen": 1797237928.194023
       }
@@ -806,6 +806,16 @@
     ],
     "policy": [
       {
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9CUWpiOXgzTnpBcjlCZngyR3ZrSUtrRTdWai1XM2hnaXh0TnpRcnAzOXdKSmxtMDFMWFFjcmJJWUszZWdaN1hHelNGTnVzQ0tBbVF0bE5TODRzaGVBUGdnSk9SRFhpcXVKV0VRbzV5NFY3dw?oc=5",
+        "headline": "[2026년 서울외환시장 10대 뉴스-②]",
+        "summary": "",
+        "source": "KB Think",
+        "published": "12/15 08:45",
+        "published_ts": 1797291900.0,
+        "tag": null,
+        "first_seen": 1797292847.948443
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5YSjA2WDJ1YU1UVXpCckYyWmZPalFWR2hPR0NZdV9iNkk5SnEtLVFMSnluazl2T1d2SzNGNnA4MzhXY1gwYVUwS2ljZnptS3RoekYxRlZJRVhxRmhkRFZlamN1OF9qNkdpbGkxSlIxdnQ2VHV2TG45Sk5sakk?oc=5",
         "headline": "[KFT 모닝 브리프] 2026.12.15 — 오늘 꼭 알아야 할 국내외 경제뉴스",
         "summary": "",
@@ -1194,16 +1204,6 @@
         "published_ts": 1796914800.0,
         "tag": null,
         "first_seen": 1796916640.0023878
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5PQjJiZndLa2FxcWstbHJBYk1rNUJPLWVpeXZTMkVLYjQ3RkNnanFNamNVRng5RWd6RVRpUllPQmdBMVlHNEZkXzRzQm1VUjhjVzgwQ1hadlpxek02QWlialYzX3lJTXRk?oc=5",
-        "headline": "이 대통령 \"민생경제 전시 상황”...26조 '빚 없는 추경’ 신속 처리 요청 [HK영상]",
-        "summary": "",
-        "source": "TradingView",
-        "published": "12/10 22:23",
-        "published_ts": 1796908992.0,
-        "tag": null,
-        "first_seen": 1796964328.6722813
       }
     ],
     "politics": [
@@ -2815,7 +2815,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-15 08:45:52",
+  "updated_at": "2026-12-15 09:01:11",
   "yields": [
     {
       "label": "3년",
