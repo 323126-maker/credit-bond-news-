@@ -2,6 +2,16 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE43V3ZPNUt4bXZhTklNYUtta2MwWWV5YmtxekxBWWNiN3lLMTBfdnBtSnBNXzVjZGpRWl9uVy1SaVpGQjhncVdFVEw5RkdIOWtabGNQSEpySHQ2eVU?oc=5",
+        "headline": "높아진 회사채 시장 '문턱'…신규 발행 기업 5년래 최저",
+        "summary": "",
+        "source": "연합뉴스",
+        "published": "12/15 09:53",
+        "published_ts": 1797295999.0,
+        "tag": null,
+        "first_seen": 1797296445.3198516
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB2ZnpGaXBKRC1ubzVOMFQ1aFVsRTlWbzd6N1Z5SVJMZllHNXJCWmpsVVA3S3hCMjNGMEVSRFVsckV2NnhqbEtXdHhMb2FfTm11WS1qYnlSNWRhdw?oc=5",
         "headline": "[단독] 에프앤자산평가, AI로 채권시장 시그널…'Fn-ALARM' 베타서비스 돌입 [fn마켓워치]",
         "summary": "",
@@ -388,16 +398,6 @@
         "source": "머니투데이",
         "published": "12/14 17:39",
         "published_ts": 1797237549.0,
-        "tag": null,
-        "first_seen": 1797238846.186907
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0tcFJVS1JkbEFIdGl6ZGpVUzFaak1rNkZCUUhnbGVRblhncTEwdThYbjVzc2U3YVhiOV9DN3RTbzFOYkpsTXpFM3ZSaEdBZk45bm5ZMnRYenJWQllfQWhkc0ZzOV9uRlVvM01EdkI5MUXSAXRBVV95cUxQenNUZHhLeTlNN29lclJpTGdYa1JJYVROYTQ0ZC1JRzZ5N1hnM3VPcG5USVNBMXJqR0RCTFdobjNBdXZDWTRDNEdtZk8zMEh4OXU3U0RNZk1HdFVSZnRtRW45WFpITG1jQXlKdjRlUklLeEdSNQ?oc=5",
-        "headline": "증시 상승폭 줄자 국고채 매수세…10년물 내리고 3년물 올라",
-        "summary": "",
-        "source": "산경투데이",
-        "published": "12/14 17:36",
-        "published_ts": 1797237367.0,
         "tag": null,
         "first_seen": 1797238846.186907
       }
@@ -2815,7 +2815,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-15 09:45:55",
+  "updated_at": "2026-12-15 10:01:14",
   "yields": [
     {
       "label": "3년",
