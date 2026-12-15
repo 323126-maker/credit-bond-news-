@@ -2,6 +2,16 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1OOG1OQm1MaDN6NDFsQnV5SUd5UldrYVlqb3RXeTNwM0dhM1phSnFBUVJ1WFdYNUpfd1RnRUE1YXEtbmRscXRPN2h5NkRGOHBKR180YWpJUktwMGVyR0dkOFNFcHlUSllx0gFrQVVfeXFMTjZmVE9sOHpzTklKMGJEQ3pWVjZpNHJJYThKcGNzc3ZmSmc5cHk1NVJxaFU2OS0wd3M2NGNZdkNsZU9WT0ZaVlZhcXFyQ3A4Rzk1TjgtR2hmdGU2dmhvMy15Z3dpODVYRFBnYms?oc=5",
+        "headline": "휴비스, 유동성 '빨간불' …단기차입금 2천억인 데 현금은 고작 180억",
+        "summary": "",
+        "source": "논객닷컴",
+        "published": "12/15 12:54",
+        "published_ts": 1797306848.0,
+        "tag": null,
+        "first_seen": 1797310857.9178216
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4talFnZ0YyaDN6X2NtX3A0MUM4SFlUTGk4VUV6QWZaRWxFajZVME0xS3U3ejRYZHF1Z2dxTTVMdXRWdmdHQ09KZEJrZzFGdDRaM3JLN2RVM1ZUaXg0ZTVBeVZHNDBQaEN2RGhrQTFueWk?oc=5",
         "headline": "회사채 막히고 CP 금리 치솟고…비우량 기업 자금조달 ‘이중고’",
         "summary": "",
@@ -390,16 +400,6 @@
         "published_ts": 1797248962.0,
         "tag": null,
         "first_seen": 1797253247.4908297
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNDJYWWJmc2tHTzI1d1QzenRmSlJ1Yjc3aElXcnN4cnpwNHpXaVJRcldfa0xwWlNTeDl6dy13LWNRMnVhTS1SUTEtcy1yd0JGbHZkLXU5Z2FpdVBTM1E5NDZ3U0ViMDM5eU90MHU0Z2V6R2hJZTNVMldVYW0zUUVDd3EzUVJ5Zlo0cEpZbmVfZTBnRTZOc2o2bEhJRGY3aS1Ua3VUQ1pYaGd5SF9fa0ZiQXNzcmYxYjJPTV94ZjVsTXU?oc=5",
-        "headline": "빈홈(VHM) 주식의 상승세에 힘입어 시가총액이 거의 475조 VND에 달했고, 하롱 그린 프로젝트는 528조 VND를 넘어섰습니다.",
-        "summary": "",
-        "source": "Vietnam.vn",
-        "published": "12/14 20:05",
-        "published_ts": 1797246349.0,
-        "tag": null,
-        "first_seen": 1797258643.4104753
       }
     ],
     "perpetual": [
@@ -2815,7 +2815,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-15 13:45:53",
+  "updated_at": "2026-12-15 14:01:21",
   "yields": [
     {
       "label": "3년",
