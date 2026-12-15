@@ -1208,6 +1208,16 @@
     ],
     "politics": [
       {
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ONldmT1dsVGxDY1FTRmd2WFA5a3VyU2VyNjg5cDBjZEk3V2lEMnY5cDBhaXNhcnBJTUIybXZWRTAwUWdnUElQNTlIZUJYNXl3ZlRibHpEcHZBMXB6LUd2SG9GUS1vaFNPLUNj0gFvQVVfeXFMTVUxcWd6LU4zb2VQVko4c2xBbTJUOUJiMC1BeGk3cjFIYVBhUUFXZS1fTXVjS0JzMXBtTDkxRXc1OFFPMVM3WVhDM1FST0JUdG55VHJyenNXcUhlU0J3a2RtbU80cGZsX1k3NU0zRWYw?oc=5",
+        "headline": "‘싸늘한 민심’에 화들짝?… 여권의 ‘재정 지원’에 쏠리는 의구심",
+        "summary": "",
+        "source": "시사위크",
+        "published": "12/15 18:31",
+        "published_ts": 1797327100.0,
+        "tag": null,
+        "first_seen": 1797330641.221379
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1QQV9BUEZXRVlGRUdXbUFJMF83aEJxck80YXJzajc0Nmx1OFpMbGhndjJHZ2N3VEs2Q1BEcTNVZU10M0diakJpZ0pTc1pEamM4N1JNR3JOSFdia1Fldk1sX1pERXdjZ2FyQnExMtIBcEFVX3lxTE12alJOakZKS2ZhSGVBaDRqaF9KY01KRm5Tck1JYzM1MzR4dkt1a0RTUUREazBRSmZQZTRNZGcybUpjX2VBRnRMRmJVbGJ4NUxHNUxaWnNjN1h3ZWx4bHZPQ3pEY3BwT1pmNkNWNlJQaXQ?oc=5",
         "headline": "통합특별시도 초광역권 지원 대상…지방재정에 미래대응기금 투입 길 열어",
         "summary": "",
@@ -1596,19 +1606,19 @@
         "published_ts": 1796698822.0,
         "tag": null,
         "first_seen": 1796773525.9251933
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5lQlI5VG1mS1ZMbi01aHptWS12YU1VOEtOSmZPUEg0Vmk5dVNUTzUtbU12cjZmWFNRLW1lVmpCVnNrV0pMcWVlVFRzQ0w0bldPNzdBZndyN2VuRnRYb1lQTg?oc=5",
-        "headline": "이형일 부총리 발언듣는 이재명 대통령",
-        "summary": "",
-        "source": "뉴시스",
-        "published": "12/08 10:49",
-        "published_ts": 1796694590.0,
-        "tag": null,
-        "first_seen": 1796696126.0852187
       }
     ],
     "global_bond": [
+      {
+        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPWHJtZ2dRd09jRGN2ZEVCdkYydFFoWHhMMUhDMXU5cUJUTjdoVjRhWEFJMHFoeEVPS1p0REx6VTM2UmltTVFjV3hrbkh2VTlEbkpGRVM1NXplSnNnc25INnI2aFdQaF9VRmhSMEJVTU5VNHlrUUxMamk4RktPeHVGMmJPRzJ4Yk5QQ240dk9rYVJTaVRJNUd0dFMzczQ3NHp5RWZEVDZZSzlZdlZ1ZTdDTzV4QVNGOWtZb0MzLUNieGRweWVSUzJ0azVsVQ?oc=5",
+        "headline": "JPMorgan and Jefferies slash 2027 S&P 500 targets as Kevin Warsh’s Fed clouds the outlook",
+        "summary": "",
+        "source": "MarketWatch",
+        "published": "12/15 19:16",
+        "published_ts": 1797329760.0,
+        "tag": "Fed",
+        "first_seen": 1797330641.221379
+      },
       {
         "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcC00dEtDaHJieGJwSjF1Q25vcjdVUEpBTzctcGg0SHdJOUpCeVlhd0dYVGlwWnZMY25pZWM0YWt4NlRDUkx2RmhkZ1lHTkRzUVlIWnFMc2YyMTN6V0xWaEMyZGhsa0xQdm1jeUxZZVVueXE0UEpVcEgzVUUtLXpUUHFxb29HX2hCdC1IZTlvV2lXU0RuTGxQVWhyN3ozdXZBdU1nTldkc2Q?oc=5",
         "headline": "The Credit Market Lens: A Record Year Of Supply Hasn’t Drained Liquidity",
@@ -1998,16 +2008,6 @@
         "published_ts": 1797301200.0,
         "tag": "Global",
         "first_seen": 1797301837.712121
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE05RHBCVzBRZWE1WTJ5cEVIbUJ4amFTemZzMFlDeWpydmhsYUo1eDRXNGZhbFJkRHE0LWFrNEJ2eEtfS1p6WVNiWVFUN0RYVGx0a3JJNDVaSlRoNlUzTGlaTXRBcjhRck0?oc=5",
-        "headline": "'페트로달러'에서 '테크노달러'로…한·일·대만 AI 호황發 달러 강세",
-        "summary": "",
-        "source": "뉴스1",
-        "published": "12/15 11:08",
-        "published_ts": 1797300530.0,
-        "tag": "JGB",
-        "first_seen": 1797300931.778985
       }
     ],
     "watchlist": [
@@ -2815,7 +2815,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-15 19:15:52",
+  "updated_at": "2026-12-15 19:31:04",
   "yields": [
     {
       "label": "3년",
