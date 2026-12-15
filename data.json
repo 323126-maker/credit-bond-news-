@@ -1610,6 +1610,26 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSGVRa3Z1SGdGd0lxeWl0SWVUeTZCVGVVWVF4aU5KRnNHYXJlajhWVFZ1ZDNWbHV4V2RTU3lvcGtxcmp6WEV0bHJmZ1g1Q1lqVHJLVmxuNFYzazl4ZXV6TkEzeTk4WktqY1dKcVAwZmd3dm4xdkYxU1d5UmJwajVHdlE3NnVEenlHQzl6bDU5czNxNHhXOXN0Y2xWQUYwQ2ZmODdoMk9MMDE4NHZwZTZYZU9aNVlsdmllWHFSVlFPV1hTVGlrZzJVNTBfUUtKNlNodGs0TlRuRVc?oc=5",
+        "headline": "Kevin O’Leary housing market advice confronts a 7.23% mortgage reality",
+        "summary": "",
+        "source": "finchannel",
+        "published": "12/16 04:07",
+        "published_ts": 1797361673.0,
+        "tag": "Fed",
+        "first_seen": 1797362133.153901
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQ1EzdnRoTDNwVGNXN1VTM2N2M3dGREVjZ1RhUDJrQklCb3d5WTVZRmw5UXhocHIzRElxMF9hZFZyLWVBdW92RWtCYlpCVTUtSWd4LVdfcEdVNVg1bk1VYjZqQnNSekdiYmtQbm9ieGYwczZUa1FNd2pHcU9nYkpQNVFJaWxYQjQyV2pmM0lKcDhpTXkwcHNGM3B4LTJCMG5LbVlsd0lWRzl6ci1UNFdPLTJhUE9qaGN4YkdJSA?oc=5",
+        "headline": "Stock Market Sleigh Ride: Inflation, Fed Uncertainty, And AI Volatility Close Out 2026",
+        "summary": "",
+        "source": "Seeking Alpha",
+        "published": "12/16 04:02",
+        "published_ts": 1797361320.0,
+        "tag": "Strategist",
+        "first_seen": 1797362133.153901
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbFdTNm9YRGZfcWtIcS1GQk91Z3FsMjVxR1pXeW5YWVdlRXp1QU1sSzRUV1JPV3BMcmhnWUhSdVV2WktkaE00MWVnZ3dpWGZ2QUR5OUFIWi0yLW5XUVFRRzlQWWNLUnNmUUZGN1ByRWc4Ums2SDNjN2tTQXpjMXZMbmRvQ3NlS0JRTXJsZUlB?oc=5",
         "headline": "Mortgage Rates Today: Live News and Analysis on Home Loan Interest Rates",
         "summary": "",
@@ -1988,26 +2008,6 @@
         "published_ts": 1797325200.0,
         "tag": "Global",
         "first_seen": 1797327929.9260259
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBnSUg1UTVIdGg5ZnNtdFNMRXdFTV9XLTY4cnBhVHlmVFVSdzE0OHc5TWJLcE5oY3pxYUxPNXJVZmhkUXVTZ1JLUHlkeVBfWUFlcWNJOTdB?oc=5",
-        "headline": "160엔 무너져도 日 정부 무개입…엔화, 어디까지 떨어질까",
-        "summary": "",
-        "source": "헤럴드경제",
-        "published": "12/15 18:00",
-        "published_ts": 1797325200.0,
-        "tag": "JGB",
-        "first_seen": 1797326129.3921776
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE56d21qdHRCbFBKb0tJb2pnajRhcHNLUW9uRTZ0Y0R4ODZpa0Q5d2NRRDVfYXhjY3BpNFp6Z3V5M1ZpWEYtbnpyejdSRUY4U1llRUhNbUQ0V3JfaFF3Rl80b29XSlAtQWwwLUNDQW1tTjVKTmNtN2c?oc=5",
-        "headline": "Five U.S. Dividend Stocks to Watch in 2027: AI Infrastructure and Niche Dominance Are Key, Including ASML and S&P Global",
-        "summary": "",
-        "source": "BigGo Finance",
-        "published": "12/15 17:55",
-        "published_ts": 1797324900.0,
-        "tag": "Global",
-        "first_seen": 1797326129.3921776
       }
     ],
     "watchlist": [
@@ -2815,7 +2815,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-16 04:01:14",
+  "updated_at": "2026-12-16 04:15:56",
   "yields": [
     {
       "label": "3년",
