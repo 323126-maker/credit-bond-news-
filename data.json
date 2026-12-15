@@ -2,6 +2,16 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA5bWZGMExQWUY5eWM0Y1lXOXpZTXdVeW9CdXFHdXQ1REZ2MFVWUzZNbE4yank5OWJlbGdIeTNpMm9ZcXdhU0FrQjNuWTZVNzVzTGZubTkzQm5mZjJjX19yN0pyY0dzd3J6a2dzUFU3S2g?oc=5",
+        "headline": "달러-원, 뉴욕장서 1,340원 초반대 거래",
+        "summary": "",
+        "source": "연합인포맥스",
+        "published": "12/16 00:32",
+        "published_ts": 1797348747.0,
+        "tag": null,
+        "first_seen": 1797349529.755116
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBxRHpqTkJpUFgwOHNIMG8xdmdZYW5FSmNYeUlQZV8tM0lDS3o3YmJZS29VVlg5dk80UGNFUlh4d3A5NFJKeTVPSGdYbE15akFMbDhKT0JLRUFFOEFZY2VoSnc0LVlSY2tGYk9YbE9GRUM?oc=5",
         "headline": "미 달러화 강세…긴축 경계·기술주 반등 속 DXY '106' 돌파",
         "summary": "",
@@ -10,6 +20,16 @@
         "published_ts": 1797346575.0,
         "tag": null,
         "first_seen": 1797348641.380618
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ubU9XaldFSmZDUDA1LU14cDc3aVN6X2tSXzkzdnlOX2tpN0hNOW94VU9EU0dCcVkzc1A1cXR4ZjdTM3duMW9qbm9iTEhuN1VBbUlka253aTIyeGFXZm92MXBJbWdpWVhsOXhoUHVJMU8?oc=5",
+        "headline": "\"오픈AI, 美행정부에 AI 연방 기관 설립 제안\"",
+        "summary": "",
+        "source": "연합인포맥스",
+        "published": "12/15 23:38",
+        "published_ts": 1797345532.0,
+        "tag": null,
+        "first_seen": 1797349529.755116
       },
       {
         "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRTN0MTVYV01YbFJNNEtMRXN5aVFTNkl2UE5CeWJBQVJzVnZ5U2tTUlBidWJKN1hJcURoejU3dEM3Q0poLUR3Q2JGOThkenZNQ2FBdG16TV9NNHBtalpkYkdxZ0xTd09CVTJqYnI2eWdSTExGdVlYTUJkTEZQTEpOaktUUDNCSFRFRC1Lb0t1MXVnRUttaEU1OTdB?oc=5",
@@ -380,26 +400,6 @@
         "published_ts": 1797289240.0,
         "tag": null,
         "first_seen": 1797290129.009665
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1mMTZIUG03MUJOcGNvVDlQdV8tU3lmbXVlcldnc1YtVWFZWWJqZG83RF9MYmZXbmtOYi1iaUNrRExGSkZfM2VhbDVCWGx5MFlHXzJ3UC1jMTAtQ1hST2dJTFRzdXc0bm1WNzFnUkdzTlVLQQ?oc=5",
-        "headline": "[노현우의 채권분석] 짓누르던 거대한 두 트레이딩의 전환",
-        "summary": "",
-        "source": "KB Think",
-        "published": "12/15 07:59",
-        "published_ts": 1797289143.0,
-        "tag": null,
-        "first_seen": 1797290129.009665
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBPTU1lb1VBNHNqUTBja0hNSDZya3JKTDIyZ1YyZkFGY3V2WUd6SmJWWXdlV3B3U3FBb2F3LUZQSS16bEdfeUNWbExOMTRHQmpuTVkya295RkJuZWFLZlVz?oc=5",
-        "headline": "뉴욕증시, AI 투자·고금리 우려에 하락 마감...오라클 '호실적' 시간외 상승",
-        "summary": "",
-        "source": "조세일보",
-        "published": "12/15 07:56",
-        "published_ts": 1797288960.0,
-        "tag": null,
-        "first_seen": 1797292847.948443
       }
     ],
     "perpetual": [
@@ -2815,7 +2815,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-16 00:31:07",
+  "updated_at": "2026-12-16 00:45:53",
   "yields": [
     {
       "label": "3년",
