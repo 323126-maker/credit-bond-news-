@@ -2,6 +2,16 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1PUUpxY1cwbGJuVWFPcndLbXVCRXRadkhrZWZFMHJKeUlucU4zVUtfTmdBTndmZXp5dUd0cjNLOWRlbjQxTFo4Q3EtZV9xOThrOHVPdm03SkI0dnZSVFpWQtIBeEFVX3lxTFB2Y2NRQ3V1X2dwT2ZZbWl3N0UzNzUyV1dfUGtib2ZzazV6dGl1VFJaUG9Ka0NadWlPVFFXTFJRNWJoSEhNUTFDeE5jdHIzWXRvQlFlVFFkSFdEQXJMMmxuR203RTNZN3RabEFwUVRzNl9HQ1VtSFV6RA?oc=5",
+        "headline": "KIEP \"美 AI기업 재무 여건 우려 커져…해외 투자 위험 점검해야\"",
+        "summary": "",
+        "source": "뉴시스",
+        "published": "12/15 15:13",
+        "published_ts": 1797315212.0,
+        "tag": null,
+        "first_seen": 1797316247.5831137
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPamhpM0tTR1hZd3VZcjRIUDNnbTBBVl9HcVVKQXU0N1B4Z2dWTW5OcDNnNXJYSXVHWUw2amNyejhJcnJsemlQdFRUa3pibldHLTlrQVhkZ2o0QVZZNERMZ1VVWXpHSFBvVVVWWWlmQk9XXzJfLUtDdk4yWkl5cGc5Rg?oc=5",
         "headline": "美 AI 기업 빚 3년 새 5배…반도체 의존 韓 경제 경고등",
         "summary": "",
@@ -390,19 +400,19 @@
         "published_ts": 1797260958.0,
         "tag": null,
         "first_seen": 1797261336.1122403
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA5cjFmUEoxV0drTU5aUHpHNzA4RXZRZElvbXBCcWxJM2IyemJFWUVfNkJjdFBzYkpwY016Yl9RYnp0T29sejd2ZjA3NjBRb2x6SmRZak9rNUFwdldTWkJzSDBWaDNyRXJPa0RMazdXS3RQdw?oc=5",
-        "headline": "세인트루이스 연은 총재 \"몇 차례 추가 금리 인상 필요\"",
-        "summary": "",
-        "source": "KB Think",
-        "published": "12/14 23:50",
-        "published_ts": 1797259850.0,
-        "tag": null,
-        "first_seen": 1797261336.1122403
       }
     ],
     "perpetual": [
+      {
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBQT3duZ0VxdDJVVzZydGpVTTdKSkFlLUo5X2NzbWxPVTYzMWtkYk9mU3lvbF9KbHpOZXZmX3BVbjVocGNIdHdrNjh1bk9uR3Jj?oc=5",
+        "headline": "ABL생명·흥국화재 후순위채 발행 '희비'…기본자본 확충 딜레마",
+        "summary": "",
+        "source": "톱데일리",
+        "published": "12/15 15:16",
+        "published_ts": 1797315360.0,
+        "tag": null,
+        "first_seen": 1797316247.5831137
+      },
       {
         "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1SMEI2dXplU0kzU29SZFVHYWt0cEZ1djJHenlidl83V1dBUWQwQVJCYWo4NXdzZDJlN2I0aEpzSzNGVTRnZFRvZ2FXQkVqNVEtbndVY3hqcDZOQm82Q0F4dHZPMkRfbkNk?oc=5",
         "headline": "[돋보기] CJ CGV 이익 938억…금융원가가 더 컸다",
@@ -792,16 +802,6 @@
         "published_ts": 1797001884.0,
         "tag": null,
         "first_seen": 1797033648.0361419
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSndVRUNCZ3BrbFZ0azlmXzN1UTJ3dlFDZVpLX1FCRzBXVURVMDhIc1ZkV0dlVkhzUElpOFBpLXplSEMwXy1OUFAxa3VvMEM1bEV6TVc3NGgyQm1vbk1nbTdtYmRpRVp6cFRuWjU2VUFlM1RQTmJIeVlGMUFaMGNJT3lTWG15NE83YWg1Y29TUjl2YXM?oc=5",
-        "headline": "바이두, 상장 후 첫 현금배당에 주가 6% 급등",
-        "summary": "",
-        "source": "데일리바이트",
-        "published": "12/12 00:05",
-        "published_ts": 1797001500.0,
-        "tag": null,
-        "first_seen": 1797005729.4326644
       }
     ],
     "policy": [
@@ -2815,7 +2815,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-15 15:15:49",
+  "updated_at": "2026-12-15 15:31:11",
   "yields": [
     {
       "label": "3년",
