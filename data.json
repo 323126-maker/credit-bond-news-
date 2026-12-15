@@ -1610,6 +1610,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcC00dEtDaHJieGJwSjF1Q25vcjdVUEpBTzctcGg0SHdJOUpCeVlhd0dYVGlwWnZMY25pZWM0YWt4NlRDUkx2RmhkZ1lHTkRzUVlIWnFMc2YyMTN6V0xWaEMyZGhsa0xQdm1jeUxZZVVueXE0UEpVcEgzVUUtLXpUUHFxb29HX2hCdC1IZTlvV2lXU0RuTGxQVWhyN3ozdXZBdU1nTldkc2Q?oc=5",
+        "headline": "The Credit Market Lens: A Record Year Of Supply Hasn’t Drained Liquidity",
+        "summary": "",
+        "source": "Seeking Alpha",
+        "published": "12/15 18:40",
+        "published_ts": 1797327600.0,
+        "tag": "Global",
+        "first_seen": 1797327929.9260259
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVFRKU21DMWp6TUstbTdpeDZaX2FaeVdreWVfdU5aUnhxNVcxRTJpY0xFX3I3aHY0YTNuMjBtLVZYWlljRGJ6ZHJEZEJSeDFsbEs5V0k2a19iWlh0eUZMZXJYd3ZHbThVUkI5LUpyOFdDcXh5YWZtY2tCTXlUeGg1dU9wbk5nZi02dS1pNWJvUW1aZmNWZGh0X2xQQXhmTS1DTGhaU2xoMjlJT3lRSFRSaTh2QmVkTDNGWHRhRHZGek1WSE5j?oc=5",
         "headline": "Fed Chair Kevin Warsh Just Gave Wall Street an Unmistakable 6-Word Clue on the Future of Interest Rates",
         "summary": "",
@@ -1618,6 +1628,16 @@
         "published_ts": 1797325561.0,
         "tag": "Fed",
         "first_seen": 1797326129.3921776
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOX0F1amVzd1B5QnJkcEROSGFYWjZsTUlmSVdPVFhVdmVRYUVhSkt2dmtxRFdLMTZVODY3RTBsN3I0TC0ydHA3NXJNcWtsQ1RYTkIxSzVpVk1BQWwycE9wYTI2dFVLSEI2N3luTVpFX2J4X0V0R2x5NVJPdmhnaHZVM0ttMnZaWVlQTEFOLWVqSG9HOG01VGs2NktJaS03aVE?oc=5",
+        "headline": "Emerging Markets Suffer $82 Billion Capital Outflow: Prabowo at G20",
+        "summary": "",
+        "source": "Jakarta Globe",
+        "published": "12/15 18:00",
+        "published_ts": 1797325200.0,
+        "tag": "Global",
+        "first_seen": 1797327929.9260259
       },
       {
         "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBnSUg1UTVIdGg5ZnNtdFNMRXdFTV9XLTY4cnBhVHlmVFVSdzE0OHc5TWJLcE5oY3pxYUxPNXJVZmhkUXVTZ1JLUHlkeVBfWUFlcWNJOTdB?oc=5",
@@ -1988,26 +2008,6 @@
         "published_ts": 1797300530.0,
         "tag": "JGB",
         "first_seen": 1797300931.778985
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB6d19ieHJBcFViME9EOGxCcUlMRXpPMm1YOUZZOEEwTVBVT2FoSTVhNWltdEJNS0RlWUNQd3VObTVDTzFVeW9jdHA1Wk9IamVB?oc=5",
-        "headline": "일본은행, 이번 주 기준금리 1.5% 인상 전망…37년 만에 연간 세 차례 인상",
-        "summary": "",
-        "source": "블루밍비트",
-        "published": "12/15 11:00",
-        "published_ts": 1797300008.0,
-        "tag": "JGB",
-        "first_seen": 1797323448.6825454
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSzNKUFhkOEVRUlZIeTlKMm5KMjBOUnRxRmpISWtBeEd1dWlsM1ZUOXJiX25hU3ZhSjJHaHdlcG04bWQ2S1p1dW91NmRjaVh6cnZWRHlBX2Z0QnVRdWpLelRTQl9lQTQ2aEtocS16UERPTXMxZGdfVjJjcnhDbExsb2gtNWsxNnVJeWl2aU10aTRPNkEyb2ZjOGFLbWdsNkpjS2lQSUxnaFVSejJIdVJ6eEFDdmd5d1o1SGZiYW9ZQkt0NWJ2SnhJ?oc=5",
-        "headline": "Inflation spreads across economy, putting pressure on Fed to accelerate rate hikes",
-        "summary": "",
-        "source": "WBFF",
-        "published": "12/15 10:59",
-        "published_ts": 1797299993.0,
-        "tag": "Fed",
-        "first_seen": 1797308131.6652906
       }
     ],
     "watchlist": [
@@ -2815,7 +2815,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-15 18:31:07",
+  "updated_at": "2026-12-15 18:45:56",
   "yields": [
     {
       "label": "3년",
