@@ -1610,6 +1610,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNczR4Z1JuYmtCUDhnejh1TnFaRHNyY0ZKZTQ2LTJnUThvWWJ2dlBEeUM2OWhldGNES2kzeFhzY2Q0S1JGaVl5a1A0eFU0cVctOHZQWUMxcHA5WTZXOGFBTEM2NW1weFZpYzJ3cUVZR1Z4QmYzTW9nV2FoTmgxWHpNZ01GVU51QTdRcjZVYklaekVoUDRkdXhsN1ZYUkQyb19zY2J3QkJsLURvTDZldHE0MjJsRnJCcjdSYkw0Y0V2dDdKQTVjSXZ3YzJYaFJQVmtKdmNVY3ZXVHl6dU9RTXYwaFp4c0MxOU5U?oc=5",
+        "headline": "Kevin Warsh’s Interest Rate Hikes Just Pushed Wall Street’s Most Famous Recession Indicator to a 2-Year Extreme",
+        "summary": "",
+        "source": "24/7 Wall St.",
+        "published": "12/15 23:49",
+        "published_ts": 1797346140.0,
+        "tag": "Fed",
+        "first_seen": 1797347743.0231478
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeDVYRWxHY2EyaGwtTzdEZVhqRmlXUzFLSkk0STBGQkJIOG9PcUloSi05Mkh1Um9KUHBJeFF4UjAwd1owTEJpY0RHTlpPb08xS2JGejQ1UU9KMWY2cUhCT0RNWmYtclFzSUdsSDJnNGNENU11WE1YNHZKeldIOThPQzhsSVFVNHRXQTBlNHRhaUNxMWZtUlRianlkQlBMQkh1?oc=5",
         "headline": "Vanguard sends a strong signal to stock market investors",
         "summary": "",
@@ -1998,19 +2008,19 @@
         "published_ts": 1797315600.0,
         "tag": "JGB",
         "first_seen": 1797324329.5663133
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcHIyTkZ4TG54bGZDNVk1V05QVjFVX3RkWmlhWTNaMm9qMzZuZHQ2bnBSZUxONGI0YjVuVEFZeElpa1g2V2Y2YjRGclFrUFd1Z0JiWk13V3hPMjdYbjJBR3F3RDZoLVd4UXpjYXFHelc1d3NnS2FXUVZIamdYR1JGdTZ6VWtPMkUySUxWTlJ3?oc=5",
-        "headline": "Japan’s Bond Curve Flattened Ahead Of A Possible BOJ Hike",
-        "summary": "",
-        "source": "Finimize",
-        "published": "12/15 15:04",
-        "published_ts": 1797314683.0,
-        "tag": "JGB",
-        "first_seen": 1797317127.0214505
       }
     ],
     "watchlist": [
+      {
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE51bUxPc3NSeURwdmZCSEVvZDVzM0lvWmdTS2IwRTh2Y1BQcFJkV1RWbHFHZm9XV08tcGNENzhNX0xsTzFnZUx3SUVMVXA1WTFkQm9SRDVCenpvUdIBVEFVX3lxTFB6SngwMFJJa2tYMlFMODFhTEpzNnBTU1ctSjRaeWlTak9MeGEyQm0tY0ZBZ1JmdnU5VEFLVWFSZWw3LVZHTWpXT2lqUXRqbkhiTTdZUg?oc=5",
+        "headline": "[카드사 새 리더십 下] 박창훈·김재관·진성원 연임…신한·KB·우리 '본업 경쟁력' 시험대",
+        "summary": "",
+        "source": "더팩트",
+        "published": "12/16 00:00",
+        "published_ts": 1797346803.0,
+        "tag": "현대카드",
+        "first_seen": 1797347743.0231478
+      },
       {
         "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBRb1Z6YWhrSnF6eVhsM19ldGoxeGh0OG96QmF5U0wtUXRqZnVldVAtOE9JWHEwal9nSjl1YTc1ek5ERnU5SFlRSXpvUlV2bk5sLWtaMF90YWRucEJTdWRvV2tET2p0dTF2Z1BXNzhJc0hBT2_SAXdBVV95cUxQZGFndWw3TDNZV214MXR0RF9tYVcya29ab2llY3NZSGVWcHZuQjJDX3hYR2o5UEl5NGhsQmVSUkVqanZZUDQ4UXlkTERKXzIwem94cGZHOF9ONzFuLW1lekE0N1AzYTN2dlNjODd4aVpKV19saC0tQQ?oc=5",
         "headline": "[이 회사 이 상품] 금리 고점 노린 삼성운용…연 4%대 회사채 ETF 승부수",
@@ -2400,16 +2410,6 @@
         "published_ts": 1797215429.0,
         "tag": "삼성카드",
         "first_seen": 1797216324.813528
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBJVkduMi1hSVFfa3pXU0VxQWtzR0ktOFBkTWYxbG9CYTVKVU1pSTdMa0VjaDF5amRPdVM2WGZObUdDQmxZeGk0WVREZzVYZV9xMzhHWjJoTFJFN21jU053MmtqYmphZzFRV2dfWFo4MUltdEF2?oc=5",
-        "headline": "KAI, 항공기 개발 국제평가 최고등급 5회 연속 획득",
-        "summary": "",
-        "source": "연합뉴스 한민족센터",
-        "published": "12/14 11:22",
-        "published_ts": 1797214972.0,
-        "tag": "한국항공우주",
-        "first_seen": 1797237928.194023
       }
     ],
     "ktb_supply": [
@@ -2815,7 +2815,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-16 00:01:27",
+  "updated_at": "2026-12-16 00:16:06",
   "yields": [
     {
       "label": "3년",
