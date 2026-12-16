@@ -2,6 +2,16 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8zQi1IdGxxa1piQkM3SjZ5NWVhM01STi0zWF9kY1lyc2pRTGVhREwzazlvcmtGRFljVFBLQkRUNTgzU05sTHZfTmFTOWNqb2dZYlE?oc=5",
+        "headline": "첨단채 내년 한도 18조로 … 회사채 시장에 부담",
+        "summary": "",
+        "source": "매일경제 마켓",
+        "published": "12/16 17:31",
+        "published_ts": 1797409890.0,
+        "tag": null,
+        "first_seen": 1797410729.0005717
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5zbzh6dDFIMWxiMGYxdXYyU0xoYjFhaGt5dllnd1gtTGI0bmpfLXAtWDhWYlRQSDBwakZrdGZvVTFtZUZ5THAzZFc3T0F6VDZKeGJFRXFFR1gzUnBGcF8wUzZtYVg0MGZLWmVnakNmdm5YZw?oc=5",
         "headline": "회사채보다 낮아진 여전채 금리…새해엔 역전 현상 완화되나",
         "summary": "",
@@ -388,16 +398,6 @@
         "source": "이데일리",
         "published": "12/15 16:46",
         "published_ts": 1797320762.0,
-        "tag": null,
-        "first_seen": 1797321645.5669804
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ld3NHUzItRDNrWGpOS3FkV0NqdmxiU3doMWdlUkJ3a21VMVEzUGs2Q3NDSmFfcHE0dXRNSjlXcjVTSDhHR0hnOXVVSm02dHV1bWZrZXJZbEJJZw?oc=5",
-        "headline": "수천억 적자인데…'주가 왜 오르지' 엇갈린 전망",
-        "summary": "",
-        "source": "한국경제",
-        "published": "12/15 16:30",
-        "published_ts": 1797319837.0,
         "tag": null,
         "first_seen": 1797321645.5669804
       }
@@ -1610,6 +1610,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5hQmEwb0c3Rm9XYlczZUN6V0lkZVY2NFNITE1MQlYxTWR5XzhFdmJuTHFkSUg4OEVIcjZqbVZQeVF3TkdhZDJob0xzRVNoUU9VUG42Xy1hMTZCMDRyQ19CT1pnZF9nOGZ4NUVxN1R4bFJvUQ?oc=5",
+        "headline": "[亞증시-종합] 미·중 정상회담 속 낙폭 축소…대만 홀로 2%대 상승",
+        "summary": "",
+        "source": "KB Think",
+        "published": "12/16 17:18",
+        "published_ts": 1797409137.0,
+        "tag": "JGB",
+        "first_seen": 1797410729.0005717
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5wN2hLTWtGT29XaE50SVFZdW5CX2s1cU9UdGRzNS1xc3BnNTJxcXFTOVVRbmNYZkgza0s3UUMybFRsQ0ZmTDRwMk9NM3hEZVgwVzJ5OGEyZll3MXI4Q0x3MUw5SEtuamZ2VmZEcjlNTmVKZlFiQUo3eUhkNA?oc=5",
         "headline": "국채, S&P 500 비율 6월 이후 최저치",
         "summary": "",
@@ -1998,16 +2008,6 @@
         "published_ts": 1797367385.0,
         "tag": "Strategist",
         "first_seen": 1797374727.7271032
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcjR2RWJ5Vlpab24tTC10emlDVjY0OUpIdU1HcUFlZ01LVm5mNzJFMTQ1NHdxMjJNZ3YwX09UZFRXYTFhUVNacUZaZGpUaW1GRmhZczBCcHI1TXZDT1REd3UybUIxSTRXYVpWc0hpTlo1dE5qUThRSTZ1VklDUUhHczB1cmUxaHN0Vk1CSVZ0RXZMRkd3M3FqQ01R?oc=5",
-        "headline": "Multi-Asset & Equity Income Is Active's New Target",
-        "summary": "",
-        "source": "Dividend.com",
-        "published": "12/16 05:41",
-        "published_ts": 1797367296.0,
-        "tag": "Global",
-        "first_seen": 1797372046.3424685
       }
     ],
     "watchlist": [
@@ -2815,7 +2815,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-16 17:31:09",
+  "updated_at": "2026-12-16 17:45:58",
   "yields": [
     {
       "label": "3년",
