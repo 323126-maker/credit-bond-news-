@@ -2,6 +2,26 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5RMHU2V0VJWk9TWDhpdXI4Nng2cngtallnNGU0akNkeW9KczJZWE1xOWtKSGNpeFF2bm1rTzVJLVJUekROT0k1OGRNWFNQR0h0dTR3cDBXMXJKR2hKNko2cE9jVGY5RkJuUXNHU1FQRVFLaE04?oc=5",
+        "headline": "‘기업 사냥꾼’ 아이칸의 몰락⋯투자회사마저 신용위기",
+        "summary": "",
+        "source": "이투데이",
+        "published": "12/16 15:09",
+        "published_ts": 1797401340.0,
+        "tag": null,
+        "first_seen": 1797401727.7441354
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5rc3lMRC1KYWlEaWF2Q1N6RzBFbnAtSjhld0VoNi05dkVoaWUwRnpvQ2JsMVc1MTlZQXVZRmZiUEJ6aFNGMDJQVTBGYjFQWExPeTJKN3RoSW5TbnREMTZFZDJCZi1WSjBOeDJF?oc=5",
+        "headline": "한수원 독자 신용도 'bbb' 껑충…S&P \"EBITDA 8조 전망\"",
+        "summary": "",
+        "source": "한국신용신문",
+        "published": "12/16 15:00",
+        "published_ts": 1797400800.0,
+        "tag": null,
+        "first_seen": 1797401727.7441354
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBJeUtseVUyZjY2T3Q2TFphbWRUcTFVU3dVMkNiMlNxN092VDVzOXpZT0pkb3VOdUZxbk1fTUt6WnBBbUZlMnl4QUtMa3I1Qjk0c3MzUGg1ZW9OVmlvQVFLbGZmUkhoRHU0OVRRYmRkSjg?oc=5",
         "headline": "美 장단기 금리 역전에 현대차 북미시장 부담 커졌다",
         "summary": "",
@@ -380,26 +400,6 @@
         "published_ts": 1797314291.0,
         "tag": null,
         "first_seen": 1797314446.5144522
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE14cHFuSjQ3ZkZISDBMaXlNUE5zQWlhajZTYjZZbUx5R1c4ZXJOalFteWhzWXBTcDR3X3JiQ2dCRmdLSzJwOHdGelZMVUdnaXRIa2psQTRNOG9reEstclBhNzA5OVRuelRUNXlZRzVR?oc=5",
-        "headline": "국고채 금리, 코스피 상승폭 축소에 장기물 중심 하락…10년물 3.623%",
-        "summary": "",
-        "source": "폴리뉴스 Polinews",
-        "published": "12/15 14:53",
-        "published_ts": 1797314028.0,
-        "tag": null,
-        "first_seen": 1797315328.0074253
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5iQ1FiZ1NaRlZmMjRrcHp2U2NScmYwTTVqanV6aG5MeDZTNmZkTjBmWmhUZlAyUVhlZEwxQ2hyQXc5ZU11a3pYZnZ2R25Uc0FPUFRocWl4UFhxVmdPNWpFNkxISFpSSFZ6UFFZ?oc=5",
-        "headline": "케이캡 美 진출 앞둔 HK이노엔, 신용등급 전망 '긍정적' 상향",
-        "summary": "",
-        "source": "한국신용신문",
-        "published": "12/15 14:34",
-        "published_ts": 1797312840.0,
-        "tag": null,
-        "first_seen": 1797313527.7324543
       }
     ],
     "perpetual": [
@@ -2815,7 +2815,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-16 15:01:14",
+  "updated_at": "2026-12-16 15:15:52",
   "yields": [
     {
       "label": "3년",
