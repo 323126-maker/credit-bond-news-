@@ -2,6 +2,16 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4xbkJ3SDd2bEhJS0l5UDhMNGFhZk1hd3FKZzlqY3hHU3AyUkZvUzRxVmVnM3puU2xjZU1tRWVNUHY3Tk55U1FzQUl5bXJwVGV6OEQ1TkVfSW52TC1CcWo1R19ibUM3MjFCYlNZWENBeUXSAXRBVV95cUxObXFoWDdrbF9BT2J5TTZtVnFLeEVlVThreGtJZmU1NnF1NlJXY0cybWcya0ZSNjY3ZFl6YU9PMFpyT1UtbjBVbnloS3pfSnNXY3RHeHFQM0JZbUtOd3gtOFl1djZFQWtoME1wMWxTTmJmUnUxeg?oc=5",
+        "headline": "[외환] 글로벌 달러 반락에 상승폭 축소…1,330원대 후반 마감",
+        "summary": "",
+        "source": "연합인포맥스",
+        "published": "12/16 09:39",
+        "published_ts": 1797381592.0,
+        "tag": null,
+        "first_seen": 1797382843.6690562
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBxNmw3aEJTWDZBZDhYc2tKcHB1eExnbkNaMXctM3VMZnY1Vzh6MlgyVnRFaWhwNXNTdEVfSjNJbkEzSGRBc2MySlZ6b1hWSHUzVV9EbkhKN1B4S1N5QW9XNDQ5S0I1QzUzd3c?oc=5",
         "headline": "한미 증시 동반 급락…채권시장은 경기둔화 경고음",
         "summary": "",
@@ -20,6 +30,16 @@
         "published_ts": 1797381568.0,
         "tag": null,
         "first_seen": 1797381929.5127923
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8tU0xzY2V5MEN1ZVB6RG9Id1Ixalh2QnJGNy1tYzlkc2Nub3lCRWRrQW0wd3hkMFA2NkpGS0V5R3hFaXBlRmFHX3ptZkpVOC1FaE55UGRfVzVPSlXSAWBBVV95cUxNLVktSERWY1YzS01DQjh3NVpkbEpaQ3NsRGFub1JQNWlNYmxOZWwya2l0QWYzNG9ZYWtiYkdhRk5aNHI0b1l6LXFFaldMRGhQWFJ3dExrbkNJRXphcF9FenY?oc=5",
+        "headline": "'월가 전설' 아이칸의 몰락…억만장자 밀려나고 회사도 신용위기",
+        "summary": "",
+        "source": "연합뉴스",
+        "published": "12/16 09:37",
+        "published_ts": 1797381431.0,
+        "tag": null,
+        "first_seen": 1797382843.6690562
       },
       {
         "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNMTBTdjhUa0JPRWR2TUxJN0lkUkFVSFVCTnpzNmZjRHpwdUczYm5RSzZmeFF1endLVThaQnVYd2p3eHJBUmlvV25IWGp2ZXpONllSNTJUYjJjb1HSAWBBVV95cUxNNVEyX3hab1pwLUcyYWl6eXhIRFpsMmMwbncwZmh0bFRYTW82MFg1OGlqZjVuZ3IzRVMtOGx2MDUxakNoWE93ckZYSzh3cGZidHVNQlo0b0ZDWmZrWVVxeGg?oc=5",
@@ -380,26 +400,6 @@
         "published_ts": 1797300797.0,
         "tag": null,
         "first_seen": 1797312637.5990057
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1fOFd0U0VSV0hzQVdvMmFaQ1o3TnpPRzhKci11dy0xUXJ5b1BJY1dRY2ktOXpCUDduYmx2WVo3WlkwaWxQZTF2ZHM2TVFaLXRMUzRhTTkteDdZM2xfNEdDS0k5U0N5NjE5NmRKWndFSUJXQQ?oc=5",
-        "headline": "잘나가던 '농슬라' 대동은 어쩌다…TYM·두산밥캣과 달랐던 이유",
-        "summary": "",
-        "source": "KB Think",
-        "published": "12/15 10:21",
-        "published_ts": 1797297703.0,
-        "tag": null,
-        "first_seen": 1797298237.2180548
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOV1ROb0VkMUVpVWhyQjlQb1plbTFZTWYySHFyeklzNlh5RHpxM0tKNWVYYldiUWQ2dDVpdk5KdXI3WnJ3WUdNNFFOcGJLTTk5MVR1MjVCbENIakJCM21GRG5mNDk4aDJTZW5wVDNaMWJJcnltWm5VeUdIbmx5YjRWVQ?oc=5",
-        "headline": "'LIV 골프 파산 후폭풍' 안병훈도 259억원 청구…4번째 많은 금액",
-        "summary": "",
-        "source": "이데일리",
-        "published": "12/15 10:18",
-        "published_ts": 1797297509.0,
-        "tag": null,
-        "first_seen": 1797298237.2180548
       }
     ],
     "perpetual": [
@@ -806,6 +806,16 @@
     ],
     "policy": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBxNmw3aEJTWDZBZDhYc2tKcHB1eExnbkNaMXctM3VMZnY1Vzh6MlgyVnRFaWhwNXNTdEVfSjNJbkEzSGRBc2MySlZ6b1hWSHUzVV9EbkhKN1B4S1N5QW9XNDQ5S0I1QzUzd3c?oc=5",
+        "headline": "한미 증시 동반 급락…채권시장은 경기둔화 경고음",
+        "summary": "",
+        "source": "OBC 뉴스",
+        "published": "12/16 09:39",
+        "published_ts": 1797381574.0,
+        "tag": null,
+        "first_seen": 1797382843.6690562
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5xMDU5VW9NeUhsMFpsZjB0OF9vSFpWMjNHVzgxZzF3M3N6U25OY1dPQ0RzVVdsUkpETFZDWWRpVUJ0Zkw1Z05HdEdBWVNJRDB5aDczN2NzbkVIakFjVWk3Zkk4TnF6RmRVcHRJTU5B?oc=5",
         "headline": "[특파원] 기준금리 올렸는데 은행주는 왜 추락할까…월가는 ‘부실’ 한국은 ‘규제’에 발목",
         "summary": "",
@@ -1194,16 +1204,6 @@
         "published_ts": 1797142572.0,
         "tag": null,
         "first_seen": 1797177642.6071055
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5QZV91QmZmUFIwNjNyZ0doTGZCLWljM3Jad1I0MlRCdVFXX2Z0bTZlNm53NjB3bkwwb0MweFg2NDJyWlBtcndIaGtPM2FPV1RZa1dfWVFxQjM2ZGJzNXQxM0ZNZjF5N0xDUUpxc3BZdVVCdw?oc=5",
-        "headline": "[채권-주간] 연말 장세 가운데 맞이한 한은 물가 설명회",
-        "summary": "",
-        "source": "KB Think",
-        "published": "12/13 13:00",
-        "published_ts": 1797134401.0,
-        "tag": null,
-        "first_seen": 1797135337.6112943
       }
     ],
     "politics": [
@@ -1620,6 +1620,16 @@
         "first_seen": 1797379246.218862
       },
       {
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYURfa2VGZXlCLUY4Rzl6bFlXejZTYk83N25jb3Q5amZvNS1Eby1IbEs3clgzeGZmVGpNS1YxeWk1YVJsVWI3ckdhbWlHRExqYnE4ZWsyUkFqa2czZmgwYW54U2MzSVZlb2k4aGEtaEVXMTExWFZPbk5HT0doMDB6T2s4cUEyWlgxeXp3?oc=5",
+        "headline": "한미일 금융주 동반 하락 경기침체 신호인가...미 근원PPI 급등 겹쳐",
+        "summary": "",
+        "source": "조선일보",
+        "published": "12/16 08:31",
+        "published_ts": 1797377460.0,
+        "tag": "JGB",
+        "first_seen": 1797382843.6690562
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQ2lFQUNzVU5wTk5QZHFLdWd5ZkhYc2ZEamhrVGtIYkJrVVczMERXMVhUZm44ZzRJWEZrSnB4MEliNnBxR1RyRTJjVTFYbzlRbVNtY2dyMTY3M1U4U1Y1RlZNUE44OHlUM1JxMjJIQW5PZE00RWxJRjZZSXlqTklId25scEctUzI1MnQyZTNKaUNXM21EdXpsMFNfaGU1bkVxR1VtVW54QmpPc2pxTFU2TUtnbFhaLTZYOFVWMGdrVQ?oc=5",
         "headline": "Bond Market’s Go-To Recession Gauge Has Lost Its Sense of Menace",
         "summary": "",
@@ -1998,16 +2008,6 @@
         "published_ts": 1797344048.0,
         "tag": "JGB",
         "first_seen": 1797366639.1965754
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRU5SMHBTSlcxN1NqTjZmZVZXOWMwT0VzcXFUXzZwY2w1SEtvR1lzQVJ4REhYVnRmQ21qdEZyUnY0c2RXX2JjTU9xRkVzMWlKd09oNXphZ2VuLTk2azgxWk1hUVo5TnJZR2JhaVhYc1djQkhFX1dkX0JSSzdtQ2xaM2R3?oc=5",
-        "headline": "Can The Economy Keep Defying The Pessimists? (US10Y)",
-        "summary": "",
-        "source": "Seeking Alpha",
-        "published": "12/15 23:12",
-        "published_ts": 1797343920.0,
-        "tag": "Strategist",
-        "first_seen": 1797356729.0534797
       }
     ],
     "watchlist": [
@@ -2815,7 +2815,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-16 09:45:57",
+  "updated_at": "2026-12-16 10:01:05",
   "yields": [
     {
       "label": "3년",
