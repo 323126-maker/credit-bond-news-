@@ -2,6 +2,26 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9wSzB6OFhLX1g4TVBOVXdFRmczcUtaa2JEZEZYdWM3QUthQTRScUZZQzMwelJTVWxLdV96bmZfeGxRMEVJVF82LUx6cVFybEhibjFmTHZ5aEhDMVk?oc=5",
+        "headline": "증시 반등에 국고채 금리 혼조세…3년물 연 3.475%(종합)",
+        "summary": "",
+        "source": "연합뉴스",
+        "published": "12/16 16:57",
+        "published_ts": 1797407835.0,
+        "tag": null,
+        "first_seen": 1797408931.0916395
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9PRnhjajFSa2lfa3JvRml5ZDM3Y2stNHRMdXktUWdra01zOGJUMlEzY1dnQl9SWFpNUF9TY3lUcU1SelFwdkwxYmh6ZU8zT1p3OUFsSjk2dk1FazJneU1udzZ4SXVMZW51N09Vbi1UdHVvQQ?oc=5",
+        "headline": "[채권-마감] 8개월 만에 3.50% 하회한 국고 3년 금리…경기 둔화 우려",
+        "summary": "",
+        "source": "KB Think",
+        "published": "12/16 16:57",
+        "published_ts": 1797407828.0,
+        "tag": null,
+        "first_seen": 1797408931.0916395
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE82QmNKX3JjRjJ0VmMxOFZKWGh2N2J0ZkZvOHlPTTE3OEdBZDhzUVQ0SWtHcGNXUzZMc2VLUG1zUjV6SENVQmluRUtVbFNiUk5keUU2MnRSRkJjVnJ2UWpJRldfcU9PTnY0Y2xN?oc=5",
         "headline": "특수채 변신한 신보 P-CBS…KB증권, 5390억 조달",
         "summary": "",
@@ -380,26 +400,6 @@
         "published_ts": 1797316088.0,
         "tag": null,
         "first_seen": 1797317127.0214505
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBOUmhMMTNWOGE0bWhSSW1MYjF6UkNBYnJhd3ZJX2o3RkJXVmd5TVlWVWZqWER0ZVcxclVYUlNtM3BzUGN2Z3c2QjNWSHRRUzBsUUE?oc=5",
-        "headline": "김성주 \"미래기금 국민연금에 투입해야…퇴직연금 공공기관부터\"(종합)",
-        "summary": "",
-        "source": "매일경제 마켓",
-        "published": "12/15 15:19",
-        "published_ts": 1797315565.0,
-        "tag": null,
-        "first_seen": 1797319845.5430288
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1PUUpxY1cwbGJuVWFPcndLbXVCRXRadkhrZWZFMHJKeUlucU4zVUtfTmdBTndmZXp5dUd0cjNLOWRlbjQxTFo4Q3EtZV9xOThrOHVPdm03SkI0dnZSVFpWQtIBeEFVX3lxTFB2Y2NRQ3V1X2dwT2ZZbWl3N0UzNzUyV1dfUGtib2ZzazV6dGl1VFJaUG9Ka0NadWlPVFFXTFJRNWJoSEhNUTFDeE5jdHIzWXRvQlFlVFFkSFdEQXJMMmxuR203RTNZN3RabEFwUVRzNl9HQ1VtSFV6RA?oc=5",
-        "headline": "KIEP \"美 AI기업 재무 여건 우려 커져…해외 투자 위험 점검해야\"",
-        "summary": "",
-        "source": "뉴시스",
-        "published": "12/15 15:13",
-        "published_ts": 1797315212.0,
-        "tag": null,
-        "first_seen": 1797316247.5831137
       }
     ],
     "perpetual": [
@@ -1610,6 +1610,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5wN2hLTWtGT29XaE50SVFZdW5CX2s1cU9UdGRzNS1xc3BnNTJxcXFTOVVRbmNYZkgza0s3UUMybFRsQ0ZmTDRwMk9NM3hEZVgwVzJ5OGEyZll3MXI4Q0x3MUw5SEtuamZ2VmZEcjlNTmVKZlFiQUo3eUhkNA?oc=5",
+        "headline": "국채, S&P 500 비율 6월 이후 최저치",
+        "summary": "",
+        "source": "BeInCrypto",
+        "published": "12/16 17:00",
+        "published_ts": 1797408000.0,
+        "tag": "Strategist",
+        "first_seen": 1797408931.0916395
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAwNFJ5dEZVV1VrRlM3em5RMUNuYkNwYnQ1TU5RZ3JneWV5Y3dhaDhMdGVheUd1V09heEhSQ1NxbjBOcGVVN1RHZFEzY2J4SHFxS0c2dDdwamJOMGc?oc=5",
         "headline": "“中 국채금리 사상 최저” 부동산 침체·기술주 급락에 국채로 뭉칫돈, 금리 낮춰도 소비·투자 회복 난망",
         "summary": "",
@@ -1998,16 +2008,6 @@
         "published_ts": 1797367296.0,
         "tag": "Global",
         "first_seen": 1797372046.3424685
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPUWFfZHFQMzVWUy1qZEVSbUdFZHV5WFVzeWd6SnByS2tZa3ZzZS10X1ExRVZuRURmbG9IcFBudWpySTJrM0VsZmpmWHd3TDVJZjF3Z1YtYlliLUF2ODZFMmhYbmpWSHNxcm9uOGViNWZIN0lYV21MMjM3VkJtVHk0TXlIN1pxSG1sU1JZeGZnNkgxOVQyS3VWUmh2dkRRZ1VfNVhWRUh6Vm9vNmJMMWdsQlRCMmNaZERSa1FLZjNVSDhmLTlHTDhXTEVBOXBRQQ?oc=5",
-        "headline": "BP p.l.c. (BP) Strategy Update: Building a Simpler, Stronger and More Valuable Business - Slideshow",
-        "summary": "",
-        "source": "Seeking Alpha",
-        "published": "12/16 05:35",
-        "published_ts": 1797366945.0,
-        "tag": "Strategist",
-        "first_seen": 1797387340.7416887
       }
     ],
     "watchlist": [
@@ -2302,6 +2302,16 @@
         "first_seen": 1797239729.1028578
       },
       {
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8tUTdIZ3JSWEVGY3BDWExYNzFnMWRTb25zRmVUNU4yRnF3LVVzZXVnUnBGUGxYbXBGLTBRMUotY3hzZV9iWnIyLWhMc3cxY0k4NEtOYXdmM0JiWERLX09UbEE5bE9pRWRBZWc?oc=5",
+        "headline": "수협은행, 지역사회공헌 인정제 2년 연속 A+ 등급",
+        "summary": "",
+        "source": "서울파이낸스",
+        "published": "12/14 17:44",
+        "published_ts": 1797237843.0,
+        "tag": "수협은행",
+        "first_seen": 1797408931.0916395
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9oTzNYXzZZUnZLX0lvY29jckpnZllPeHBRSnREeWJxYWcwZDdQY0tfT2RjR2ZkRXgwLTg3Sk85blBIRDdYcGFOT01wS19vbGYzLVgza1pnNGNaN1hjUkl3ZW9kZ2QtcFQxQWZR0gFvQVVfeXFMT2NVWmZidzVHMnRzNGxBbk1yZFFLb3V6WklWRjdYeG9MVGhLalBtWnY2VmctTlBodjJxYktaNzZoaGlFdXQ4TkdFVUJFNDctMnplbVFueUp4Z3dpYzFPaElXaDluc1NwYno5Y3ZCbEx3?oc=5",
         "headline": "한국신용평가 “한투지주, 카디프생명 인수 신용도 영향 제한적”",
         "summary": "",
@@ -2400,19 +2410,19 @@
         "published_ts": 1797229080.0,
         "tag": "현대카드",
         "first_seen": 1797234328.2957168
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBfUlVhVVVLek8zYXdIRGxQMHczZk9NU1lVMEJIQ2ZuTU0zRzVENXItSXY0QTBrOEtBRWNEOWNfMVplM3YxTjhucTBZanB1eThsV2xkOG1aT2U4Vk0zUW4yQ1RaMDY3NDRYZDBr0gFrQVVfeXFMUF9SVWFVVUt6TzNhd0hEbFAwdzNmT01TWVUwQkhDZm5NTTNHNUQ1ci1JdjRBMGs4S0FFY0Q5Y18xWmUzdjFOOG5xMFlqcHV5OGxXbGQ4bVpPZThWTTNRbjJDVFowNjc0NFhkMGs?oc=5",
-        "headline": "삼성자산운용, 29-12 회사채 액티브 ETF 상장",
-        "summary": "",
-        "source": "현대경제신문",
-        "published": "12/14 15:13",
-        "published_ts": 1797228813.0,
-        "tag": "삼성카드",
-        "first_seen": 1797390928.9513798
       }
     ],
     "ktb_supply": [
+      {
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPS0gyUWtYblNDY1VSaTdKblBVNHRVaXhYMW9RSkc5V3hMM1hQaG1BNFo1cUhfeUZSYkhGWjUyV1NSbE4wMGdmXzMtTThxNUNtbmVkN0k4dklLT3VodzhfQjBKVDA1NjVTTzJ2YkpwX1lpZjdEYXNpcFY3dnQtaG1vWA?oc=5",
+        "headline": "10년간 철강소재 납품 담합…'305억 과징금' 소송전 공정위 완승",
+        "summary": "",
+        "source": "이데일리",
+        "published": "12/16 16:55",
+        "published_ts": 1797407702.0,
+        "tag": "입찰",
+        "first_seen": 1797408931.0916395
+      },
       {
         "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBfWHU4T1Q2dFBUS3ZhSE1nLXhaLUhBTHFSaDZ0WEFPeWMtVHNGdVJRNE9NSWR4QkJtaUd5elQ0WG9PYVJYMzNBYVJ6OFZERENlWjhrcUFUTEU2ajhVajBFbjlEMC1SdXRU?oc=5",
         "headline": "예탁결제원 한-아세안 금융협력포럼…국채통합계좌 소개",
@@ -2802,20 +2812,10 @@
         "published_ts": 1796889654.0,
         "tag": "발행계획",
         "first_seen": 1797140727.9375513
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0waDVXVVc1Q0NXUkRlNmpKZkZhOFdRNlo0ZkJUbmZobW9RWGdMV2MxWnhxckJNalh0d28yRnF5MV9GUUxtOFF1NjNNUmpfckNkY1JzTmw4djNLWWdqVy1KUlIwTVUyaGN0X2hRMmQtQQ?oc=5",
-        "headline": "[위클리오늘] 1~10월 관리재정수지 적자 14조2000억···8년 만의 최소",
-        "summary": "",
-        "source": "위클리오늘",
-        "published": "12/10 16:47",
-        "published_ts": 1796888871.0,
-        "tag": "발행계획",
-        "first_seen": 1796969068.2423236
       }
     ]
   },
-  "updated_at": "2026-12-16 17:01:09",
+  "updated_at": "2026-12-16 17:15:52",
   "yields": [
     {
       "label": "3년",
