@@ -1610,6 +1610,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4yOVFORUZiSFh3dnRDbzdkU1NQSXlPcV9sZ2FPN1gzN3FQdEhtakZvSDZvZlZsYWdIMk9PVXdNZndkSGU0S0cta3RwdERpdlU4MjVUMzBXVXNIdFpmdGEwSHBFMW1BcWRGeGZZMEJSb19uRXdlWGc?oc=5",
+        "headline": "Foreign holdings of US Treasuries rise by $84.8 billion, but overseas investors net sold $22.8 billion in October",
+        "summary": "",
+        "source": "BigGo Finance",
+        "published": "12/16 21:25",
+        "published_ts": 1797423900.0,
+        "tag": "Strategist",
+        "first_seen": 1797426051.7367885
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAtQTlEM2Z6UWo3WHJnSlNWZDZZVXN5NnNMT1U4TUx2R0xSUUNlNHpjUHNOdXpOdDcwRDU0WHpZZW5PZV9fZ0l3cEVKdTlFTE1WMVRVNnJkMy1zaHVaY0pxVWFjSVZxd29ZQzFlM0JtYmN5VFhGdVlEaEpDMHkwQQ?oc=5",
         "headline": "Is There a Tipping Point for US Debt?",
         "summary": "",
@@ -1998,16 +2008,6 @@
         "published_ts": 1797378164.0,
         "tag": "JGB",
         "first_seen": 1797379246.218862
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYURfa2VGZXlCLUY4Rzl6bFlXejZTYk83N25jb3Q5amZvNS1Eby1IbEs3clgzeGZmVGpNS1YxeWk1YVJsVWI3ckdhbWlHRExqYnE4ZWsyUkFqa2czZmgwYW54U2MzSVZlb2k4aGEtaEVXMTExWFZPbk5HT0doMDB6T2s4cUEyWlgxeXp3?oc=5",
-        "headline": "한미일 금융주 동반 하락 경기침체 신호인가...미 근원PPI 급등 겹쳐",
-        "summary": "",
-        "source": "조선일보",
-        "published": "12/16 08:31",
-        "published_ts": 1797377460.0,
-        "tag": "JGB",
-        "first_seen": 1797382843.6690562
       }
     ],
     "watchlist": [
@@ -2815,7 +2815,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-16 21:46:02",
+  "updated_at": "2026-12-16 22:01:19",
   "yields": [
     {
       "label": "3년",
