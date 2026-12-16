@@ -404,6 +404,16 @@
     ],
     "perpetual": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9lVmpoODlMTzhTWThXOURwTXpIMWdFb3p3TjBjbS1IUjFvT3VwMEhWQkYyZDJXbjIwR3ZmQ2ZNYVE5NmdSbXFKeDVYTjlpNlc5b1E4VzFNakc0TVQ4ellkMXVXUU01UQ?oc=5",
+        "headline": "흥국화재, 후순위채 수요예측 미달…발행액 1천억→800억원 축소",
+        "summary": "",
+        "source": "PRESS9",
+        "published": "12/17 08:30",
+        "published_ts": 1797463818.0,
+        "tag": null,
+        "first_seen": 1797464729.9080343
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1sNDd6VHJIQ3NoM1AzTHJOdDFBTzBIVmdsa21FQUJ1TG5tekxGd3dHUUtfbVVGSlZrdTdCU09zVUFCRWNTbjFfR1RCdzkzaEQ5RUZ1Q3lXWUg0QXBXejVKLTUtV0dwMXg4bUh1YnVWS0E?oc=5",
         "headline": "보험사 신종자본증권 콜옵션 요건 강화…기본자본비율 50% 이상",
         "summary": "",
@@ -792,16 +802,6 @@
         "published_ts": 1797224400.0,
         "tag": null,
         "first_seen": 1797225327.3273609
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxONVExc0JHLTczei02SE1nYkhRRklnTkVTci1FVW5SMXZUUm9vSzRjRG5iaTJtYXRkSFBOQ05kclEtSEdNY1IyZG93ZzVrOXlqNjNnbGgzNVRhQ19FVDJXMFlseTlPNldBQkticUFWUndlaW5WaThRWm9OcDJzZHZvOE85WWRVUjRsaVU4LWdTWUQ5V3lhSFdibW9IYWg0bzh5bGJDeG1RZDhxNjUtVzhRWU9mYmhPb09KdFVpYkJadlFxNjBuWlMzbVBhWkdkRDFDMnFrZ1NmMU1ULUxsa1pHTnM5OGZkVlRhVHhWWGV4X0R2YVJsZEFxazhnX0RaRlh4T0lHS0FkcW80Rl8xa29SMTRybEsyTjR4RnRVQzN6M0dDMFR3REEtY2dSWHpKVm13XzQ2eA?oc=5",
-        "headline": "김남구 회장엔 1002억 배당, 자회사 수혈엔 또 5000억 빚…한국금융지주 반복되는 자금 순환",
-        "summary": "",
-        "source": "뉴스필드",
-        "published": "12/14 11:09",
-        "published_ts": 1797214182.0,
-        "tag": null,
-        "first_seen": 1797239729.1028578
       }
     ],
     "policy": [
@@ -2815,7 +2815,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-17 08:31:11",
+  "updated_at": "2026-12-17 08:45:54",
   "yields": [
     {
       "label": "3년",
