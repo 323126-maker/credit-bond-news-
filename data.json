@@ -1610,6 +1610,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0yWGU4RS1vUjhZSThiSHM5d3gtNEFXRzlyV3h4RkJveFNFWm5qQWNRcUFpQlBiQTJQTU9XVHJKYkpTVmVCNWJWM0h0MmJJMHlJOUVNajF4ZlVGa2I1T3dCSUF0d1dyRUk?oc=5",
+        "headline": "News by CNBC TV18 on TradingView, 2026-12-16 — cnbctv:b254f54a3094b:0",
+        "summary": "",
+        "source": "TradingView",
+        "published": "12/17 03:36",
+        "published_ts": 1797446161.0,
+        "tag": "Global",
+        "first_seen": 1797450355.3444781
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOT2xJTzJkMlZ4T1Q1cEY0QUFoWW1EMnFvRzBqZC1Dc1Z5RmpOSEVEUWs0S0pNWHFCeU12THo1emNZb1NNZVpESURRSnhPeUE2ZXA1bTZZZF9oX3hrTWpodmJjN0tKX0puNjA4X1V5Y3FqNVFLaElndVhhU2pkemxfeU5wSVh6eTZoS2FKXzJJcmVFQXFqUGdxWlIzOA?oc=5",
         "headline": "Emerging markets lose their shine as Fed tests two-year rally",
         "summary": "",
@@ -1778,6 +1788,16 @@
         "published_ts": 1797426900.0,
         "tag": "Global",
         "first_seen": 1797427839.8504975
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPN0lfWmdBbVJ0UFpYZ1NzdWZRMk1HMExnZjhwUkxSYm0xT1psc3E2N2k3UGs3SThEd3hsSE5PajM1VTBCMUh2ZmhHNTNYZTk4RTV5LVFVUVowdkdveDhOMndYSXZNZlhvYjloUjNGZjlWMVA2eTVQaWgzdkxLaUxIUDVWd1NuU1ZsQTBMZnNGeWtja3NpX3ZhMVRrazhaSmZkMU4wWERra0NNSHRQdFJETUk0UkxxZlQyQTdjUldndDhpYzNiZmNkTHhHeW93MUprNFBXUE1OekY3ZjF3WDlzUTRDaHlTbTZL?oc=5",
+        "headline": "Bengaluru North City Corporation lists Rs 200 crore municipal bonds on NSE to fund elevated corridors",
+        "summary": "",
+        "source": "ANI News",
+        "published": "12/16 22:02",
+        "published_ts": 1797426120.0,
+        "tag": "Fed",
+        "first_seen": 1797450355.3444781
       },
       {
         "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUkEybVJuS1MwZS1FYjhhV1JfblduYlV4RDNQdDNmcmZJMldNcDdUR256MUYtZ2FpU1praFE4d2hMVWFTZ0JaYmdPWElqRFRjQkc4aHJPOUtpN1czYTQtMFYtMDJ3T01xeFVhTEZoLTVIWDNrV3l1M1I0ZkcwWnJ4NUp1dkUyU1YzclpKcXMwYy1JSEd5RGo3Z0hZanhEVjlhakJHWmRNYWdqc21tNm5LRXVB?oc=5",
@@ -1988,26 +2008,6 @@
         "published_ts": 1797406320.0,
         "tag": "Global",
         "first_seen": 1797407125.389965
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNa1lIaVFJNjhvSGNNZlpFTkdhX2FLRkYxbVEzTEJEaVVQVHZkTDREWHFZUlJyckM3RzVtVnRmMXozNzBoUExycmFPemFRS2dVcDVYdTR1blFzOGk5OE1uVnhaWlRmem9vT0MwRmM3VWV4R3MwWk5YY0ZIS3AyZkpaN3huTGxsLVhOTno2dDFraWUxU045bWtRWWR1WFhMc2FhRDVnVU4yMEpxejlNOWplb1owODc4WjRxWkE?oc=5",
-        "headline": "EM Rundown Which emerging markets will capitalize on falling currencies",
-        "summary": "",
-        "source": "FOREX.com",
-        "published": "12/16 16:17",
-        "published_ts": 1797405447.0,
-        "tag": "Global",
-        "first_seen": 1797434127.9811816
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5pclZzRFNGdEVFRU01am5nWUVIZkwzdy02SXgweThsYlE1NzBFeEdhdnR0ekFQamF3RHI0bUY5SXpCZHFnNGFULXdxRS1USFlQMVlEQUhJUnB0cUxCNFBKQW4xQjRPMEROQTZpbmJvSEw?oc=5",
-        "headline": "美 연준 긴축 등에 美·日 공동 외환시장 개입 가능성 작아져",
-        "summary": "",
-        "source": "연합인포맥스",
-        "published": "12/16 15:55",
-        "published_ts": 1797404101.0,
-        "tag": "JGB",
-        "first_seen": 1797448532.0259945
       }
     ],
     "watchlist": [
@@ -2815,7 +2815,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-17 04:31:01",
+  "updated_at": "2026-12-17 04:46:19",
   "yields": [
     {
       "label": "3년",
