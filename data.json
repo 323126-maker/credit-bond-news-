@@ -2,6 +2,16 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE50b20xVXFncTJySUFJc1dTdHlZaHNCMTRncGZsVXFWZjZGYnRybk1VcFBaTXZVZnZrZjVhczhEWFlVMDNfMjhYV2s4cnhJdTNIYU9JVUhmUlMzX1pjV2lzMG5uZGpQdFF6akZ1TlpMX1HSAXRBVV95cUxOdTEycnl1QV9xbFRwWjg5MkdmcGdzd3VrRUlvMFAwRmtyVUZTR3NMRzR6MnBKNTdFcFl6Rm4wUUZvNHJGSFFjR3RyZVVHcE5LeWZDX1lFblhaYmp3ZHM5cGktTHhBcGVEdjlHRk5RSG1VRUdJaQ?oc=5",
+        "headline": "IRS 금리 전 구간 하락…外人 매수에 중단기 위주 강세",
+        "summary": "",
+        "source": "연합인포맥스",
+        "published": "12/16 19:00",
+        "published_ts": 1797415204.0,
+        "tag": null,
+        "first_seen": 1797416136.8539932
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9SMzhFOFRuLWQxLWE2c05oSGtNMmJPWVIyS1VROTRwRmI2eGxQUUZOQkVfcFVkLVFDbGlWdWxoSnFHWFRRUmhyNDhHQk5XaW5XQ2ZWSXE4STNJVW95X1NCVy1pZmhFdXFoQk4xd1llNnU?oc=5",
         "headline": "[외환-마감] '블랙록 ETF 환전설' 속에 급등 후 숨고르기…1,350원 안팎",
         "summary": "",
@@ -390,16 +400,6 @@
         "published_ts": 1797327268.0,
         "tag": null,
         "first_seen": 1797374727.7271032
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5qWUVyNXVZQUpiTVlUaXlIbFVQVHJIWFVMYmFfWWo3VzNmOWFselFfY1l0aV9za2pTZDY2UXlkWUUtLW5PNXNzMWFsNXFaXzMxMG1BVWNZOVVOejVydHhnUHBaUkRBU1RHZ0duamZGeTfSAXRBVV95cUxQbTdJdjRlTEUtQm0xNHNfZ0tJaFI5TzlyV3RJZVU5UU5WSlNMQTlOa3dSQ0ZhMXA4cVA2VGwxQWhkRmlmdU5PQ1ZueDRqbEVKTGlzVWpMaXBQLWhsUjNlaWh4YXpYeWhJWDdTWHdoSWJCcHVYLQ?oc=5",
-        "headline": "달러-원, 1,344.40원에 서울장 마감…22.10원↑",
-        "summary": "",
-        "source": "연합인포맥스",
-        "published": "12/15 17:31",
-        "published_ts": 1797323465.0,
-        "tag": null,
-        "first_seen": 1797324329.5663133
       }
     ],
     "perpetual": [
@@ -2815,7 +2815,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-16 19:01:18",
+  "updated_at": "2026-12-16 19:15:58",
   "yields": [
     {
       "label": "3년",
