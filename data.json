@@ -2,6 +2,16 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE82QmNKX3JjRjJ0VmMxOFZKWGh2N2J0ZkZvOHlPTTE3OEdBZDhzUVQ0SWtHcGNXUzZMc2VLUG1zUjV6SENVQmluRUtVbFNiUk5keUU2MnRSRkJjVnJ2UWpJRldfcU9PTnY0Y2xN?oc=5",
+        "headline": "특수채 변신한 신보 P-CBS…KB증권, 5390억 조달",
+        "summary": "",
+        "source": "한국신용신문",
+        "published": "12/16 15:45",
+        "published_ts": 1797403500.0,
+        "tag": null,
+        "first_seen": 1797406247.0983675
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5RMHU2V0VJWk9TWDhpdXI4Nng2cngtallnNGU0akNkeW9KczJZWE1xOWtKSGNpeFF2bm1rTzVJLVJUekROT0k1OGRNWFNQR0h0dTR3cDBXMXJKR2hKNko2cE9jVGY5RkJuUXNHU1FQRVFLaE04?oc=5",
         "headline": "‘기업 사냥꾼’ 아이칸의 몰락⋯투자회사마저 신용위기",
         "summary": "",
@@ -390,19 +400,19 @@
         "published_ts": 1797315212.0,
         "tag": null,
         "first_seen": 1797316247.5831137
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPamhpM0tTR1hZd3VZcjRIUDNnbTBBVl9HcVVKQXU0N1B4Z2dWTW5OcDNnNXJYSXVHWUw2amNyejhJcnJsemlQdFRUa3pibldHLTlrQVhkZ2o0QVZZNERMZ1VVWXpHSFBvVVVWWWlmQk9XXzJfLUtDdk4yWkl5cGc5Rg?oc=5",
-        "headline": "美 AI 기업 빚 3년 새 5배…반도체 의존 韓 경제 경고등",
-        "summary": "",
-        "source": "이데일리",
-        "published": "12/15 14:58",
-        "published_ts": 1797314291.0,
-        "tag": null,
-        "first_seen": 1797314446.5144522
       }
     ],
     "perpetual": [
+      {
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAyMnRnRUJQeHRRbExrZmNjOUxJdUV4ZUxJTlpaeDdVaS1PRTdrWVJHUDVxTllhYS1VVVNTQkNkU2ZSRkFxbThWWnBBZDFXaDNFWWVGMFBMT0JlZVBianc?oc=5",
+        "headline": "흥국화재, 이달 자본성증권 1400억 발행…기본자본비율 개선은 제한적",
+        "summary": "",
+        "source": "뉴스투데이",
+        "published": "12/16 16:14",
+        "published_ts": 1797405240.0,
+        "tag": null,
+        "first_seen": 1797406247.0983675
+      },
       {
         "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1RanM4OGZvbnlYT2ZGa3VidTJCNW5UUVQ0UmpRUlJjVVRyOEJjN0NSU0REMXFrZjQ4NndSZ25jM1Q5UlN2aGVvS25FbG5mY1BNOFE?oc=5",
         "headline": "흥국화재, 흥국생명 대상 신종자본증권 600억 사모 발행",
@@ -792,16 +802,6 @@
         "published_ts": 1797192000.0,
         "tag": null,
         "first_seen": 1797265853.4889112
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA4TElmWHc1ZElQNzkyYUlTMHYxZDlIQXpHWXR0QmQ2b3MxSjVYWDFyZEQ2N3ZNSFl6eGE1SWJ4NnFUT2lHcXdqVTBGejFCbW5zckdoY284V1llQlhCRDhYbkRsUXozZlFwam5v0gFvQVVfeXFMTVczSFFmM3VPSV9tZGlPMG1nbDlYMGFXYXZnaTFDalJ2Ul9SZmwtcDNRdVoydXZfS1pKMWw3Vm1pOVhNdHVCZVBETHhwekZjb1BmWUMzTTJPTjF1WTdzM3NiWXFYSWdTTU94X1lvVnpj?oc=5",
-        "headline": "보험사 위험관리 공시 확대… “시장 감시 기능 높인다”",
-        "summary": "",
-        "source": "한국보험신문",
-        "published": "12/14 00:00",
-        "published_ts": 1797174000.0,
-        "tag": null,
-        "first_seen": 1797277529.014762
       }
     ],
     "policy": [
@@ -2815,7 +2815,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-16 16:15:57",
+  "updated_at": "2026-12-16 16:31:21",
   "yields": [
     {
       "label": "3년",
