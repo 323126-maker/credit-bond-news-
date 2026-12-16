@@ -2,6 +2,16 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFByTkVFdVdxT19ZdWdfbGRXSmVqUGhTU1p2N1VUMG9CZmVnc3hXeWFFSkM2UkQ1VjZpZ19zYXZzX1otNzVIc19ieHpqcEdiUXhLNjFpMlFkd0wwd9IBWEFVX3lxTFBCRFVkdGgwR2FrYWpRNVdscG05d0owNndhWWxUV3FxNjZYalhCZklJN0prQ2FnUVV0ZHdBNEJud1dldTVtNnFnU0dwVjVndm9PakdkTUc2bV8?oc=5",
+        "headline": "레고랜드 사태 4년 만에…중소형 증권사도 유동성 규제 받는다",
+        "summary": "",
+        "source": "아주경제",
+        "published": "12/16 17:56",
+        "published_ts": 1797411378.0,
+        "tag": null,
+        "first_seen": 1797412528.0219002
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8zQi1IdGxxa1piQkM3SjZ5NWVhM01STi0zWF9kY1lyc2pRTGVhREwzazlvcmtGRFljVFBLQkRUNTgzU05sTHZfTmFTOWNqb2dZYlE?oc=5",
         "headline": "첨단채 내년 한도 18조로 … 회사채 시장에 부담",
         "summary": "",
@@ -390,19 +400,19 @@
         "published_ts": 1797321618.0,
         "tag": null,
         "first_seen": 1797325245.388541
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0wWEZoeVo3YzFxVnliOERVSlZzODVoc3otT1J2OVMza0lGSXFPV1BLWUJ2bGVnb2JiMmtEaGh6Umh1Nmg0UHZXQzBHQ180b2Zzd281WFdWRUZmTXl6b3A2bW5KeEFQQlJGQTlaMQ?oc=5",
-        "headline": "김성주, 리밸런싱 논란 정면돌파…\"채권 넣었어도 비판 했을 것\"(종합)",
-        "summary": "",
-        "source": "한스경제",
-        "published": "12/15 16:58",
-        "published_ts": 1797321523.0,
-        "tag": null,
-        "first_seen": 1797328846.8756716
       }
     ],
     "perpetual": [
+      {
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBoMGw5NWYxWVo1N3BoTk9oQm54Z0dnUEtRbGZzWnFOQTB3SlFpNEhJeXZ2X3RpbDlRdmc4aUo5SXFUeVU0QTFQR0s4MHJGWmw2MVVoUG91T2JCUUFYanlZdQ?oc=5",
+        "headline": "[IB토마토](Deal클립)ABL생명, 후순위채에 2000억 몰려…킥스 반등 기대",
+        "summary": "",
+        "source": "뉴스토마토",
+        "published": "12/16 17:58",
+        "published_ts": 1797411531.0,
+        "tag": null,
+        "first_seen": 1797412528.0219002
+      },
       {
         "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE50T3pKY00tbkpFTVpZV1BYbllOeGRvR3FNZ2RxSl8zV0ZhZFNBdkp3bWstSHY3MHY3YkY3MGgwaFg3ZDlxZWlaOWVEcjQ0azRaZFpySV96UEZkNmlvNDU5UWFoSmh6b2cxZ0lVSmJiN20?oc=5",
         "headline": "회사채 갚을 돈도 신종자본증권으로…KB금융, '3조 주주환원' 뒤 자본관리 셈법",
@@ -792,16 +802,6 @@
         "published_ts": 1797203580.0,
         "tag": null,
         "first_seen": 1797254141.4847505
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9OMHM3dUZ6QjBUNF8wOXhPM2d6TEdtNnlLdlNBdU5qVUVZZjJUUUVjNHRFZF9sVlY0UzBSaXJjU2ExdVNlbGJfVkNOYUtoVy1kUXpwR0w5VEFobjRQdUVsbHN1WnNRZUp6?oc=5",
-        "headline": "보험업계, 건전성 관리에 내년 이자 부담 또 ‘눈덩이’",
-        "summary": "",
-        "source": "보험매일",
-        "published": "12/14 06:25",
-        "published_ts": 1797197119.0,
-        "tag": null,
-        "first_seen": 1797221729.4624865
       }
     ],
     "policy": [
@@ -1610,6 +1610,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdUpVY2I0Sk92MzhTMkdSeFBMc3BMZVA3NjV5MEtqeHFncmlOVEVjRGp0MTJsT1JsemkybGxrbGJjY2taeWtlTkpRajZlWTgzTlJpRklBSklHWHhUVC1sQnM4MWlvTFMzQUlwc3lJQkJXY0EwQW4zbDhqWm1oaWNfSmhsbUtlYkFKNWh4LURlLXJkUzZwNUozSE13eGlicWI3VVpuZEZKV25KY0l0Z0lSWVJtNlFJcnlfZWN0OEc3OEZMSEd6LVN0TV9LSVNUTVZraHhEUHBn?oc=5",
+        "headline": "US Fed policy shifts to affect rupee, bond market impact limited: BofA’s Rahul Bajoria",
+        "summary": "",
+        "source": "ANI News",
+        "published": "12/16 18:08",
+        "published_ts": 1797412080.0,
+        "tag": "Fed",
+        "first_seen": 1797412528.0219002
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5hQmEwb0c3Rm9XYlczZUN6V0lkZVY2NFNITE1MQlYxTWR5XzhFdmJuTHFkSUg4OEVIcjZqbVZQeVF3TkdhZDJob0xzRVNoUU9VUG42Xy1hMTZCMDRyQ19CT1pnZF9nOGZ4NUVxN1R4bFJvUQ?oc=5",
         "headline": "[亞증시-종합] 미·중 정상회담 속 낙폭 축소…대만 홀로 2%대 상승",
         "summary": "",
@@ -1998,16 +2008,6 @@
         "published_ts": 1797368677.0,
         "tag": "Strategist",
         "first_seen": 1797369342.519029
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOak12R0hYV0YyWjd0aER2X0ExZkdtdG5LNHVjTjJKR28xS28tZlR4T1VGZVNFZllhcUhtc2U2TmxkVHhqNGh0RzM1Yl9KRnVQQXdtcjBPNnVuQU82WjdVbDJJQ0Z1ZUFvLV9IUkx0X2JFamFtd3V2OFVVQ0ZzYWRZeFlsZU5hcHQ0WWhWR2twbnhqd0txeVFmRzdYWHZxY29BcUJ2ZS1ibkFEWEZDRFNDNnVqaVF6TjdZcnFtblRoV3gtb3lZaHN0RzhqSW0?oc=5",
-        "headline": "Battling The Trend In Bonds With The Leveraged TMF ETF In 2027 (NYSEARCA:TMF)",
-        "summary": "",
-        "source": "Seeking Alpha",
-        "published": "12/16 05:43",
-        "published_ts": 1797367385.0,
-        "tag": "Strategist",
-        "first_seen": 1797374727.7271032
       }
     ],
     "watchlist": [
@@ -2815,7 +2815,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-16 18:01:20",
+  "updated_at": "2026-12-16 18:16:08",
   "yields": [
     {
       "label": "3년",
