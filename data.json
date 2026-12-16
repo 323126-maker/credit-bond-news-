@@ -1610,6 +1610,26 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAwNFJ5dEZVV1VrRlM3em5RMUNuYkNwYnQ1TU5RZ3JneWV5Y3dhaDhMdGVheUd1V09heEhSQ1NxbjBOcGVVN1RHZFEzY2J4SHFxS0c2dDdwamJOMGc?oc=5",
+        "headline": "“中 국채금리 사상 최저” 부동산 침체·기술주 급락에 국채로 뭉칫돈, 금리 낮춰도 소비·투자 회복 난망",
+        "summary": "",
+        "source": "The Economy Korea",
+        "published": "12/16 16:42",
+        "published_ts": 1797406954.0,
+        "tag": "JGB",
+        "first_seen": 1797407125.389965
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcEZ3LWt2a001UDVIb3l5Y3VoZ0RCMUpTLUtUV0JQSzVYeUs3U3FHVWNTMnZsTFBSbjdwQVRPUjMtcG1jR2UzZEFwNE13LS1wdlZGbEd1Z19qc0R5enBpN2VqOWRmODAwTjlWZTRTSXdXeExRTkxQTmVSSjdybzBCVmExQjQxeUNWVzNMeHBfcDF3bWk2SVowQU5QWm9OYjBCdXJXdGxhREZfQlZQSG8wWXp6M0N2Q0lwUXc?oc=5",
+        "headline": "John Hancock Multimanager Lifestyle Conservative Portfolio Q3 2026 Commentary (JALRX)",
+        "summary": "",
+        "source": "Seeking Alpha",
+        "published": "12/16 16:32",
+        "published_ts": 1797406320.0,
+        "tag": "Global",
+        "first_seen": 1797407125.389965
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1Fd05JUEMzLVdEbkQyTVdfNlhBT0t4SlF5VjFtVV9aZktJV0x5MmZZMjFmZkp5UmRhcmYzMk5ha0VLVnN5bjhOWkJlOURkN2locVNja1pZcUdTZE1EYlFJV0dVd3lYSnN3cWhEME9GUXU1UQ?oc=5",
         "headline": "[도쿄증시-마감] 미·중 반도체 협력 소식에 낙폭 축소",
         "summary": "",
@@ -1988,26 +2008,6 @@
         "published_ts": 1797366945.0,
         "tag": "Strategist",
         "first_seen": 1797387340.7416887
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMTgzVi1STDFzWW9BRGRMaEE0c0ZZa3NKbm8xbEJBNVNqQUI0RlVYUktSQUF2LXZuamlqYU1pX1A3ZWVDdGN3M2NKeHc0SFBFMUZ6R1hwSlVYR3ZmNzRkQXJyRDhQUjFRVXZUWU1zSFhxaG0tUFBOYm1rakNGVEtFYU9IVDJkYVJELTZLbmVubGw3TUJBLXZBZVpkZTgxSVhrQ1dYYQ?oc=5",
-        "headline": "A Year Of Surprises: What 2026 Taught Investors About Resilience",
-        "summary": "",
-        "source": "Seeking Alpha",
-        "published": "12/16 05:20",
-        "published_ts": 1797366000.0,
-        "tag": "Global",
-        "first_seen": 1797366639.1965754
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQU1nRWxlRFprdE1hSUdkaFlvaV9Bc0ttQU1hUzdEN0V5cFFrUGFpaEtfZ1hSWThJZzJreXMwXzBwbk1OckQ5OF8xV0ZMMGtjMndabVZhdDZhd0QtMGtsbFJxaGxpSy1pUWRVelFWalA3bEx3NGVQU3NQZ1A0LVRKdXpxbExzVFI5eUhlNWFoQmtpMG5RcmNlVC1jb0h4d3VINUxrdlplUzE3VFJsc2xqWmM0UHc?oc=5",
-        "headline": "Bank of America, seven other banks to pay $408M to US cities in muni bond case (BAC)",
-        "summary": "",
-        "source": "Seeking Alpha",
-        "published": "12/16 04:54",
-        "published_ts": 1797364459.0,
-        "tag": "Strategist",
-        "first_seen": 1797364855.809866
       }
     ],
     "watchlist": [
@@ -2815,14 +2815,13 @@
       }
     ]
   },
-  "updated_at": "2026-12-16 16:31:21",
+  "updated_at": "2026-12-16 16:45:49",
   "yields": [
     {
       "label": "3년",
-      "value": 3.531,
-      "chg_bp": -2.7,
+      "value": 3.475,
+      "chg_bp": -5.6,
       "series": [
-        3.736,
         3.716,
         3.642,
         3.623,
@@ -2841,15 +2840,15 @@
         3.628,
         3.555,
         3.558,
-        3.531
+        3.531,
+        3.475
       ]
     },
     {
       "label": "5년",
-      "value": 3.555,
-      "chg_bp": -3.8,
+      "value": 3.515,
+      "chg_bp": -4.0,
       "series": [
-        3.839,
         3.812,
         3.728,
         3.711,
@@ -2868,15 +2867,15 @@
         3.682,
         3.598,
         3.593,
-        3.555
+        3.555,
+        3.515
       ]
     },
     {
       "label": "10년",
-      "value": 3.588,
-      "chg_bp": -3.5,
+      "value": 3.573,
+      "chg_bp": -1.5,
       "series": [
-        3.975,
         3.942,
         3.857,
         3.827,
@@ -2895,15 +2894,15 @@
         3.73,
         3.642,
         3.623,
-        3.588
+        3.588,
+        3.573
       ]
     },
     {
       "label": "20년",
-      "value": 3.8,
-      "chg_bp": -1.9,
+      "value": 3.814,
+      "chg_bp": 1.4,
       "series": [
-        4.086,
         4.06,
         4.024,
         4.01,
@@ -2922,15 +2921,15 @@
         3.919,
         3.83,
         3.819,
-        3.8
+        3.8,
+        3.814
       ]
     },
     {
       "label": "30년",
-      "value": 3.778,
-      "chg_bp": -0.4,
+      "value": 3.799,
+      "chg_bp": 2.1,
       "series": [
-        4.06,
         4.031,
         4.0,
         3.977,
@@ -2949,7 +2948,8 @@
         3.891,
         3.801,
         3.782,
-        3.778
+        3.778,
+        3.799
       ]
     }
   ]
