@@ -1610,6 +1610,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQ2lFQUNzVU5wTk5QZHFLdWd5ZkhYc2ZEamhrVGtIYkJrVVczMERXMVhUZm44ZzRJWEZrSnB4MEliNnBxR1RyRTJjVTFYbzlRbVNtY2dyMTY3M1U4U1Y1RlZNUE44OHlUM1JxMjJIQW5PZE00RWxJRjZZSXlqTklId25scEctUzI1MnQyZTNKaUNXM21EdXpsMFNfaGU1bkVxR1VtVW54QmpPc2pxTFU2TUtnbFhaLTZYOFVWMGdrVQ?oc=5",
+        "headline": "Bond Market’s Go-To Recession Gauge Has Lost Its Sense of Menace",
+        "summary": "",
+        "source": "Bloomberg.com",
+        "published": "12/17 00:10",
+        "published_ts": 1797433845.0,
+        "tag": "Fed",
+        "first_seen": 1797435040.4580293
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNT3o0ZnZ4Z19hUnpqc2pSTl9tVHRzbXgtOXZzYWRURnhnSW9uUk9YZGNFaGVuRTIzUHZXeTZVN0VLTnowRlNzVzRyZ1ZVSHRPQXNwVEdJbjNLX3lERVpzNktMc3Z1cHVTNDlwYi1Odm1DaF9OandPYkRaRzlwQ0M1WHJLY3dSNkRSZEo2RlRpSzE1SWIyRERj?oc=5",
         "headline": "Factor Investing Still Leads, But The Selloff Is Testing Its Limits",
         "summary": "",
@@ -1618,6 +1628,16 @@
         "published_ts": 1797433680.0,
         "tag": "Global",
         "first_seen": 1797434127.9811816
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5jbTd1MUlLNHdHdlAxa2JhTDJsRk9FeWRhb3RURVp0SnN1U1dvblFISlVhTkItcjhiaEFB?oc=5",
+        "headline": "Fed Rate Hike Bets Rise as Bitcoin Falls Below $44K",
+        "summary": "",
+        "source": "Howl.Link",
+        "published": "12/16 23:46",
+        "published_ts": 1797432378.0,
+        "tag": "JGB",
+        "first_seen": 1797435040.4580293
       },
       {
         "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQY1RjaHk4OEEyZjFVYzhYcUl1enU5NGs3UmVsV1JTcHlwcEVGMXhSc3RvT3prUlcxYTRqRFJFZjJDLWtXbGt0aUpfWlRCSENGa2tzTUkwOEotalFfV1RoS2xoUGJJOWtETjJ5b3VyR1BpLXhyNVBxWlhoZVBKdUhXbUY5N2x0WDc2UFhPaGh4TnU1a0JsX2p1VXRpZTBtQUpkR0duRm9ZN2ZNU1FuVmhNUG5aQnU1al9ibUN5a0cxdDRmSWNW?oc=5",
@@ -1987,26 +2007,6 @@
         "published": "12/16 13:03",
         "published_ts": 1797393810.0,
         "tag": "Global",
-        "first_seen": 1797394528.7986019
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1zY2Z3TU1WOG1ad2NJVDFBd1gzaEdya3VLNC1NR0NUTWFoNXM3Tm9XOVRpS1hROG14dG1qb3dROWVCT2JhajNrNVNRdlhWTzNaMzM1eUZCa2k3aDlJNmgzWGNFQS1DMW1NVURvSC1wRjM?oc=5",
-        "headline": "[글로벌차트] \"긴축 안돼\" 2018년의 워시 생각나네…美 은행주 경고음",
-        "summary": "",
-        "source": "연합인포맥스",
-        "published": "12/16 12:38",
-        "published_ts": 1797392292.0,
-        "tag": "Strategist",
-        "first_seen": 1797392729.6094923
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNV3ZDcFJrS0VEM2QzVXVteEJoVDVoLTQ2SHBMVGdxU0JDMm1RZVl0aGdKQkJWcGozaTdxSk5pa0hSem1sRk1keFVDd0Z0enZRZHZRb19lbWo3c1VSSEhuMWxZMjhqb1RBTlpFRUdES3cyVDhjM2VMWEFmSkRSYUxCOTBUSQ?oc=5",
-        "headline": "Morgan Stanley’s Michael Wilson Is Buying the Dip Again. Has the Bond Market Already Called the Fed’s Bluff?",
-        "summary": "",
-        "source": "The Dark Side Of The Boom",
-        "published": "12/16 12:30",
-        "published_ts": 1797391855.0,
-        "tag": "Fed",
         "first_seen": 1797394528.7986019
       }
     ],
@@ -2815,7 +2815,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-17 00:15:57",
+  "updated_at": "2026-12-17 00:31:05",
   "yields": [
     {
       "label": "3년",
