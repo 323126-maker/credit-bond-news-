@@ -172,6 +172,16 @@
         "first_seen": 1797373837.610624
       },
       {
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB1NmdhalV6WnlreU9UelpTTU83dVhDdFkyZ2Njd2tZMHQ3ZGp0bmVEU0k4Q1JiM0V0TnI1S0RkVHhhR0FfblROSFBkVUNJaG5KNE1WOUd1WHpDQmN4R19ZWVB4T0t1ODFK?oc=5",
+        "headline": "발행은 없고 상환만…회사채 시장 급랭",
+        "summary": "",
+        "source": "TradingView",
+        "published": "12/16 02:59",
+        "published_ts": 1797357578.0,
+        "tag": null,
+        "first_seen": 1797397247.426066
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA5bWZGMExQWUY5eWM0Y1lXOXpZTXdVeW9CdXFHdXQ1REZ2MFVWUzZNbE4yank5OWJlbGdIeTNpMm9ZcXdhU0FrQjNuWTZVNzVzTGZubTkzQm5mZjJjX19yN0pyY0dzd3J6a2dzUFU3S2g?oc=5",
         "headline": "달러-원, 뉴욕장서 1,340원 초반대 거래",
         "summary": "",
@@ -390,16 +400,6 @@
         "published_ts": 1797310863.0,
         "tag": null,
         "first_seen": 1797320731.9007165
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWjZlSWhFbDJEdVB4dEdUaGF5Wmd6dWlnR2JOdjdwSHZGUFoxZkFsTHVhSlZMbWxPNEdsRTFQWnRXSjZEcFA2WFI1QTRteHE1SUdDdkhVTnJZX2c2U3NnWjhrYi1EYUdsdkxnSWt5ME5rYXNvLWZFTjBydjF3c21LSV9QSQ?oc=5",
-        "headline": "3년전으로 쪼그라든 회사채 시장…1위 KB증권마저 주관액 5조 증발 '울상'",
-        "summary": "",
-        "source": "인베스트조선",
-        "published": "12/15 13:37",
-        "published_ts": 1797309420.0,
-        "tag": null,
-        "first_seen": 1797372803.7559426
       }
     ],
     "perpetual": [
@@ -1610,6 +1610,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE45ZjFzY2lHeExtblpOQU5jRVlwOENLSW13WHVxY3FQQkV5RlR2S2JuSzFNX3JSdlJzbm1feVdxVzVZWmg5QWUwOUo2eThPS3JOa29sOUhxTmNCbDZrQ0lLbkx5VWtWdmlFTVBoRFN3RjktOU5u?oc=5",
+        "headline": "일본은행, 18일 기준금리 1.50%로 인상 전망…내년 2%까지 올리나",
+        "summary": "",
+        "source": "조세일보",
+        "published": "12/16 13:44",
+        "published_ts": 1797396292.0,
+        "tag": "JGB",
+        "first_seen": 1797397247.426066
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNDRoVU1uaVFDQ0Y4MVgtc3daXzV1aGhTa0NzYlhLaVYxbHZwZkdXM1NYVGliX1ZWUjA2UVd4WWJqOVZCYkIyYVg4SnhCMENXTjNBQ2NtU2x2N28wYndOalJNZUVOOTFzV3NBbUZ6NU43WEdkT08wcFAxdkhvbjg1OWdLc1lqLTEtdEdrVUJ2ei00ZTNTZ3p3NW9VS0xQNEVBS0xONzI3T3Z3M1FBWVE?oc=5",
         "headline": "Recession Warning Indicator Reappears, Market Interpretation Turns Optimistic",
         "summary": "",
@@ -1998,16 +2008,6 @@
         "published_ts": 1797360613.0,
         "tag": "Fed",
         "first_seen": 1797361248.8597653
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSUtFLWxuU1BqVWtqWHBjeVdCaVJvQmtaamZjV2ZCb3NRejNBaENuWi1pa0I3Vy0zckduWE5idWtOZmZKYmgyV05IcFBnUGJndWRmVTNDVlNQUXVwU0FSUGxVbUFBTWtQcEJpSjAxWlVnLUVfUU50cXd5Yko1WjcyelRKZWkzZ28?oc=5",
-        "headline": "Asian markets make nervous start ahead of Fed decision",
-        "summary": "",
-        "source": "DD News",
-        "published": "12/16 03:47",
-        "published_ts": 1797360422.0,
-        "tag": "Fed",
-        "first_seen": 1797390928.9513798
       }
     ],
     "watchlist": [
@@ -2815,7 +2815,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-16 13:45:58",
+  "updated_at": "2026-12-16 14:01:11",
   "yields": [
     {
       "label": "3년",
