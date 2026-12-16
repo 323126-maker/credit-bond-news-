@@ -72,6 +72,16 @@
         "first_seen": 1797410729.0005717
       },
       {
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0xTExyYzVtc3Y2bkxLVTRzUkNzYjlNMlYzaVZlUHhEci1lVkpmcGxjUmt2bG1oV1RGeHQxOEh2WXIzRUx5Z1dKSDdRNzZYcDdKaF8zMGRhdHEwUmdPYzFQLVNlRlQtak5P?oc=5",
+        "headline": "[채권마감] 위기공포에 패닉장..10-3",
+        "summary": "",
+        "source": "이투데이",
+        "published": "12/16 17:16",
+        "published_ts": 1797408962.0,
+        "tag": null,
+        "first_seen": 1797419729.924011
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5zbzh6dDFIMWxiMGYxdXYyU0xoYjFhaGt5dllnd1gtTGI0bmpfLXAtWDhWYlRQSDBwakZrdGZvVTFtZUZ5THAzZFc3T0F6VDZKeGJFRXFFR1gzUnBGcF8wUzZtYVg0MGZLWmVnakNmdm5YZw?oc=5",
         "headline": "회사채보다 낮아진 여전채 금리…새해엔 역전 현상 완화되나",
         "summary": "",
@@ -390,16 +400,6 @@
         "published_ts": 1797345532.0,
         "tag": null,
         "first_seen": 1797349529.755116
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRTN0MTVYV01YbFJNNEtMRXN5aVFTNkl2UE5CeWJBQVJzVnZ5U2tTUlBidWJKN1hJcURoejU3dEM3Q0poLUR3Q2JGOThkenZNQ2FBdG16TV9NNHBtalpkYkdxZ0xTd09CVTJqYnI2eWdSTExGdVlYTUJkTEZQTEpOaktUUDNCSFRFRC1Lb0t1MXVnRUttaEU1OTdB?oc=5",
-        "headline": "외국인 10조 순매도 속 코스피 급락과 코스닥 차별화",
-        "summary": "",
-        "source": "머니터링",
-        "published": "12/15 20:03",
-        "published_ts": 1797332614.0,
-        "tag": null,
-        "first_seen": 1797339655.8563857
       }
     ],
     "perpetual": [
@@ -1610,6 +1610,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5jWjBmTVMyMXZvdFRVOTlsVnZaQUZBVUNadUY5OGJ5aEt3VUk1ZDg3eHVXQV9sVXQtSHFRbExldWp1NzZEUHFEUzRuT1pWY1dl?oc=5",
+        "headline": "MARC concerned over weaker corporate issuers amid widest credit spreads since 2018",
+        "summary": "",
+        "source": "The Edge Malaysia",
+        "published": "12/16 20:03",
+        "published_ts": 1797419022.0,
+        "tag": "Global",
+        "first_seen": 1797419729.924011
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNFd4ekQwOWlGbWluejlnV1Y0X3RGdnFwVlM1RFZETmNWaUQxMUE3RVItN0stampoNHNTM2NLclo5eDhxbXE1d25FZU5BUE53OFpXbFE3TVlfQm5VanlEbHRBRnFBLWNjc0VKb0dNWmM4cjI0WmJpVGVEbnR5TjVYZw?oc=5",
         "headline": "OTHERS SAY: The Fed does its job",
         "summary": "",
@@ -1998,16 +2008,6 @@
         "published_ts": 1797372154.0,
         "tag": "Global",
         "first_seen": 1797372803.7559426
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObWRScnV0aEJNZmxVQ0pDa3l2RmRpQTlBOHg4VDVVLVQ3LVdBQjJ0Rm03X3BHN2E4V1h1VnF2cEF3cGlLTGt0NlYzX1Ezdk1GN1R2dU9WT1N0alU5YktvMDNXemNzMFpwUVU0MFFBWk5sVGY1UTNEelRhd3ZySGdfTV9Xb2dyZUtVQ3VlUXFVUmNPWW02T3lwRUNPWGZsUkZHbkpNZTFOejNVdUtHU3poV0ZQenc1cDJDTWZv?oc=5",
-        "headline": "JPMorgan And Microsoft Leaders Warn of Growing AI Cyberattack Risks to Critical Infrastructure",
-        "summary": "",
-        "source": "Tekedia",
-        "published": "12/16 06:51",
-        "published_ts": 1797371504.0,
-        "tag": "Strategist",
-        "first_seen": 1797391844.7474356
       }
     ],
     "watchlist": [
@@ -2815,7 +2815,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-16 20:01:11",
+  "updated_at": "2026-12-16 20:15:56",
   "yields": [
     {
       "label": "3년",
