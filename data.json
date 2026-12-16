@@ -2,6 +2,16 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE41N3VIa194UWdncXhuRFhuelJWNGVONmVLLVVUa1k2NlE2M3gxcUVLMVZaMUotVzluOUhYQllCekFEQlVWZFZFWkUtZzJOOWRwa0xDY21hLU1zZmZ1bElOOTJwcUZ2djRNczV2Tk53?oc=5",
+        "headline": "내년부터 증권사 49곳 유동성 규제…중소형사 5년간 단계적 적용",
+        "summary": "",
+        "source": "아시아투데이",
+        "published": "12/16 18:27",
+        "published_ts": 1797413272.0,
+        "tag": null,
+        "first_seen": 1797414329.6940057
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFByTkVFdVdxT19ZdWdfbGRXSmVqUGhTU1p2N1VUMG9CZmVnc3hXeWFFSkM2UkQ1VjZpZ19zYXZzX1otNzVIc19ieHpqcEdiUXhLNjFpMlFkd0wwd9IBWEFVX3lxTFBCRFVkdGgwR2FrYWpRNVdscG05d0owNndhWWxUV3FxNjZYalhCZklJN0prQ2FnUVV0ZHdBNEJud1dldTVtNnFnU0dwVjVndm9PakdkTUc2bV8?oc=5",
         "headline": "레고랜드 사태 4년 만에…중소형 증권사도 유동성 규제 받는다",
         "summary": "",
@@ -390,16 +400,6 @@
         "published_ts": 1797321960.0,
         "tag": null,
         "first_seen": 1797337844.335696
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8wTlRLNG5wOVg3aUNvS2tqNVpCQmJ0N1hLRTVwRDBGbG5UYS1IMVhNS1BtZ2JNTXNkUTZ2akJWVUxBNmFIVlo5WnhRdHAwV0ZkM0J2d3dIOW9oZ0k0V2VsRg?oc=5",
-        "headline": "국고채 금리 하락…증시 하락에 위험회피 강화(종합)",
-        "summary": "",
-        "source": "연합뉴스",
-        "published": "12/15 17:00",
-        "published_ts": 1797321618.0,
-        "tag": null,
-        "first_seen": 1797325245.388541
       }
     ],
     "perpetual": [
@@ -1610,6 +1610,36 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNFd4ekQwOWlGbWluejlnV1Y0X3RGdnFwVlM1RFZETmNWaUQxMUE3RVItN0stampoNHNTM2NLclo5eDhxbXE1d25FZU5BUE53OFpXbFE3TVlfQm5VanlEbHRBRnFBLWNjc0VKb0dNWmM4cjI0WmJpVGVEbnR5TjVYZw?oc=5",
+        "headline": "OTHERS SAY: The Fed does its job",
+        "summary": "",
+        "source": "Northwest Arkansas Democrat-Gazette",
+        "published": "12/16 18:35",
+        "published_ts": 1797413700.0,
+        "tag": "Fed",
+        "first_seen": 1797414329.6940057
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBkSmw1NmRUaWlWX015UGU3NjBjR0R4S3B2SDdWcGNqQWxPMllvWGVJcHNWOHVESFZkU2F5bUtZNEphbmxmV05KamhGQUxyWjZRT2hRTXNiOXhoNlFyWjVoc2JLNjR1eVU?oc=5",
+        "headline": "ECB 금리 인상 앞둔 유로존 국채 금리 보합…기술주 급락과 미국 물가 압력 맞서",
+        "summary": "",
+        "source": "Investing.com 한국어",
+        "published": "12/16 18:28",
+        "published_ts": 1797413280.0,
+        "tag": "JGB",
+        "first_seen": 1797414329.6940057
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPT09tQVZVeklabWNOaDlDUlYtU0plWW1CWGtYbnoxc1pGY0RvQVNKZElYbVRlVDNMN242V0czdGJ0WENvQWhQeDVDeExuSHMtZ3BKMHBhRF9QdTg4WGoyekdHTUgwM3ZDb3JCWTVOMUFoemxzdDFVMWtkS0xwM01NcFVZTQ?oc=5",
+        "headline": "World stocks wobble as Santa rally hopes fade",
+        "summary": "",
+        "source": "Reuters",
+        "published": "12/16 18:25",
+        "published_ts": 1797413152.0,
+        "tag": "JGB",
+        "first_seen": 1797414329.6940057
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeENrb3RmM2FxaFI2UlVEdVZtS1psQVhocVZPaGJVUFR2aGtIWHRiMVFRR2wyZWlGMkVTcHRMVjY1dzJ3SFc4Njh5clZEUXVQRzBpTE1TYklOdTdVYzRsWEQwY2VxLUxfQ2VpZEFFQlcxcWstZVZFVVVwQ2dyeWhZMGxBM1hIR1RhTGR0YXZ6QXN1VFk4NGpETFp4S29jRVJhcWc?oc=5",
         "headline": "Fixed income outlook: Geopolitics looms over interest rate predictions",
         "summary": "",
@@ -1668,6 +1698,16 @@
         "published_ts": 1797406954.0,
         "tag": "JGB",
         "first_seen": 1797407125.389965
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1hR0FJTTFlSW1JMHZTcnF6ZUYtcHQ5OGRBNG9fV2VpRzJrekJpcV9wSm9ITWdxekREUmNzMXloNzFfZGpCLUJMbUZhbVFmaEdQMXJOaVJjMmhiYy1ENEtEeWlDY2VnR3NzSFowdkxkVzZEYUlRblE?oc=5",
+        "headline": "G4 Central Banks Set to Raise Rates in Same Month for First Time in History, but Bond Markets Are Already Betting on Cuts Next Year",
+        "summary": "",
+        "source": "BigGo Finance",
+        "published": "12/16 16:35",
+        "published_ts": 1797406500.0,
+        "tag": "Fed",
+        "first_seen": 1797414329.6940057
       },
       {
         "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcEZ3LWt2a001UDVIb3l5Y3VoZ0RCMUpTLUtUV0JQSzVYeUs3U3FHVWNTMnZsTFBSbjdwQVRPUjMtcG1jR2UzZEFwNE13LS1wdlZGbEd1Z19qc0R5enBpN2VqOWRmODAwTjlWZTRTSXdXeExRTkxQTmVSSjdybzBCVmExQjQxeUNWVzNMeHBfcDF3bWk2SVowQU5QWm9OYjBCdXJXdGxhREZfQlZQSG8wWXp6M0N2Q0lwUXc?oc=5",
@@ -1968,46 +2008,6 @@
         "published_ts": 1797371400.0,
         "tag": "Global",
         "first_seen": 1797376541.1906147
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9EbjBLZWpzeDBuelFaUU5EZW5LQlFhcjJLY1d3d1hqUHVyazlMd3NwYlhVZUV3VGt4eExtaUtQdmx4YldBWlVlZi1SbWZYMTZ5Q3BFOHB2RE5LTlpEQzNmanotRXFyRElfa04tQVozcEhtTDFVemhGb3Q3S0s?oc=5",
-        "headline": "Economist Robin Brooks Warns Markets: Another 10% Decline May Be Needed for a Fed Pivot",
-        "summary": "",
-        "source": "Kriptofoni",
-        "published": "12/16 06:40",
-        "published_ts": 1797370800.0,
-        "tag": "Fed",
-        "first_seen": 1797376541.1906147
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0yaHhQTnBFR3RVMjFNWGNSXzBKbDM2RWVCTGFoTW9rODRBYWtMUGJTcEkxaHE5eHNkSnhEcGJ6UkR3RW9KSkVmQzNDcGZNRzBINkM5WXd0WU5HUQ?oc=5",
-        "headline": "日국채 사들이는 외국인…장기금리 7개월 만에 최저",
-        "summary": "",
-        "source": "한국경제",
-        "published": "12/16 06:37",
-        "published_ts": 1797370672.0,
-        "tag": "JGB",
-        "first_seen": 1797371127.8968139
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQjI0azgzVVd2SU85US1QRF9odDZRMHJlVTlUSkNKT0luaFVEYllxNVNJbVd2T3dwT2JmbGRNZGtjWmZ2RGJ5eF8zMUkxa0VNLXplS3NSRHlaYU1GcmQwWlRxOGR1Y1lXR1dpZFFGUzFtVEl6VkY0bGF5ai1sX0xxUC15em5CV0xfWUpXZTVqakJXeHRhNW8wblcyU056bDRZOURlUktwWVU?oc=5",
-        "headline": "El-Erian Warns Inflation Has Yet To Peak As Energy Prices Rise",
-        "summary": "",
-        "source": "NDTV Profit",
-        "published": "12/16 06:36",
-        "published_ts": 1797370594.0,
-        "tag": "Strategist",
-        "first_seen": 1797381039.2096095
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOdmNva3FCVllVSTh6YXhId3hNNkpiVk1fNi1pTHRBQUljYUFTaFhfMlRnaVE4andJOG5HWkdYa2J6Rk9xbjRLXzBZakF3cG9fVEduUGFLNU03OGtNR1gtV3VSRV9vRnZWLVgtWWJZMWlTR3NTd1FUUGlOWVplN3dZZVoyVklBT3IxV3hSdWNrRF92Z0hMcElSbGJsSXBDSERkUTZfMG11VWlfWlBmaWVuaHhVZUgwblYwZ0diTHBuMTdDYmgtZWpqTnZVR3c1ai1EZU1uUTdtQXVhMEEtdGoxSmF3TWRBVWc?oc=5",
-        "headline": "Treasury Bond Diversification In This High Risk Environment (NYSEARCA:SPY)",
-        "summary": "",
-        "source": "Seeking Alpha",
-        "published": "12/16 06:30",
-        "published_ts": 1797370206.0,
-        "tag": "Strategist",
-        "first_seen": 1797377450.3398232
       }
     ],
     "watchlist": [
@@ -2414,6 +2414,16 @@
     ],
     "ktb_supply": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5PaENmNWxsUkdoVjlRT05qUmgtaWhHWTktNTF6TU5FbmdmWFhXaGkzVTUwcU9CVThPcmFTWFZrR1NsRW5CWnc?oc=5",
+        "headline": "첨단채 내년 한도 18조로 … 회사채 시장에 부담",
+        "summary": "",
+        "source": "매일경제",
+        "published": "12/16 17:31",
+        "published_ts": 1797409890.0,
+        "tag": "발행계획",
+        "first_seen": 1797414329.6940057
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPS0gyUWtYblNDY1VSaTdKblBVNHRVaXhYMW9RSkc5V3hMM1hQaG1BNFo1cUhfeUZSYkhGWjUyV1NSbE4wMGdmXzMtTThxNUNtbmVkN0k4dklLT3VodzhfQjBKVDA1NjVTTzJ2YkpwX1lpZjdEYXNpcFY3dnQtaG1vWA?oc=5",
         "headline": "10년간 철강소재 납품 담합…'305억 과징금' 소송전 공정위 완승",
         "summary": "",
@@ -2802,20 +2812,10 @@
         "published_ts": 1796891816.0,
         "tag": "매입·교환",
         "first_seen": 1796969068.2423236
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBzTHAyUGVhN24zOW5pY1pQLURTQ0Fsc1dtSlR0ZFBUX25mVHktd3dqbFRmRTlDRXJOSVRTSHRXOGlyLU9TSWFCcXBWSUsxNnVrT1hyTm0ySF9QTWF1dGFxS3lmaFpaaU9CVXM4Yg?oc=5",
-        "headline": "10월 누계 관리재정수지 적자 8년 만에 최소",
-        "summary": "",
-        "source": "미래경제",
-        "published": "12/10 17:04",
-        "published_ts": 1796889891.0,
-        "tag": "발행계획",
-        "first_seen": 1797128575.1575854
       }
     ]
   },
-  "updated_at": "2026-12-16 18:31:16",
+  "updated_at": "2026-12-16 18:45:55",
   "yields": [
     {
       "label": "3년",
