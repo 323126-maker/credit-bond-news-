@@ -2,6 +2,16 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBIY3d2SWZkSWNhTDl1MXp4R1hlUnREVW1nT2lBbFhDRC0wY2p5c2Z2M2dKUDFKSllNc0pKVk5SSXFZUWhiUkJjN21aeHlKLUVtS0Zpa2F3TXVDNWdRNXEzaTRmS3Zadm9la1lXZDh1eTQ5Q1XSAXdBVV95cUxQNzNRN3B6NG5WTmZJOFV4R3hRUW5pRWl5dy1nTU5NbFhNVWhCczd5MFZ2RWRVbERSMW9sMkgzN2E1Q0dRbTV3WUtrcmUxZDd3TG5sX3U3V2NDR1ljZEZOOE5kYjU1T3RCcXpHcHIyeHFkU25wQ0VOUQ?oc=5",
+        "headline": "아문디, 2027년 투자 패러다임 전환...‘4:3:2:1’ 자산배분 제시",
+        "summary": "",
+        "source": "핀포인트뉴스",
+        "published": "12/16 12:30",
+        "published_ts": 1797391829.0,
+        "tag": null,
+        "first_seen": 1797398128.5821545
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBlQXVZZF93bHpZaElnVEVJbndGc3MxYkUzNWJhRjVCaWJ6WmZJbm9RSWR1WDRhQl9YejlrWnFSaklLcjd2Z3oybDBSTC0zcFlCNVJOdXRvSmJHTXZxMUFjMkF4Rlg4QmRNTFVR?oc=5",
         "headline": "크레딧 만기 523조, IBK기업은행 유동성 흡수에 비우량채 비상",
         "summary": "",
@@ -390,16 +400,6 @@
         "published_ts": 1797310920.0,
         "tag": null,
         "first_seen": 1797311728.712423
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1UZkNvanROTmk1YW9hbEtKVkdfcDhsMWd4bTE4Q3dnU3pHcnp1djI2SENZTDIwX1hlNlQ0SUJ1RmxXRW5oQzFWWnd6WFJNSkV4eXhhNWgzS3U2bGNjUDBIakFBZk80NnhVbUE?oc=5",
-        "headline": "[인사이트 뉴스] 긴축 경고하는 한은·연준…채권시장은 왜 경기 둔화를 먼저 걱정하나",
-        "summary": "",
-        "source": "https://www.moneystorm.kr/",
-        "published": "12/15 14:01",
-        "published_ts": 1797310863.0,
-        "tag": null,
-        "first_seen": 1797320731.9007165
       }
     ],
     "perpetual": [
@@ -1208,6 +1208,16 @@
     ],
     "politics": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBkTU9yeDZNTGx2RDVORVR4U2hkS2NHYVdYQXFRUkxqcm5KNlVlLVNOU19FNE9iYVBNUjZKQlROQVdOaFNQVEZDVzV4cw?oc=5",
+        "headline": "이재명 G20 발언 무산…청와대 “앞서 입장 충분히 밝혔다”",
+        "summary": "",
+        "source": "재경일보",
+        "published": "12/16 10:49",
+        "published_ts": 1797385767.0,
+        "tag": null,
+        "first_seen": 1797398128.5821545
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBHcGdDWm1aSktraGg4aEMzVEQ4VVA3d0JtbXdUX1BOSXd5OFV4eHAyWGN5MWhscXJvcmxCajJsMWZkTHhSZmZkUy02Zw?oc=5",
         "headline": "발언 듣는 이재명 대통령",
         "summary": "",
@@ -1596,19 +1606,19 @@
         "published_ts": 1796707305.0,
         "tag": null,
         "first_seen": 1796707839.960467
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA1d1B5cW85V29OWFFjQU41NXJrel9RV0pzSEM1eklIdkNnaEZSbU5HOXVWTzM5MEJlZUx4OWxNWnpvdEVLZHlKMy1EaVFwSzZyTkNQT1dyeFpUeDU5LTk4Y2s5RWpEZUwwTUhVMmJDV1pvQQ?oc=5",
-        "headline": "재정 넘어 연기금까지…李대통령, 성장자본 공급망 새 판 짠다",
-        "summary": "",
-        "source": "KB Think",
-        "published": "12/08 13:00",
-        "published_ts": 1796702400.0,
-        "tag": null,
-        "first_seen": 1796703327.805842
       }
     ],
     "global_bond": [
+      {
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQy1laG1IbkpaUE4tQTkxcnR1eG1yRmJySGdXUXNDVFlSelk1UGRQU0daUmlpRjVFRVFBdTJRQU8tOVlZbVdyNERsV21OVHNKdjljRjQyZmhMN3hONmR0V240NjR6RUd1V2RndzVhUkVmUHBINllWZl9QVXhTMTNYQ1dILS1KQk9pZ1NfcHJNWERPOEdwTE9ITy1WZWxUcDg?oc=5",
+        "headline": "Invesco AMT-Free Municipal Income Fund Q3 2026 Commentary (OPTAX)",
+        "summary": "",
+        "source": "Seeking Alpha",
+        "published": "12/16 14:05",
+        "published_ts": 1797397500.0,
+        "tag": "Global",
+        "first_seen": 1797398128.5821545
+      },
       {
         "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE45ZjFzY2lHeExtblpOQU5jRVlwOENLSW13WHVxY3FQQkV5RlR2S2JuSzFNX3JSdlJzbm1feVdxVzVZWmg5QWUwOUo2eThPS3JOa29sOUhxTmNCbDZrQ0lLbkx5VWtWdmlFTVBoRFN3RjktOU5u?oc=5",
         "headline": "일본은행, 18일 기준금리 1.50%로 인상 전망…내년 2%까지 올리나",
@@ -1618,6 +1628,16 @@
         "published_ts": 1797396292.0,
         "tag": "JGB",
         "first_seen": 1797397247.426066
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPcEZqcS1GZVZNbDdCaGFpTVhnRFltY3MxZURNWFg3Y3ItbmthRC1scVRFbHhaOUN6RW5peGFPem5pblV1QVRmMDlES2RYLWpqQ1h3TFNyOTVxYjNKcU5FSUd5TE1XWkN4X0U3bWVWamYxNWNjWFg3X3JpdlNXQ1dtVVVaNzdlU19Bc0ZtMFkzSGxzTk9iYVF0eTJNT0dheFFaR3pVNHVhMU00V2dlMU01NVNkYXljMTFOZmZfZ3NoN19yRG1BZ3FIOEFQbDVCcURtWG9uU1NoUnHSAd4BQVVfeXFMTnZnOFdvbmY5OWo0UlNyd1hMMzJsSC1ISEllZmx3a2twdGd3NUF4ODQ2RmRXOHBGVldiQjB6ek51eFBZQmtiaTA3OHMzZS1OYWNGY2JUckZUNlplTlBOTzZnci1MNjZnaVRaQlJGeWZ1eHgxMkhBQ1JKV1QxU01HT0V5VHhBbmZGZllMOEdfWkVnRDZwdEZaU3JWclpVYVVheWxiclJFT0ZReXlIT0k5cDdhaklmcXZtTnhIOXYwcWwzb0syTkdweHd6bzUtQmdhTEREOUtrcUlNSDFGVHJ3?oc=5",
+        "headline": "Japan's Nikkei falls for second day as Wall Street selloff weighs",
+        "summary": "",
+        "source": "The Economic Times",
+        "published": "12/16 13:42",
+        "published_ts": 1797396158.0,
+        "tag": "Global",
+        "first_seen": 1797398128.5821545
       },
       {
         "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNDRoVU1uaVFDQ0Y4MVgtc3daXzV1aGhTa0NzYlhLaVYxbHZwZkdXM1NYVGliX1ZWUjA2UVd4WWJqOVZCYkIyYVg4SnhCMENXTjNBQ2NtU2x2N28wYndOalJNZUVOOTFzV3NBbUZ6NU43WEdkT08wcFAxdkhvbjg1OWdLc1lqLTEtdEdrVUJ2ei00ZTNTZ3p3NW9VS0xQNEVBS0xONzI3T3Z3M1FBWVE?oc=5",
@@ -1738,6 +1758,16 @@
         "published_ts": 1797382976.0,
         "tag": "JGB",
         "first_seen": 1797383727.0454738
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWWN4SEZpV1RoUjdTNUVxeUFRSzI1cGNuQWNwMHVmZlFuWEExck91cXdBSmxibnd6T0xKMWxYdXNnVDBlSHU4WW5xYkFpSDQzZ2k3OVlfMTZSQ0w2aXluRDU2M0Z6RzlLZzhmNl9NVzFBNjVZZGFNS0dBaHBGLTVYV0ZpclkyVzJPTzR3c2p3MDVDTy15?oc=5",
+        "headline": "Foreigners are bringing Japan's bonds in from the cold",
+        "summary": "",
+        "source": "Reuters",
+        "published": "12/16 08:57",
+        "published_ts": 1797379052.0,
+        "tag": "JGB",
+        "first_seen": 1797398128.5821545
       },
       {
         "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1FTVJvMDhhOHBZenNaOVZsdjNpZWVSRVp4czZLQjlyRTkyUnhreURKWmQ4VnkxbjdZRDlFSm9OcXZ3R0lveHNtTE0yMTk2OXlIM2FSSDJPaXF6akYtOVlBdWtDSW9xVG5ZeGFXem9ReW5RUQ?oc=5",
@@ -1978,36 +2008,6 @@
         "published_ts": 1797362220.0,
         "tag": "Global",
         "first_seen": 1797363037.316416
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSGVRa3Z1SGdGd0lxeWl0SWVUeTZCVGVVWVF4aU5KRnNHYXJlajhWVFZ1ZDNWbHV4V2RTU3lvcGtxcmp6WEV0bHJmZ1g1Q1lqVHJLVmxuNFYzazl4ZXV6TkEzeTk4WktqY1dKcVAwZmd3dm4xdkYxU1d5UmJwajVHdlE3NnVEenlHQzl6bDU5czNxNHhXOXN0Y2xWQUYwQ2ZmODdoMk9MMDE4NHZwZTZYZU9aNVlsdmllWHFSVlFPV1hTVGlrZzJVNTBfUUtKNlNodGs0TlRuRVc?oc=5",
-        "headline": "Kevin O’Leary housing market advice confronts a 7.23% mortgage reality",
-        "summary": "",
-        "source": "finchannel",
-        "published": "12/16 04:07",
-        "published_ts": 1797361673.0,
-        "tag": "Fed",
-        "first_seen": 1797362133.153901
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQ1EzdnRoTDNwVGNXN1VTM2N2M3dGREVjZ1RhUDJrQklCb3d5WTVZRmw5UXhocHIzRElxMF9hZFZyLWVBdW92RWtCYlpCVTUtSWd4LVdfcEdVNVg1bk1VYjZqQnNSekdiYmtQbm9ieGYwczZUa1FNd2pHcU9nYkpQNVFJaWxYQjQyV2pmM0lKcDhpTXkwcHNGM3B4LTJCMG5LbVlsd0lWRzl6ci1UNFdPLTJhUE9qaGN4YkdJSA?oc=5",
-        "headline": "Stock Market Sleigh Ride: Inflation, Fed Uncertainty, And AI Volatility Close Out 2026",
-        "summary": "",
-        "source": "Seeking Alpha",
-        "published": "12/16 04:02",
-        "published_ts": 1797361320.0,
-        "tag": "Strategist",
-        "first_seen": 1797362133.153901
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbFdTNm9YRGZfcWtIcS1GQk91Z3FsMjVxR1pXeW5YWVdlRXp1QU1sSzRUV1JPV3BMcmhnWUhSdVV2WktkaE00MWVnZ3dpWGZ2QUR5OUFIWi0yLW5XUVFRRzlQWWNLUnNmUUZGN1ByRWc4Ums2SDNjN2tTQXpjMXZMbmRvQ3NlS0JRTXJsZUlB?oc=5",
-        "headline": "Mortgage Rates Today: Live News and Analysis on Home Loan Interest Rates",
-        "summary": "",
-        "source": "Realtor.com",
-        "published": "12/16 03:50",
-        "published_ts": 1797360613.0,
-        "tag": "Fed",
-        "first_seen": 1797361248.8597653
       }
     ],
     "watchlist": [
@@ -2815,7 +2815,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-16 14:01:11",
+  "updated_at": "2026-12-16 14:15:54",
   "yields": [
     {
       "label": "3년",
