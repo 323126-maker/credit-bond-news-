@@ -392,14 +392,14 @@
         "first_seen": 1797304529.02021
       },
       {
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAxUjZNdUNWVS1FenlwbzZabkVINmk1MWZXLUJ5RmFCNjZIcTdwc2gxaTl0WlNGQ0wyT1NMaUdTeUJhb05PdzhOX094RFBldVE1dng0M0c0UkZOUFlnSDdlUFhUYXRSQkt5UFRV?oc=5",
-        "headline": "대동 1조 차입금에 단기화 덫 걸려 신용도 강등 위기",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4zaGF3Z043MGdCUkgwUktQcFJLVlVrRHAyWmJVSjRVLVB1TkNBcHJsUl9YVEFoYjFvMU1lRkRRV2MtQ1ktQk9nNVhUWkt6OFlXMjVnV0s3Y1YzRWhpalltWVoyb0ZZYlVsa0lN?oc=5",
+        "headline": "SK하이닉스 자금 빠지자 CP금리 3.93%…비우량기업 '차환 절벽'",
         "summary": "",
         "source": "한국신용신문",
         "published": "12/15 11:17",
         "published_ts": 1797301020.0,
         "tag": null,
-        "first_seen": 1797386446.7743158
+        "first_seen": 1797387340.7416887
       }
     ],
     "perpetual": [
@@ -1610,6 +1610,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1QcmRlbVJKemhrNC1jYzVPdWtsblgzczRhYkR1aHhfM2daNVV6SjBXTHV5aWlQSlFwOVVNMFBBdVBKeXpZNHJLcXlTMG9yb3AyTk5mdUVrYUhucTVWYi14Z2FoSGpPU3RVZ2tfWjdmaHJsLTA?oc=5",
+        "headline": "일본 10년물 국채 금리 2.5%로 하락…7개월 만에 최저치",
+        "summary": "",
+        "source": "데이터투자",
+        "published": "12/16 11:04",
+        "published_ts": 1797386696.0,
+        "tag": "JGB",
+        "first_seen": 1797387340.7416887
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcnRhWm5KQVRFaVdLSFdWSXN4RmdtTXZiZHdLc194X1l4WGd1ZjlGYWljZ3VQY0tSd3VVU3M1aUZMVDhVQTJ6dWVrMDdWUll6WXk2MmlpQWx1SEo4ZWE0X0ZnRmhOTDJLT0VtRXJqcjE1OGtROVVHOGJXQ0ZDT0lGVzZjaS02dHFtZzZZRm5HM3loY0k?oc=5",
         "headline": "Japan’s Bond Yields Slip As Stocks Wobble Before BOJ Decision",
         "summary": "",
@@ -1758,6 +1768,16 @@
         "published_ts": 1797367296.0,
         "tag": "Global",
         "first_seen": 1797372046.3424685
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPUWFfZHFQMzVWUy1qZEVSbUdFZHV5WFVzeWd6SnByS2tZa3ZzZS10X1ExRVZuRURmbG9IcFBudWpySTJrM0VsZmpmWHd3TDVJZjF3Z1YtYlliLUF2ODZFMmhYbmpWSHNxcm9uOGViNWZIN0lYV21MMjM3VkJtVHk0TXlIN1pxSG1sU1JZeGZnNkgxOVQyS3VWUmh2dkRRZ1VfNVhWRUh6Vm9vNmJMMWdsQlRCMmNaZERSa1FLZjNVSDhmLTlHTDhXTEVBOXBRQQ?oc=5",
+        "headline": "BP p.l.c. (BP) Strategy Update: Building a Simpler, Stronger and More Valuable Business - Slideshow",
+        "summary": "",
+        "source": "Seeking Alpha",
+        "published": "12/16 05:35",
+        "published_ts": 1797366945.0,
+        "tag": "Strategist",
+        "first_seen": 1797387340.7416887
       },
       {
         "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMTgzVi1STDFzWW9BRGRMaEE0c0ZZa3NKbm8xbEJBNVNqQUI0RlVYUktSQUF2LXZuamlqYU1pX1A3ZWVDdGN3M2NKeHc0SFBFMUZ6R1hwSlVYR3ZmNzRkQXJyRDhQUjFRVXZUWU1zSFhxaG0tUFBOYm1rakNGVEtFYU9IVDJkYVJELTZLbmVubGw3TUJBLXZBZVpkZTgxSVhrQ1dYYQ?oc=5",
@@ -1988,26 +2008,6 @@
         "published_ts": 1797346140.0,
         "tag": "Fed",
         "first_seen": 1797347743.0231478
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeDVYRWxHY2EyaGwtTzdEZVhqRmlXUzFLSkk0STBGQkJIOG9PcUloSi05Mkh1Um9KUHBJeFF4UjAwd1owTEJpY0RHTlpPb08xS2JGejQ1UU9KMWY2cUhCT0RNWmYtclFzSUdsSDJnNGNENU11WE1YNHZKeldIOThPQzhsSVFVNHRXQTBlNHRhaUNxMWZtUlRianlkQlBMQkh1?oc=5",
-        "headline": "Vanguard sends a strong signal to stock market investors",
-        "summary": "",
-        "source": "TheStreet",
-        "published": "12/15 23:33",
-        "published_ts": 1797345180.0,
-        "tag": "Strategist",
-        "first_seen": 1797345927.8325906
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRnd2R1pqWFZLQTRKSlk5RFpqOHVORjJHNG9laWJSaXJVdlJVeE5mQ1I3RzVRZ3BFckZGdm5qRUJsNEJJMXNvbHdGQzZvQ2tSOTYtV0dxRm9acWNDai1BWklRb1BCdHpTaTREV3FycHpvbzUxbHI2V2ZGUTJ5ZHBKbkZuVzRZNUQxQ0dscENtM3o1WDQyNF9GSHRocFk1N2RTaHByWnNpQUhuX254NjUtZVY3UVhZSC1uamFGR2tUbW9aUGlmUnc?oc=5",
-        "headline": "Lock In A 7.8% Yield: Why PennantPark's 2031 Baby Bonds Look Attractive Below Par (PFLA)",
-        "summary": "",
-        "source": "Seeking Alpha",
-        "published": "12/15 23:16",
-        "published_ts": 1797344179.0,
-        "tag": "Strategist",
-        "first_seen": 1797356729.0534797
       }
     ],
     "watchlist": [
@@ -2815,7 +2815,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-16 11:01:14",
+  "updated_at": "2026-12-16 11:16:04",
   "yields": [
     {
       "label": "3년",
