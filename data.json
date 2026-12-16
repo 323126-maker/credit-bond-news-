@@ -2,6 +2,16 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1ibFQ0WWtESHZ6a1ZpaWg2OVZxT1l4WE5COGZhLTdvMkdwZzRFeTFCUFpoZlAtcmxQTERWeWVWZlc1SGFLVW92dlVPYTh6VEVTZzI2VGg4dS1UazBTWXg3ZXMycGtqWjNibll6eGlxUVR6WE0?oc=5",
+        "headline": "알코아, 선순위 채권 현금 공개매수 가격 조건 확정",
+        "summary": "",
+        "source": "데이터투자",
+        "published": "12/17 06:46",
+        "published_ts": 1797457595.0,
+        "tag": null,
+        "first_seen": 1797458444.1199505
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBMVHUzN05oMUhvZlNHck9wbzJrREt1NlRpamFsa0RSYTU3RDBWaWJRZFlOMkdvcmlSblVjRWdCSTZqM200dVZRTk43OTZQcU1PT20wcERfUl85VEVYTjJUU25kdHhrTkJFYThlTlF5bWxDUQ?oc=5",
         "headline": "[뉴욕채권] 베어 스팁…美 소비 호조·기술주 강세에 플래트닝 되돌림",
         "summary": "",
@@ -390,16 +400,6 @@
         "published_ts": 1797377500.0,
         "tag": null,
         "first_seen": 1797379246.218862
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA3V1h5WXBpQlJ5OWNjbmMyYmRCbDFmdFk4WXBWUzlrMnVyZlVfNFFxb1ROeHhiYncyOU94eWtTR0NCWEZfNTRwcjVUR2xZX2pKWU53RGNUN2RMQnpM?oc=5",
-        "headline": "[모닝 리포트] 연말 여전채 강세 '속도 조절'…연초 회사채·은행채 주목",
-        "summary": "",
-        "source": "뉴스핌",
-        "published": "12/16 08:24",
-        "published_ts": 1797377040.0,
-        "tag": null,
-        "first_seen": 1797377450.3398232
       }
     ],
     "perpetual": [
@@ -2012,6 +2012,16 @@
     ],
     "watchlist": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE84SDFIOXlNZkZhWk1ySHpVY3BMcEt4MzBaRm9yUnU0QUtuTHdLd0dERnBMOTVweHFBY2NtUWJHNlJsUkxsYWszQ1B2eFdrLXFaMFA5VDgzNkVoMlVTdVE?oc=5",
+        "headline": "[N2 포커스] 금리 인상에도 은행주 ‘와르르’…무색해진 방어주 공식",
+        "summary": "",
+        "source": "뉴스투데이",
+        "published": "12/17 06:54",
+        "published_ts": 1797458068.0,
+        "tag": "우리지주",
+        "first_seen": 1797458444.1199505
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9qVUJsZzJzOTFYVVhWUG5sLTRqaTN0T1ZsY3ljZXJQWWRDM25EY0Z2b294VzNIOE5GaGhEdC14SXV0WVNIeHlsakZnTmRzbjRzaDVzb2E1UTFpbGdGLWx6Rms4dE9CNlBsRHN0UjFzYWPSAXRBVV95cUxQVzZQeE9OV2RxUURKb0w3OGVNeEx4NTQydE9xVVNMUlVtMEU2a2ZVdTJ1bTRGQ1FEREFWLU45SlY1cjFfNHNZaktmZEdVenlpeGpDYXFxcUFpZjdEV1ZqZEJTQ3lOVWlaY1o0eVlIdVVjVktUeA?oc=5",
         "headline": "4대 지주 카드사 CEO 인사 희비…신한·국민·우리 연임",
         "summary": "",
@@ -2400,16 +2410,6 @@
         "published_ts": 1797233972.0,
         "tag": "삼성카드",
         "first_seen": 1797334237.8149958
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBMV1d3Y0JxcDRQYWxiQjFpeE5HcGt1YmRrTHVpSllaQWppVGt5eHhHUWdqMkRxdW5KVEdCRkpzYUdWbG5kX09vbTJTOEgtRFFBaHl3MA?oc=5",
-        "headline": "[더밸류 브리핑] 오늘의 은행 소식...IBK기업은행·Sh수협은행· 카카오뱅크",
-        "summary": "",
-        "source": "더밸류뉴스",
-        "published": "12/14 16:36",
-        "published_ts": 1797233797.0,
-        "tag": "수협은행",
-        "first_seen": 1797234328.2957168
       }
     ],
     "ktb_supply": [
@@ -2815,7 +2815,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-17 06:45:54",
+  "updated_at": "2026-12-17 07:01:09",
   "yields": [
     {
       "label": "3년",
