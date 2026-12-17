@@ -2,6 +2,16 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GSjBvSjRBWVBtbDhQZm9SSGxKbVBwY1psd0JZV241ZFFCUkZtZlk3Zl9TSk5peF9xMVhBaFZWUFJuZkpWS1VRQkhUTl85dng4VDZrdlI0QzRwWUXSAWBBVV95cUxNUXlHTWtCcGdUazNDMGtUMEM4bTVYa2g2TTJOdFFTMjdacEE0WWpCT1JaV2FqUS1vMnE2TmZIZE84VGF2RXptYWlDSFlFMjZodWdFY2RwdGliRzk2bG85MHc?oc=5",
+        "headline": "대신증권 \"한·미 국채 수익률곡선 평탄화, 경기침체 신호 아냐\"",
+        "summary": "",
+        "source": "연합뉴스",
+        "published": "12/17 08:48",
+        "published_ts": 1797464905.0,
+        "tag": null,
+        "first_seen": 1797465652.7527468
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBEcXN4Vjh6cld3eEFWSzBkVmsxQWxkcnBNbHFIaXNrV1JuWUVOSDhiSEVKeWc2c0hUR3Q1WDlaQ2tMY0I3WERrVHA5SVMxT1RYdVpJeWgxY19KTlZjQVFTdld2cmlwOUFuRUwxYUlfSFllcC0t?oc=5",
         "headline": "시큐리타이즈, 인젝티브에 기관급 토큰화 펀드 3종 출시",
         "summary": "",
@@ -390,16 +400,6 @@
         "published_ts": 1797381431.0,
         "tag": null,
         "first_seen": 1797382843.6690562
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNMTBTdjhUa0JPRWR2TUxJN0lkUkFVSFVCTnpzNmZjRHpwdUczYm5RSzZmeFF1endLVThaQnVYd2p3eHJBUmlvV25IWGp2ZXpONllSNTJUYjJjb1HSAWBBVV95cUxNNVEyX3hab1pwLUcyYWl6eXhIRFpsMmMwbncwZmh0bFRYTW82MFg1OGlqZjVuZ3IzRVMtOGx2MDUxakNoWE93ckZYSzh3cGZidHVNQlo0b0ZDWmZrWVVxeGg?oc=5",
-        "headline": "신한운용 '마이크론커버드콜채권혼합' ETF, 첫 분배금 주당 70원",
-        "summary": "",
-        "source": "연합뉴스",
-        "published": "12/16 09:35",
-        "published_ts": 1797381301.0,
-        "tag": null,
-        "first_seen": 1797381929.5127923
       }
     ],
     "perpetual": [
@@ -2815,7 +2815,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-17 08:45:54",
+  "updated_at": "2026-12-17 09:01:18",
   "yields": [
     {
       "label": "3년",
