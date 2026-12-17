@@ -102,6 +102,16 @@
         "first_seen": 1797489928.5346859
       },
       {
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMHI5UUJCRTU0Zk03ZWFaUG1rd2hndlJQRnRHN00xNHBTblBDUm0tRGxrbE12bWo3TGRzcXFpbm84bWRva2I4YTNyRHlmLXIxS1JZTXhiVHI4SFFwNDMwMU84ZDZLY0pwcnRnaDE0eThmQm9ZMU1PdklXMEg3TjM1dExOclhjbkVxaG4zTg?oc=5",
+        "headline": "(12/17) 장전 데일리 리포트 (과연 바닥 시그널일까?)",
+        "summary": "",
+        "source": "네이버 프리미엄콘텐츠",
+        "published": "12/17 14:28",
+        "published_ts": 1797485280.0,
+        "tag": null,
+        "first_seen": 1797517650.1038647
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5qWjJGc1kwV2poZ2E3bER3Z05ieDZSdDduaEpiZFZldmU3RmdNeXB3WXJiLVZLN0hjMnRQY1I0MlE4NjBUbjlRc2FPbDIzVmRrNC1IZnpZTWlFNzNHUThMa3A4dV9oNGxTd3JuUG1FbDBwQQ?oc=5",
         "headline": "대신증권, 새해 회사채 시장 찾는다…최대 4000억 조달",
         "summary": "",
@@ -390,16 +400,6 @@
         "published_ts": 1797414844.0,
         "tag": null,
         "first_seen": 1797417929.36188
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9SMzhFOFRuLWQxLWE2c05oSGtNMmJPWVIyS1VROTRwRmI2eGxQUUZOQkVfcFVkLVFDbGlWdWxoSnFHWFRRUmhyNDhHQk5XaW5XQ2ZWSXE4STNJVW95X1NCVy1pZmhFdXFoQk4xd1llNnU?oc=5",
-        "headline": "[외환-마감] '블랙록 ETF 환전설' 속에 급등 후 숨고르기…1,350원 안팎",
-        "summary": "",
-        "source": "연합인포맥스",
-        "published": "12/16 18:36",
-        "published_ts": 1797413816.0,
-        "tag": null,
-        "first_seen": 1797414753.8186207
       }
     ],
     "perpetual": [
@@ -1610,6 +1610,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5BZ2tjWm41M2FBNHhfQ2ZrRE5La3dZMndpazM2cEh1Y0dmc0NxLVBobjFVbXFFc21fRkln?oc=5",
+        "headline": "Stocks May Be At A Turning Point. Bonds Could Hold The Key - TalkMarkets",
+        "summary": "",
+        "source": "Howl.Link",
+        "published": "12/17 23:10",
+        "published_ts": 1797516600.0,
+        "tag": "Fed",
+        "first_seen": 1797517650.1038647
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFAzZzViRWJDMWl1eE56UnhPQnF2bGQ4aWN3VEJYZ3ZqWnlfSzRfM1lVWEF3ZlhmQ05UeU1UaUE2el8tazlPUEl6M0dvdUo2VzVVWFM4Z1RhREtxQXdzci1ZY3RzUDdxU0UyMDRsZzZqQVVJZw?oc=5",
         "headline": "Who bears the losses from default?",
         "summary": "",
@@ -1996,16 +2006,6 @@
         "source": "블루밍비트",
         "published": "12/17 13:07",
         "published_ts": 1797480423.0,
-        "tag": "JGB",
-        "first_seen": 1797480931.6219764
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQb2c2UkVRSEFBWFpsdTJFLVJBYUl0XzRoNGdFWXdiOG1QY1BHSW50WFlBazRMMXFacGFQRjE1aExtbnJqZ3U2bEdvSjBGTFkwY0d3aDVMQ2dHR0NmaDB5MUo5bmlRQTdCWF8zSkNPSkZEdngzSGx1UjRVWkpVb1dJTld3?oc=5",
-        "headline": "일본은행, 금리 약 1.5%로 인상 유력…올해 3번째·내년 2% 관측",
-        "summary": "",
-        "source": "글로벌이코노믹",
-        "published": "12/17 12:57",
-        "published_ts": 1797479878.0,
         "tag": "JGB",
         "first_seen": 1797480931.6219764
       }
@@ -2815,7 +2815,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-17 23:16:00",
+  "updated_at": "2026-12-17 23:27:52",
   "yields": [
     {
       "label": "3년",
