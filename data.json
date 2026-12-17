@@ -1610,6 +1610,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBuUWxJVm1sTk5CNDlRRVRtazdNUlQ0ZThZbnZGdDZDNVN4VTNtY3pMdHA2b1VSa0x0aVVSVE0zUkFhRXktYUdiNTNacHhIdGdaZ2dlRlhaOTFESFNKVFZHWVppODFpWTg?oc=5",
+        "headline": "일본은행, 금리 1.5% 시대 눈앞…엔화 약세 속 31년 만의 최고 수준 전망",
+        "summary": "",
+        "source": "제민일보",
+        "published": "12/18 01:15",
+        "published_ts": 1797524141.0,
+        "tag": "JGB",
+        "first_seen": 1797526845.929643
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdGtlLXp5Q1ctamhvaWgydFotbnRhMHhIdTFGaldOY3dIRXhMTmNJVThVYklaakpJa3pnQ09tR0xoU3Azdnc5TkRjNGItVXJqU3F5MDdXbl8xa01Ca3kxdWRjajRMOVdKcUdnWFA0bXMyQURxaXdza3owd1pZTlN0akd4bGxONEx6eUsxX1EweGJZOUt1cTh6NTdWMzNxWG92MzExT0dYTzJONTY0YVNQUE9IMmFreXVMUy1mNGRxd05aVlFRYmhNX2gzTnVSRnZzUkhfWFVYaGJxUQ?oc=5",
         "headline": "일본 엔화, 국채 수익률 급등·일본은행 결정 임박 속 주요 통화 대비 강세",
         "summary": "",
@@ -1998,16 +2008,6 @@
         "published_ts": 1797491700.0,
         "tag": "Global",
         "first_seen": 1797492634.9101205
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE44UG40YjRxUXdIZVIxTE1YclNVamUwUllFMGVkalpyUkhpeFpJYmVqaFowN3VkcTQ5R3dFRHk5Z3VuN21XSnVZa0RPVVlhOGtMaGptaGJ3c3NLblVyWTc3NWVIcS1BaWExdW1FS3pfdlk?oc=5",
-        "headline": "BOJ, 이달 기준금리 1.50%로 인상 전망…내년 추가 인상 주목",
-        "summary": "",
-        "source": "연합인포맥스",
-        "published": "12/17 16:12",
-        "published_ts": 1797491526.0,
-        "tag": "JGB",
-        "first_seen": 1797523244.9050016
       }
     ],
     "watchlist": [
@@ -2815,7 +2815,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-18 01:45:54",
+  "updated_at": "2026-12-18 02:01:12",
   "yields": [
     {
       "label": "3년",
