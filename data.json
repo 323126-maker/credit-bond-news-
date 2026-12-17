@@ -2,6 +2,16 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE16V002LWxINUoyWURVMGpjZ2pYMFhKLXNGRGszX2YtMGZ4SWFva00xR2dvNU5FWVZqaHpkWHhMYnlzaUhiSkVQbXc3SF9yc1pJZ0tBSmotNUdGVnYzeUgtSzRtMTVDWkdqbk5JN2M3dGNlZw?oc=5",
+        "headline": "인베니, 연초 회사채 시장 ‘노크’…900억 조달 추진",
+        "summary": "",
+        "source": "마켓인",
+        "published": "12/17 15:05",
+        "published_ts": 1797487519.0,
+        "tag": null,
+        "first_seen": 1797489928.5346859
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5qWjJGc1kwV2poZ2E3bER3Z05ieDZSdDduaEpiZFZldmU3RmdNeXB3WXJiLVZLN0hjMnRQY1I0MlE4NjBUbjlRc2FPbDIzVmRrNC1IZnpZTWlFNzNHUThMa3A4dV9oNGxTd3JuUG1FbDBwQQ?oc=5",
         "headline": "대신증권, 새해 회사채 시장 찾는다…최대 4000억 조달",
         "summary": "",
@@ -390,16 +400,6 @@
         "published_ts": 1797391080.0,
         "tag": null,
         "first_seen": 1797391844.7474356
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9LNDVlMGxUczl5ekRQbklobnlPX0R6dExOLW5kMDFXNjNZUGNXUmZnZUV3d1UtRmk2TWhlWFZrLUw0V013TjlDVUs5YVFaODJkT093QUZQXzhGN1VuYmRMVzlqSWo4a2Z6dnF0VQ?oc=5",
-        "headline": "월가 '기업 사냥꾼' 전설 칼 아이칸의 몰락...회사 부도위기에 억만장자 클럽서도 탈락",
-        "summary": "",
-        "source": "생생비즈플러스",
-        "published": "12/16 11:52",
-        "published_ts": 1797389556.0,
-        "tag": null,
-        "first_seen": 1797390046.9446712
       }
     ],
     "perpetual": [
@@ -1610,6 +1610,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBDdEdFVFAwMjlQWDR5Y0szZy1KbXdGRmlINGVZSGxGMWxYaTdnbW5zZGpZd3NMWlVRVVBTd2xFUFotdWFjQ2VCUmhLbnFUTVhfT2Vn?oc=5",
+        "headline": "36Kr Global Insight | NUS Professor Fu Qiang: Geoeconomics in the Era of Sustained Long-Term Interest Rates",
+        "summary": "",
+        "source": "36Kr",
+        "published": "12/17 15:32",
+        "published_ts": 1797489179.0,
+        "tag": "JGB",
+        "first_seen": 1797489928.5346859
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPOG1iby14bWV5c3hKdl9LMVNvSllCakxlb0pWMC0yZ3VpU1VPVVBDT3drVzNTdjFfQlRDLWNqWElHamlIZ09QVzlyYWNQVVRVM0Uwb3U5V0ZnRjBTeDlwTjA3eVhXUzNZOTlZM1pmNWZzWXJjYy1Hb2MwV2djUzFZWUF1UEVrZ0dFbTZUeVFpUURoRkRldHJnUE1R?oc=5",
         "headline": "Japan bond yields rise after weak 20-year auction",
         "summary": "",
@@ -1998,16 +2008,6 @@
         "published_ts": 1797442345.0,
         "tag": "Strategist",
         "first_seen": 1797470127.4916496
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUTFIRGluSUtfRXhvdXZud3pjaFd0Z29aaG00THFqSk9WZGxBTDA2a3Vna200X1NHREh5SEVIMDh3NmJ5RGtfenFsRGo4VWpYM2kzWTk0Qk5RcEtsdzhtRG9KajVkV2RLRUswMDBDalM5WnlzN0J6Y2p0SUl4enNtQk9ZWDVyN19Ea3A1dE1ZQjhrODlUdTExV3hZbEhiRjR2bjd5SFdNMnE1Nk1FNWlOWUQzdVQxcEw3Y1E?oc=5",
-        "headline": "AI could transform the economy, but the Fed is struggling to predict how",
-        "summary": "",
-        "source": "WBFF",
-        "published": "12/17 02:22",
-        "published_ts": 1797441778.0,
-        "tag": "Fed",
-        "first_seen": 1797447647.249782
       }
     ],
     "watchlist": [
@@ -2815,7 +2815,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-17 15:31:03",
+  "updated_at": "2026-12-17 15:45:52",
   "yields": [
     {
       "label": "3년",
