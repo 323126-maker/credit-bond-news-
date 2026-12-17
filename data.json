@@ -1610,6 +1610,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVGkxa2VkLVdYOXloY1lINmRDQ3p3VVJvSmJiUDhUSWc2YWlqUEdvUXllSmxGaUppcUlsNElSNWprMHFCUzJOWjB3eEpyMGVET1JWRW94cThUUkNkLTlFZXQtNmttTjRQY0pEUHl3RFlLdGlBX2tyMGpXcXJLVm1zb1hjaEpndFo4eVJaSFJtWmlEOWN4SkpteDlVSXlXOEliWGdva2xPUHVrQ1E1UWxKMUh3?oc=5",
+        "headline": "Japan’s 20-Year Bond Sale Demand Weaker Than 12-Month Average",
+        "summary": "",
+        "source": "Bloomberg.com",
+        "published": "12/17 12:39",
+        "published_ts": 1797478740.0,
+        "tag": "JGB",
+        "first_seen": 1797480046.785963
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1taVM0c2dWd2xPeHNnbzZuWlQtVEhiRC1XRGtrLXRYUHk5eHQ1LWYtcDhCSmFaWnF3QU5CSnl6NWt4VldvUWc2ZGhkNy1rZGNh?oc=5",
         "headline": "The Risk Factor: No quick end to the Nvidia drama",
         "summary": "",
@@ -1998,16 +2008,6 @@
         "published_ts": 1797427991.0,
         "tag": "Global",
         "first_seen": 1797430529.9362698
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4xZk5xM3hMSEc3b0RudjVQbTBHdjJvUnlTcW9SQWJqVDFjRVVOc3BSRk5HU1RJYWZ0RjVOdTNLY19Rb255d0hhekRkeHVIYnRFTm1WNk04VjlIdGM?oc=5",
-        "headline": "UBS: After the technical selloff subsides,...",
-        "summary": "",
-        "source": "ChainCatcher",
-        "published": "12/16 22:30",
-        "published_ts": 1797427835.0,
-        "tag": "Global",
-        "first_seen": 1797449436.6239915
       }
     ],
     "watchlist": [
@@ -2020,6 +2020,16 @@
         "published_ts": 1797475145.0,
         "tag": "우리지주",
         "first_seen": 1797475530.3949976
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBScXNTVUFUbG1jTHBxNDFobVRfT1FXU0NUUW5IallVaTloWlpKaDQ5TERxNkx0aGdDZHVLQldPNzJkRGpabFYycmFjck1uZFBZZVV1THdLcEFwLXkxenRYdlptRGN4ZFhmcUMzZg?oc=5",
+        "headline": "[2026 금융 결산서②] 위기의 카드업계…차세대 결제시장에 승부수",
+        "summary": "",
+        "source": "한스경제",
+        "published": "12/17 10:59",
+        "published_ts": 1797472775.0,
+        "tag": "현대카드",
+        "first_seen": 1797480046.785963
       },
       {
         "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5xSF84Q052TnZ3X2dQRmhScFhJS2ROaTlmbXBsYzVkRWJlNDZKTElSRUJRdVdBc1VlbkRnM3ZPRFhFa3ZBVDFHMlJpNzFxRk45V1BmbElzS3NxaTJ5OEZITVZJN0xJZw?oc=5",
@@ -2400,16 +2410,6 @@
         "published_ts": 1797291959.0,
         "tag": "우리지주",
         "first_seen": 1797298237.2180548
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBhVGdNbnZWYngxaml4VmlLNVZ5Rl9tWHd4RTZ1WVJZaXdOZ3htNXJuSXFBWFVwa1dNUTh4bVYtYkhuREZwQXpFT2trUF9JSkJWcTAtRkVOUWJKTG1heVA3ZGUxa1JfTkJEOXc?oc=5",
-        "headline": "신한카드, 자동차금융 줄이고…결제 본업에 '선택과 집중'",
-        "summary": "",
-        "source": "IB토마토",
-        "published": "12/15 08:00",
-        "published_ts": 1797289200.0,
-        "tag": "삼성카드",
-        "first_seen": 1797311728.712423
       }
     ],
     "ktb_supply": [
@@ -2815,7 +2815,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-17 12:46:01",
+  "updated_at": "2026-12-17 13:01:13",
   "yields": [
     {
       "label": "3년",
