@@ -1610,6 +1610,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPOG1iby14bWV5c3hKdl9LMVNvSllCakxlb0pWMC0yZ3VpU1VPVVBDT3drVzNTdjFfQlRDLWNqWElHamlIZ09QVzlyYWNQVVRVM0Uwb3U5V0ZnRjBTeDlwTjA3eVhXUzNZOTlZM1pmNWZzWXJjYy1Hb2MwV2djUzFZWUF1UEVrZ0dFbTZUeVFpUURoRkRldHJnUE1R?oc=5",
+        "headline": "Japan bond yields rise after weak 20-year auction",
+        "summary": "",
+        "source": "Breakingthenews.net",
+        "published": "12/17 15:23",
+        "published_ts": 1797488580.0,
+        "tag": "JGB",
+        "first_seen": 1797489038.2283273
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNV3l0UnlWTzU3NElJNTRPVlkyNzBBTllRRWVBZXg4RS15TjdQdzZkYmNCNUlma21iZk9uNHdveGNiWUJDNklZZm01bEE4bnZkejhQZUdJWXVIcElrWXhwVUJMNXRtWkZhb3pzSDU3ME1xdWplR1RGdVN2cGJYUmJqdGh4SDVYZjctNS1nMENrcUFvOUFWQ21NNU14Z0VaYXBmaXc1bmdiMnFjd2EwNjBsWWJ5MGo4WDU4aEhBVW5mM2syZEhhbXA0SUQ0M2RDZk51NUkwam5NNmtHTGRHUXVES0g3dkxOVmhnTU9kbEE3YXRaOXVSTFZzNWdGa2QyUF91V1HSAfsBQVVfeXFMTjQ2UUh0R2JKT1VEM0s4RmZRZ2lGTGpvMWhDbkpydC1iRFcxVkJralZYcE5EWFItSGFiQTBBTDladTFFS3pnU096UGFIQnZxVFR5Z1dXVDFVUWZ6cTZ0NmZRbkJzOXhXNnlBMUlWTFNUXzRUcll4QV9iLVlvVzZnOWUyNjdkZmFaRy0wMmlPQlRqcEVONUpua1c4d0VFbU5PaXgtMURBckxzRllfeDlaS0JYUDQ5anVGSzJzTEZfcEIzVmRydkJiWTdUcnQzYkhYQkJRLVBERWhrcks3SjZHMG5Ga2xDX1JaR1NDenZNOTgyejYxMmlOSDVGMm8?oc=5",
         "headline": "Japan's financial firms roll out yen products as rising yields lure savers",
         "summary": "",
@@ -1998,16 +2008,6 @@
         "published_ts": 1797441778.0,
         "tag": "Fed",
         "first_seen": 1797447647.249782
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0yZFZoV3B1dkd4Z3ZhcWV4UkdCRGxzOW1XT1hENnNaRFRJa1hZTjNPNjRRQm5JUmdzWFpLb3UwS25HWkV0X0RpNlV4RWVIYUxucHNSTTZpZUpZVGVfQXJaRDczNmdUM0d4c2YzVkZjOUZ2b2M?oc=5",
-        "headline": "The Fed's \"family fight,\" in two speeches",
-        "summary": "",
-        "source": "Axios",
-        "published": "12/17 02:11",
-        "published_ts": 1797441065.0,
-        "tag": "Fed",
-        "first_seen": 1797441331.2652183
       }
     ],
     "watchlist": [
@@ -2815,7 +2815,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-17 15:15:53",
+  "updated_at": "2026-12-17 15:31:03",
   "yields": [
     {
       "label": "3년",
