@@ -404,6 +404,16 @@
     ],
     "perpetual": [
       {
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA2R0habHpWUjRGdWVKSUwwNkE3RmJjUzdSUkc4bjVSWGY3RXNYcTNaRmlSaG1jQWpBOUdlNjV1MWh0NEtoLWsxV1pGSzVVeS1BczhrYTUyUUlzX29zSFVEakdfYnJ6NzJQUjlJ?oc=5",
+        "headline": "BNK금융 이중레버리지비율 130% 육박에 경남은행 1450억 배당",
+        "summary": "",
+        "source": "한국신용신문",
+        "published": "12/17 18:36",
+        "published_ts": 1797500160.0,
+        "tag": null,
+        "first_seen": 1797500731.0623868
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1GQkdicnExVjFJejlOSUdRTlhKeXpZdzgwb2pkcnl2UFJaekxSSGZCYng5b09ObDFGOXlDRmJzMVVIRG16NXVXbGR5Ni1DR2hiSDZERXNoX0NzR05ydzh1Vk85VmFFdUMxTWFVQl9OZ9IBckFVX3lxTE1GRzNzOEZxN05ZNE5qb1JkVEVpSVRDUkR3U2FRNTgtcUV4OFd2MTBYeUtHcEl4dk41LWQ0MV9sNWVFWkI1Z09OWjVQTFRfN0tZUTlnZEt0cDJHRU1fMG9nUUx5YlMxcHR0LXpuVEhUMExxQQ?oc=5",
         "headline": "경남은행, 내년 2000억 신종자본증권 콜옵션…최대 1500억 자본확충 추진",
         "summary": "",
@@ -792,16 +802,6 @@
         "published_ts": 1797293497.0,
         "tag": null,
         "first_seen": 1797341438.323464
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE81NVFyYWlTNG94ODVnc1VGck1SWkotMHA3R2puaV82R0JBNkN4SFQ4Ymx1bXNlRjA1eWtjMFF4dVdBci1KUlJpMjhXd0haLV9UM3lHTDdjYzNab2ZET3NxcFNheDRGMXBa?oc=5",
-        "headline": "ABL생명, 1000억 원 후순위채 확정…기본자본 해법은",
-        "summary": "",
-        "source": "보험매일",
-        "published": "12/15 07:53",
-        "published_ts": 1797288821.0,
-        "tag": null,
-        "first_seen": 1797289246.4938624
       }
     ],
     "policy": [
@@ -2815,7 +2815,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-17 18:31:03",
+  "updated_at": "2026-12-17 18:45:56",
   "yields": [
     {
       "label": "3년",
@@ -2896,6 +2896,33 @@
         3.588,
         3.573,
         3.645
+      ]
+    },
+    {
+      "label": "20년",
+      "value": 3.876,
+      "chg_bp": 6.2,
+      "series": [
+        4.024,
+        4.01,
+        4.006,
+        3.962,
+        3.964,
+        3.965,
+        3.939,
+        3.946,
+        4.048,
+        4.108,
+        4.057,
+        4.01,
+        3.995,
+        3.915,
+        3.919,
+        3.83,
+        3.819,
+        3.8,
+        3.814,
+        3.876
       ]
     },
     {
