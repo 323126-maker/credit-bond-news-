@@ -1610,6 +1610,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQV05rQzZqcjlTQXVYYklZdXNwTlhZZ3FsS0NjVmllNjZYSDloQ09xeXQ0S2J0aFdlM2wydWR2LURvNndpXzU0R29ZQlkxT0R6eDlkV3UzV2hfODBzbUNNT0N3NVZSM05sRnlZb3ZkMV9VLW5YTUtQNDZsdXktNDRKMV9pa2V2MUhkQnNvZmVFbk16elpJTkIyTFc5WTZFZnE5c21TTWU3bXcxZk8wWDZ5V0lMdG1HblZYTEx4bHRlTThpQUV6aHhGM2xIRlo?oc=5",
+        "headline": "Trump 'disappointed so far' with Fed's Warsh, says rate cuts could help pay down debt",
+        "summary": "",
+        "source": "Reuters",
+        "published": "12/18 05:28",
+        "published_ts": 1797539336.0,
+        "tag": "Fed",
+        "first_seen": 1797540329.201282
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE44ZFVHSi05ZUJxbG52RGYxSHJlX1NjUWRMWGRrc2VSMncxeDVraWtHQkMxYjJaZDIwcF85ODJyX0lPbVNpZUJXWUpES1A0cVNEa1Etdw?oc=5",
         "headline": "Trump Says He’s Disappointed With Fed Chair Warsh, Calls for Lowest US Rates",
         "summary": "",
@@ -1778,6 +1788,16 @@
         "published_ts": 1797519840.0,
         "tag": "Strategist",
         "first_seen": 1797522329.7871342
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOT0NaUE9iRU9sM3VnZFhDUUFXbHVjTnQxOWlUTjZpXzRxZWI4R1JVRldRZVJicjY4LUktSTJmTXJueFZnRXRNN3FCT2ZRUERmeUFRTUtBT2hqYWs0NExVNWRIU2NOUUhESnBfZW5QcTVOaDBKVER0WmUtczF6bVJMdmhWOFdiZmlqa2lFUHFJbHVfM2gyQUhqVFRLVFVpemh1bXVVWVdkenVfZTJPdmJwMmdMNVVPRUoxSE5qUE5zNVZhRW5W?oc=5",
+        "headline": "Goldman Sachs Warns AI Spending Could Keep Growing And Stocks Could Still Get Crushed",
+        "summary": "",
+        "source": "The Wealth Advisor",
+        "published": "12/18 00:02",
+        "published_ts": 1797519777.0,
+        "tag": "Strategist",
+        "first_seen": 1797540329.201282
       },
       {
         "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPMHZPbG9LaDZGNmkxWF9ScmxxYW5RMUZ3djRKWUFoN29wYXR6UEROU0VqQnplZlJpODkwMVhadFBhNjhaOHRKZVpDSFRDT2w2TkdVVW9STGpYUE9iaUtFYTEyeU9EajU2VG5yaUdzbFZfQldiOTlHWGtmWkJqem5xRk5rajdxVnFoNlV5X1NhRmtjMmkxOUtwZlpub2tsVGNFaVJ6Z0tkSVdSb1czaHB6aWZmZXp0aG54Uy05OWVWb1dsbFVmNnJEYmc1SkpDQXg0V3drRlprWQ?oc=5",
@@ -1988,26 +2008,6 @@
         "published_ts": 1797500713.0,
         "tag": "Fed",
         "first_seen": 1797514241.1699333
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNX0lzU0dtOTk0RTJNUkkzSHRTYl9MOWdsUEF5SGh3V3h1S2xyb0ZrOW1rY3JUUXJTaXMtVUxfTXFVNTdLS2IyOENVb1ZOTzZ4RUFxNW1oQjZXN21XbFhaUnl4M1RBVjU0MnNsbDZCNmxGTTVYMUJiQzR2OGRyQk5pR3hReDBCSjA2RWFRd3hIUzUwOF9odWh4LWR4MzVnSnRJdkRPcQ?oc=5",
-        "headline": "SSO: AI Sell-Off Overshoots, Positioning For A Year-End Rebound (NYSEARCA:SSO)",
-        "summary": "",
-        "source": "Seeking Alpha",
-        "published": "12/17 18:28",
-        "published_ts": 1797499732.0,
-        "tag": "Global",
-        "first_seen": 1797501645.7581627
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxQdzBUWUE1MjhZMHV6eTZtY3hnQ2VaUXB5cHl3dDViX0J5X2JuQVpaNV94TURBZ2wzdVZzVGVQc3ZUa1hnNDNMSmNranVfWHh4a09NOE42V2lKQUctR3l0MkJHcXZUWHdBM1JXWG9HSThqb2Fwblh4TDVpVi1mR0NuM01tcjQydFRranFYb0tzUXkwZlBXNGhmZkJQU09FX3pYUWxqZlkzVEprVndocXRyTmxVTDZ6NEhielAyYzVtNmxOdE5iT1pvSWREODI0LXAzNENCQ2tZVnc5TFFoenBJRDRSVGZaRFl3TVFubFV4OFJHZ1hBRWhMSThoaHliOWowckF6bmYwZ0wtdlhKWkNid3ZyTGtqSzgyTnVRY1Q5bFpXanVGQ0RIM2V5UU9sQmVuVnhFZVNjRGdTS0E?oc=5",
-        "headline": "외국인 투자자, 2026년 들어 일본 채권 US$111.26 billion 순매수",
-        "summary": "",
-        "source": "IDNFinancials",
-        "published": "12/17 18:20",
-        "published_ts": 1797499200.0,
-        "tag": "JGB",
-        "first_seen": 1797499837.897767
       }
     ],
     "watchlist": [
@@ -2815,7 +2815,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-18 05:31:27",
+  "updated_at": "2026-12-18 05:45:55",
   "yields": [
     {
       "label": "3년",
