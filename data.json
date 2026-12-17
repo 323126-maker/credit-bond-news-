@@ -2,6 +2,16 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1oc3otMXZTSWhxUW16Rmg5bkctbl83S3JKS2NKaGpfV2c1VWxoSHhac19qejFGOVRLcVlpTTFyNXA2d2RLdUs2VEI2enZwUldaUzVDdVpVOF9QTzTSAWBBVV95cUxPb1ViMXZ0c0l1eVRFTk1nYjQyQXpaLUdOODh1cDhSc3FILVoyMFNIbGpVc2hEYVhaWjJlaUZjOC13RS1sTUwyVTlLRzZLLU4zQ1ZUMjQtUjdCTVNNdUI1c0Y?oc=5",
+        "headline": "외국인, 11월 국내 주식 20조원 가까이 팔았다…3개월째 순매도",
+        "summary": "",
+        "source": "연합뉴스",
+        "published": "12/18 06:00",
+        "published_ts": 1797541203.0,
+        "tag": null,
+        "first_seen": 1797542137.0351746
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSmdmMG84bDRuUEExZVpVSUticXlRdHpfQTFNR0ZjamcyUmxIQlBZbFlRY2VUS1VGX0NtQWxzSWNCNmhXY0RxMFVaMDQ3bHl1T2kxZlFMQ1dhUkt6cHVudHRMU0dnb3hlbTFRQWJtX2ptSTF6QzZadDNlOGkwcjdKWnpVaXZhX2plSXBYME1ydFBUOHhOakNOSQ?oc=5",
         "headline": "2026년 첫 11개월 동안 외국인직접투자(FDI) 유입액은 581억 1천만 달러에 달해 전년 동기 대비 72.5% 증가했습니다.",
         "summary": "",
@@ -390,16 +400,6 @@
         "published_ts": 1797456371.0,
         "tag": null,
         "first_seen": 1797474639.5306742
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBMVHUzN05oMUhvZlNHck9wbzJrREt1NlRpamFsa0RSYTU3RDBWaWJRZFlOMkdvcmlSblVjRWdCSTZqM200dVZRTk43OTZQcU1PT20wcERfUl85VEVYTjJUU25kdHhrTkJFYThlTlF5bWxDUQ?oc=5",
-        "headline": "[뉴욕채권] 베어 스팁…美 소비 호조·기술주 강세에 플래트닝 되돌림",
-        "summary": "",
-        "source": "KB Think",
-        "published": "12/17 06:08",
-        "published_ts": 1797455316.0,
-        "tag": null,
-        "first_seen": 1797455730.9867737
       }
     ],
     "perpetual": [
@@ -806,6 +806,16 @@
     ],
     "policy": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE91MVlnZkxnbkJkdFl0RUw5VF82VW0xSnozX2ZWMmc3ZTJneG8xYWoxSThleWNXZ0R5UTdFa0lMa0JSbEJwcmxQZVBrcGloanNYREhGTXh4Vmo4ZE5DYml6M9IBeEFVX3lxTFAyOFFJWGEwVFhPTFR4aklSNGsyMjlWTlZfdndHUHJ5RkpIT1pjeEloWTBrdXNVZ3VITHlGalY0REhQbHoyeVlVWmM1Ni1SUl94Y19BSVZqUXBNdzNYaUs2MVlwRE9oSW81YTBUOHZmUWRjY0YtbGpTMA?oc=5",
+        "headline": "내수 둔화 뚜렷하지만…정부, 대만식 'AI 보너스'에 선 긋는 이유",
+        "summary": "",
+        "source": "뉴시스",
+        "published": "12/18 06:00",
+        "published_ts": 1797541200.0,
+        "tag": null,
+        "first_seen": 1797542137.0351746
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9SV1NoSUNUdG1xbmIyZ19pV0R1YUk5LWc2aWNMU1RHY2laY1JPVnNLanNyMUpLSV9Pd0ZHX0ljRWJPOTViUG5rRGpoN1RGZnVBREQ3Zw?oc=5",
         "headline": "[채권마감] 10년금리 2주만 상승, 위험 선호+외인 선물 5일만 매도",
         "summary": "",
@@ -1194,16 +1204,6 @@
         "published_ts": 1797227016.0,
         "tag": null,
         "first_seen": 1797229843.3791652
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBXcFB5Z1dfQl9mbG9wcUhnTERSUkpUNHZMTWpMY3pONFA0TUpCQ1BlNFBjcFpoYjV0amI3aW4yZ3ZXczFzM0FrV3RIWlcxOHI4ZzNr?oc=5",
-        "headline": "금값 폭락 핵심 정리: 12년 만에 최대 하락, 이유와 전망은? 🥇",
-        "summary": "",
-        "source": "뉴닉",
-        "published": "12/14 13:54",
-        "published_ts": 1797224068.0,
-        "tag": null,
-        "first_seen": 1797266739.8759341
       }
     ],
     "politics": [
@@ -2815,7 +2815,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-18 06:01:30",
+  "updated_at": "2026-12-18 06:16:08",
   "yields": [
     {
       "label": "3년",
