@@ -1016,6 +1016,16 @@
         "first_seen": 1797386446.7743158
       },
       {
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1qMWdGZG5vZGtuY05VZ19IVWxCMDNOQk5UQzd5ZDNDaFVfNWhSbTNpMmJkZGhBdkl3SndOcHQtVlJPLUplWUdaZlBnU2ZFbHUwUzZiYkRzLXBzR2YxTDRSMEp2TXlnWDBIQmtSYVFaQjQ?oc=5",
+        "headline": "[2026년 서울채권시장 10대 뉴스-①]",
+        "summary": "",
+        "source": "연합인포맥스",
+        "published": "12/16 10:02",
+        "published_ts": 1797382920.0,
+        "tag": null,
+        "first_seen": 1797568245.0470595
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBxNmw3aEJTWDZBZDhYc2tKcHB1eExnbkNaMXctM3VMZnY1Vzh6MlgyVnRFaWhwNXNTdEVfSjNJbkEzSGRBc2MySlZ6b1hWSHUzVV9EbkhKN1B4S1N5QW9XNDQ5S0I1QzUzd3c?oc=5",
         "headline": "한미 증시 동반 급락…채권시장은 경기둔화 경고음",
         "summary": "",
@@ -1194,16 +1204,6 @@
         "published_ts": 1797295999.0,
         "tag": null,
         "first_seen": 1797297329.43635
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zUC04NE5BQlFRdE5nWVV4UlFycldJRi1NMmEzYmpkMmluS0NkRHgzSnJBTV9IaXd4NmhSZWdJWjZQWkIzdVd5UzhBWTVSbkxDMzQ0QTFxRXN0N1nSAWBBVV95cUxONlBoT0YyWVB6bWwxcWJTRkFqS25GYkc3RzlRTmw4empWNUduX0E2YTk2eTdXekxRZVZvMUFtSnRWSDRpNXBrRG1OZ2dEY3ZFQ0gzbmZQRFhKX3JuVDZ4T3k?oc=5",
-        "headline": "국고 2·10년물 금리 역전…대표 지표 3·10년도 7bp 내로 축소",
-        "summary": "",
-        "source": "연합뉴스",
-        "published": "12/15 09:28",
-        "published_ts": 1797294494.0,
-        "tag": null,
-        "first_seen": 1797295527.9442189
       }
     ],
     "politics": [
@@ -1610,6 +1610,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5HRW53UWdfSUVHTmpITHE4amlncmFIRW9XbHlGRWprcjJPRE5OUk90cWJ5TENJbkxETzVXQzh5VjM4aTJ0RzdfQXlsakNlV28yNG1Wa1U3V0xERFBvTzJRQg?oc=5",
+        "headline": "일본은행, 기준금리 1.5%로 인상…'연 3회 인상'은 37년만(종합)",
+        "summary": "",
+        "source": "아시아경제",
+        "published": "12/18 13:18",
+        "published_ts": 1797567504.0,
+        "tag": "JGB",
+        "first_seen": 1797568245.0470595
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMFJIdFk3a1FVaHZ6OVJUaWNINE0xWjFObHBOVmpZMjZVbzRnSDNpQWcwSlJLSlpWUXJWal9KWHBYRDdSNC1tWnhRX3BpT2xQNFNNWWhXMWFxajl3eU9qOFBSLVRnV1dqWTBwSGhRYzFRVlFWVXVfRTdDS3dlOEJmREhoVkZ6TXI2Qk5DbFRPQ09lZWVfa0ZxMXo2QQ?oc=5",
         "headline": "SCHG: Irrational AI Sell-Off Creates Unique Opportunity",
         "summary": "",
@@ -1998,16 +2008,6 @@
         "published_ts": 1797525033.0,
         "tag": "Fed",
         "first_seen": 1797534939.27012
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBuUWxJVm1sTk5CNDlRRVRtazdNUlQ0ZThZbnZGdDZDNVN4VTNtY3pMdHA2b1VSa0x0aVVSVE0zUkFhRXktYUdiNTNacHhIdGdaZ2dlRlhaOTFESFNKVFZHWVppODFpWTg?oc=5",
-        "headline": "일본은행, 금리 1.5% 시대 눈앞…엔화 약세 속 31년 만의 최고 수준 전망",
-        "summary": "",
-        "source": "제민일보",
-        "published": "12/18 01:15",
-        "published_ts": 1797524141.0,
-        "tag": "JGB",
-        "first_seen": 1797526845.929643
       }
     ],
     "watchlist": [
@@ -2815,7 +2815,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-18 13:15:54",
+  "updated_at": "2026-12-18 13:31:08",
   "yields": [
     {
       "label": "3년",
