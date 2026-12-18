@@ -372,6 +372,16 @@
         "first_seen": 1797551136.570649
       },
       {
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0wTWNTMG03T1o1dG1TQkxUdFlPaDVENGdBN21ra1oxbTk3aU9MaWlIZ1hKYVZsdkJVUENFWUN6VlNWcGxUODFtUkx5TFF1bFNKcnFKTnZIVGl0RUNyZkFzZDFNak95RUc3VG5KNXhORzE?oc=5",
+        "headline": "[뉴욕채권] 국채가↓…기술주 급등 속 유가 가세에 10년물 '5%' 가시권",
+        "summary": "",
+        "source": "연합인포맥스",
+        "published": "12/18 08:19",
+        "published_ts": 1797549589.0,
+        "tag": null,
+        "first_seen": 1797584452.117939
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5aSnNsR1VrcE1rakZUSWh5cFdVNzNiVVhOSHZBRkpSZlM5M3N4VHZIT2o1TUxPNnoyRV9oc25RUVJHdFhVTHQwRDRUcEIwczFrekdPVnNTd0c0ekt0UnlJWmZvMEpVZEozcG54T1RKMNIBckFVX3lxTFBwUUdLT1RxZ1NyNzBMN05XbkMzUjh0aDEyenpJWGI4RGZCYzJscUhTUjc5X0NVVWlJbThfdXdtYUJXLVBBVFNZSmM0bFZjRVJ5SkRFUGs3OHNNN1dWSlhVQk1IVWIwQlF4NUpVN2x4OUg2QQ?oc=5",
         "headline": "DB증권 “내년 초 회사채 시장에 자금 몰린다…3년물 강세 기대”",
         "summary": "",
@@ -390,16 +400,6 @@
         "published_ts": 1797548398.0,
         "tag": null,
         "first_seen": 1797549332.6695437
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9WMURXSF94OXVmbXlpZHB6clRxN19EVFJpLVpNLUpNRHBVTVRsUGRKOWFoNmlvQ2FkLVZBWnhJbzMtclRPNlFuelI2SkRScTBrWUhmS2VKSXJUM2wyY0Jr?oc=5",
-        "headline": "\"이게 밸류업인가\"…보험사 배당 확대에 채권시장도 긴장",
-        "summary": "",
-        "source": "뉴스1",
-        "published": "12/18 06:52",
-        "published_ts": 1797544334.0,
-        "tag": null,
-        "first_seen": 1797550243.0182981
       }
     ],
     "perpetual": [
@@ -1610,6 +1610,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxON2I5MUo4X0pUdktSUnp2dTNubUU3VENiMHBoa0xObHFuRk96V3Y3RmZZUC1GQVg0MDRkbnlsQ0NRZVNoaHozNkF6R0dxYi0xOWY3S0xmbW5iWWlXZU5kS2dablpYSm1ObXVHYVc0NHo2TEUxemFEWnNnc2MwM1lMczdkamRlbl80UFIxNkVDTzA?oc=5",
+        "headline": "What will shape India's bond market outlook in 2027? As bond yields navigate changing economic conditions, government borrowing and global interest rate movements will remain important factors to watch. In this conversation on Bond Street, Nilesh Shah,",
+        "summary": "",
+        "source": "LinkedIn",
+        "published": "12/18 17:50",
+        "published_ts": 1797583847.0,
+        "tag": "Global",
+        "first_seen": 1797584452.117939
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBHVm1Sam9CUjNUb2tmRDl0UU1NNTd1NjB5c1dFYTBaN3R0emY0dnNvRUtfajZzT0U5OGtJRktaWjA1TU15WnA1bUJjUV95TkhrWFJOWktPRW1fVnl1R3JXTWtpbWxYajVFX1psT1FSVnhfUQ?oc=5",
         "headline": "[亞증시-종합] 美 기술주 급등 힘입어 日·臺·홍콩 ↑…중국 홀로 혼조",
         "summary": "",
@@ -1996,16 +2006,6 @@
         "source": "IDNFinancials",
         "published": "12/18 12:40",
         "published_ts": 1797565200.0,
-        "tag": "JGB",
-        "first_seen": 1797565533.887017
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQW9xTV8xaXQtZU52SGRYbFdPcTNkTE83cTBaUG1hVmVXNVdlZFJ4U1RqYmtxMnBZc2tqRXhGYmVxWS1Na0VKNzRjYTFHa29IQ0d4VkEtNXdESXFwQW9hTk1nYUpwamZqUzZkX01tNTBmMjNwYVdDa2tWbWd5ZFl5WTc1T1hnZGtCbDMwX2lR?oc=5",
-        "headline": "글로벌 재긴축... 美·유로존 이어 일본도 금리 인상",
-        "summary": "",
-        "source": "조선일보",
-        "published": "12/18 12:37",
-        "published_ts": 1797565020.0,
         "tag": "JGB",
         "first_seen": 1797565533.887017
       }
@@ -2815,7 +2815,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-18 17:45:56",
+  "updated_at": "2026-12-18 18:01:17",
   "yields": [
     {
       "label": "3년",
