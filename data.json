@@ -1610,6 +1610,26 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZlR3TUNwdVh5RFlObGJRM296UXZNbDNwV0N0UkRSZzRyNDl1azVEb3BRcVVzSlJqcVF3YldzWG1iM2tWazM5Nll5RF9aTjMyVWozWG5RREN1WHQ4eHZ3RU5RbkxIbTNGejJFbWFDRXB1Z1hIV0stTF9ISGVIcnlWV2JkckJJcDcyUk55SVV2N3FhLWV1WFVMLTFlRUxTOFVfSFlfR0JVdFNUa1JHXzc0dFB0eVRfaEV4VVN1RA?oc=5",
+        "headline": "The Investment Bargain for Those Who Think the Fed Will Fail on Inflation",
+        "summary": "",
+        "source": "WSJ",
+        "published": "12/18 22:31",
+        "published_ts": 1797600665.0,
+        "tag": "Fed",
+        "first_seen": 1797601539.3848863
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdEZMdXh0SnBPdTNzU1o1eEkyeUVGZ3JHXzRqRldVMzRBazBhZ1laaUJXU3VuOHk0Q3lqRmQ5bll6Q2RIMWlFRTJJWDVrNEtMM0NKR0NVQXIyWGd0b21NelctQ3JyZGdaX2lianlGa18yb21RUVRiSE40YV9jS0RVNHdSaUhJeWNmb1ZsOHh6a19xaHcwT0Zydk1XSlhBaXVFSkxSWHpwNmtybXBYSXZoZA?oc=5",
+        "headline": "Allspring Closed-End Funds Declare Monthly Distributions",
+        "summary": "",
+        "source": "StreetInsider",
+        "published": "12/18 22:31",
+        "published_ts": 1797600663.0,
+        "tag": "Global",
+        "first_seen": 1797601539.3848863
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNzRETHFMMm1lOW4tWnJrVUFqUW8yd2h4NXF4dmxMbDZGVEpnSU1rYllIbHNzVmtyRjU5VVM4ckdOZ292Uno0Y3QwWEdfTExJUEZ2SEtSLXhraUpTNVJBX3NGelJoQlo1OFp4Mlk5NmltMjZ3Mm9hMHZvRUZoSF9YcmZNMGZZRlJyVHVYQmQycG8?oc=5",
         "headline": "Treasury yields hold steady as 10-year rate remains just below 5%",
         "summary": "",
@@ -1988,26 +2008,6 @@
         "published_ts": 1797570428.0,
         "tag": "Global",
         "first_seen": 1797579927.6831183
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSkI2Y2drN0lyQ3ZOOElMdUZlS3U1MXNya0dGa242cFBPYTdnT09GUUI5U3pOS3JPR2JfUWw1ZnpOVFlKZ1pWVWg4aVVJMmFpSXhNb0JSbzVvT09BZEhId29na1U2Q0xwb1V5Wm9WZHpfeUFONVRqRndnTlZ4YlhxYlh4Ul9NamJ2ZkZUMy0zOEdBM09taTBBOQ?oc=5",
-        "headline": "일본은행, 기준금리 1.5%로 인상…엔화 160엔대",
-        "summary": "",
-        "source": "데일리바이트",
-        "published": "12/18 14:06",
-        "published_ts": 1797570375.0,
-        "tag": "JGB",
-        "first_seen": 1797594326.606735
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBUR292bEVaVmktSFh4MjVKYTZMb3BOdWZGQ3VuVmMzRWpJQXVCSF9EOEN2MURRT3NGelBfWGhqeVFwWmE2YkxpSU9WTXd0Q29DMFl0Q0NrR3J6eE5r?oc=5",
-        "headline": "BOJ, 기준금리 1.5%로 인상...엔화 160엔대·장기금리 2.7% 육박",
-        "summary": "",
-        "source": "뉴스핌",
-        "published": "12/18 14:06",
-        "published_ts": 1797570360.0,
-        "tag": "JGB",
-        "first_seen": 1797570933.285171
       }
     ],
     "watchlist": [
@@ -2815,7 +2815,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-18 22:31:07",
+  "updated_at": "2026-12-18 22:46:02",
   "yields": [
     {
       "label": "3년",
