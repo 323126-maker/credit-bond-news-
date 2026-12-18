@@ -1610,6 +1610,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOWZGZzlseUpsVXEwQ29HcWlMS3pfa01sTWRrb2hsX0RDNjZoNmk0ZHA0OEpKRnh1dy0zdU8tVFd5Q0t6RlllOEhDY19YNWV0WENYVWJpNTdsTFdJVDU5bFk1aXBtVUNrUnBqeFNGOWhBalRYenlEdW5HR3ozaFN6OGVQc3ZBMHdPaDAyOVVQMFVKTFlRRWV5c0pyUGYtQUplTzhaSGZoTjJtXzFpVmNoRWFB?oc=5",
+        "headline": "Carmignac Eyes Adding to Argentina Bond Bet That Paid Off Big",
+        "summary": "",
+        "source": "Bloomberg.com",
+        "published": "12/18 23:36",
+        "published_ts": 1797604598.0,
+        "tag": "Global",
+        "first_seen": 1797604963.522416
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORHFZM2ZNb1g0NlRpZU1mV1NqOXhNUGVlTDU3eW4zd3hGQ2U4amRUTU54d1ZHVmhFYncxNms0V0FDeU1ONHhNZ2s5d3FlSk5KeGNlTzVBRDV6QUlVVEoyYWJ4d0NXbTA2d1pyZHFmdTFVTGJuYW1QWUI0ekdnX0prcHBEd0ROMHp4VnFYN0pNNmFWNFhJMnc?oc=5",
         "headline": "ICE Completes MarketAxess Purchase to Link Bond Trading and Data",
         "summary": "",
@@ -1768,6 +1778,16 @@
         "published_ts": 1797588126.0,
         "tag": "Global",
         "first_seen": 1797588933.95997
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOd1FrQ3RvYi01LXFyTlloRHRfTXNvUHI1cHU1YmdhYTRwS2k1YnFhMkVsaGpUSTVZd2ZfVzRfdW1EaVpjQU9XZ1ZUT0R0MGI2ajVBRXRpUjB3aUU0N0Jtc1Y2ck9fYTVNbnl0WWlMY2hSeWowZWRVcWZMWjdlRjMzQ2c5R0RzY2ExcS1MR2lXeFN4QkhBV3E3blJkc2x1Y0REUU5OSGF0Q3R5dUF6TEhaazFxbnQ?oc=5",
+        "headline": "Trump is 'disappointed' in Fed Chairman Warsh 'so far'",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "published": "12/18 18:24",
+        "published_ts": 1797585867.0,
+        "tag": "Fed",
+        "first_seen": 1797604963.522416
       },
       {
         "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOVGJaT1pxZFRjNlk5OW9hX1dVcWlxNUt4YXFVaG82NHJHeTB3WDBZel9uRW4wcURMOWJwZHNISnpueG85TG5McktfSTdGZl9LSm5aMFZudGlxTjNQdkMxeHhUX3pLRGFic3Q2MGYwUHFuLWotWmdJeENxUUNhWXphVlotM1h3anNvUkdCaHJtcHhSNVFMNEY1ZERXdFROMUZPcjB0WEUxaFpQbWdJN01XY2NId2JXQ2JYbTk4MnpUaE9kdE00c2FVcWFvWldZMDdFUG1FUE1zUWZvY0NPWWVqYk42blVrc0pvbko0?oc=5",
@@ -1988,26 +2008,6 @@
         "published_ts": 1797573279.0,
         "tag": "JGB",
         "first_seen": 1797573648.196657
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeFM4Q2V0dS14NHc3UXpWR2xaLUFnb0lWWUdqbzN5MFZBYWZ5UE1QYXZSWHNfVWFnd1k5YzZsWkJsbXB4a3c0clFTT3VlalpyQi1MUGRJS29hR201YVR0OUNfWnpVMjk2SGQ3dGlINWwyVTd0cmlpUUl3NEdBUndCcWhEaVZ0SWdrQVNSclRHT2ZUdWxkbHR2RzQtQ3Zucm5TMWd6U295OGlXRzVjU1JEVHg0emc?oc=5",
-        "headline": "Beyond the Coupon: Vianne Dean on Interest Rate, Credit and Liquidity Risks in Fixed Income",
-        "summary": "",
-        "source": "TechBullion",
-        "published": "12/18 14:51",
-        "published_ts": 1797573080.0,
-        "tag": "Global",
-        "first_seen": 1797573648.196657
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5FVHNZVW0tZjJ4MHFESWtrYUs4d0NEcDFWb1Q1VXluc2ZfdUNRTU03dnBOTlVqdlEzLVg4WmZzRFRjN1JzMFZRaURYTXgxdjE1T0Vpdw?oc=5",
-        "headline": "일본은행, 금리 1.5%로 인상⋯내년 추가 긴축 가능성 열어 [종합]",
-        "summary": "",
-        "source": "이투데이",
-        "published": "12/18 14:50",
-        "published_ts": 1797573000.0,
-        "tag": "JGB",
-        "first_seen": 1797574531.074934
       }
     ],
     "watchlist": [
@@ -2815,7 +2815,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-18 23:31:05",
+  "updated_at": "2026-12-18 23:43:10",
   "yields": [
     {
       "label": "3년",
