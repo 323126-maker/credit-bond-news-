@@ -2,6 +2,36 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZmlxTUZUYkpkVkU5OHlQQW9meC1GN2xaOFZsTV90NzRnOVM5dWttZUttU3VFZTRKWTVXRHBCMU9QWTNDYUZrZHRsRy14TUIwb01xU1VwQ0Q1VS1HZUs4d182MHBSUjN0QTdEOVc5Nk9Hbmt3cDhpbDNsc1IwaDRaRw?oc=5",
+        "headline": "어피닛, 인도서 첫 상장 채권 발행",
+        "summary": "",
+        "source": "이데일리",
+        "published": "12/18 08:56",
+        "published_ts": 1797551788.0,
+        "tag": null,
+        "first_seen": 1797552046.1845868
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBiNjFEaVNnTFIzdUU0Mjd4X2VNZXN0T2ZIcWwwOW9mLVNYNnBJcEZYTG9pRkhiUXdLSnJCclZZQXlLQ0JyOXN5X3ptdXlhdDZYVGY1ZTVBQ2tuY0NZ?oc=5",
+        "headline": "어피닛, 인도 손자회사 트루크레딧 첫 상장 채권 발행",
+        "summary": "",
+        "source": "뉴스핌",
+        "published": "12/18 08:53",
+        "published_ts": 1797551580.0,
+        "tag": null,
+        "first_seen": 1797552046.1845868
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE91UDU2MURia1F3SFZBdzZmWWc5U1ZNVmcxVkpUcTAtSE1UNGtNTHlOSGQ5bHB1aTJudkRZdllfYlhwdDZZV2MwMnRReldadE1TWmlrTFhiUDRuNmtscENEaVJfRjdsNGwzNS1VZUc2OG8?oc=5",
+        "headline": "[얼어붙은 채권조달] 고금리에 은행 찾던 기업들…연초 회사채 복귀 채비",
+        "summary": "",
+        "source": "연합인포맥스",
+        "published": "12/18 08:44",
+        "published_ts": 1797551071.0,
+        "tag": null,
+        "first_seen": 1797552046.1845868
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0wN2sxRXVnUkpFQkZSMFI3SmtnS19ocWljYUdIYW13ZGtkWVlVUTlFQThmMWhUU0hvX09ZQ2tQNEdETzJIYkg2cVRmQ2sxcWxlNWk4YVFienBYS3lD?oc=5",
         "headline": "[모닝 리포트] \"미래대응기금, 국내 채권 70조원 매수 여력…국고채·크레딧 수급 개선\"",
         "summary": "",
@@ -370,36 +400,6 @@
         "published_ts": 1797470100.0,
         "tag": null,
         "first_seen": 1797492634.9101205
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Cb3Q1U2Rmd3FNQl9fUjhXaHlES2c3MjFHN3M3ZEVpY05MNUJma252Vlh1cDVkSEJOUTlqcjdpWWNXNFhnTXZsNURCTjNLSGdjM0tFcmszMS1tZ1lwcHc?oc=5",
-        "headline": "JP모건, 美 투자등급 채권 발행 주관 '1위'…AI 투자 붐 수혜",
-        "summary": "",
-        "source": "더구루",
-        "published": "12/17 10:14",
-        "published_ts": 1797470089.0,
-        "tag": null,
-        "first_seen": 1797478236.500388
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5mZzJnMUx6MGRlR2hRYmNWb05nZGFTQzNFdXdFUWVLd3lSendUcnhuVFpTZ0I1a3ozUTlJd0dvU3BFZFhmbUxjNmJrYkgzWS1mdlB2OEwtRmpuRDB5b1hhNWktZVl1eFkyelpn?oc=5",
-        "headline": "\"한·미 국채 수익률곡선 평탄화, 경기침체 전조로 보기 어렵다\" [오늘의 보고서]",
-        "summary": "",
-        "source": "매일경제TV",
-        "published": "12/17 09:48",
-        "published_ts": 1797468480.0,
-        "tag": null,
-        "first_seen": 1797490847.0662959
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5WUTdFcUYtUnNRZGFnN09tZnppTWpXZDN5SzJvMjZqRHhvMUpMUlFkUm0wbG1vVkNxMF9kUjYzNm03WU12YVFFb2RYemNqZEZTeEtEYWJ3V1VJZXltSExNMnBDTXdEN3RZVHl3RVJWUzU?oc=5",
-        "headline": "[외환] 강달러에 1,360원 터치…1,350원 중반대 마감",
-        "summary": "",
-        "source": "연합인포맥스",
-        "published": "12/17 09:28",
-        "published_ts": 1797467338.0,
-        "tag": null,
-        "first_seen": 1797525928.760797
       }
     ],
     "perpetual": [
@@ -2022,6 +2022,16 @@
         "first_seen": 1797551136.570649
       },
       {
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE50X0VZbmpHN1JhUEl2UjREUHF4SUlzaktFUUNvWFN0VGxaZlNSTmY3VkJvWlJ6QTlNT0RqeGpuY1dFamFJSUxDS0M0cXB6dHZVV0xpZg?oc=5",
+        "headline": "신용의 배신 우량고객이 이자 더 내",
+        "summary": "",
+        "source": "매일경제",
+        "published": "12/17 17:14",
+        "published_ts": 1797495283.0,
+        "tag": "신한지주",
+        "first_seen": 1797552046.1845868
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5manlQTUZoNEtFanVBaU03aXlSSUkwR29DOXU0TmtsVlhET2E3dlhWYVREbkRvUlB6TFZ4ZnN4QTF3UDZRRURCUzczdjVxTVIyMmpBSTduak5NNXpVNnh6OHdSajjSAWhBVV95cUxNajJTd1p3VXBxR1Z6Zzg5a1Q1aUdfOWVnQ2kwSmJKSXJaaGx0RnFUYzBpdjRUQ0Nzbk52YzdMMklCdFFVWVhzU2tZZzVSai14dTdCNlNyRGVaemNsbjQ2T2wwNlc2aXdNSQ?oc=5",
         "headline": "JB우리캐피탈, 2200억 증자의 속내…정작 들어온 돈은 300억",
         "summary": "",
@@ -2400,16 +2410,6 @@
         "published_ts": 1797308220.0,
         "tag": "신한지주",
         "first_seen": 1797322530.66191
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5hWFVubEZoQWZJRHZKOGotTjZ3akpYdjNVcVZ2S1poRFN3Z2ZiNWVBYi01Q0tXVFRWNkZBZHVBcGpaZE9OSHluSGdrcWlHZEFwaGJ5dWlxWDBHY2R4WnM0OC03MHpYaUg0bXFRZ09rRzBxdVE0?oc=5",
-        "headline": "소비자보호 체계 갖췄다는데…농협은행·카카오페이·토스증권 ‘미흡’",
-        "summary": "",
-        "source": "조세일보",
-        "published": "12/15 12:05",
-        "published_ts": 1797303937.0,
-        "tag": "삼성카드",
-        "first_seen": 1797308131.6652906
       }
     ],
     "ktb_supply": [
@@ -2815,7 +2815,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-18 08:46:00",
+  "updated_at": "2026-12-18 09:01:13",
   "yields": [
     {
       "label": "3년",
