@@ -2,6 +2,26 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0wNERrd2ZfS3JCYlNMZklrR0NWRHEwYmdrME5qX0F0Q1pfSURtXzU0bG9wZ1o2M0hTZFZXWVZUSldDVGhvRXVDSjg0VnZmRVV0bmZzYjdjMklzY1pyM2c?oc=5",
+        "headline": "\"미래대응기금, 국내채권 70조 매수 여력\"",
+        "summary": "",
+        "source": "뉴스투데이",
+        "published": "12/18 10:20",
+        "published_ts": 1797556800.0,
+        "tag": null,
+        "first_seen": 1797557445.2361615
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ER3hUdV80UkdHUWlFSXNrM19IR3VtTldWcEtzRk9XT2RqdTczT2pDcF9zMFM0elRPNTZlNjU5aGFKUTg5U3FRbS16Sm04R05kZFBMZGFZVE5ObWtkdEdKSV9waFAwRUZMQ2dYOUZwbFRJZw?oc=5",
+        "headline": "월가가 보는 채권 전망…\"2027년은 예상보다 괜찮은 한 해\"",
+        "summary": "",
+        "source": "KB Think",
+        "published": "12/18 09:58",
+        "published_ts": 1797555480.0,
+        "tag": null,
+        "first_seen": 1797557445.2361615
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE95NkF4MGJicDJXWURMX1drRVF6UUppejAyZlE1bUxKQjhmSFJnc2tLelhLQTVEdkFjci14TEVobU91a3ViaUVacG1HSndzUE1MVWJTYTZpNEhoVUo1Sk1mbUdvSjk3UzRiVU5ON0oweGg?oc=5",
         "headline": "[한은 지방이전] 초유의 파업 가능성에 채권시장 '긴장'",
         "summary": "",
@@ -380,26 +400,6 @@
         "published_ts": 1797477468.0,
         "tag": null,
         "first_seen": 1797505250.492535
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB0RklVaFJzM3d1VHYxVnpkTHlVZW02LVRlTDM4V0R1dGZ1dlZJam9ScFJJWGpwTXJRVURtalhHTE5lemE0MTNLX1o1ZFJxSHJ3SmFyQm4yNXcyOEFCWUxsaW02Smw5OXRpSzZkWNIBcEFVX3lxTFA5OFBPYmVTQmU3Z05RWGdjcjJsRVpHaDNubXJuM2dnWkpOaXR6eDdodDZfdXZUTVZYS1NONTFPR0h4cUVDUlhaOUg0SDBlTUNZdnJ4Um1iZGp0aDBUYkN6OUFGcnVCT21jZ3JOd00ydkY?oc=5",
-        "headline": "자금 경색·글로벌 기술패권 경쟁 波高…‘中·러시아 분업형 기술이전’과 국내 제약·벤처 연대로 돌파하자",
-        "summary": "",
-        "source": "더바이오",
-        "published": "12/17 12:00",
-        "published_ts": 1797476400.0,
-        "tag": null,
-        "first_seen": 1797498929.2635398
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5zWG5hTnRMbTUxMFBHWDJnY1JpeWxhQTgwMDA1Rk1XTE5VY1p6Y1YwNms4MlFHQ241MDdXQXlHRDBTQ3NtSTJKWkotSWppc053Nlozem1ram05Q2xEQU04bjkwSUhTVjA?oc=5",
-        "headline": "천문학적인 계약금 내세웠던 LIV골프, 선수들 무담보 채권자 신세로",
-        "summary": "",
-        "source": "지이코노미",
-        "published": "12/17 11:50",
-        "published_ts": 1797475850.0,
-        "tag": null,
-        "first_seen": 1797495332.4883256
       }
     ],
     "perpetual": [
@@ -2352,6 +2352,16 @@
         "first_seen": 1797471042.010619
       },
       {
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9SVVJuTlVfa05vQmdEbFpPLW9GTEVlSmFZSUptYnBFYTFYX1Q4a2R5eXBiMzBaaFhHSE9iZmh5eXhqblBXSlI4VndDY3lnQjY0QkxMZ1ltcEdVVTBMTXBtczQ2TnMzTVlES1NncXBUZ2JEb0NabUhZUWpsQdIBgAFBVV95cUxOR2ZYakpMNTFrRW9DVlMtNXlIZkJKVndXa0JEN3VwTnFoMEZKSDBTbXp3UDR6b3ZGMF9NMGVEX1MwdldWLUh3OXU0dkVkOGdJa1VpSmdHdV9DSW1EUkc5RU9sX2cxQnBWUUg1a3RvQ014RENnTDBaSEJxVGQ3YjRVWA?oc=5",
+        "headline": "금융사 32곳 중 9곳 소비자보호 '미흡' … '양호'는 4곳 불과",
+        "summary": "",
+        "source": "뉴데일리 경제",
+        "published": "12/15 15:13",
+        "published_ts": 1797315223.0,
+        "tag": "삼성카드",
+        "first_seen": 1797557445.2361615
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9FTHc5YUNtendtTklkSnRSdGJyd0N5R1J2V1AzaFN1MUd0TWJCOElINl9MQlJGLTk0Q0VMR1k5ZC04SXNUd1RmQ0dtekd2dG9wQlZRaG4zTmlOY2d0R182bER1UUlQZw?oc=5",
         "headline": "삼성자산운용, KODEX 주주환원고배당주 ETF에 삼성전자 편입",
         "summary": "",
@@ -2400,16 +2410,6 @@
         "published_ts": 1797308743.0,
         "tag": "삼성카드",
         "first_seen": 1797331528.7402534
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNT3d6RXpjSnZBWjZlY3FYTGg0VUY2eDZzVTJRUVJLMU40dkctZnNOSm5CN0JqMlpBaHpTX214S0RhNzN0dE1OLUhFZHE4Q0dZRHJIS1FrR2dyUzZVMm5fOWprR3I0RmNZeFBkNmZORllsVnJiWVpLZTNtdUtLSGk0V0RTcHF1Yk1D0gGcAUFVX3lxTE52WmFLVFV0UDV5b2doZUVfUGlCRy1vd1ZBZlZrMldIbGZoTkdwS2NKQ0FnbmNnWlRVRlN3WnFBLURCWXExQkhNRzBVd1JNdk5ORFBiMWhHcVhBSnhQdmNlUGh4Ty1yNjZTcklXT0hfRmJHdlcwdkhlZFROQlBtWE1vN290bnB6TmJadEI4ci15RUltemM1V3JEX3RXLQ?oc=5",
-        "headline": "신한지주 인수 기대 크지만… 롯데손보 신종자본증권, 이자 지급은 ‘난망’",
-        "summary": "",
-        "source": "Chosunbiz",
-        "published": "12/15 13:17",
-        "published_ts": 1797308220.0,
-        "tag": "신한지주",
-        "first_seen": 1797322530.66191
       }
     ],
     "ktb_supply": [
@@ -2815,7 +2815,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-18 10:16:18",
+  "updated_at": "2026-12-18 10:31:13",
   "yields": [
     {
       "label": "3년",
