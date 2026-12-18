@@ -1610,6 +1610,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOM2NLcEJFek1NX0p3T1RqbXNvRGNiWkZYcTNtTTJJYzdwaDBQUHkzVEhnNUdySmJpNVRPblFPWnJ2VzNqN0dhVGdGLWJ4QnhQZWkwNVlfSHFNY1AxSHpuZDJ5bTVsY2ZoYzBfeGVwS3A2YWJhQkRTMGNiR3QtQ2ZDVg?oc=5",
+        "headline": "The Bond Market Outlook For 2027, According To Experts",
+        "summary": "",
+        "source": "Forbes",
+        "published": "12/18 21:00",
+        "published_ts": 1797595200.0,
+        "tag": "Global",
+        "first_seen": 1797596154.7876031
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQaXFvRjFuNjgwMXRZZThvNVZlOUJFNGxtQ2VHUFpKcVhmN1djQWtfWnp6SUk2ZGtOdVdmbkZNaWROUi1PbUdKejlTN19VVjBvRHp3OEU0TmVFd0ZnTGMyc0tKN0VSakRfUE5zTnBLVWNYVTVaTG5JenVOUUxYbkxrQW9iV2FDdVBhVlAzQndtOUNtQQ?oc=5",
         "headline": "Sterling Infrastructure: Buy This Heavy Sell-Off",
         "summary": "",
@@ -1618,6 +1628,16 @@
         "published_ts": 1797593514.0,
         "tag": "Global",
         "first_seen": 1797594326.606735
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaXJ3cjg1emVYb1BMUXhjZVphbm5jRW1UMFJqbHROR0VSTVcwMW1BM0loWnY0SDJiUWFwTnFwRElwblRxUXBNRmxQTFI1NFZUQ0hEQl9XZjRXTGZ6UC1oczJ1dV9tZkFkV281RFd2QzNpN3EyakdIZEdQUk1abzFmYzhFcDZ3RkMtekcwRjFQdEJjSDZr?oc=5",
+        "headline": "Fed Chairman Warsh’s Strategy of Saying Less",
+        "summary": "",
+        "source": "WSJ",
+        "published": "12/18 19:49",
+        "published_ts": 1797590970.0,
+        "tag": "Fed",
+        "first_seen": 1797596154.7876031
       },
       {
         "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9TSkRkWUczOWNkUzhBbjcxRGs1VFhPY0dsTHlwOVhtMmYwVE5xWG5fODRrbUNSQWZsVDNIOGp6YktLVFNPVmloeGVwTTNYQWtNdmlnZ2VPMWRlem9oNElSdjdWVU9SYUZma1VZSk1WU1VhcXViR2c?oc=5",
@@ -1988,26 +2008,6 @@
         "published_ts": 1797569259.0,
         "tag": "JGB",
         "first_seen": 1797570933.285171
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9tLUowbHRiWmgxN1BHMlNsUm5qVmxiODlSaUx6VHZUYV9JOWstdUdiTllkTmtyaW9IaTdlMHpyaUFJc29QRnExZnVZX1M5aFdIUnJrZUxqaTc0UQ?oc=5",
-        "headline": "BOJ 추가 긴축 신호에 엔화 강세·장기금리 2.7% 턱밑",
-        "summary": "",
-        "source": "파이낸셜뉴스",
-        "published": "12/18 13:47",
-        "published_ts": 1797569259.0,
-        "tag": "JGB",
-        "first_seen": 1797570070.5791001
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZ2UyQmhvMjhZZXRZSmhtMWlOdUtsS1lBY2kwTmFQSDJwSUoyUGxaTlF2dnZuMml3QlljZXlIR2h4R0xoNEZuYjJrS3pCZHNiVWp6WlpnRUtjZHZjaXFuY2s5ZmNsdENOelBrZmhreXpJUkRPdTIwakk0RWZjTUtZT3pxM3NGYklmQWZtb2ZDY0tyOUN1Z1NiSFNmMkpTaFd6TnpCWlQwTkNPZVE?oc=5",
-        "headline": "Nutanix: The Selloff Is Irrational (Rating Upgrade)",
-        "summary": "",
-        "source": "Seeking Alpha",
-        "published": "12/18 13:44",
-        "published_ts": 1797569051.0,
-        "tag": "Global",
-        "first_seen": 1797570070.5791001
       }
     ],
     "watchlist": [
@@ -2815,7 +2815,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-18 21:01:16",
+  "updated_at": "2026-12-18 21:16:19",
   "yields": [
     {
       "label": "3년",
