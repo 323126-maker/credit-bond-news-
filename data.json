@@ -2,6 +2,16 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9wQ3RXYUw5R2NJUVBJTU9sZFBJUkx4eERHN2hwdktSMXBHTENzOWxEcHhwT19EVkJKc2w5TkRHaVFCTzlpOS1Qa3Z3UHk1WXBNbHMyaVpVUkYtRElmcW1sVHgyQW5PQUZ6ZzRhdXo5X29zdw?oc=5",
+        "headline": "[뉴욕채권] 증시 사흘째 상승에 베어 플랫…변동은 제한적",
+        "summary": "",
+        "source": "KB Think",
+        "published": "12/19 06:05",
+        "published_ts": 1797627927.0,
+        "tag": null,
+        "first_seen": 1797629441.2108905
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5WQ3g2V19iVk05VDh0VVp3NmFkVDZqaFNjSTdTWmlzaU44YlF1MFZnRjZWd00wY1RNbTRHZk05WkQ3cDB0OV91TWc5bWpXN1haMXdPSGFnbTl6MjN3TjdRYTJ1VTBHYVdqVmc?oc=5",
         "headline": "[위기해부] 한국 농기계산업의 대부 대동 법정관리 신청 충격...원인은?",
         "summary": "",
@@ -390,16 +400,6 @@
         "published_ts": 1797555388.0,
         "tag": null,
         "first_seen": 1797556555.679865
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9OSFVaS21LZ3BfWGgwbG85MWVPdzZnZnpzWUtYV0ZwWVhGdEY0THlYWUE3YUtYQ1p3YW9hQjR4STg3VnpqOWl3YW5jTlZOenlPUWI2dTdmV08yVkNiSWppeDJMQ3hUSi1CQkNUNg?oc=5",
-        "headline": "어피닛, 인도 첫 상장 채권 발행 ··· 제도권 금융사로서 현지 신뢰 입증",
-        "summary": "",
-        "source": "데이터넷",
-        "published": "12/18 09:45",
-        "published_ts": 1797554728.0,
-        "tag": null,
-        "first_seen": 1797555644.151984
       }
     ],
     "perpetual": [
@@ -2815,7 +2815,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-19 06:15:58",
+  "updated_at": "2026-12-19 06:31:05",
   "yields": [
     {
       "label": "3년",
