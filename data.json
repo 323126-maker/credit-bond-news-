@@ -1208,6 +1208,16 @@
     ],
     "politics": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5DVWkxYl84R1NsUnM0a3ZaNEJPZENxYkc0cDk2TEJWMHk5TmtEZTh2ZFVzZDYzdW9ia0hSTDNJaEVjU256WDZHVmxCV2xZaUhJMDdiS2l6Z1A3OUkyU0JiY2JvWQ?oc=5",
+        "headline": "이재명 대통령, 한미 정상회담에 “한반도 긴장 완화·평화 정착 방안 모색하겠다”",
+        "summary": "",
+        "source": "시사뉴스",
+        "published": "12/18 20:48",
+        "published_ts": 1797594504.0,
+        "tag": null,
+        "first_seen": 1797595250.3383002
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1QZUZpby14TDc3b1lXUUFKbk1Qb1Jvck1KbTlxYVZ6TVhUMDAzdGRXRDM0UHZ5OFRkWDBJcGJuYXF2cXR5cTJRM2NobFNXQW45UXQtRFNLNHpQYS1JRkpj?oc=5",
         "headline": "신동욱, 이재명 대통령 해외 순방 비판…법무부에 출국금지 공개 요구",
         "summary": "",
@@ -1596,16 +1606,6 @@
         "published_ts": 1796801460.0,
         "tag": null,
         "first_seen": 1796804127.008214
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1va3FacDFiM2pFNnJPa3NvZ200Rl9KZmg0a1A4eDBUaDU2VHNSSTVWSkVOX09iN3h1eXpxZVZ3c0RLdWdneDZ0RGF1NGpxUW5aN1hYUXhGVXJFUFXSAWBBVV95cUxNVi1KZTlvUHpTNUw5emRrSmJLaThwVGtLdDZObDByNUlycUNobkNUMm5IYkYwMVpsU2ZRalE5a2V5OXN2ekxWMS1BNFEyeG5XNGJZbXdlWWxsaWdSM0kzbmo?oc=5",
-        "headline": "김민석 \"반도체 초과세수·재정여력, 청년 일자리와 연결 고민\"",
-        "summary": "",
-        "source": "연합뉴스",
-        "published": "12/09 11:13",
-        "published_ts": 1796782424.0,
-        "tag": null,
-        "first_seen": 1796783445.2544544
       }
     ],
     "global_bond": [
@@ -2815,7 +2815,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-18 20:45:52",
+  "updated_at": "2026-12-18 21:01:16",
   "yields": [
     {
       "label": "3년",
