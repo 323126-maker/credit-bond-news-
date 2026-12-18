@@ -806,6 +806,16 @@
     ],
     "policy": [
       {
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE00ank3allTNWFEMTBIY1BxaXhNZm82Rm51NGh3bGtfX0tRZVE3WHJMSXR3MUxJcm1QLVpxbWRDUmZlMThKRmRwTTVYRElPUW10UURTYzVxa0ZaRmdlOF9XMFFkX3RmZW81SFNQdTI4YUtQbFZzQkHSAWZBVV95cUxNRS12Rm1oMmVFWmY1bGhIdG5PNVRINzJwcGZib2VpSlp4ckp6RGdQOER0LUJWaEFxSmtmZzFlYzFtdmZ2MWZXTjBFb1B1Nm4xNC1zR0g5aTB1V3RZVXlPYUxkcVlRWWc?oc=5",
+        "headline": "[사설]일반정부 부채 156조 급증… 습관성 추경 등이 키운 방만 재정",
+        "summary": "",
+        "source": "동아일보",
+        "published": "12/18 23:30",
+        "published_ts": 1797604200.0,
+        "tag": null,
+        "first_seen": 1797605135.3835313
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9tcW13V2tJZVVzNEFnV2h0TXNSTnlUTUkyZW1rejJQRzR4NWNidVd5UFNxUHYtRnZGMEZEbFdzSlR2QkxBb19KYmFTV1ZEVEtSbHBsQzgzM3ZYZDNDM2dYbWxqSUh4MHhKN3p6OGhqZm_SAXRBVV95cUxNWHdxb3ZvaEpKM29fSjNxSGw4NVV5ckljNkRGMDFiUG1QT0VfVDlPTFRtOEFJWjNueTdwTFVtTDIyUmxqVE5QRDFBb1RhRDJUVEg0VmhLZWE0Ml9SZ0phQ0loVXN5TWxESVU1eXBOQ0VjcElvMg?oc=5",
         "headline": "[김대준의 증시산책] 기준금리 '인상' vs 시장금리 '인하'…엇갈린 상황서 살아남을 업종은",
         "summary": "",
@@ -1194,16 +1204,6 @@
         "published_ts": 1797314028.0,
         "tag": null,
         "first_seen": 1797315328.0074253
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9NQllTY20zRUxpMFVpSjZPYUpHNjNEMkRvT2ZJNDRhcTNWS3dPcVJUNUttb1lXcXp5VVJPanVWYXNGaG9WTW5XZWVqR29MUlFsMUVBR0FJaWpEeTRjM2RPWTcxd3FhMFpS?oc=5",
-        "headline": "한은 물가 2% 웃돈다는데…국고채 장단기 금리는 역전",
-        "summary": "",
-        "source": "자본시장뉴스",
-        "published": "12/15 14:48",
-        "published_ts": 1797313686.0,
-        "tag": null,
-        "first_seen": 1797314446.5144522
       }
     ],
     "politics": [
@@ -2424,6 +2424,16 @@
         "first_seen": 1797582656.303345
       },
       {
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBYN3FfMDZrRzFMdGVBZm1PN1JQd1p6SFoxcVZMS3hubW5rVWF2NnFhaWVnZ2EwM0d4TXJfNHFEeW1VZkpWcld5UFhIX3Juc3BEODdwWTZvcERfSVczYUZ2c2dOcGQtODJGZENQUGc3bjRlZFBnS0JYX1l5QQ?oc=5",
+        "headline": "2023년 2월 국고채 모집 방식 비경쟁인수 발행여부 및 발행계획",
+        "summary": "",
+        "source": "서울Pn",
+        "published": "12/18 16:50",
+        "published_ts": 1797580210.0,
+        "tag": "발행계획",
+        "first_seen": 1797605135.3835313
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1SeDhsRFVNYy14R0lXaEU1TVJaQ1AxSEJ2N2VjMm9DZWotZl80WXFLRnpBQWgyV0ctbEI1TGNJVFdDb1lBczkzUGRMa0VtWExkaWJhZVdBMkpEbjdVNkZzQUxubFhjS1dQUC0wcnBNQ0g1M1B6M2k4ZThYZw?oc=5",
         "headline": "2023년 3월 국고채 발행계획 및 2023년 2월 발행실적",
         "summary": "",
@@ -2802,20 +2812,10 @@
         "published_ts": 1797027721.0,
         "tag": "발행계획",
         "first_seen": 1797028236.435469
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1mR2dYdkM2SnlIWW16amZ2ejNUVVN3cGtNWkVFUl94VkhyRjJZakwtNE1hZU1DLWpybGlkUjRPMFdiTWVwQi02T1pkYWJTREN4TXFMNmJkRTdfazRWcFhQcWxqS3M2UzVxb1JXMkNTbGc2aXp60gF0QVVfeXFMTWZHZ1h2QzZKeUhZbXpqZnZ6M1RVU3dwa01aRUVSX3hWSHJGMllqTC00TWFlTUMtanJsaWRSNE8wV2JNZXBCLTZPWmRhYlNEQ3hNcUw2YmRFN19rNFZwWFBxbGpLczZTNXFvUlcyQ1NsZzZpeno?oc=5",
-        "headline": "퇴직연금 금리 담합 의혹에 대형 증권사 6곳 제재 촉각",
-        "summary": "",
-        "source": "팩트인뉴스",
-        "published": "12/11 16:23",
-        "published_ts": 1796973800.0,
-        "tag": "입찰",
-        "first_seen": 1797100247.9035926
       }
     ]
   },
-  "updated_at": "2026-12-18 23:43:10",
+  "updated_at": "2026-12-18 23:46:03",
   "yields": [
     {
       "label": "3년",
