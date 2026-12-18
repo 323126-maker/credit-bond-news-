@@ -1610,6 +1610,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZktWbTdQM1ZJaWlwOHZpU3dXWjlnOGMtc1VHRWtzbG5lXzRXUU1NcVhURzlxeEowRTFIWm1tY1d0SGdKSm9JVDIxWHZBdC1XbU1HRmNpb2x3Ungwb3B6MHdFUWc4ejFRdXVYaHZrRTliTTQ2ODFTQjdHY1M2cFNDd3U2N2E?oc=5",
+        "headline": "Kevin Warsh’s battle against inflation spells ‘tough love’ for Wall Street",
+        "summary": "",
+        "source": "Financial Times",
+        "published": "12/19 05:44",
+        "published_ts": 1797626692.0,
+        "tag": "Fed",
+        "first_seen": 1797627653.8625357
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNcFV0eGtTN3Y5T3VndjhQbW1rQkxXSG5qSzJjYi13R2hUNEdOZUpMMENhM2RKZ0JPS1FlTFpBWWJycXFxdEhXZ0ZjVjlCdlJmMHpGaW1JVzFGdjVlbms3R2VCa3lZX3RRbUdaNTZvVUZMaU4taDdwel9ieXQ4M0czRVNuUnd0VzVpR2hTaUF5ZlFWMWQyWlEyMDdDY1BMV1VLSlV4cXZwVGlFWGF4U0VCN1h3YTR0SHhud08tQmpOUjhSQUtEbHdYVWZtN2RpbUF2RkY1R2FhUDR4NXduTHZBS3RnWThiQkVtS1E1VmVvODExYW5la2dWMGo4ajJRU2tXZkZiUzVFT2FWVGtEdVREUmhSTVVHbVVoODdV0gGgAkFVX3lxTE1VVEpBUEgtN1Q3T1pUem96d3lxbExoNHR1ZmxESlByTEV6RlktaDNnQkljODQtWkZSNk96SmFvTkRiLURuTG1DOU9aR0JrdEtERjZnUVZvQlBmN3R6TE9UQ0w5QkkzMnVlSlRFbXBIZVh2TWhTU0I0SDM2OVktU0pfLTBUM28xLVdvcTk4em14Z3dpZ2REeEYtTFdtWVAxOUlKdkJka19VWlg1Y2t1VnpzSlpTUGRTV3BvSzNUYlhNTWdiUjV5OXlHamZCRXM4ZmhfdVh4WENUZHYtWElxUDBBandRTWRuYXR2eExZU3BXQ2ljSDNnQU9IY1ZkYno0Q1owUmY3MW5XcUM5dUJzUXNERzNOejdwX2dNNXVDU3N6cg?oc=5",
         "headline": "US 10-year yields are 5.08% vs Japan's 2.81%. The rate gap behind the weak Yen, and what happens to your i",
         "summary": "",
@@ -1998,16 +2008,6 @@
         "published_ts": 1797583847.0,
         "tag": "Global",
         "first_seen": 1797584452.117939
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQU9BLWg5akctcnM2SmwwVURGTkZpWGNVZkJWOUVPZ2JxSmtGY0tyOGVvNFc5WDRKS2hvR0U1T3V5WHh6aElFUzJ0NGJZVDRhNHd5X2dMQUZoT2p0YmZzRU1Za3Y4NmNfdkZDUGFsV2hMSXE2Y212SmxQaU50OXZiTnpGM1FmT0cxT2RWeHJnM0VzdVJBOUIwcVJPMlFwOWJzQWJSQUxLaTZia3o5eVVta0ttZFJHNk5kNEd0blAxcjU?oc=5",
-        "headline": "Japan yields retreat from highs, yen pares gains on BOJ's measured tone",
-        "summary": "",
-        "source": "Reuters",
-        "published": "12/18 17:46",
-        "published_ts": 1797583561.0,
-        "tag": "JGB",
-        "first_seen": 1797598852.7322538
       }
     ],
     "watchlist": [
@@ -2815,7 +2815,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-19 05:46:01",
+  "updated_at": "2026-12-19 06:01:20",
   "yields": [
     {
       "label": "3년",
