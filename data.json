@@ -926,6 +926,16 @@
         "first_seen": 1797559021.7396183
       },
       {
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBIZ1J1R1hGdVVyM3ZLd3FoNGlWM0xwTERGSUJRMzZjend1YVFPNzlEVV9ocmxDVXE0bDE5Tm5tbXkwUm9qcnFHTVJjdl84c0pMZFhkNg?oc=5",
+        "headline": "작년 일반정부 부채 1400조 넘어…GDP 대비 부채 비율도 역대 최고",
+        "summary": "",
+        "source": "매일경제",
+        "published": "12/18 10:29",
+        "published_ts": 1797557394.0,
+        "tag": null,
+        "first_seen": 1797632134.4319468
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5RUGJYazZJMVFHekJqV09HdU9BcC1kZEo2d1p6eFZTSDIzOUtlbGp3ekdxXy1XeVJFQkpIaFZqTXQ1YzZSdmtvNUZsbFdDRUdFVGRkT2xGdDkxek1r?oc=5",
         "headline": "정부·공기업 빚 1900조 돌파…GDP 대비 71% '역대 최고'",
         "summary": "",
@@ -1194,16 +1204,6 @@
         "published_ts": 1797319916.0,
         "tag": null,
         "first_seen": 1797320731.9007165
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBCRFd0dnJ2QUdCc0hKUVVEUklMZ0dYcFN4MXk5aldvV1plY1JsRzl1ellPa211anQ5WW01LWxsZVFrbGhIRHVHVTNsaXNqWjVkUnZ4UW9KZU9MT19ULUlWcw?oc=5",
-        "headline": "‘예고된 악재는 악재 아냐’…금리 보다 ‘AI’",
-        "summary": "",
-        "source": "메트로신문",
-        "published": "12/15 16:21",
-        "published_ts": 1797319304.0,
-        "tag": null,
-        "first_seen": 1797375649.2211032
       }
     ],
     "politics": [
@@ -2142,6 +2142,16 @@
         "first_seen": 1797551136.570649
       },
       {
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1pcmZmTjFMYkhrR3V3MG11Mjk4a1poNnU2dVZzeXlLdlNSODB5NjZXdUlnZWNBOFd2eWZRSGFST1dEbWRJOXNiRWsxenZTYjBTTGR1V2o5LTUwMF9QcV9QOVFkeHhYTnBI0gFsQVVfeXFMTU9iUS1kYlJ4YnVhS3dtbGVKTW5GejA4dWtMRkRLeUNwOW9nYVl0cHZHTVBlWnpWV2NhN1NKNUd6aGN5a04tY0dZYVRJQjFuQ2h4aVYycEgyTktvMXh3NUt4bm52UDRNTUFXN1lC?oc=5",
+        "headline": "우리은행 보안, 뚫리기까지…",
+        "summary": "",
+        "source": "중소기업투데이",
+        "published": "12/17 22:45",
+        "published_ts": 1797515157.0,
+        "tag": "우리지주",
+        "first_seen": 1797632134.4319468
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE50X0VZbmpHN1JhUEl2UjREUHF4SUlzaktFUUNvWFN0VGxaZlNSTmY3VkJvWlJ6QTlNT0RqeGpuY1dFamFJSUxDS0M0cXB6dHZVV0xpZg?oc=5",
         "headline": "신용의 배신 우량고객이 이자 더 내",
         "summary": "",
@@ -2400,16 +2410,6 @@
         "published_ts": 1797346803.0,
         "tag": "현대카드",
         "first_seen": 1797347743.0231478
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1qZFp2Ujc0cmVPaGdwSXl4QldoMGE2N0ZFSTJRSmtSMnlZMFp6SjlzUTBjQ2Y5UjVkUUEyay1GdlgtNXROQ2lfSGhHVzJ1d3dvb2lWOThOQWtrMHRtNTBOanc5X0gwckUyOXJ3?oc=5",
-        "headline": "한화에어로 국산 엔진, KAI 인수 땐 해외 판로 좁아질 우려",
-        "summary": "",
-        "source": "한국신용신문",
-        "published": "12/15 22:15",
-        "published_ts": 1797340508.0,
-        "tag": "한국항공우주",
-        "first_seen": 1797493528.5431578
       }
     ],
     "ktb_supply": [
@@ -2815,7 +2815,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-19 07:01:16",
+  "updated_at": "2026-12-19 07:15:55",
   "yields": [
     {
       "label": "3년",
