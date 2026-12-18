@@ -2,6 +2,16 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9RMDU2b2p1MFhWM1hlUXNLOXBCY29nLVFqemZjLUlFT0dSOVVPSV9wblNoYXpkNmNsMW1kQUFiYnA2QVBiMlQxR3k3aWFyYTkwWHZKZzR4Y2RsSWc1TmpuYmVmMmdUNkFTUlRNOW1wN1FoQQ?oc=5",
+        "headline": "국채선물, 美 증시 랠리에 하락…10년물 19틱↓",
+        "summary": "",
+        "source": "KB Think",
+        "published": "12/19 06:18",
+        "published_ts": 1797628680.0,
+        "tag": null,
+        "first_seen": 1797634852.6762471
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9wQ3RXYUw5R2NJUVBJTU9sZFBJUkx4eERHN2hwdktSMXBHTENzOWxEcHhwT19EVkJKc2w5TkRHaVFCTzlpOS1Qa3Z3UHk1WXBNbHMyaVpVUkYtRElmcW1sVHgyQW5PQUZ6ZzRhdXo5X29zdw?oc=5",
         "headline": "[뉴욕채권] 증시 사흘째 상승에 베어 플랫…변동은 제한적",
         "summary": "",
@@ -390,16 +400,6 @@
         "published_ts": 1797555480.0,
         "tag": null,
         "first_seen": 1797557445.2361615
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE95NkF4MGJicDJXWURMX1drRVF6UUppejAyZlE1bUxKQjhmSFJnc2tLelhLQTVEdkFjci14TEVobU91a3ViaUVacG1HSndzUE1MVWJTYTZpNEhoVUo1Sk1mbUdvSjk3UzRiVU5ON0oweGg?oc=5",
-        "headline": "[한은 지방이전] 초유의 파업 가능성에 채권시장 '긴장'",
-        "summary": "",
-        "source": "연합인포맥스",
-        "published": "12/18 09:56",
-        "published_ts": 1797555388.0,
-        "tag": null,
-        "first_seen": 1797556555.679865
       }
     ],
     "perpetual": [
@@ -2815,7 +2815,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-19 07:54:40",
+  "updated_at": "2026-12-19 08:01:21",
   "yields": [
     {
       "label": "3년",
