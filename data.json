@@ -404,6 +404,16 @@
     ],
     "perpetual": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDSmQyaU04YW5udkJZM0xLWk9TUUU3NmtCa0hmWE0zOE9xNllHMU5MV2dWdVRCak0wUVNET1hXdXlIMkdLMnB2NnZvckNuYlpxTTc3WFBRb2p3eDh5WC1hTmFTX2s0dXpO?oc=5",
+        "headline": "ABL생명, 후순위채 1000억 발행 완료…기관이 전액 인수",
+        "summary": "",
+        "source": "보험매일",
+        "published": "12/19 16:08",
+        "published_ts": 1797664130.0,
+        "tag": null,
+        "first_seen": 1797665382.4771266
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1kZ3NmWDVsRzN0cExfbnhnb3dSTVpaS0JNSk1sN3BOT3lpY0dkd3Etc1dGdmxQNURSanNzeFVzT0NHVUZrUE1XaW5OSEE5TV8tZ08xcGpIQ05aRUFldkJ5dExMT01zMjk4SDFpTHd6QWlNU3M?oc=5",
         "headline": "CF 뱅크셰어스, 폐쇄된 유나이티드 피델리티 은행 후순위채 500만 달러 손상차손 예상",
         "summary": "",
@@ -792,16 +802,6 @@
         "published_ts": 1797378248.0,
         "tag": null,
         "first_seen": 1797462930.913843
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9VY29ZV3ZWLXlUN2V1OVVfR0dvc3ppN3NUQUJmN1p2NDNIMzlPVUNpQ1lhTU9JRzBPNEFJNEtqUlBOWm9ub1JWbnU2Z0NwVG04UW9rRENTdGJQempxOTFkVTNwaFFNR3FP?oc=5",
-        "headline": "흥국화재 자본확충에 흥국생명 등판…부담은",
-        "summary": "",
-        "source": "보험매일",
-        "published": "12/16 07:39",
-        "published_ts": 1797374352.0,
-        "tag": null,
-        "first_seen": 1797375649.2211032
       }
     ],
     "policy": [
@@ -2815,7 +2815,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-19 16:15:53",
+  "updated_at": "2026-12-19 16:30:06",
   "yields": [
     {
       "label": "3년",
