@@ -1610,6 +1610,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBfbnhEZ2xsbUhTdTdtRHc1bjVYMlBNWHpQajFoV3ZJLTZab1JQQ2xUYjNBUUhvTzd6OGJZS05jY2hBMWo0U0EyTURfcEJVNUtOdklDVjR2MmREa0pKbnlCY1ItQ3daUQ?oc=5",
+        "headline": "일본은행 기준금리 1.50%로 인상… 31년 만의 최고치, 엔화는 161엔대",
+        "summary": "",
+        "source": "이로운넷",
+        "published": "12/19 13:17",
+        "published_ts": 1797653820.0,
+        "tag": "JGB",
+        "first_seen": 1797654644.2603545
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZnJyeDJFZU9Kamt2cThLZ1dPbmVRTUlRbVVTaG54OHBhOUdYQWVHbGNlVTJScUxpYVZvWGxYZFZjQ2RyaUdyZUxjajdMUmNBdkR5RVJ5cWw4YW9zZS15aUVyQ013ODVKR1JuTlg1VW9KWkJTaTFJWTJvQlROSlJVaVNJSUM3VWJC?oc=5",
         "headline": "일본은행은 인플레이션과 경제 성장의 균형을 맞추기 위해 금리를 인상합니다.",
         "summary": "",
@@ -1997,16 +2007,6 @@
         "published": "12/18 19:05",
         "published_ts": 1797588300.0,
         "tag": "Fed",
-        "first_seen": 1797588933.95997
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSV9QMDg2d0lmSWxONVpvYXFLMFZGVFhmQllfX1UwNkxlNEJJWk5TeXBSLXBIdG9lMHBMUjBXZFZyWUlZTG54aDJVRW5fcTVxOEpweXRxQ0dhSG41LVFaeF9xcDFmMjhCUll1U0RiY2FSaTFwRVNxdEFRXzF3UGZDc1VtMkZzMGEtUVRsWFBXUF9DWFBRTE5mdGM0RWV3dHFJQ0E?oc=5",
-        "headline": "Credo: Why I'm Turning Aggressively Bullish After The Selloff (NASDAQ:CRDO)",
-        "summary": "",
-        "source": "Seeking Alpha",
-        "published": "12/18 19:02",
-        "published_ts": 1797588129.0,
-        "tag": "Global",
         "first_seen": 1797588933.95997
       }
     ],
@@ -2815,7 +2815,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-19 13:15:58",
+  "updated_at": "2026-12-19 13:31:12",
   "yields": [
     {
       "label": "3년",
