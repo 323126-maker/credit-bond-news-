@@ -1600,6 +1600,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMTFlUU5oM2Z6YW5Mc1lnZTdzczNjSWRqRkwxckRFTW5LOUktbkZBNFVaakpuQ1M5LVRrVUhWektVc2d6VXJKRXdkaFp6TmU1djFTZFlXS2pfeXZmbmlFclg2Qy1ZaFlCME5rM0xUZVlRc09xYzdHaExOQjR3SGNTcWs1eUc1S2pPYzdrb3psX09HYjlJaXpRUEowN01mSi14NUd1Y3YxZ1lCbm5oeFHSAbIBQVVfeXFMTXhORXVuc2pweUNoVlBheGVrR2JwZGpzZGhBeV9yVUxIVm1NejZfNmN0RGVmakItMTY1MjVaQlRwYmVyTTV3VDlKQmkzeC1wcjZCMEJKTU83MGxpWmFqeHZQRll6ODhfaEVKVW5ncklNVml2R01fV0JQTU5RMEg2TmF5NDZoX3pnQUFFalJmRU9Sb2xNcmU0blFUTWlQV2xPR2lLN1l6UGZWaVdNaWtWZXVSUQ?oc=5",
+        "headline": "Fixed income fundamentals: Yield, duration and credit explained",
+        "summary": "",
+        "source": "Kuwait Times",
+        "published": "12/20 02:55",
+        "published_ts": 1797702934.0,
+        "tag": "Global",
+        "first_seen": 1797704130.9307957
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNSnMxVS14M1ludGpmcVowT3lWVHZVRHk2X2tXanpvTndFOVlDSmNMSzZUYmFxYmpWQXJHTzlramlfU2hicWdsb05jT0pybUpzVHVlRXNVUU5SWUQ4ZkpkakI1UVZFXzNVaW5ySTgxcG1lNG1UWU5MbHBtYjNQNmtGT29NcW9ZdEY0R05DeXpOdncxa3pWQ1l2VFlLVUR3NVVKNkRJZmpubVgzZU8zY1A0bExqeElmRnUxc1VwdmdBOXdDenlueWFBV0diMzN1SzhvdzNPYklrUmxDM0xyUzJ6RUFiS19oMnlHelNVdDBpRzlGd3NzZ29za0NWRUxxbDR6b3hGcDVCSzVYVnZnWE82cDVrbVV5dlFmU2xSVTU5Zw?oc=5",
         "headline": "Investment-Grade Corporate Bond Funds Sit Between Treasuries and Junk. Here's What $400,000 in Them Pays Each Month, and the Risk That Comes With It",
         "summary": "",
@@ -1986,16 +1996,6 @@
         "source": "Securities.io",
         "published": "12/18 23:07",
         "published_ts": 1797602825.0,
-        "tag": "Global",
-        "first_seen": 1797603336.3142512
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNLTJPYmxaOWdDSy11RHA3YzczakNTTlJEelRIczNocGJEa0dRVjM1Y1NUMm51ZUdTckc5SzlZZHhEOFA0SlZGU0F0cGswbjJRbW5hZGlUT25veW1ub1UxeEhodGotWGhEYXFFdk1Yc21RSzZiNEtyVlpFaXdJd3RiY0x1dl9BS001cVoxcA?oc=5",
-        "headline": "PGIM Income Builder Fund Q3 2026 Commentary (PDCZX)",
-        "summary": "",
-        "source": "Seeking Alpha",
-        "published": "12/18 22:59",
-        "published_ts": 1797602340.0,
         "tag": "Global",
         "first_seen": 1797603336.3142512
       }
@@ -2805,7 +2805,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-20 03:01:12",
+  "updated_at": "2026-12-20 03:15:55",
   "yields": [
     {
       "label": "3년",
