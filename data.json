@@ -806,6 +806,16 @@
     ],
     "policy": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0yZ1dqTGhFb0tLTG52OHZlU2RoZjFhMGR0MjRDTGc2aEhjVDIwVjRHa1dRM3JLdEQ5S2Q2cW44WVdVaUhmVG51MlJvMFVXRzNiTnhkWV9PekFuV2ZkVm5hTjVXZmhwSE3SAWpBVV95cUxQNk5xcW11QjhCSkhZaWRqMVZvdC1fODl2WUE1Q3kyMF9JbnpJNDJYcGlMNEV2T3BQTEpZSUx3dDZUQ2RvdkhZa29fTU81MHRGczcxN1FwTUdfOGtvZk9vNzNORkRuUzRaT0xn?oc=5",
+        "headline": "정부 부채 156조 급증…",
+        "summary": "",
+        "source": "새한일보",
+        "published": "12/19 08:53",
+        "published_ts": 1797638012.0,
+        "tag": null,
+        "first_seen": 1797648334.2041025
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE16Nk83MEN5OTd4eXJIQXVlNTJsa05YSTFVdDZQel9WZVhnRzd4STJRSlZybFhBYTl1OHVKWXJzMGlhS2plSTMya0VBLVpfMkk1SnJkc0hzRlZGWDFocGVwaNIBeEFVX3lxTFBIbndSWExyQWY1VzVkeFFfV2Y5UzdGUXo0RTRqLV9xSkFuTkhQUjUyaHFZbEtYNXpZcWlnQVZwQ2xWM3VtZklLVE1HY1ZBU2hMdWhVZnhrS25QenFERXh3em5hNTFuMWt2VXdhQWUtbE0tZHV1WnktYQ?oc=5",
         "headline": "\"증시 변동성 피하자\"…채권 36조·외화로 대이동[피난처 찾은 개미들①]",
         "summary": "",
@@ -1194,16 +1204,6 @@
         "published_ts": 1797374262.0,
         "tag": null,
         "first_seen": 1797374727.7271032
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA1VERRTmtXaVg1SU0tTFdHYmR2Uk56Q0RUN0w2T1FJWDNCZ0ZKSWdtVjdUT3BoME84TGhRYVZIUUVNQzJVYlIyZE8tVVhlUGs?oc=5",
-        "headline": "한은 ‘물가 복합충격’ 경계… 기준금리 3.75%까지 열어둔다",
-        "summary": "",
-        "source": "이뉴스코리아",
-        "published": "12/16 07:06",
-        "published_ts": 1797372360.0,
-        "tag": null,
-        "first_seen": 1797372803.7559426
       }
     ],
     "politics": [
@@ -2815,7 +2815,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-19 11:31:05",
+  "updated_at": "2026-12-19 11:45:59",
   "yields": [
     {
       "label": "3년",
