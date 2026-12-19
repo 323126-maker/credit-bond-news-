@@ -122,6 +122,16 @@
         "first_seen": 1797602449.0308437
       },
       {
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMFFuZWt3RUtpTmJvTXdiNGNodDZGdWktd0JnUHdyR1NES2lLei1XaWRqQ2Q2Nm5ubDhCZ1BlRGZ0NUVJdEdJck9QUERueVRDR05Sd2I0Uk1PeW53U2gxUGpiTEtObFFoaEFScDdWaVh2dktyMXNjRWRVM1lvQlBJZnY5SWR5SThZOFBPZVQyXzJvMzhZTTU3YmpzS0NOX2ZpckZxdlVLZ2RmTGE3WjYwYVZUWk9ha2tKdFhJ?oc=5",
+        "headline": "BOJ·ECB 금리 인상에 금리차 확대…EUR/JPY 14개월 저점 근접 급락",
+        "summary": "",
+        "source": "VT Markets",
+        "published": "12/18 20:53",
+        "published_ts": 1797594801.0,
+        "tag": null,
+        "first_seen": 1797677132.015446
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1nWEpjYVBOOHMwbTd2UzRJbXlfWmJDajVyVlpkOHhyckFEbmNBUlYyM1djQ3pOSlRsdUZ0dUhfWWZkOUFxRkZXamlCZFVONjdXZm5FRXpqYlJSaHhZTVVvbVRHNlhycjQ4eFFJMtIBcEFVX3lxTE1fb2p1Vnl0WEIxZWczOXFzR1Uyc0luVW9aZnh5dDRUWC1JZkl4REFMUGlldm5CT2d1bGtUTkRObVhISHpFM1cxLWhoUTBPQVczQ1dIaEN2QWZyZ0hvdkdDelFHZTcwUWlFZU40M3BvSnQ?oc=5",
         "headline": "[2026년 결산-회사채] 회사채 시장 위축…신용등급별 양극화 여전",
         "summary": "",
@@ -390,16 +400,6 @@
         "published_ts": 1797567002.0,
         "tag": null,
         "first_seen": 1797572733.9087298
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5HeHM3YmtkOG5yZ1hNZW1rNmc1alNSaDhCUVBza0tWM0ZSNDU5QXl3ZWlUaGxzdTdVY0pfTm91VmtXcVpXLXBjVTB5OTQ3TXlGSnJMVUdUemxVOS04b0hwRk4tVTdkQjZO?oc=5",
-        "headline": "한국투자증권, 일본 ﻿JCR 신용등급 'A'로 상향",
-        "summary": "",
-        "source": "TradingView",
-        "published": "12/18 12:27",
-        "published_ts": 1797564436.0,
-        "tag": null,
-        "first_seen": 1797618643.1163752
       }
     ],
     "perpetual": [
@@ -2805,7 +2805,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-19 19:31:32",
+  "updated_at": "2026-12-19 19:45:55",
   "yields": [
     {
       "label": "3년",
