@@ -2,6 +2,16 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA3Wkp4UXBKYUdoQ3dfMDdkVDJ2SnBZbzZsbDZTNFNBczYxWjhPRVlNYk1vRFJHT1YwMEg0ejRjMGNoY2RqU2ttancyTmoxcHhmelV0SG5RU0pUTDQzSmxBQ1JnVEdhZVE?oc=5",
+        "headline": "에티오피아, 3년 만에 디폴트 탈출…3대 신용평가사 일제히 등급 상향",
+        "summary": "",
+        "source": "제민일보",
+        "published": "12/19 16:04",
+        "published_ts": 1797663863.0,
+        "tag": null,
+        "first_seen": 1797664532.667406
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE53YUVaZDhvRmVFWW4wN3QwNGZnNzhBNkt5TldDMEtxZWZCRWc2VF8xc2g2WWxHbGNYMVJBTC0teTVTWVJSSWVWOVZVaC1UVzhNd1NraE0tUTFMc2UzcXM5NjE4NUFRRVZ6M1dB0gFvQVVfeXFMT2tuOE9XNkhfcTlGZkpSWlVUcmNtb2lBdF9paDdsUHY4ZmZFeDVOSURydWZpR3VoY3M3RGZIbnowX0F5NHhZc01lNURDQ0RoWl9wQUtwOVB4Vm5WMVkyLVJpeEQtU2VRRU5VZlVQMW00?oc=5",
         "headline": "고금리에 회사채 대신 단기채·PRS…기업 자금조달 판 바뀐다",
         "summary": "",
@@ -390,16 +400,6 @@
         "published_ts": 1797561788.0,
         "tag": null,
         "first_seen": 1797567329.9079006
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAzYThCSm12LXh6WFRfWkhxRUNzcnJrTi1Pb29LZUdIUDh1aHhZaHdLYkpZaWMwZmpLcExQUDVmWlZ5SjNHVFhaU3NKdGhiWEZWTEZZUF9rbjRNLVlXLW5MY01HaGE3Mkd6RDlneTZR?oc=5",
-        "headline": "[Q4 전망] '트리플코어 실적 반등' Q3 포스코…\"리튬 적자·신용등급 압박, 27Y 수익성 재편 승부\"",
-        "summary": "",
-        "source": "이코노미톡뉴스",
-        "published": "12/18 11:42",
-        "published_ts": 1797561771.0,
-        "tag": null,
-        "first_seen": 1797562847.9982498
       }
     ],
     "perpetual": [
@@ -2815,7 +2815,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-19 16:01:11",
+  "updated_at": "2026-12-19 16:15:53",
   "yields": [
     {
       "label": "3년",
