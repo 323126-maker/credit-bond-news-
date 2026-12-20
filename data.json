@@ -2,6 +2,16 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUUhtMkZpc05QSTQzT2dOZTVISHJyc2N4LTBzeVNnS1c0X3VHTVRRR1dDaTRDWTdIZkFFZV9wNEFBOHFzaVhydk9DQ2E4VVlJMDhQZm1hdTZKbnNYUC1MNjA1U29mUFJqVEhFTDNzYVhzbll3RFhPQVpId1U2QUtiblcydkZwYThXay1sUm5QOGxidVk?oc=5",
+        "headline": "폭스바겐은 수익 감소로 인해 신용 등급 하락 위험에 처해 있다.",
+        "summary": "",
+        "source": "Vietnam.vn",
+        "published": "12/20 16:25",
+        "published_ts": 1797751546.0,
+        "tag": null,
+        "first_seen": 1797753647.143332
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE92cHN6OU82SUN2dE5OUU9CSlN4RlV3c0dxWjZQOVBjMTRqVUVoRnVBZjgySHV6UzdyMWRuWmdBTTB0LUVZdWJnb2x0UnZqT1cxM3hCdHdoV3R5NURHemZxVXFQbGRLRkNza0Jj?oc=5",
         "headline": "회사채 발행 반토막 난 비우량 기업, 은행 대출 몰려 차환 위기",
         "summary": "",
@@ -390,16 +400,6 @@
         "published_ts": 1797585424.0,
         "tag": null,
         "first_seen": 1797747331.3600326
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBodnNJaGRiZjU3bk5UZlRtaTZGOXdkS3lGTllnb0J3R0k1SVZqMmM2TlRUdnRlN1FFVzhibHRrRW0teTliWU9xYzRuVHk1cTRpUXFnbi1HbmQzWkZXc2M3VFBONTE3SXdhYjd5RkR3NzfSAXRBVV95cUxNcE1ET0MyeTNrcHhmSXAyWUtxNTBoU1hCTGNPZFk2N3J0NU1veTBKbG54SjUxM1pZcjl3Q0tnOWxOVXFlQjI0M3YtcWhyZENXZTdYTWhRdGtZY2hIRDV5RVNNVDVydUZJN3JtR2NOOUk0VXc1WA?oc=5",
-        "headline": "[외환-마감] 양방향 수급 소화하며 1,330원대로…6.70원↓",
-        "summary": "",
-        "source": "연합인포맥스",
-        "published": "12/18 18:06",
-        "published_ts": 1797584807.0,
-        "tag": null,
-        "first_seen": 1797589846.834241
       }
     ],
     "perpetual": [
@@ -1526,26 +1526,6 @@
         "published_ts": 1796891871.0,
         "tag": null,
         "first_seen": 1796893242.9370956
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xOFQyeWM1RHY2bEUzalNkaUpHTlVINnBoUV9abEYzTnJjZDlEemZ1QlBkREFqSkgxZG5TRjlUNnNsY2ZCSzBXcTM3Y0VhbnZ2RU55Sjg5MXNJUQ?oc=5",
-        "headline": "전국 시·도지사와 지방재정 확충 한 목소리 이철우 지사",
-        "summary": "",
-        "source": "파이낸셜뉴스",
-        "published": "12/10 16:50",
-        "published_ts": 1796889002.0,
-        "tag": null,
-        "first_seen": 1796889643.9731362
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6RURIczlnWjBwYzN2NzVDZzRsRjQ1ZHBTS0VTT1hoTnBmbmw4dnhkQ2lic1AzRmtyTzUyQzJ2SW5Rb2dJWW8yc0R5THk5WHJNMkE1Q1NBdEhEZ03SAWBBVV95cUxQVXFaSkZhLXdXbmo3VHpBNDNhWFVHS0l1LTB4cEVEZXhNZk9HZUFwQ196NjlId1BfMGxHWG9uMTVGLVhzbmdfQ1lJM2kwUF9sQ05sR2VlZkRWN2t5SGFJNFY?oc=5",
-        "headline": "靑, '오전 7시부터 오후 7시까지 초등돌봄' 논의…내년 시범운영",
-        "summary": "",
-        "source": "연합뉴스",
-        "published": "12/10 16:24",
-        "published_ts": 1796887465.0,
-        "tag": null,
-        "first_seen": 1796888732.792453
       }
     ],
     "global_bond": [
@@ -2755,7 +2735,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-20 16:45:56",
+  "updated_at": "2026-12-20 17:01:15",
   "yields": [
     {
       "label": "3년",
