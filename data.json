@@ -1420,6 +1420,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBUc1RCX1ZLejdrN0NlZXl1dGVocmh1N3FGV0lBVzJJR0FEUi1TWnE4SGdOU1JwbXA2MkkwT1lpQU4xVUdSUktWM0VISXRnTzlEemNoc3VwenZxdw?oc=5",
+        "headline": "美·日·유럽 잇단 금리인상…내년 1~3월 글로벌 증시 시험대",
+        "summary": "",
+        "source": "파이낸셜뉴스",
+        "published": "12/21 06:38",
+        "published_ts": 1797802703.0,
+        "tag": "JGB",
+        "first_seen": 1797803134.0663118
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaThlMndCTE8yR09HUGF5QmV0NlF4TnlXNENRY1JzY0NyUWZ6aVplZXZkY2lkeGYtdzZLSE01eXBjbGtyMUJXWmdRZF9UeENoREJhX3IwaHZKVWNHM2hiOGR5ZmtuTWw2ZmxxajdfU0pFbE1tYU1oamc3anJGQ0hpV1dlc3JzVjhJR0ZDT1JlUjZoRjZKRFpEWTUtS2tLRDFwcnhreEQ3UDdLcEh3eHFQNjNR?oc=5",
         "headline": "Bond Traders Look Beyond Holidays And Expect Testing January",
         "summary": "",
@@ -1808,16 +1818,6 @@
         "published_ts": 1797705649.0,
         "tag": "Global",
         "first_seen": 1797749134.5812736
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMTFlUU5oM2Z6YW5Mc1lnZTdzczNjSWRqRkwxckRFTW5LOUktbkZBNFVaakpuQ1M5LVRrVUhWektVc2d6VXJKRXdkaFp6TmU1djFTZFlXS2pfeXZmbmlFclg2Qy1ZaFlCME5rM0xUZVlRc09xYzdHaExOQjR3SGNTcWs1eUc1S2pPYzdrb3psX09HYjlJaXpRUEowN01mSi14NUd1Y3YxZ1lCbm5oeFHSAbIBQVVfeXFMTXhORXVuc2pweUNoVlBheGVrR2JwZGpzZGhBeV9yVUxIVm1NejZfNmN0RGVmakItMTY1MjVaQlRwYmVyTTV3VDlKQmkzeC1wcjZCMEJKTU83MGxpWmFqeHZQRll6ODhfaEVKVW5ncklNVml2R01fV0JQTU5RMEg2TmF5NDZoX3pnQUFFalJmRU9Sb2xNcmU0blFUTWlQV2xPR2lLN1l6UGZWaVdNaWtWZXVSUQ?oc=5",
-        "headline": "Fixed income fundamentals: Yield, duration and credit explained",
-        "summary": "",
-        "source": "Kuwait Times",
-        "published": "12/20 02:55",
-        "published_ts": 1797702934.0,
-        "tag": "Global",
-        "first_seen": 1797704130.9307957
       }
     ],
     "watchlist": [
@@ -2625,7 +2625,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-21 06:31:06",
+  "updated_at": "2026-12-21 06:45:54",
   "yields": [
     {
       "label": "3년",
