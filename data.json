@@ -806,6 +806,16 @@
     ],
     "policy": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE03em9JUlNPanVOQl9kMjFxUVlEM0F0RWhPX1NRVnJRVGtQWG53Q0tCT05zOTMtQ3Z1RWJ3MjZmNHgtU0ZfLWNUV1gyejBVaTFINEFkMA?oc=5",
+        "headline": "1년 새 156조 불어난 부채⋯고령화에 장기 재정부담 눈덩이 [정부 빚의 속사정]",
+        "summary": "",
+        "source": "이투데이",
+        "published": "12/21 05:00",
+        "published_ts": 1797796800.0,
+        "tag": null,
+        "first_seen": 1797797733.9541461
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5sLUlWUm05c2VucU1nLWloaEpLUkVmRmg5RXZTSk5idXJGcmxzNmRLcVRwZmZYQ00wekU1R3pybDQzXzhhbW5MR0p5N3FKMExEOEpldEdOZFRlQWpjWHB5dE4tMXF3N3Y0UEE?oc=5",
         "headline": "마러라고, 삼각함수…흑자와 환율의 엇박자",
         "summary": "",
@@ -1194,16 +1204,6 @@
         "published_ts": 1797475440.0,
         "tag": null,
         "first_seen": 1797476447.0220425
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9wSmJzb0dfYUVtblBMd0puSjRSaDI0eTZJdXJ5dXo3NWFtU2dwREdoNDQtQWxNQnFIVWJIY0hVQVZ2SmRucHlvXzJjR0k3eU04MU84b0NITUFwNE9QN01JWXNCb3NwT3htLXZGM01YOHBiUQ?oc=5",
-        "headline": "'미시적 이유로 인상 반대' 금통위원, 무엇을 우려했나",
-        "summary": "",
-        "source": "KB Think",
-        "published": "12/17 10:17",
-        "published_ts": 1797470267.0,
-        "tag": null,
-        "first_seen": 1797471042.010619
       }
     ],
     "politics": [
@@ -2625,7 +2625,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-21 05:01:13",
+  "updated_at": "2026-12-21 05:15:55",
   "yields": [
     {
       "label": "3년",
