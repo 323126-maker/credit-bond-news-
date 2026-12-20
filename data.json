@@ -2,6 +2,76 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE91OThpeGtPNWFUS0txc0FnT0tLeHBwem5xRTBlN1M0Tk9PVkM2S2tMLVJTVlhOQnN6UHhfcFNRbEl4VlVnS254T2puN1d0QU9iU0dyUUItM2VtUHBIaG1GUlZBa2gwT19vbG4tZldjd1ZwNTA?oc=5",
+        "headline": "회사채시장 양극화…A+이하 기업 67% “발행 어려워져”",
+        "summary": "",
+        "source": "마켓인",
+        "published": "12/20 12:00",
+        "published_ts": 1797735609.0,
+        "tag": null,
+        "first_seen": 1797736533.0419574
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA4VXRMYWZsdkpDS3lsUEdsT29aWlhzOWk0a1h2VFNPZ0lTVlFYWkhVemtDSklQa1k1VWJOMjFILVY2WUIwTjNPVjlvWk92RGx0Vl9SeTN3dnRRZlRyVlRYU1VkWXlnSGE3MXlOdVY5Vnc?oc=5",
+        "headline": "고금리에 얼어붙은 회사채 시장…\"발행 어려워져\"",
+        "summary": "",
+        "source": "연합인포맥스",
+        "published": "12/20 12:00",
+        "published_ts": 1797735603.0,
+        "tag": null,
+        "first_seen": 1797736533.0419574
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ZQ0JrdDdrRmNRUzdIRW1JLU53blNsRTR0U0l4MUtMdWdrenNuVHRMa1c2TEdldzBEMkFRQnVPZkk3UE9RQWh2U3otS1E0WlZoQXk2WklLaHM2Z9IBX0FVX3lxTFAtVGVoVzZZT1BCTzdObV9BeUJPRmx1eFN2WXhfOW1UV3hmSzcydlBYMjdYdUhRcS1FZWZOZE8wbUNZXy1ySWR6VDFTTnU3UG91XzVCd0ZpMlpDNGMtNXM0?oc=5",
+        "headline": "대한상의, “고금리에 회사채 시장 위축…기업 신용등급 따라 양극화 양상”",
+        "summary": "",
+        "source": "경향신문",
+        "published": "12/20 12:00",
+        "published_ts": 1797735600.0,
+        "tag": null,
+        "first_seen": 1797736533.0419574
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4xcmJlNm9PeVVTbVJza2RlcDQxN0h1X2g4Rm5oT1kyX0FPeUhlM1FiT2pqWnlUMmo3VlF2d0FBRWFvbkYyOEczUUU3eEVmeEdQeTM2ZDA4ZGs4N25PNzgycDZ3TDNSaVpoeURWQkc0alI?oc=5",
+        "headline": "고금리에 회사채 시장 '꽁꽁'…10곳 중 6곳 \"1년 전보다 발행 어려워\"",
+        "summary": "",
+        "source": "신아일보",
+        "published": "12/20 12:00",
+        "published_ts": 1797735600.0,
+        "tag": null,
+        "first_seen": 1797736533.0419574
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5VR3VfQ0FjaWxnRElRWHdmRnhzZ05lZ2wxVmlVTWtnMV8zSlV3dktlRkdyNS01b1IydlFhTzZDZHkxN0xSUVY5Wk1JT1gzckNWRU1LRWkxMHhTclBCNW1Rem9KZkFKb2pveUU2eENn?oc=5",
+        "headline": "금리 상승에 얼어붙은 회사채 시장…기업 10곳 중 6곳 “발행 여건 악화”",
+        "summary": "",
+        "source": "이코노뉴스",
+        "published": "12/20 12:00",
+        "published_ts": 1797735600.0,
+        "tag": null,
+        "first_seen": 1797736533.0419574
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5pWG1oUkdQZ0dsLWpsR0pSY091YVRBOFpZSVJTVjVDZFdWWTNwQUFKWjRlRUFCVkstT3RpcWgwZEo2ZjNCbzU0RXc5OVhzRXdVV0E?oc=5",
+        "headline": "고금리에 회사채 시장 위축…기업 60% “발행 여건 악화”",
+        "summary": "",
+        "source": "매일경제 마켓",
+        "published": "12/20 12:00",
+        "published_ts": 1797735600.0,
+        "tag": null,
+        "first_seen": 1797736533.0419574
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5nWThVWGhVWTQ0T2ZBZDZhcjNwdjB2bFFTbmRORDRsNVJQM002T0dEUFhUMWE2Y19WaGhlRnVDNWZrZ0hEYVlWUTR4czBXNjZDZWhsQUUtdlZEdDZFUlVfRFo2S0t2YkU2cFpQWtIBckFVX3lxTE5kdVBIVzRZX0pPN3NzTFFXSGRLa2owLXc2bGFvZjRiQklOSTVJWEowdjFZOGhpLUZxQ3NYSkhDb05FYTdxZHFCS1pfTWV3eHZudDFJWVN3b0hkRWVIWncwTmJXdmJBanFZeGVIMXhCM3YzQQ?oc=5",
+        "headline": "기업 10곳 중 6곳 \"회사채 발행 어려워져\"..자금조달 양극화 심화",
+        "summary": "",
+        "source": "머니투데이",
+        "published": "12/20 12:00",
+        "published_ts": 1797735600.0,
+        "tag": null,
+        "first_seen": 1797736533.0419574
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAzWUU0a2dDUUMzTVAwbFViV2tGQkJyN3V4dEpEYnJScHJjV0E0T09MSmpiSndjZHVHR1dweHhCV05vOFdybUZNcXZpS0hkQ01BT3ZSOElWM0JuVnJVcHNMTnRpVk5uS29zOC11N2trNA?oc=5",
         "headline": "대한상의, 고금리에 얼어붙은 회사채 시장 발행 어려워져 A+ 이하 67%, AA- 이상 39%",
         "summary": "",
@@ -330,76 +400,6 @@
         "published_ts": 1797580980.0,
         "tag": null,
         "first_seen": 1797582656.303345
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE93RVdwZkRiN3dGQzVCcDFwTUVsMjdtTk1RMXpHTHZoRXpWN054Mkk4M3gySXFHWTQ4RWlMWmNwWUFXMV8zZURRQjQyUU1rU1BBRWJpWVlucmhyVzNwMjU3dlZOUlJPbmRrdmdfV05OMVFodw?oc=5",
-        "headline": "[채권-마감] 금리 상승…美 국채 금리 급등·外人 대거 매도",
-        "summary": "",
-        "source": "KB Think",
-        "published": "12/18 16:57",
-        "published_ts": 1797580675.0,
-        "tag": null,
-        "first_seen": 1797581758.112059
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5xbU4xUFUyM1A3RTh4b1l2UGhESlBYQklncEN1ZDJ6a0hPUVpoLVV2RXM4blR5bjFDbV9OWXZHM0Q5UWVoNmo5eGdMMV8yUTRwaW1RbkF0Wm9mdXVkNVBaZ2Z4S1dNd3U1MFVmdkZpUmZDZUk?oc=5",
-        "headline": "채권금리 다시 꿈틀…은행·보험 웃고 바이오·2차전지 부담 커지나",
-        "summary": "",
-        "source": "핀포인트뉴스",
-        "published": "12/18 16:51",
-        "published_ts": 1797580268.0,
-        "tag": null,
-        "first_seen": 1797583534.1985908
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE81U3VPQ05idGQ4QVNoaHlDU3E3V0x0RmNjOXV6c3BFQ0cyTHZRX2ZWWGZVR3JibUNQUDRZVXpqdUFJSnVBdDA1ZktwejVPVmlCVmJYSEpKNnlBM3FKZGRRU2ZPODg?oc=5",
-        "headline": "수주잔고 5배 '5.6조'…NICE신평, 한화엔진 등급전망 '긍정적' 상향",
-        "summary": "",
-        "source": "베타뉴스",
-        "published": "12/18 16:46",
-        "published_ts": 1797579999.0,
-        "tag": null,
-        "first_seen": 1797580481.7191293
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xQ1JwSW5oN3NtR243YVBUNGNhWS1DeXc4aUlUTHFsQmpObXZWWkZ0eXRJU1RIaGYyTW5ydVBqbFdhYWVBeWtXWFUzYnMxaVB3aFE?oc=5",
-        "headline": "국고채 금리 일제히 상승…외인 국채선물 매도 지속(종합)",
-        "summary": "",
-        "source": "매일경제 마켓",
-        "published": "12/18 16:45",
-        "published_ts": 1797579916.0,
-        "tag": null,
-        "first_seen": 1797669042.9021182
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1abFZfb0pNOElEZDBzdV9MQUJvNXQzQm1IV2c2cWdCUGttdEQ1UThTb3lTWGFKbHotbzdkS2NkNERnMFg3aHZfMG0wVzVnOW9NbENsLWU5V0xVQ1VITTFvNm9nREp0UGlMbTZEMWVNTTBjdw?oc=5",
-        "headline": "수주잔고 5배로…한화엔진, A급 문턱서 신용등급 전망 ‘긍정적’",
-        "summary": "",
-        "source": "마켓인",
-        "published": "12/18 16:24",
-        "published_ts": 1797578671.0,
-        "tag": null,
-        "first_seen": 1797579041.177216
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE11d2dqXzJSYXMxOE1FY0R1czN3OHRpYlJBMFRXTzJSeUQ2dnlCa2owNDRJOGdDVTJELVNyZEZsckxXZmdLcmlKa0xIUHZJTjM1cG8zSl84OURveUdsMW5aekRGY1B3eDg2ejJBS3d2QUE?oc=5",
-        "headline": "나이스신평도 LG전자 등급전망 상향…신평 3사 모두 '긍정적'",
-        "summary": "",
-        "source": "연합인포맥스",
-        "published": "12/18 16:16",
-        "published_ts": 1797578203.0,
-        "tag": null,
-        "first_seen": 1797579041.177216
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1LVk9pUnB4U2RWcGVNUk1RUVhIRWNub0pDaXp3eG56a3pYcmcwUjdzY2taZXRfbFQ2b0pNbE5vZkpsbGpsbExFcU8wd1dVYUxFX2ExUVdURGN4OHdXRWNzRklVdTI3Q0EyamxB?oc=5",
-        "headline": "중소형 증권사 어쩌나… 유동성 규제 확대",
-        "summary": "",
-        "source": "시사오늘",
-        "published": "12/18 16:10",
-        "published_ts": 1797577822.0,
-        "tag": null,
-        "first_seen": 1797588933.95997
       }
     ],
     "perpetual": [
@@ -1566,16 +1566,6 @@
         "published_ts": 1796875680.0,
         "tag": null,
         "first_seen": 1796876129.066515
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9DRXVzNjlWeExsWjV1azFkdnVidC1Xb0VCX1dRclFfQnRCaUUwNUtQdXNybmVrT1FrTDFOZWo3dF9NRWtSN3lCVlp5cTlkNlJSYm93UUZnNW1WMnBwYWF4R0h1cXZUdGt6WmtOYUV3bmbSAXBBVV95cUxPQ0V1czY5VnhMbFo1dWsxZHZ1YnQtV29FQl9XUXJRX0J0QmlFMDVLUHVzcm5la09Ra0wxTmVqN3RfTUVrUjd5QlZaeXE5ZDZSUmJvd1FGZzVtVjJwcGFheEdIdXF2VHRrelprTmFFd25m?oc=5",
-        "headline": "[2026타임라인] 답보다 '질문'이 더 많았던 올 한해, 어떠셨는지요",
-        "summary": "",
-        "source": "교육언론[창]",
-        "published": "12/10 02:29",
-        "published_ts": 1796837374.0,
-        "tag": null,
-        "first_seen": 1796871652.1284523
       },
       {
         "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNzFoZ3k0dDhhbWNzZVNHbEdhMkk2dEdrclBlZDQyM3VoZmhTNklXMlRXVlJONXNOdmN1N2NYZVZfYWZBOE5Qa3RrcHV3ZkdOdHVmajhXY3ZnQ0tjd1JVajBvT2V3VjFDc3FQS2xGdzRNejFlcE9XczVPVTdBWUFIV2UtT25ianoxM3RnNHVMbS1qSWRGNV80YnhKcXR1LWlQQUVfVHhnNUh0c1ZHY3l1REktS0gwb2h5c2gzQmtFZnQxSXNBQVQyeGhZSkdwckRLTkJiSmo5SFdrd3Qw?oc=5",
@@ -2795,7 +2785,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-20 12:01:10",
+  "updated_at": "2026-12-20 12:15:56",
   "yields": [
     {
       "label": "3년",
