@@ -12,6 +12,16 @@
         "first_seen": 1797750056.8760302
       },
       {
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1BV2l4LXlTT0NNWFkyWGxuMW9PT0ZWb2dHcjZJRGZPdEN2QjVjcWV3bEdmX0NmZEFXMVpCR1pKUEtxc3R1YXQ0TnJCQjJfaS00akV0X3U1bnI4aXBIMzVHeQ?oc=5",
+        "headline": "금리 정점 기대에 채권 담는 개미…달라지는 투자전략",
+        "summary": "",
+        "source": "메트로신문",
+        "published": "12/20 14:58",
+        "published_ts": 1797746310.0,
+        "tag": null,
+        "first_seen": 1797751838.3291526
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBrRldXV1FHd0NvVGk4ZFY5SWtDOXdtVXlwTmhPd2pIdTJETndKdEZIS2NrbFVhUEdodDcyWGhwOE12Sl8yZ2VaRG8zXzFadWVuZzlrVDdicTFFWE1CT0o3NEZjczNxbGhOR2k3alJrUm1VZw?oc=5",
         "headline": "[뉴욕채권-주간] '수요 과열' 우려하는 연준…근원 물가 꿈틀댈까",
         "summary": "",
@@ -390,16 +400,6 @@
         "published_ts": 1797584807.0,
         "tag": null,
         "first_seen": 1797589846.834241
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5jRWI2NmdTQUJJdUJPWTZPWmg1cjdUbUxmY1N0S2dyUmxBcWd0bkN4NEFyZnZZODAyNUZ1ZUZEVzNJS1BRaUhBVno2ME4xYnBOdkdDeEVZd2V6TE1weGlfQ3ZzZ29BWTN5elE?oc=5",
-        "headline": "어피닛, 인도 금융 손자회사 첫 상장 채권 발행",
-        "summary": "",
-        "source": "더스탁(The Stock)",
-        "published": "12/18 17:39",
-        "published_ts": 1797583141.0,
-        "tag": null,
-        "first_seen": 1797606071.6573637
       }
     ],
     "perpetual": [
@@ -1550,6 +1550,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOazRyVFRmOWpWclN0eTVrWFNYM2JtcEJCcTNjYXdLSlJvLWdyNmxCMFM5UkU1OGExUngta011bVpqZi1mVUlVcmdFWldqdkJkRTN2U1laS19PZ3RKa2c3UGc3aVlodXIyZTFGUXprVnJKeWdZVndERF9OcmtSYTRObXEtR0pJSEt1aGNvZ0NtUWJSVVRNcExfNnhOR2NCWS1nWlNueUxaUHJuTzhubUE?oc=5",
+        "headline": "Bernie Sanders Pushes 10% Credit Card Interest Rate Cap - JPMorgan Chase (NYSE:JPM)",
+        "summary": "",
+        "source": "Benzinga",
+        "published": "12/20 16:16",
+        "published_ts": 1797750995.0,
+        "tag": "Strategist",
+        "first_seen": 1797751838.3291526
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMzFTdTdFVFpzMUwzSVJMU3AzWkhhdEJFVkQyOXlIanlXRklXUUJwQVZKVERCMmFtRFhTTl9HTjhaU05oV3Q0MXNKUUcwb0pGM0xSNFlkS1M4Qmh4QnJjUWJOdUpFWlBWMTl4ZDBvdGg1NUcyY3h2b3p0SDFZV1hCY2psOG0xV05wT3dPWGZVYw?oc=5",
         "headline": "Rates Weekly: Goldman Sachs Sees Unfinished Business at the Central Banks, but Bonds Are Back in the Hedging Business",
         "summary": "",
@@ -1938,16 +1948,6 @@
         "published_ts": 1797640200.0,
         "tag": "JGB",
         "first_seen": 1797680736.360367
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8xWWJORE9OV2ZrbmI0QXphWmwtN2NvNGFBR1JER3lWSGF0UjBZSTZuY1VhN1hGdVF3cTZReHhKTXdQYWkxTFN6TTAtU0FIaEVpTjdPOHkxcGhRTjFaNE40Rlhrd0lVYUx3Y1BVMQ?oc=5",
-        "headline": "미국 이어 일본과 유로존도 금리↑…글로벌 인상 도미노",
-        "summary": "",
-        "source": "세상을 바꾸는 시민언론 민들레",
-        "published": "12/19 08:40",
-        "published_ts": 1797637200.0,
-        "tag": "JGB",
-        "first_seen": 1797662748.751664
       }
     ],
     "watchlist": [
@@ -2755,7 +2755,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-20 16:15:57",
+  "updated_at": "2026-12-20 16:30:58",
   "yields": [
     {
       "label": "3년",
