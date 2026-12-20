@@ -2,6 +2,16 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE96clE2UklidlVSTEdLeUt5M1hLQ29ZLVlhOEhfbkEzSkFNZGJ3ME1YcmRmUE9fWlR1M21tTV9zX0lXazJYTmQ3amJ0dXRrUVJNek1NWjctXzdWVUJvRFVnLTgxQUo?oc=5",
+        "headline": "새해부터 전 증권사 ‘신(新)유동성 규제’ 시행…중소형사 조달·PF 영업 비상",
+        "summary": "",
+        "source": "매일일보",
+        "published": "12/20 10:00",
+        "published_ts": 1797728400.0,
+        "tag": null,
+        "first_seen": 1797731135.9000816
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1uZ1EtZjM4WUVDSGtnMUVodk5CaThoSWpPRDQwRFNxUC1Ld3RMeFpNVlRld0ZoXzZqRFl4cWxMTWNpTy0wRzBreGY2TjdKSjJkVVR1U1QtU3ZtcXc3YU85am5CcmVqX0lCOTB2VVJBX2ZVZw?oc=5",
         "headline": "LG전자 신용 '청신호'…국내 3대 신평사 모두 상향",
         "summary": "",
@@ -390,16 +400,6 @@
         "published_ts": 1797576840.0,
         "tag": null,
         "first_seen": 1797577247.7867262
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1IQ1IwUnlKcTVjX1FzTVdKQnB0cGdvbllHYXEtQXZYcm9OSUc5M3V3NHRlVEdUMnRkZVhLcW1YOHgzUGN4aFVWaUZtRmxHNFVUQ0ZlT0x3?oc=5",
-        "headline": "169조 ‘차환’ 압박…울고 싶은 기업들",
-        "summary": "",
-        "source": "매일경제",
-        "published": "12/18 15:53",
-        "published_ts": 1797576827.0,
-        "tag": null,
-        "first_seen": 1797579041.177216
       }
     ],
     "perpetual": [
@@ -2795,7 +2795,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-20 10:31:05",
+  "updated_at": "2026-12-20 10:46:02",
   "yields": [
     {
       "label": "3년",
