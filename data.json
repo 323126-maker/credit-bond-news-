@@ -1430,6 +1430,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQOUpjUjFDUVpKYUR4Z0VkVDZOSkJhS3lDYVVON2FLOERuTW1oLUl5YWNWWHVNekw0TW9QLTZRSDR0dkVJR1N4VVJzQmlyOFZsTHFUT1lFQ3MtdmF5aERhbU1XQ1Fzc2toUE1yVUNvSTIxLXN6TDZ5MzFfTV9DSVJjclc2NmJYOGt6dDJwbU54eXdMY29tckV5aFJZdmlzblhwY0I4?oc=5",
+        "headline": "Nike Stock Is at a 13-Year Low. Is It a Buying Opportunity?",
+        "summary": "",
+        "source": "24/7 Wall St.",
+        "published": "12/20 22:52",
+        "published_ts": 1797774720.0,
+        "tag": "Global",
+        "first_seen": 1797778850.6541307
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONWlyWm5QeFFSdmt2Z0dPMFJJOWRvb0p3bHN1akVtVl9mLW1iQWtSLW1QMDFCemMtb0ppaFJNSW12RFJjQ0VMTVNyVExEdEN4c3draVNuWWUyZU5UN0tCYnltZk1LcTZHVEdkMWMzTkt6TUlBVXdqcWFrSjYyNS10ZVMwRDZtZw?oc=5",
         "headline": "Gold Outlook 2027: State Street Sees a Path Back to $4,750. What Would Take Us to $5,500?",
         "summary": "",
@@ -1818,16 +1828,6 @@
         "published_ts": 1797669900.0,
         "tag": "JGB",
         "first_seen": 1797676257.6662698
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNEFXVndjdnNGT0dVcXN3bnBEX1FNaE9uZ1dOeElqU3pRRk5qMHYtRC1SVmVzY2J0SUVReE9zc1UzT1V6SllnRVpFTFBtN2hENHpWclJvUWZvWHNvUE9yOW44dEs4OXlIUE1TdGNrUE90b2MzUFRHSlIySXFta3FsS2JyVXAzS1IyNmNpbVJkWVFwcEh3LXc?oc=5",
-        "headline": "미국 달러화는 8주 연속 상승세를 보였고, 일본은행의 금리 인상에도 불구하고 엔화는 약세를 유지하고 있다.",
-        "summary": "",
-        "source": "Vietnam.vn",
-        "published": "12/19 16:34",
-        "published_ts": 1797665689.0,
-        "tag": "JGB",
-        "first_seen": 1797694253.3132317
       }
     ],
     "watchlist": [
@@ -2635,7 +2635,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-20 23:49:53",
+  "updated_at": "2026-12-21 00:01:14",
   "yields": [
     {
       "label": "3년",
