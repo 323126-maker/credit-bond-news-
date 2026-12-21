@@ -2,6 +2,26 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA4X181cmplV0wwUXRpenhkbjBOcWRzM0NJb3RyMmlZVUExOHVPa1VDaExiU3hibVVrQ0dvSjF2T2VBSnotSTdJdk0wN3Vqd0lJa3RWTXdMUVJGUQ?oc=5",
+        "headline": "[포토] 삼성전자 4.21% 급등…코스피 5300선 턱밑 마감",
+        "summary": "",
+        "source": "한국경제",
+        "published": "12/21 16:42",
+        "published_ts": 1797838939.0,
+        "tag": null,
+        "first_seen": 1797839136.29022
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1sSjRjOG9yQUZwZHFiblNVSVFpQUlzVDYyOE1vaDZ4UlpQcll0MkRkZW1sSUFENWN1MUNmVUdmaFZNbXNCcWg2eDFqdFhzWGZVeXpnbGJwQkVGN1hDa0FyejZlMEstNEpEQjQtaDdkWVQ0VDDSAXdBVV95cUxQRFg5aUtFLTJ4ejJjY2ZSNVpFdDZMRHdHcWsxeTRxdDk2QkIwY0NDampNd3VlRURSQ1VTTDItQ1diOFVCWkNJNVBYaGtiS1oxa2pUd0c0bnZZQ1c5bGpzRDRfYnZkYlVUeFkxZm1uMjlIQ0pXRXNfOA?oc=5",
+        "headline": "금융위원회, ‘사람 살리는 금융’ 캠페인…이억원 위원장 참여",
+        "summary": "",
+        "source": "핀포인트뉴스",
+        "published": "12/21 16:36",
+        "published_ts": 1797838583.0,
+        "tag": null,
+        "first_seen": 1797839136.29022
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9BeU50UVVGd3EzVlY1NzV4aTMxeTFvVS0tN0liaTZOc2luelB3RFo0OTFJZlZtYWVnQjgwZHNYSFF5czVxOVFsU1F2UjNmTjJFTGc?oc=5",
         "headline": "스틱 크레딧, ‘베이컨 1위’ 에쓰푸드에 700억원 투자",
         "summary": "",
@@ -378,26 +398,6 @@
         "source": "마켓인",
         "published": "12/20 12:00",
         "published_ts": 1797735609.0,
-        "tag": null,
-        "first_seen": 1797736533.0419574
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA4VXRMYWZsdkpDS3lsUEdsT29aWlhzOWk0a1h2VFNPZ0lTVlFYWkhVemtDSklQa1k1VWJOMjFILVY2WUIwTjNPVjlvWk92RGx0Vl9SeTN3dnRRZlRyVlRYU1VkWXlnSGE3MXlOdVY5Vnc?oc=5",
-        "headline": "고금리에 얼어붙은 회사채 시장…\"발행 어려워져\"",
-        "summary": "",
-        "source": "연합인포맥스",
-        "published": "12/20 12:00",
-        "published_ts": 1797735603.0,
-        "tag": null,
-        "first_seen": 1797736533.0419574
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ZQ0JrdDdrRmNRUzdIRW1JLU53blNsRTR0U0l4MUtMdWdrenNuVHRMa1c2TEdldzBEMkFRQnVPZkk3UE9RQWh2U3otS1E0WlZoQXk2WklLaHM2Z9IBX0FVX3lxTFAtVGVoVzZZT1BCTzdObV9BeUJPRmx1eFN2WXhfOW1UV3hmSzcydlBYMjdYdUhRcS1FZWZOZE8wbUNZXy1ySWR6VDFTTnU3UG91XzVCd0ZpMlpDNGMtNXM0?oc=5",
-        "headline": "대한상의, “고금리에 회사채 시장 위축…기업 신용등급 따라 양극화 양상”",
-        "summary": "",
-        "source": "경향신문",
-        "published": "12/20 12:00",
-        "published_ts": 1797735600.0,
         "tag": null,
         "first_seen": 1797736533.0419574
       }
@@ -2595,7 +2595,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-21 16:31:05",
+  "updated_at": "2026-12-21 16:46:02",
   "yields": [
     {
       "label": "3년",
