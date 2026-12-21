@@ -2,6 +2,16 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBjbl80QzRtTHlmNm1NdUdwejk5RlhZMFA2UWpwYzdqUDJrZmw3RDZoVVZwVzVfSzFhX2d4OUc5ZVYweWwtbDM4aHRZbVJlemE2U2hSclJIeUZlS1BmS2NSakdtMzhMQQ?oc=5",
+        "headline": "유동성 규제 확대…중소형 증권사 성장전략 시험대",
+        "summary": "",
+        "source": "PRESS9",
+        "published": "12/21 10:03",
+        "published_ts": 1797815017.0,
+        "tag": null,
+        "first_seen": 1797815735.1649141
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9uZ3VOVE92T3BTZldLaGIyd0tKMHR0d0FzSnBNdkt4MWpYZmEwSENKX0xlOUZZMDJJR2Y5QjktcUEzdVgyeVZEdF9xdlhZRXZ5cHhKVjNxMGo0OEJkTFpfT2V0ZF8yWVE0WkxNOF9TMmJ0Zw?oc=5",
         "headline": "한기평, 대동 신용등급 'D'로 강등…회생 신청 직격",
         "summary": "",
@@ -390,19 +400,19 @@
         "published_ts": 1797632448.0,
         "tag": null,
         "first_seen": 1797651935.4282827
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9RMDU2b2p1MFhWM1hlUXNLOXBCY29nLVFqemZjLUlFT0dSOVVPSV9wblNoYXpkNmNsMW1kQUFiYnA2QVBiMlQxR3k3aWFyYTkwWHZKZzR4Y2RsSWc1TmpuYmVmMmdUNkFTUlRNOW1wN1FoQQ?oc=5",
-        "headline": "국채선물, 美 증시 랠리에 하락…10년물 19틱↓",
-        "summary": "",
-        "source": "KB Think",
-        "published": "12/19 06:18",
-        "published_ts": 1797628680.0,
-        "tag": null,
-        "first_seen": 1797634852.6762471
       }
     ],
     "perpetual": [
+      {
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE83S21DejVkTGszRGJ6cW9GbUh2eVVqcXVTNzlucEtxNks0RExLTkI5dU41cmFGSVd4UXJKNFBURk1KbnpaaU1xdUx4c3N4QV84YjJBUEZyclNNbVV4ekt3eG4xTDNZVWVBNUFPdTZUelIwZw?oc=5",
+        "headline": "두산그룹, 주력 사업 회복 속 신사업 체질 개선…성장 과제 조준",
+        "summary": "",
+        "source": "KB Think",
+        "published": "12/21 09:44",
+        "published_ts": 1797813882.0,
+        "tag": null,
+        "first_seen": 1797815735.1649141
+      },
       {
         "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBtRDJQYXpXSWw3Nm1pRUxLQUhIQXF1YkhNa2lZNkNiZnEyQ2dYVTEydzZSZ0tNSVpuMjdFTHRjQXBjakF0cWZpazIyTlVkcnhTRnVfNklSR2RaeWxNUlpJUjBtOUN3TlRK?oc=5",
         "headline": "[개장 전 주요공시] 대동 서울회생법원에 회생 신청 외",
@@ -792,16 +802,6 @@
         "published_ts": 1797405240.0,
         "tag": null,
         "first_seen": 1797406247.0983675
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1RanM4OGZvbnlYT2ZGa3VidTJCNW5UUVQ0UmpRUlJjVVRyOEJjN0NSU0REMXFrZjQ4NndSZ25jM1Q5UlN2aGVvS25FbG5mY1BNOFE?oc=5",
-        "headline": "흥국화재, 흥국생명 대상 신종자본증권 600억 사모 발행",
-        "summary": "",
-        "source": "매일경제 마켓",
-        "published": "12/16 15:30",
-        "published_ts": 1797402628.0,
-        "tag": null,
-        "first_seen": 1797403527.9147933
       }
     ],
     "policy": [
@@ -2625,7 +2625,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-21 10:01:14",
+  "updated_at": "2026-12-21 10:15:57",
   "yields": [
     {
       "label": "3년",
