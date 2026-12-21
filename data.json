@@ -444,6 +444,16 @@
         "first_seen": 1797841842.813351
       },
       {
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB6czRzMkxfeThnUVZqeGVmNGlmTl9OSXY3a2k1ZTFBSFEtNlpBaFVGQXZLWWVNY3hLVWtzN2lmR2Y2ZW1KVFpJTWZoOHk1WjhQWHdDNHdSMk95ZzdJTm1mbzNZSzJpNlNkN0E?oc=5",
+        "headline": "종투사 꿈꾸는 유안타증권···'6연임' 양동빈 CFO의 무거운 어깨",
+        "summary": "",
+        "source": "뉴스웨이",
+        "published": "12/21 16:16",
+        "published_ts": 1797837413.0,
+        "tag": null,
+        "first_seen": 1797848134.4443974
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5oRC1XQW50aEgwOGdiRUJQcmJjaGlDNzhES3FfZXJTZk5xaWt0WVFLMkNDaHpZQmx3UEVIWkJvbE0yVzdjZDZIVzVrU0h5Nmp1T2lIRTdYS3RydkhaRklqSmFBVW1BbzROLWdCQVd6S2ljNjFqNUtGcmlmb9IBgAFBVV95cUxOenhBVGw4dXhua0ZLd3czS0M0RGVsTEhKSE9xVE9ldjFmOWs2djZZOGpIWmxzME5ydjJlajljaUdsSzZaLTdzLTRFQ2pLaURSUjNjUEEwamc5elQ1Z1R3TVZzQnFNV2RTVFVPUjZ4dllYWktremxSaGh5MXlPTFA0TA?oc=5",
         "headline": "LIG D&A, 1조원대 자본 확충 추진으로 내년 재무 부담 덜어내나",
         "summary": "",
@@ -792,16 +802,6 @@
         "published_ts": 1797463818.0,
         "tag": null,
         "first_seen": 1797464729.9080343
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1sNDd6VHJIQ3NoM1AzTHJOdDFBTzBIVmdsa21FQUJ1TG5tekxGd3dHUUtfbVVGSlZrdTdCU09zVUFCRWNTbjFfR1RCdzkzaEQ5RUZ1Q3lXWUg0QXBXejVKLTUtV0dwMXg4bUh1YnVWS0E?oc=5",
-        "headline": "보험사 신종자본증권 콜옵션 요건 강화…기본자본비율 50% 이상",
-        "summary": "",
-        "source": "연합인포맥스",
-        "published": "12/17 08:23",
-        "published_ts": 1797463403.0,
-        "tag": null,
-        "first_seen": 1797463848.2584543
       }
     ],
     "policy": [
@@ -1390,6 +1390,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAxQkJDUnBDMEY2bE8zYm0yVl9VbVZaeUtVb3VMZ2ZfcmpNeHdEelZzSlgwT3REWVVOQngyMHFMZEZwMXZGbDE3WVV4dEpMZ3ZOX1kzcTB6ZXZLQjlSYXV3NzI4Q1UzUjBXcmhUSHlwV2pPaTgtWUE?oc=5",
+        "headline": "SMFG Starts Adding JGB Holdings, Sees BOJ Rate at 1.75% by Summer",
+        "summary": "",
+        "source": "BigGo Finance",
+        "published": "12/21 18:55",
+        "published_ts": 1797846900.0,
+        "tag": "JGB",
+        "first_seen": 1797848134.4443974
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQS0tEbkVOcV83VXlldGZlaGtWQTNMS1JuR2I1QkFHWE5lNWlPZWFLQ0lmbVpXaTNHU3JzVXFjU3lMUVNnaTcxSzZoei05NmJRZnZuOHg2N3ktUkdRRHRuSDQ5eFRjWUNiVHl3YlQ1RmhVSjR4bG1LSF90RVk1aTB5VmMwUUtPNWNhbWVoby14T2R6UQ?oc=5",
         "headline": "Fidelity Corporate Bond Fund Q3 2026 Commentary (FCBFX)",
         "summary": "",
@@ -1778,16 +1788,6 @@
         "published_ts": 1797810240.0,
         "tag": "Strategist",
         "first_seen": 1797811276.0707366
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBka1BKc0JncTNpN2EyVVBTWEdBM19JMkVabkh5OWlxR2lndUlQWmlaQUZ4YS1rbnpWUmZIRnlJd255OGcybUlQTlhsM0c1bEFCWmlCUld3VVdoUQ?oc=5",
-        "headline": "USDT’s (brief) flip of Ethereum in the rankings — A sign of dollar strength or crypto weakness?",
-        "summary": "",
-        "source": "Cryptonews.net",
-        "published": "12/21 08:20",
-        "published_ts": 1797808833.0,
-        "tag": "Strategist",
-        "first_seen": 1797809446.7105427
       }
     ],
     "watchlist": [
@@ -2595,7 +2595,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-21 19:01:12",
+  "updated_at": "2026-12-21 19:15:58",
   "yields": [
     {
       "label": "3년",
