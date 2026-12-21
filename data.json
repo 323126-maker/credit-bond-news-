@@ -806,6 +806,16 @@
     ],
     "policy": [
       {
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOOG0taGZMQ3ZVOWUzanFwdkpTNjIwRGtlOFAwY0ZuOGZLak84NXdpcEg0SENzR1FpeFJmeE14ck1LNXBEUmVJTmJmM1pkWnNzTTdyY2VFUVFmZUhsNTFoYkY5QmVkdUJOYzJUSm16RFVycVNvZHN1Q0NnbWpDemtkbw?oc=5",
+        "headline": "미래투자 한다며 기금 만들더니…넣자마자 ‘K보너스’로 꺼내나",
+        "summary": "",
+        "source": "이데일리",
+        "published": "12/22 08:22",
+        "published_ts": 1797895351.0,
+        "tag": null,
+        "first_seen": 1797895845.4352741
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1ma3VwRVpnX3ZGSUZNYjc2Zy16RXlHYXNVTmd3QTJpeDJGbnF3STlvUy1UNkVqQkhPQS1lcGZYSHdVMFMwWlg4aWU2cVZtYnlXNGstQXE3RzJuMkVRZVBEbjlXT1lYeU0teWN0VTZ2b2xDLXfSAXdBVV95cUxOcHh1SjBHODdIVU1mcjNrck92RDV6SHpNYVFtV2ZDYVhOU2twd2VpT01icVBzYzI5NW0zWXA0QXFMemd6dDkyTXB3SzEtVnVydkRwRFdkNENXQW9hYm8zSDh6VjBFUmNUQk82SVhSdXoxcDRncmh0QQ?oc=5",
         "headline": "미국 금리 뛰고 한국 금리 내렸다…국내 증시 업종별 희비 갈리나",
         "summary": "",
@@ -1194,16 +1204,6 @@
         "published_ts": 1797570873.0,
         "tag": null,
         "first_seen": 1797645648.7999747
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBUR292bEVaVmktSFh4MjVKYTZMb3BOdWZGQ3VuVmMzRWpJQXVCSF9EOEN2MURRT3NGelBfWGhqeVFwWmE2YkxpSU9WTXd0Q29DMFl0Q0NrR3J6eE5r?oc=5",
-        "headline": "BOJ, 기준금리 1.5%로 인상...엔화 160엔대·장기금리 2.7% 육박",
-        "summary": "",
-        "source": "뉴스핌",
-        "published": "12/18 14:06",
-        "published_ts": 1797570360.0,
-        "tag": null,
-        "first_seen": 1797670860.8663068
       }
     ],
     "politics": [
@@ -1700,6 +1700,16 @@
         "first_seen": 1797875134.9467134
       },
       {
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPc2ZyVEV4VERJMHB1OXh5MXlSYkxpd3BhMEFrWk9hQmlTUERYS1pLNmI0TzRtelpWSUYzNGM5cElEazFKME1VMlJuTzlZbjNxa0NkM3ZmM0c3Q0FNamJhWHJjY29nUGtmVlRiT0VlU1kxNV9HRFc2QXRLbTI3NkZlXzRLM2twYWdwNTJVZ0tmaXFLTGRibVpPaXluQQ?oc=5",
+        "headline": "Fidelity Investment Grade Bond Fund Q3 2026 Commentary (FBNDX)",
+        "summary": "",
+        "source": "Seeking Alpha",
+        "published": "12/22 00:35",
+        "published_ts": 1797867300.0,
+        "tag": "Global",
+        "first_seen": 1797895845.4352741
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBhV19oZWI0X1dzaURxRFl1Q05zQ2dlNmhlSnRPOTdQSWFJaXZyVEYtdzRwMVUwYVFJYkZzVWZZb1k3SnJzeFIwRnBKZUREeEl2UnVBN1JCOUpSaVFkcHVmQzl3WQ?oc=5",
         "headline": "Nasdaq Faces Rate Pressure After Strong Three Day Rally",
         "summary": "",
@@ -1778,16 +1788,6 @@
         "published_ts": 1797862440.0,
         "tag": "Global",
         "first_seen": 1797863448.5733166
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE96eVZhci1LUzF3UWU5UEV0bDkzb0wxRkExNExWTFZ1WG9tSmtGY2ZwY3JlTWl3eGwyN0dV?oc=5",
-        "headline": "AI Boom Faces 2027 Fatigue as Debt Hits $1.5 Trillion",
-        "summary": "",
-        "source": "Howl.link",
-        "published": "12/21 23:08",
-        "published_ts": 1797862105.0,
-        "tag": "Global",
-        "first_seen": 1797864335.9466872
       }
     ],
     "watchlist": [
@@ -2595,7 +2595,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-22 08:15:59",
+  "updated_at": "2026-12-22 08:31:09",
   "yields": [
     {
       "label": "3년",
