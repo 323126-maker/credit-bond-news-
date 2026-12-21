@@ -12,6 +12,16 @@
         "first_seen": 1797885069.361852
       },
       {
+        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE01TnRwaXFoXzZDZkRKd0ctV0RaLWpIRWp5OFhlbGhRYm5nOUgyMUFkWlotNS04YVp2ZnFiaDNab1lFajdaSXhHb21pSQ?oc=5",
+        "headline": "중앙일보 새 최대주주, 23일 5천200억 납입이 관건",
+        "summary": "",
+        "source": "재경일보",
+        "published": "12/22 05:04",
+        "published_ts": 1797883440.0,
+        "tag": null,
+        "first_seen": 1797885935.359887
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9tbmtyTDJrWHVxUEIxOHlsdl92b003NDh1cDRZdkRyYlVVTG90ZkczVEU0YnJCOGJ6bWd6UUo1YUc4dElkNDBIS2hXeVdvckxpZ3FhU2RjLUhsZw?oc=5",
         "headline": "기술주 반등에도 냉랭한 회사채 시장…AI 채권 스프레드 반년 새 2배 급등",
         "summary": "",
@@ -390,16 +400,6 @@
         "published_ts": 1797820697.0,
         "tag": null,
         "first_seen": 1797821136.4336584
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBldnRCZVFIaXhUbnNONHV2QnJDUmVmeDFQdjdPakhtVTBYenZodVc4c01mTGxhNTI5VjNKbEFUQjVkZGE3TDRnSTAzaHFBSkNIcE95S3ZvNTdydFN2NkduZmgyanN0ejV2UmhKRDhXOGE?oc=5",
-        "headline": "“소상공인 재기부터 발달장애인 일자리까지”… 신한은행, 금감원 포용금융 2관왕",
-        "summary": "",
-        "source": "스마트경제",
-        "published": "12/21 11:00",
-        "published_ts": 1797818431.0,
-        "tag": null,
-        "first_seen": 1797820246.0382144
       }
     ],
     "perpetual": [
@@ -1390,6 +1390,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNLW5PS01aU2pYaTJiZVpjWDBZY1VLcjMzSHVDSlZNMHYtbHZqdHl4UVhTbXFlMjFKUUhsazhhbWo4XzUxM3VLVU10YXp1ZXUzU0ltUWpLY3RmTjN3emxsOF9oX1g2amJsbmNOaFFicFN1RlBpZFVRMW5kODgySXdIZElR?oc=5",
+        "headline": "The 10-year Treasury yield climbed back above 5% in December 2026",
+        "summary": "",
+        "source": "qz.com",
+        "published": "12/22 05:22",
+        "published_ts": 1797884523.0,
+        "tag": "Fed",
+        "first_seen": 1797885935.359887
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQzctTjQzcTMxVk9VNlZIU3dPNUdlQm10Ull5b1k2M0o3bU16RXUwR3ZvTnU2cGVuYUhZeVlzdU5DdEt1Rmx1SVBUX0Jlei1YY1FRd2c4Nm1PYy1iMkJoV3NicnBjVXIwdGxkckxTRkxoZEdBUmJSZHllRGJIdEZ4Zmx6bWU4a3o2c1BfTTZnUQ?oc=5",
         "headline": "10-year U.S. Treasury yield retakes 5% ahead of PCE inflation report",
         "summary": "",
@@ -1408,6 +1418,16 @@
         "published_ts": 1797881100.0,
         "tag": "Global",
         "first_seen": 1797882332.7314165
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOLW4zQTBaam9raFM1UDloT0hpMWZHOVlDYUtfM3Fmc0t4WVVhX3VvN08tQWlaWnREV3RIU29rbWZOVHFlSzl4ck9YTUZfc3ExSzdUei1Ld1pLMVZoRWRqV0RGZXRfRXNPZzExb09oZjNaaWtObkdibm5QLWF4N0hTWnBDV1RFc29CbWZLZnJNRmpzMzFTWHU0VEphQlFwd190aVhCcDVhOUVwOUh4VF9iaEFjTQ?oc=5",
+        "headline": "Oracle Bond 2046: Yield 9.38 Percent, 4.08 Points Above US Treasuries – how much longer will the AI company remain investment grade?",
+        "summary": "",
+        "source": "AktienCheck.de",
+        "published": "12/22 04:23",
+        "published_ts": 1797881013.0,
+        "tag": "Global",
+        "first_seen": 1797885935.359887
       },
       {
         "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMnVTRXUtRm5nR1piQi03YVhKT2dWeXhXNDV6MUozLWplLVVVN0sxNUJxaWl2VjBQdk45Q1JTU1ZYWU0ycThuQ2plenJWd2tBc0FQaEFkRW9TUEY0dUo5M3Q5SjZRQjZrOUstcVUtOWdXRlo4Skw2TWVUMmF1UFg0TnljbEgxWkUtVkUteUd3MjRBaFhkNTk0UTdwZzFnYWRxNW9qY2FtVk00LS12djRF?oc=5",
@@ -1458,6 +1478,16 @@
         "published_ts": 1797872640.0,
         "tag": "Global",
         "first_seen": 1797873335.1404104
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTGZuNURSOF9IbFVuU3Y0bmZEZ3U2eXRrazJsdDBLNWJXRTZRWWFQdHZYVU1UWEVXSHAza08wUEVudTBYMkVTVW5mU2N3MmM0cVBlNFp4Q1ItSnlGNTlwVWxERFJaaURsMDYyTkxieF9HSEpHTFl2UGJWd0xwNHZNWXV5MURZV1hvVnpzOWZLWXBxcmptUHpCZDhYcWxfdHh5Rk01alp2RjFZd3hZTnFSekhYekM?oc=5",
+        "headline": "Another record wave of borrowing could shake global markets in 2027",
+        "summary": "",
+        "source": "Reuters",
+        "published": "12/22 02:02",
+        "published_ts": 1797872569.0,
+        "tag": "JGB",
+        "first_seen": 1797885935.359887
       },
       {
         "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbEczaTdFb3dOeHZHTHpKdVNEWkxOUi1KX2dQYmgzV2ZCRlRBc1AtN0lSWkh2dG4xdTBMQVM2M3JaaTg0V2tpbWlta1RNUkRkT3lxZy1sOF9fSlpubjUxWUtsUXBlWF9qY2NWb2pzYXFIYnhHOUdtSy1LZFVQRmdKbXdyYmkxQWhGXzB3SXQyeVJQbkp6eTNNM2VNNVFkWFFGY1JGRTN1Zkw?oc=5",
@@ -1758,36 +1788,6 @@
         "published_ts": 1797848700.0,
         "tag": "Fed",
         "first_seen": 1797849935.239803
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNM1NmT1NMQTRULTBvM0VaeTRvU1pYTUtMbnBTMEVlRk0tUHFXdThoNHZYbm9CNng3RUZPYU9tNEo1WmFNMU9JOV9LeFJQSjAyYTZKbG5VSzlJdFFiVjlodDlSNmJ5cEYxR2VUZi1VUWlZd3RGT1JjVDBqUHlFRXo3b2VTNXdnd1dHZjFfOUxiNjdfMnlxVms2dXpkdGZzSFBRM3pKeG9vZWh4QkZUaF95ZnVEUDVLTnM2amZ2dnVoRE42MUtWY0lzc2EzUlRBdURHVUpmbVMtcjc?oc=5",
-        "headline": "German bond yields near two-week high as ECB rate hike bets rise",
-        "summary": "",
-        "source": "The Economic Times",
-        "published": "12/21 19:17",
-        "published_ts": 1797848245.0,
-        "tag": "JGB",
-        "first_seen": 1797849040.556398
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9uOC1fandvdGR0ZlY2azdjZUtRODJ0QmVmTG96WVhKUDR5dEdCZVFjcGxGU3VvYWtycVVuYUFEaTNBT09jN2pSNVFKbEZpeGlfSmZFTGRzV2c2aXVYWGZ1MEdKaTZsTmhZZ2c?oc=5",
-        "headline": "FR001401DHE8 Bond Yield and Price — EURONEXT:FR001401DHE8",
-        "summary": "",
-        "source": "TradingView",
-        "published": "12/21 19:15",
-        "published_ts": 1797848140.0,
-        "tag": "Global",
-        "first_seen": 1797851733.803939
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQeGE1T0prR3NLVmxoZUViVDZYMHh3M2plQ3FGdFk1NFpLdW1Lamt3NFpaUXo1UGZaN3hhampTMDVxVVlSX0x1cFdNZlpxbkxpUm5POTF3WXhJMlZhZFlNZzUxREZYZFJEYmx3azBHWnVNUENwWXptVkF5bERMbmRqWmxoREdMb1A3aFVLXy1jZzFsQ1ZQNVN6NFhtZXMySEVEengyMWVIc2tIbVFfSmdmY28zSE5wbEJ1bDBINXZwWm5vWldpd2dZZFc0aTJMcmk1dkN0UlljQ0lpaVVZYUtRMA?oc=5",
-        "headline": "Anthropic Closes Up 17% While Nasdaq Falls; Mohamed El-Erian Calls It ‘Making Room’ For AI",
-        "summary": "",
-        "source": "NewsBreak: Local News & Alerts",
-        "published": "12/21 19:12",
-        "published_ts": 1797847974.0,
-        "tag": "Strategist",
-        "first_seen": 1797878732.326124
       }
     ],
     "watchlist": [
@@ -2595,7 +2595,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-22 05:31:32",
+  "updated_at": "2026-12-22 05:45:58",
   "yields": [
     {
       "label": "3년",
