@@ -1390,6 +1390,26 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUk1DRkdjREVjRmFMNWFwT0FfZE5ONzlfRGwwM284aFRMNDN1UDBBTFhULWI3VUhwTkx2VjNOOHVYejBGb3lRT3g4c2ZLOEdZOWYwblJxNkdEdDB5azQ0UFFJenZHbHRUWG9sdzdwNkZ4cko0Z2ZzVnY0ZG5xUVV3UEU0UVUwbUhtN0JnX2NkLWU0bEJvSTRSbUU1aEJ5NHR2YVdLbk1fQ2M2YUVxQWRSZzFveUxEc1NQM2ExaUNnMTRnOTFsSGZRLQ?oc=5",
+        "headline": "USD/JPY Price Forecast — USDJPY (161.66) 162.55 Upside Target on BoJ 1.50% Hike vs 5% Treasury Yields",
+        "summary": "",
+        "source": "TradingNEWS",
+        "published": "12/22 06:16",
+        "published_ts": 1797887781.0,
+        "tag": "JGB",
+        "first_seen": 1797888645.3235817
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1LS1hLUEN6Rk43OExTUGpJZTktaHdXYkY4OXpqdU9UZWhXSC1CdEhOS0xwRm9jVkNfSFUwbENtS1pGamtrelh2d0RTSGo5S252cmF6dXNYdF9qTC1CdUR2Q1czYXJPWnJUeVRGUA?oc=5",
+        "headline": "일본 엔화 약세 지속…달러당 161엔대",
+        "summary": "",
+        "source": "데이터포커스",
+        "published": "12/22 06:11",
+        "published_ts": 1797887460.0,
+        "tag": "JGB",
+        "first_seen": 1797888645.3235817
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcWtBcVlVVmNsNEladGw0NXlmYXFFVWdJWmNMX3RrT2hmRFFvWTZlZGVCN191TzFVcTZGcjNUcS16aEZBVTQ1Y0hDV1NneEpPR2pBX2xKd0c0Z1FjT1pxQXFwZm4xYXBjMW5pdklOOGJ2MEJvYWJGN1dHbE1CdHo5dDRuYjVpN1pNZFQ4YW8tdkJPUjBhRmZHaEJzS19lTDNyZkg4?oc=5",
         "headline": "Nvidia: The Selloff Of A Lifetime, The Opportunity Of A Decade (NASDAQ:NVDA)",
         "summary": "",
@@ -1768,26 +1788,6 @@
         "published_ts": 1797850951.0,
         "tag": "Fed",
         "first_seen": 1797851733.803939
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQV80UWFpZ3ZOaGF3X3BoQ1JhZDRDZXlBbi0xNExIT2pmYXVROEp5RV9ycVlDdjhIWlRkTkdReDlYb0wxamVOQ0JBMU1CTF9XOVN3enFrZGNOTDNqWGptdGNzMEE1SkJGN0tib04yUmlNYlUzRTBXTEpPTFBkVDRUX2NVa2szSEhGV3ZWS0NrYlNEN2Y1NTlGMzRTbmFfQ3FmdjRMUC1hd1dyOGRjNUhaTHZwR20?oc=5",
-        "headline": "Bond Buyers Fear a Hangover as Sweetened Deals Spread Beyond AI",
-        "summary": "",
-        "source": "Bloomberg.com",
-        "published": "12/21 19:49",
-        "published_ts": 1797850186.0,
-        "tag": "Global",
-        "first_seen": 1797851733.803939
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOcTRhazFMSWVwdXhpZWx5NWIzWVdVMF9uOXkwRE1ublIzM0tydnVpdnZrZ1RKbkR6QnFCczhMZGFKaHBwbHRRblZyblNmT0dWdnB4allaNktoblpWbU9hOXp5WW5SVkxmM1hpM21TYUZIYXRMMk42azZCQU9lQ21nZjlDSEJKclkzTnlSNmlWLW5HMlBWcC14U1BiZTlrR01oUjFFQVMxTzdyM2FzMVZrQkNueHQyREJUYnJhS29QZkNhdzBhM195TFQ3TFV3RXlLOTRXNHN2MmVwRmNVSXhyUWFTWl9SY3FsYk9lVnlybkdVRjBYOGhPSTBlQVhTMS1C?oc=5",
-        "headline": "Stock Market Today: Dow Jones, S&P 500 Futures Rise After Trump Calls for 3-Point Fed Rate Cut — NVDA, ANT, SPCX in Focus",
-        "summary": "",
-        "source": "NewsBreak: Local News & Alerts",
-        "published": "12/21 19:48",
-        "published_ts": 1797850123.0,
-        "tag": "Strategist",
-        "first_seen": 1797857134.483268
       }
     ],
     "watchlist": [
@@ -2595,7 +2595,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-22 06:15:57",
+  "updated_at": "2026-12-22 06:31:07",
   "yields": [
     {
       "label": "3년",
