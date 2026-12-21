@@ -1802,6 +1802,16 @@
     ],
     "watchlist": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9Qd2RTbnhVYi1nQWhkWktJZ29CMkJhV1RVVkljSk00MUJVU2FYTUtCQXQ2NkEwX0pEcXAzR1JZeVFJVGpUTFdzb2trQTg4bU0?oc=5",
+        "headline": "홈플러스 전단채(ABSTB), 책임 물을 상대와 청구 전 5가지",
+        "summary": "",
+        "source": "로톡",
+        "published": "12/21 11:04",
+        "published_ts": 1797818651.0,
+        "tag": "현대카드",
+        "first_seen": 1797822933.4731438
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9XNk1nNWsxWXl5elMteW1rLWRyRnNXaC04eXZMZkFmYjNRUDd2bzU4VzV2Q1M0MWdDOUh5a2l1S3hod0dfd0lCcTloQUNSLTA?oc=5",
         "headline": "[우리투자증권 성장 딜레마] 130곳 발로 뛰어 1.4조 뭉칫돈…회사채 데뷔 성공과 과제",
         "summary": "",
@@ -2190,16 +2200,6 @@
         "published_ts": 1797447600.0,
         "tag": "우리지주",
         "first_seen": 1797455730.9867737
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1QRWZrNTFwX1dKWElSa2RrNjV6eHl1eUJtSFBMaldyX1R4eDdqTFJtODUwbUJqT0Y4UU9yN2l1T29YLTk4c0xLSGxyTVNtT29obXFBZmRqajdHd9IBX0FVX3lxTE5tdzdFdEJHYmVBMjU3Q2hsbjV3d3VibWpCazVfS21lOE8yTXVtRzd0U3lZSC1Od2ZoS0NFOTVjWUNKNThYTVRmMXhRb1pSYkdVVXE0dy05ZmZGN0p2VUxv?oc=5",
-        "headline": "대출금 못 갚은 ‘부실징후’ 기업 300개 넘었다",
-        "summary": "",
-        "source": "경향신문",
-        "published": "12/16 20:58",
-        "published_ts": 1797422280.0,
-        "tag": "수협은행",
-        "first_seen": 1797434127.9811816
       }
     ],
     "ktb_supply": [
@@ -2605,7 +2605,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-21 12:01:14",
+  "updated_at": "2026-12-21 12:15:57",
   "yields": [
     {
       "label": "3년",
