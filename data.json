@@ -1480,6 +1480,16 @@
         "first_seen": 1797852640.7654514
       },
       {
+        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQYktfcTk3VlEyeTVseTBST3pOVUxXMXZRbTA1Y0ViQ2ZSRHhsbXNtSkZhRGl1dEhCN2pUYXM1Z2I3Y1BOYmowdmFYQ3d1TU1qWXE3Q1dnTkhMWnFodE1QenFUNmhRTVNtLUFSYXp0dFFpU2FMcXEzVXJSYWFIbkN1WXRHQW84R0hBYklldXJ1UGVNeGFyWnFVcDNtNG12SU56Ujg0WnBHODA5cWlhUG9VS3I2MlV4d3E1Q0pXMzNpTGpRV2c4ZlI4QUlMTm5HX0Jkem5lalFR?oc=5",
+        "headline": "Wall Street's Confidence in Fed Support Wavers as Warsh Puts Inflation First",
+        "summary": "",
+        "source": "TradingView",
+        "published": "12/21 18:55",
+        "published_ts": 1797846912.0,
+        "tag": "Fed",
+        "first_seen": 1797853534.713733
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAxQkJDUnBDMEY2bE8zYm0yVl9VbVZaeUtVb3VMZ2ZfcmpNeHdEelZzSlgwT3REWVVOQngyMHFMZEZwMXZGbDE3WVV4dEpMZ3ZOX1kzcTB6ZXZLQjlSYXV3NzI4Q1UzUjBXcmhUSHlwV2pPaTgtWUE?oc=5",
         "headline": "SMFG Starts Adding JGB Holdings, Sees BOJ Rate at 1.75% by Summer",
         "summary": "",
@@ -1778,16 +1788,6 @@
         "published_ts": 1797825600.0,
         "tag": "JGB",
         "first_seen": 1797841842.813351
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBacUxLQnNYTEZGSzlTRExWLVp3VG5yWmp5TG0xTGQ1SFhLSEd2S2tiV3VxS0wwRm9OYUN2a2ZNOHA5ekl4WmFBRTI2R0kyMktyRXFFZG9idUxRZm1VQVphQk1sd3dxQklJZU9KSE93VzNKMTU5c0lmSWpjLWVmYVE?oc=5",
-        "headline": "일본은행, 예상대로 기준금리 1.5%로 인상…엔화 약세는 지속",
-        "summary": "",
-        "source": "www.tmgm.com",
-        "published": "12/21 12:56",
-        "published_ts": 1797825379.0,
-        "tag": "JGB",
-        "first_seen": 1797825664.8383482
       }
     ],
     "watchlist": [
@@ -2595,7 +2595,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-21 20:31:10",
+  "updated_at": "2026-12-21 20:45:59",
   "yields": [
     {
       "label": "3년",
