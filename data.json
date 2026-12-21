@@ -2,6 +2,16 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9tbmtyTDJrWHVxUEIxOHlsdl92b003NDh1cDRZdkRyYlVVTG90ZkczVEU0YnJCOGJ6bWd6UUo1YUc4dElkNDBIS2hXeVdvckxpZ3FhU2RjLUhsZw?oc=5",
+        "headline": "기술주 반등에도 냉랭한 회사채 시장…AI 채권 스프레드 반년 새 2배 급등",
+        "summary": "",
+        "source": "파이낸셜뉴스",
+        "published": "12/22 03:23",
+        "published_ts": 1797877425.0,
+        "tag": null,
+        "first_seen": 1797880533.7657928
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5lZVVpYWs1b3E1S1J0ZjRILXFtV1pTNXNBMzB2NVVaVlYyd3ItTTd0X3FJaXNEc1kzZnVydllIWXZGWklNUUJpcWVR?oc=5",
         "headline": "회사채 막힌 기업, 단기 대출로 몰린다",
         "summary": "",
@@ -390,16 +400,6 @@
         "published_ts": 1797818257.0,
         "tag": null,
         "first_seen": 1797819335.170349
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBFZHROTjBSNm02MDRKMVVpMnRYYV8yOUdoSTRoVUcxT09WX2NUZ1U5MkZNSW1LY2N2MkxzTWJPdGxkSUt0Mnc2QXRJOEpMU19mVnVya1RXdVNZSzlkRks5eTdoV3c4VjNOZVNjcnlXb0s?oc=5",
-        "headline": "SSBT 서울지점, FX 세일즈·트레이딩 지원 인력 채용…31일 마감",
-        "summary": "",
-        "source": "연합인포맥스",
-        "published": "12/21 10:44",
-        "published_ts": 1797817480.0,
-        "tag": null,
-        "first_seen": 1797818452.9467072
       }
     ],
     "perpetual": [
@@ -2595,7 +2595,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-22 04:10:03",
+  "updated_at": "2026-12-22 04:15:57",
   "yields": [
     {
       "label": "3년",
