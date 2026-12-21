@@ -2,6 +2,16 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4walBpVGlFNVlnSVVYbEN6c3pzVHFqbGo4cWpvYlROeHhLblJLdVdSNnRRTzVuQkxsM0hkckJTZ0ZiSlNFbFU2R0xZS0JjWm0ycHdDZjZGQ0t4Mjl4WWtGa1kxV3EyN2o3Y0w4MUhGTnRFbW1P?oc=5",
+        "headline": "한화솔루션, 2.7조 자구책에도 신용등급 'AA→A+' 하향",
+        "summary": "",
+        "source": "헬스케어N",
+        "published": "12/21 14:56",
+        "published_ts": 1797832565.0,
+        "tag": null,
+        "first_seen": 1797837333.5983007
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9EUGhScWM2enZ0VkhNS3pDaHJsdmdoYzZCVDBqeGVzUlM1Rjh1UlVPUHJ5UTR6eXZBYy1wX3BQR2t2OEVVSHhoUmx1d2FhbHF4WFI5TWhLdHJzQTdCdl9UZ0dXSWV5Q21QcUVJTi04eW4tcFB0?oc=5",
         "headline": "미래대응기금, 연초 크레딧시장 판도 바꿀까…35조 매수 여력",
         "summary": "",
@@ -390,16 +400,6 @@
         "published_ts": 1797731498.0,
         "tag": null,
         "first_seen": 1797735646.2245772
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE96clE2UklidlVSTEdLeUt5M1hLQ29ZLVlhOEhfbkEzSkFNZGJ3ME1YcmRmUE9fWlR1M21tTV9zX0lXazJYTmQ3amJ0dXRrUVJNek1NWjctXzdWVUJvRFVnLTgxQUo?oc=5",
-        "headline": "새해부터 전 증권사 ‘신(新)유동성 규제’ 시행…중소형사 조달·PF 영업 비상",
-        "summary": "",
-        "source": "매일일보",
-        "published": "12/20 10:00",
-        "published_ts": 1797728400.0,
-        "tag": null,
-        "first_seen": 1797731135.9000816
       }
     ],
     "perpetual": [
@@ -1390,6 +1390,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1qSG5tVEhMVWNYWUlwYmJ5M1lSRTJJNzFKcl9UeE0yeHdWXzZ5QXhQRHZWWWxCelB4cW1nbmVfTHJDellnMDdxOS1PaW9heFlwZVh6Z2hjZzVLbW81X3kwRHByM2hGcWJKSDY3aDFjQmlkdw?oc=5",
+        "headline": "[도쿄증시-마감] 닛케이, 61,000선 회복…반도체 종목 희비 엇갈려",
+        "summary": "",
+        "source": "KB Think",
+        "published": "12/21 15:44",
+        "published_ts": 1797835452.0,
+        "tag": "JGB",
+        "first_seen": 1797837333.5983007
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ZTWEzVzQtZ1JkZHhfWHBhWGFkTjQxTGNJYUFWTTd1NEJOTTUwUGZlNWk0S0JLQ3lTYXBIdFdqRXlwc1E2QlkyTEdhbXA3c2FKMlFnNy1jYmZVRjNXYTdJd1NtRmdDeEE?oc=5",
         "headline": "News by CNBC TV18 on TradingView, 2026-12-21 — cnbctv:decaf6208094b:0",
         "summary": "",
@@ -1778,16 +1788,6 @@
         "published_ts": 1797768000.0,
         "tag": "Strategist",
         "first_seen": 1797781534.636847
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdElXNmtHeGpGOGFfSXlJX3ljaW0yeEZKS1ViOTl3LTZqZXRNaDM4MXNnd3c5bC1TMTFEeXVmQ0o5V0F0NTNqVVl2TUI1bmRGZ2pfVTQzWVFHTkZBNWZTZk9TME1jS3J2UFNQNllXODRXSEpldUJFRnBmYU5GbGdpcm9pRWRPVUk4?oc=5",
-        "headline": "Oracle CDS falls 72 bps while 2029 bond recovers more than 60% of its selloff, James E. Thorne notes",
-        "summary": "",
-        "source": "Traders Union",
-        "published": "12/20 20:50",
-        "published_ts": 1797767416.0,
-        "tag": "Global",
-        "first_seen": 1797769841.7563667
       }
     ],
     "watchlist": [
@@ -2595,7 +2595,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-21 16:01:37",
+  "updated_at": "2026-12-21 16:15:58",
   "yields": [
     {
       "label": "3년",
