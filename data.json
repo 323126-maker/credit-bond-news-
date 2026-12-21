@@ -1390,6 +1390,26 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5wUVdKZ2I1WVdoYms0dUtacUtKSk9sYjdPV29TRUZOT0VVMFVTNXREMEpEdXRqYTBpYVVTRlgwRzRPZnVQN2wzMTgyWDRaR1ROSTlUVG5OR2E1OXZ3R2J0Yg?oc=5",
+        "headline": "[2026 증시 실록] 5월호 해외편 | 엔비디아 매출 816억달러…워시 시대 열린 월가, 세 지수 최고가",
+        "summary": "",
+        "source": "https://www.theconnectmoney.com/",
+        "published": "12/21 14:16",
+        "published_ts": 1797830160.0,
+        "tag": "Fed",
+        "first_seen": 1797831044.187446
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPODRpS28tVUdQem8wUG5fcUtsd1hrbUFONko2U1ozY0NDTDY2R2N0RTNmWXR0TEYzaExlVUlVeXZ3aERmMTVNbXdsa0pLd1NxQVBhOG9PNGQzYUhYVDVhLVBSSFNhYWpXNnVpX25GZFp4U0pnOEZFbklRWUNjYVZZX0ZhRzg1UjRwY1JsbGs0NDN2X3BBblhF?oc=5",
+        "headline": "Bonds Are Having a Moment (Again)",
+        "summary": "",
+        "source": "The Daily Upside",
+        "published": "12/21 14:02",
+        "published_ts": 1797829320.0,
+        "tag": "Global",
+        "first_seen": 1797831044.187446
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOMURNWDk1MlJqNjdlTTluZ1V0dHdKeUFpbHI1dFkteWJzQU1odXNibGF2QkRPWGlGLVdTS1BaQ1MzNEtWSkFIajZIcDNXMEZrS3pxMkUzbG1rUmVqZnM5eTNERkgzQUk3Q0JyQXhyS2M1SDNLOER5NFloU3U2WW5fS2xPWDA?oc=5",
         "headline": "2027 Investor Outlook: Who wins as the AI boom slows?",
         "summary": "",
@@ -1768,26 +1788,6 @@
         "published_ts": 1797750995.0,
         "tag": "Strategist",
         "first_seen": 1797751838.3291526
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMzFTdTdFVFpzMUwzSVJMU3AzWkhhdEJFVkQyOXlIanlXRklXUUJwQVZKVERCMmFtRFhTTl9HTjhaU05oV3Q0MXNKUUcwb0pGM0xSNFlkS1M4Qmh4QnJjUWJOdUpFWlBWMTl4ZDBvdGg1NUcyY3h2b3p0SDFZV1hCY2psOG0xV05wT3dPWGZVYw?oc=5",
-        "headline": "Rates Weekly: Goldman Sachs Sees Unfinished Business at the Central Banks, but Bonds Are Back in the Hedging Business",
-        "summary": "",
-        "source": "The Dark Side Of The Boom",
-        "published": "12/20 15:30",
-        "published_ts": 1797748254.0,
-        "tag": "JGB",
-        "first_seen": 1797749134.5812736
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9VbGFlcTNCY0poY1VuMmhsWGxWWGwwbG9fSEVTUnNPenFqd3ZuaHd2ZUZSb0NBTm9JQVpsM3pyVjQ3a3pDOGQzbXpKajFJd3A5bkEyQWhjNnd3cGNWX0dKYw?oc=5",
-        "headline": "31년 만의 최고 금리에도 닛케이는 올랐다…‘엔캐리 발작’은 왜 없었나 [강원석의 시금석]",
-        "summary": "",
-        "source": "https://www.theconnectmoney.com/",
-        "published": "12/20 14:36",
-        "published_ts": 1797744960.0,
-        "tag": "JGB",
-        "first_seen": 1797745529.3679385
       }
     ],
     "watchlist": [
@@ -2595,7 +2595,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-21 14:16:07",
+  "updated_at": "2026-12-21 14:31:11",
   "yields": [
     {
       "label": "3년",
