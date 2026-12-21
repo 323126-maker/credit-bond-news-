@@ -1390,6 +1390,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ZTWEzVzQtZ1JkZHhfWHBhWGFkTjQxTGNJYUFWTTd1NEJOTTUwUGZlNWk0S0JLQ3lTYXBIdFdqRXlwc1E2QlkyTEdhbXA3c2FKMlFnNy1jYmZVRjNXYTdJd1NtRmdDeEE?oc=5",
+        "headline": "News by CNBC TV18 on TradingView, 2026-12-21 — cnbctv:decaf6208094b:0",
+        "summary": "",
+        "source": "TradingView",
+        "published": "12/21 15:41",
+        "published_ts": 1797835260.0,
+        "tag": "Fed",
+        "first_seen": 1797836470.2181408
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE52c3N0OXlYUDNNX3VqRmhtbDZKTlpmVnYydDRjUDVUTVcwVjg2ZUk5TU10YW9PczBXRDRrZEVzNmxwZ3d5SjhYUGo2dURKVDVuS1E?oc=5",
         "headline": "SC First Bank Sees Won at 1,270 per Dollar in 2027, Favors Stocks and Bonds",
         "summary": "",
@@ -1778,19 +1788,19 @@
         "published_ts": 1797767416.0,
         "tag": "Global",
         "first_seen": 1797769841.7563667
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSVd0aHI2OTl3NWs4akpLSnQ0emZBb2s5Y1ExaWRSVWlQZ0IwdWh5S1VLdUM5eURXR1FQSW5jTHdpcGdpR3JmZFUzaDJ0RGtNTEZHTlJqRWtpYW42dzAyOVM1WU5aSUt3MmV3SFE5NGpQTXBNX1RaLUhJT3RCNkUwMzJXZmo2M1NqYlJpZXhVSHJkaTBZWV90NXZPdk9IdXpWa0xKZmdNMVp1bkJMNFhWOVNLdGxxY1BTWjlpLVY2OW91X0ZV?oc=5",
-        "headline": "Resetting expectations for diversification | 2027 Global Market Outlook",
-        "summary": "",
-        "source": "T. Rowe Price",
-        "published": "12/20 20:37",
-        "published_ts": 1797766645.0,
-        "tag": "Global",
-        "first_seen": 1797777937.1903057
       }
     ],
     "watchlist": [
+      {
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE03cFhJcGtvdk9RRy15YXl0U3p0cTFTMVNBY0Y5Y0trWDF3c2RpVVE5a0NQMkp4aDM1ajV1bVIxNUo5Y0lnM0ZIVVh0UU5iTjl1cWp6dFpSaGVFRzM4cWd6NUY4bW9nTHFTUmRZ?oc=5",
+        "headline": "[금융풀이] 바젤Ⅲ 자본하한 2027년 70% 넘겨도…2028년 72.5% 앞둔 우리·신한금융",
+        "summary": "",
+        "source": "뉴스저널리즘",
+        "published": "12/21 14:42",
+        "published_ts": 1797831765.0,
+        "tag": "신한지주",
+        "first_seen": 1797836470.2181408
+      },
       {
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9MSHlzNl9fRHI5NVRZV0E5TGhWMjRacTFfbUw3cDZBMDM1QjdKSUlvZG11NTBEWVRMRlZzRlRuNjhZYW81U0E5MUZHVGMzZzQyR3lFSjVrM3lmU2psQXhHdXVCNXlvLUlFTlR4aQ?oc=5",
         "headline": "신한·하나은행, 연말에 은행채 7조4900억 찍었다",
@@ -2180,16 +2190,6 @@
         "published_ts": 1797458450.0,
         "tag": "우리지주",
         "first_seen": 1797462930.913843
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE84SDFIOXlNZkZhWk1ySHpVY3BMcEt4MzBaRm9yUnU0QUtuTHdLd0dERnBMOTVweHFBY2NtUWJHNlJsUkxsYWszQ1B2eFdrLXFaMFA5VDgzNkVoMlVTdVE?oc=5",
-        "headline": "[N2 포커스] 금리 인상에도 은행주 ‘와르르’…무색해진 방어주 공식",
-        "summary": "",
-        "source": "뉴스투데이",
-        "published": "12/17 06:54",
-        "published_ts": 1797458068.0,
-        "tag": "우리지주",
-        "first_seen": 1797458444.1199505
       }
     ],
     "ktb_supply": [
@@ -2595,7 +2595,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-21 15:46:01",
+  "updated_at": "2026-12-21 16:01:37",
   "yields": [
     {
       "label": "3년",
