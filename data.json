@@ -2,6 +2,16 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5lZVVpYWs1b3E1S1J0ZjRILXFtV1pTNXNBMzB2NVVaVlYyd3ItTTd0X3FJaXNEc1kzZnVydllIWXZGWklNUUJpcWVR?oc=5",
+        "headline": "회사채 막힌 기업, 단기 대출로 몰린다",
+        "summary": "",
+        "source": "얼리어답터뉴스",
+        "published": "12/22 01:26",
+        "published_ts": 1797870367.0,
+        "tag": null,
+        "first_seen": 1797870643.1580966
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE03Rk5vM040M0x4ZDQ4emhsczdVNVhjUl94a2hBdWttSnFOUnRjblhUb2swa19jakRIdEJhQ2xUWi1qS3QxMnVWN3NJSWczamJ5N1RwMV9qVVB5akZidEpXWjRqaW9iZlJPX1FwZ2lpOHc?oc=5",
         "headline": "미 국채가 하락…증시 산타 랠리 기대감에 10년물 5%대 재진입",
         "summary": "",
@@ -390,16 +400,6 @@
         "published_ts": 1797817480.0,
         "tag": null,
         "first_seen": 1797818452.9467072
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAxbVRqLWo2NmdHWi1pYXZQZXBZdzVfYnJDanczWUdUVHhEODBhOUl6dEhxRG5xVnFWaWpuVTJXeDJMVk9vUmhTa2dhempNdFIzNmgtQlVIT1ZaMXc?oc=5",
-        "headline": "깨끗한나라, 반년 만에 또 신용도 경고등…투기등급 추락 위기 [크레딧첵]",
-        "summary": "",
-        "source": "에너지경제신문",
-        "published": "12/21 10:26",
-        "published_ts": 1797816408.0,
-        "tag": null,
-        "first_seen": 1797822050.1342878
       }
     ],
     "perpetual": [
@@ -2595,7 +2595,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-22 01:15:59",
+  "updated_at": "2026-12-22 01:31:03",
   "yields": [
     {
       "label": "3년",
