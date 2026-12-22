@@ -1470,6 +1470,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTWczcmJLeUxLcGg0aU04Mks5RG8wck5jWFhLd3FKdU9mcTV5YVJhTE9Mdk5ZcWxpYmw0TzVvLXdLRlNtRVpta0FmWkJrbEQ3OHUxeXBNaS1PRE1CWGZPRC1sMWpHNzBiMk5DYWRXSl9PU3Rack1pSVNMZ044eThjaXN4Rm1NeTA?oc=5",
+        "headline": "MUFG FX Daily — King Dollar Is Getting Expensive, but Who Is Going to Ring the Bell?",
+        "summary": "",
+        "source": "The Dark Side Of The Boom",
+        "published": "12/22 19:31",
+        "published_ts": 1797935461.0,
+        "tag": "JGB",
+        "first_seen": 1797937251.9804225
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxQVWFOcHk2elNzLU5DTlgtN3hMbmpTS0FLX0NCVEV0aGZpa3BtUkR6Y25LeS0zUUlVQ21vUzRjYjlJTkhZaUJqazhYSFZncXB3RmlocnJtWG9FU1FIUkdhN1g4dzh1SjlkM1dvanQtNjBaek12QW9laEtEZm5iR2hzSEFQSWtJcWxYVlhZclpBbkJQeUZlT2VfbXljcXhuVDVXMGtJSEVWenRoWDJWdkhGOVMybTNDQTcwRlVTUDVWQUtZaFI5My1lcUh0U0RmV0NPenVaS1RnU2NBWlhOUV9mUDdTcThsckp2S0lJZkJ5LUstYTBKRThrWWNBSUhsamMxQU5aejk0UXJTREhsNzFra0dfaWlidDNvblFEX2F4RWRtamU3M1NtRUt0Z3kwU29LdE91UGFsRU1YVmpibVhmUC1IVW4tYklJWlBtMEVhMFQ?oc=5",
         "headline": "중국 채권 수익률 하락, 일본 위기의 그림자 짙어져",
         "summary": "",
@@ -1858,16 +1868,6 @@
         "published_ts": 1797907680.0,
         "tag": "JGB",
         "first_seen": 1797908452.0287955
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5uNVBOYVRieGN3RHRMYm9udHdueFhZbFRNZE1NTnBWNUVhbTF2Q0NrTGJ0Q3M5MHlZeVJhbk12V2JWTVJtOVFWVXBMOVU5LVBHYmt5QkZyS0J3Y01ibWRxS3dSUjVXdU96MDdnamN5aGw?oc=5",
-        "headline": "연준 가이던스 축소가 몰고 올 세계 채권 '나비 효과'",
-        "summary": "",
-        "source": "연합인포맥스",
-        "published": "12/22 11:41",
-        "published_ts": 1797907314.0,
-        "tag": "Fed",
-        "first_seen": 1797930936.296574
       }
     ],
     "watchlist": [
@@ -2675,35 +2675,8 @@
       }
     ]
   },
-  "updated_at": "2026-12-22 19:46:20",
+  "updated_at": "2026-12-22 20:01:16",
   "yields": [
-    {
-      "label": "3년",
-      "value": 3.475,
-      "chg_bp": -5.3,
-      "series": [
-        3.583,
-        3.622,
-        3.685,
-        3.674,
-        3.693,
-        3.739,
-        3.766,
-        3.741,
-        3.704,
-        3.682,
-        3.64,
-        3.628,
-        3.555,
-        3.558,
-        3.531,
-        3.475,
-        3.51,
-        3.543,
-        3.528,
-        3.475
-      ]
-    },
     {
       "label": "5년",
       "value": 3.557,
