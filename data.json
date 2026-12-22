@@ -2,6 +2,16 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9idy1LTHlYRWVUX3VqVE1BLXl2ZVJEOGZ5T0x5VlFuQnFDekdJZkR3eE1EWnhJVV9zaFhvekN3bkVpRnRsSVg3S0lJYUhBNG04WWdjVUhMNWxNN3RMcUw2RW1nWGtwbmlhSjVCa2ExMlo?oc=5",
+        "headline": "달러-원, 뉴욕장서 1,330원 후반대 거래",
+        "summary": "",
+        "source": "연합인포맥스",
+        "published": "12/22 23:59",
+        "published_ts": 1797951557.0,
+        "tag": null,
+        "first_seen": 1797952532.4030921
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBMSDlicTd3bFFkUEtpY2VzVDlCREx0aFo5QzE1OFZGeXZBQ0RRcEFhQ2pKZ2pKdzV4d3duTDhocEJFOGxDd1RtTFptT285dk1sM2tGVjRJMWxrNWdZTXF5YWdQVmFPRlVPbEZreW9NSnE?oc=5",
         "headline": "미 달러화 약보합…英 재정적자 예상 하회에 파운드 강세",
         "summary": "",
@@ -388,16 +398,6 @@
         "source": "네이버페이 머니스토리",
         "published": "12/22 10:39",
         "published_ts": 1797903557.0,
-        "tag": null,
-        "first_seen": 1797903932.1895187
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9MMmFoUEtpTHFyUHNFVE0zRFhnQlZjZ0s2U3ZtUDFnajNnQjZsQmRHM3pueDVsc1Z3UHhCYkpEQ3o1XzVMcEtjZjhPNHRqZlNfeHJYYlVIR2VqNlFCN0pCOFJsVnBSYW5KelhraUx2MzRramFG?oc=5",
-        "headline": "[2027 경제정책] 저신용·저소득층에 100만원 대출…연 4.5%로 10년 상환",
-        "summary": "",
-        "source": "연합뉴스 한민족센터",
-        "published": "12/22 10:32",
-        "published_ts": 1797903145.0,
         "tag": null,
         "first_seen": 1797903932.1895187
       }
@@ -1710,6 +1710,16 @@
         "first_seen": 1797932733.1353633
       },
       {
+        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE15YTR4NVQ4eFBRMkdhS2kyc0xvTGExNzR1V1JGa0xYRk84WVViaTlkblNZQU9YUTFWdkhRQnNxVHFDOFZWekE2UERGaw?oc=5",
+        "headline": "워시 Fed 의장 “내년 소통 방식 변화”…점도표 개편 주목",
+        "summary": "",
+        "source": "재경일보",
+        "published": "12/22 18:07",
+        "published_ts": 1797930420.0,
+        "tag": "Fed",
+        "first_seen": 1797952532.4030921
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBsQ183U2NjX21IOE9zNm1HaTg2ZE02RFhuYlctb2tqM1FxTVVJNl85ZThrT1pNX0J2bFRsbHkwd1dScmRuZFkyMFoxbHhkaEl4SDBMbGN5SlZxSXNJWDdOWDNpdFRvRUpVdTV5WkltdzhyQWRfZ2c?oc=5",
         "headline": "South Korea's Mirae Asset Global Investments to Hold Demand Forecast for 100 Billion Won Bond Next Month, With Option to Increase to 150 Billion Won",
         "summary": "",
@@ -1858,16 +1868,6 @@
         "published_ts": 1797923545.0,
         "tag": "JGB",
         "first_seen": 1797925532.968173
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1TTDNrMW1LXzRUbl9BMW1MbEZURWZWajZZT0hPX0V0SG1OUTQzdDdab1NlS3JoZzM4SVBBM3hQRzFrZXh2WUpVeU96bjRLMngyZW9YTTJpakxWMUhYQ3lUazNvNUY?oc=5",
-        "headline": "China Bond Yields Hit Record Low of 1.5%... Is It Following Japan into a 'Lost 30 Years'?",
-        "summary": "",
-        "source": "아시아경제",
-        "published": "12/22 16:08",
-        "published_ts": 1797923315.0,
-        "tag": "JGB",
-        "first_seen": 1797950736.2355042
       }
     ],
     "watchlist": [
@@ -2675,7 +2675,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-23 00:01:15",
+  "updated_at": "2026-12-23 00:15:59",
   "yields": [
     {
       "label": "3년",
