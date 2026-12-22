@@ -2,6 +2,16 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA4M0dGTndZQjdGWmxjUGZwamtMUmZKNy1MWldZSTlULVNxYTdOSWMwbE9qQmw4cmFtNTROODZIbjhWUlRXUUNtZ0JpeUhpdWhHZ21JanhaVFROb2tvZ19mWnJYNkl2Y3JjQ1RleUNn?oc=5",
+        "headline": "S&P, 엔비디아 신용등급 강등… ‘AA-’로 하락",
+        "summary": "",
+        "source": "트루스데일리",
+        "published": "12/23 03:40",
+        "published_ts": 1797964849.0,
+        "tag": null,
+        "first_seen": 1797966049.1573462
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB5TWQxcmROWktSQkZPZ3NxbG9QWlpKLTUyTzl4TFlGQU1DWHRQbTBuTHA0MHdvZ0xkS0YzMXpQc1NXTUZOZDhEa2lrS0xuTWFw?oc=5",
         "headline": "S&P, 엔비디아 신용등급 'AA-'로 강등…전망도 '부정적'",
         "summary": "",
@@ -390,16 +400,6 @@
         "published_ts": 1797908886.0,
         "tag": null,
         "first_seen": 1797914731.9111333
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE16M3VaMlM2MG1HeTVQQWlEdDhMU0JidlY1Z3AwYTdpREwyOEpBUDVVcDRIRmtKcVMwd08wY1FoMTVFZ2JOTFhyUDVraFZ6Rm9UZS0wVkN5TlVxUkZqdEgzaWRrcW1nNnRpSGdVU2JHMGk?oc=5",
-        "headline": "李대통령, 연체채권 '최장 15년' 정리 방안 재검토 지시…\"털어줄 건 빨리 털어야\"",
-        "summary": "",
-        "source": "연합인포맥스",
-        "published": "12/22 11:46",
-        "published_ts": 1797907602.0,
-        "tag": null,
-        "first_seen": 1797938140.5148518
       }
     ],
     "perpetual": [
@@ -1480,6 +1480,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1UYzZKblpCa0k2TnNfU1V6ejV1UG9QclBEQWVkX1AxTW9GVnowWlJlS0luZUJoZDJNMlY0SVY0VHQydTRTbU5BTXVnNnYzVFVZamlRWnhtQ20?oc=5",
+        "headline": "S&P Downgrades Nvidia Long-Term Debt to AA- From AA",
+        "summary": "",
+        "source": "파이낸셜뉴스",
+        "published": "12/23 02:50",
+        "published_ts": 1797961838.0,
+        "tag": "Global",
+        "first_seen": 1797966049.1573462
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNnVGRWZ2aExLd3ByOXJjelVWTVctSDg0QlJzbmxCZ1A4OWoyY0NpYlRUZkZKTDdIYXdua2MwclVNNHJrbm5SZmVySC13OXdRMWxVS2Vmby1WZ1YxaVhzUWtiUU9IaktpYkJMdWU3SEFqcW5SbDljYjdxNlJVWVJlV3VKNWFXdkswUzRGb3FWNEpkbnp1VXF0LXBmUnNmM3R5M0dtaGpJaEFGeTNNMmFDTTQtMlRzMUc1WTU1aG4xcHo2anNx?oc=5",
         "headline": "Everus Construction initiated at Overweight by KeyBanc as AI selloff creates opportunity (ECG)",
         "summary": "",
@@ -1868,16 +1878,6 @@
         "published_ts": 1797930061.0,
         "tag": "Fed",
         "first_seen": 1797930936.296574
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5heWg1blFndklsV3hpVXB5WDdRYnhvaGhNWWNuSkpuVnZHZ0lVY1F5N0lWQ1U0RWY0eXdFZkFBRktKT0Z2Y1RYX3haN01sa1JGX3dhNVMtRWJObmdkLVc4WnhPcw?oc=5",
-        "headline": "DE000LB6JES5 Bond Yield and Price — SWB:DE000LB6JES5",
-        "summary": "",
-        "source": "TradingView",
-        "published": "12/22 17:59",
-        "published_ts": 1797929980.0,
-        "tag": "Global",
-        "first_seen": 1797939042.8206496
       }
     ],
     "watchlist": [
@@ -2685,7 +2685,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-23 03:46:00",
+  "updated_at": "2026-12-23 04:01:18",
   "yields": [
     {
       "label": "3년",
