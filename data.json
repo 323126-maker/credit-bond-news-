@@ -2,6 +2,16 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5WYWxfR1E3bmd1Z2djaG1XeHh5ZTlEc3lNMWw1YmlWUXhTcUlvV2hOMURYb3BaMWMxQzlySlNOMV9WYWNpREJ0UDZyVy1heWk2dnl1R2ZGWkJDVGp2azJTQVJYaHd0dDR3MHc?oc=5",
+        "headline": "증권사 유동성 규제 49곳으로 확대…중소형사, PF·채권 운용 부담 커지나",
+        "summary": "",
+        "source": "비즈월드",
+        "published": "12/22 18:11",
+        "published_ts": 1797930660.0,
+        "tag": null,
+        "first_seen": 1797931844.4159882
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE84YldjeUJLMHRQQmVZQm5oNkhIS1NrU1ZkbVZkbjlyMndXSnl2UnN0VnNFdTlCajY0OXF2VkxZVFN1ZjBieTdKSmFSSGNKOGNYSmhFYWc5YmhEeFRSTXZSdEJIX2FMamIteTRTRTNiWVp6UQ?oc=5",
         "headline": "우량사는 떠나고 부실사는 퇴출…쪼그라든 BBB급 회사채",
         "summary": "",
@@ -362,6 +372,16 @@
         "first_seen": 1797894933.240278
       },
       {
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1mTklmR1g0cXJKSENZYnpZaEZwSG5abkFzVEtKb0ZyVVFGRXFRbTlhbzNzZ2hoZXVlZmxwLVVRQlFtTWluaEZfTm83RXUwcTZkTjRWYTBEdVd3TURkSkV5MXNDRTU2dkxtRHZFLWxjdV8?oc=5",
+        "headline": "[뉴욕채권] 증시 강세 속 베어 플랫…10년물 금리 5% 다시 상회",
+        "summary": "",
+        "source": "연합인포맥스",
+        "published": "12/22 08:03",
+        "published_ts": 1797894236.0,
+        "tag": null,
+        "first_seen": 1797931844.4159882
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5LUlRNdjBhSjhkd1A4TW1yUHNGYUlnWTlfc1RFSVA3V3RqZExtT1ZXNEVwNzVaa1MydXRJV0piRTY4aTQ3WkhSVEpxMEJ1Z0ItbDJGX3FpMWJzVzg?oc=5",
         "headline": "JP모간 “내년 신용시장 최대 난제는 AI 칩 자금 조달”｜Global Money Club",
         "summary": "",
@@ -380,26 +400,6 @@
         "published_ts": 1797890400.0,
         "tag": null,
         "first_seen": 1797891334.5582275
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB6eDZHeEZoM3JhaWxaUTh1ZElFanVLTk5sZXBhYUFWRFV4WUZIZFQ2THViWk1GN01DYWdDSEwyQTVEanFYb3ZVUWFSTExhYmxZemJTeDRpNXZqQmR5TTBTN3U1cnYxVUdYelVKV1J1cENwclnSAXdBVV95cUxQUjdkOE9kSjlBYUtlRzVWR0tCbzN1SUx4QnpaQnU0LTdoM3JaTG5lVTRyNDlVdWFYUHR1cG1RWVpCSzMwOS1fbXBrSjRRYXdYZHNYc3k2NmYyOTlITkNXbnFLNXhIRUFCS0JULVMtYW1uc2VkWmtmMA?oc=5",
-        "headline": "고려신용정보, 12월 채권추심 브랜드평판 1위…KB신용정보 3위",
-        "summary": "",
-        "source": "핀포인트뉴스",
-        "published": "12/22 06:51",
-        "published_ts": 1797889863.0,
-        "tag": null,
-        "first_seen": 1797890447.2721999
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUWZGSjVQdDVucGxKS1Rva3NNNzU0cU5vVEhrX0pRTU1GQlpPWXVpMjFtMmpFQ1ZWNi1FTzNOSkl6QW1RRGt2R0dxVE16dXd2V2FNMUs2Y2pHU1FWQ3ZBUjRVMWVqT2tGX3B5Rnp4eWRvTW9YMUxhMGNsUjhhQWw3RA?oc=5",
-        "headline": "작년 회사채 발행사 절반, 올해 공모시장 떠났다",
-        "summary": "",
-        "source": "이데일리",
-        "published": "12/22 06:43",
-        "published_ts": 1797889383.0,
-        "tag": null,
-        "first_seen": 1797925532.968173
       }
     ],
     "perpetual": [
@@ -2675,7 +2675,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-22 18:16:00",
+  "updated_at": "2026-12-22 18:31:09",
   "yields": [
     {
       "label": "3년",
