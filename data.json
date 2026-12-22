@@ -2,6 +2,16 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5CTFZhNGxILWJlX0xzMlMzWU5SaWplZWZFWE5oMG5FemdhX0xnbDBmYnBpMzZjUUlEb0laWkhPSS1zbkxBSW02SnM0MA?oc=5",
+        "headline": "인도스테이트은행 주가 2.61% 하락 1083루피 마감",
+        "summary": "",
+        "source": "재경일보",
+        "published": "12/22 12:08",
+        "published_ts": 1797908886.0,
+        "tag": null,
+        "first_seen": 1797914731.9111333
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBEeGloaG5obE9QV2VOczNfUWthVjh6WHpXQUpySE14cVhMbHZ1YlhUeC12V05nek4yRXpTVTJXSk9EWHFZVDY2bmt0WFdBVWFKLXBQSlBsUEpzdW1D?oc=5",
         "headline": "정부, 민생지킴크레딧 신설…'성실상환하면 최대 3000만원 대출'",
         "summary": "",
@@ -390,16 +400,6 @@
         "published_ts": 1797841140.0,
         "tag": null,
         "first_seen": 1797841842.813351
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1qMTRxemk1bFR6SThILVJyOU5wM3pPYmxQYUlyQ1hibjRaeTBFY0lpUHlyMVNYcXYyX3JGeFV4SngxVXNRaXFCZVVTSV9XWVBUYmhXNmRTQXRlLVk?oc=5",
-        "headline": "증시 상승에도 국고채 금리 일제히 하락…3년물 연 3.528%(종합)",
-        "summary": "",
-        "source": "연합뉴스",
-        "published": "12/21 17:02",
-        "published_ts": 1797840139.0,
-        "tag": null,
-        "first_seen": 1797844535.4938476
       }
     ],
     "perpetual": [
@@ -1207,6 +1207,16 @@
       }
     ],
     "politics": [
+      {
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE91Q2FEdEV5cll4eFRkeHFLOUJaYjR1N3pNS0JaclVud3BFTWZ5ZDV3WEdsbFFHeklaT2g0eXpLWHpsZXhkZkhFRVltS0tiMFgyR210U29TLUVVU1FnNC1tekNrNnhiV0c2eHVTcEFnN2pYell5?oc=5",
+        "headline": "[2027 경제정책방향] ① ‘성장’ 간판 내린 이재명 정부…남은 건 ‘세금 민생’",
+        "summary": "",
+        "source": "대한경제",
+        "published": "12/22 13:34",
+        "published_ts": 1797914058.0,
+        "tag": null,
+        "first_seen": 1797914731.9111333
+      },
       {
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBDS01fSHBMZENScHNEQmRpZko1OEtEVTlCck5zOWFaeElPZzZFYkVrNTA5TFBOdURkRnZfakpZWGRBTkJidmp1OVJLUFc4M2l4RzdRQ2ZUaWxDd9IBVEFVX3lxTFBQWlNpM1RHand4TVNKS3dwbzcxUkJlUEFnWG8xNmFtV3lYdEZKS18zMlRKMGd5dWNHUk41Sjd5YXVWSHB6YzJ2ZVN6UFB5TTNZWmg0ZQ?oc=5",
         "headline": "李정부 35조원 주거대책…\"정책은 결국 결과로 답해야\"",
@@ -2645,7 +2655,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-22 13:31:11",
+  "updated_at": "2026-12-22 13:45:55",
   "yields": [
     {
       "label": "3년",
