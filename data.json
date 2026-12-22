@@ -936,6 +936,16 @@
         "first_seen": 1797921936.7060218
       },
       {
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE80VVhrQU5VVXNLQnVvWVU3MkdWSVhSM0ZrUXdSWjNBeFZDOFdvcFRkSTJZcnhaOWdGSGIzS1g0Wm9KQnpKb2x1NlVtSURVc19ONXU2NVVfcWxuUV8xd1FNdUtFcENSYktmTTZQam9IbkTSAXRBVV95cUxPd19OaVc5aFhoaTBSajNjY083OGJTOG5CTi1CQVFKZ3JBcy1pLWJRa1Yyek5Da3ZiQV9pc2tBd1lHUVRvNmJTeEo5YXYwWUFpSTZIVENtTm1jak1qMnhrS191SVhCc05uRmdjdzl6ajBSZGtMbA?oc=5",
+        "headline": "채권 심리 풀렸지만 ‘금리 상승’ 예상 여전…”환율이 변수”",
+        "summary": "",
+        "source": "주간한국",
+        "published": "12/22 10:24",
+        "published_ts": 1797902677.0,
+        "tag": null,
+        "first_seen": 1797950736.2355042
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1KQUowRWoyRE5iamtGWHQ4Y1lZbm5ZVUJpNUFjMG1FTTI5cFdud2RnTGp2N01kWmFsSXppSmQ4VEZmcDhJRVdVX1AwQ1NtclNKbHc?oc=5",
         "headline": "가산금리 내린 만큼 우대금리 깎았다…웃지 못한 대출자",
         "summary": "",
@@ -1194,16 +1204,6 @@
         "published_ts": 1797728400.0,
         "tag": null,
         "first_seen": 1797729334.9924226
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9VdC02NGxqTVdPVGo2RWliRngyeHV3TWZ1U1J3R1lmSmI3X2ZMM3lTbk42S2d1VUtmZGJtVlV5Y2xwWlk3cTJSekFlNHdTbk0?oc=5",
-        "headline": "국고채 금리 일제히 상승…10년물 3.677%, 일본은행 인상·외국인 매도에",
-        "summary": "",
-        "source": "이뉴스코리아",
-        "published": "12/20 08:31",
-        "published_ts": 1797723060.0,
-        "tag": null,
-        "first_seen": 1797723835.8755853
       }
     ],
     "politics": [
@@ -1470,6 +1470,26 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOGZuMEZEM3lYZ294aEhZclRZVTE4RmlvdlAwdjlTTzJIcGJqMld1Qm9hZXRNUHhqS0lSOHJlMkM3cThaN1c4alQ4cTJnYVRsRVJ0YnNfa21UR0ZYOXB0eHk0U0U2TFZYOEx2ajZWYk9fZlVfUUNSckgwRGpVVFowZi0yOGlKb2taWkNKUjVrc2hOelpQX0ZNWklVdVJfMnJRd0JDcg?oc=5",
+        "headline": "Calamos High Income Opportunities Strategy Q3 2026 Commentary (CCHYX)",
+        "summary": "",
+        "source": "Seeking Alpha",
+        "published": "12/22 23:30",
+        "published_ts": 1797949800.0,
+        "tag": "Global",
+        "first_seen": 1797950736.2355042
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQellfdWR3Skx6S0F3Y1h2WndTMC1PdW9zeGd2UEpiUmhsNzM2aDI0REhoTUZ2cnJvVUl3cjk2dDdSbi1IeFhJZ2xqcnd1dVc2dlBKaWxQVE9CWlUzOWFjS2EwWUJXaGFLSHJOb1Z4R3RDNWg5bTlhNVRrRmpVQ0RGRWg2QU5DM0FWcVZQY1NnN19CX001dFp4OHpTbjFpa3AyZ0VCTm03T0g5eUx3dHVNMGE1M1A3WlhkVGF4N2N0WUZEa3BoR1FRSWdQQmFvTjJMQ2dLZUpwZDVnMjFLRDhxYkluTldLblctdm5iQnpUS1hiYkNRMnUxd1RXelRNc3pVQkY4VkNSOHVrcGs?oc=5",
+        "headline": "Vanguard Global Aggregate Bond Index (Hedged) ETF (ASX:VBND): Currency-Hedged Global Bonds Stay Central After December Fund-Flow Update",
+        "summary": "",
+        "source": "Kalkine",
+        "published": "12/22 23:10",
+        "published_ts": 1797948601.0,
+        "tag": "Global",
+        "first_seen": 1797950736.2355042
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcmEzRk1ZVzRkeDN2MGFQZkVhb0NhY1M2ck1xdFFuSWI0U2lCRkhZU0c4ZHBUN0xRZEJkenhRMWRsQ19aelU4ZVlJdXVSUV8zbkVvdS1EVllJb3J4UkhnbURPT1BYa1pKOUZ4a1o0MG5PU09Qc21NZklrNjRkREhFNkZrWGxKYWJ6Sy01UUFKWm9WX0E5VVNpVXg5OEZxNnh0OGxXQ3V6S1lzRW1s?oc=5",
         "headline": "Virtus Newfleet Low Duration Core Plus Bond Fund Q3 2026 Commentary (HIMZX)",
         "summary": "",
@@ -1508,6 +1528,16 @@
         "published_ts": 1797947128.0,
         "tag": "Strategist",
         "first_seen": 1797948056.307904
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQdEpuMnJ5SVpvN09wR0FNNDZLQ2hwS0JQS3Q3NDJxSThHbFZOVFZhZzdZS2N3TTI1SVd1T0NvMjYtUVlJRTdfa1pwM21GVUlIVm1DVC1NQXVIUEpUR1FzLXg5Y0l2Q19adlRoTWw2ZUxEYmZQcE4tYThFam1oYm5seEM0dlJVendFUlJCMUZVTG04M1dJN2hHVzJ4ekJ1UHppS3gzQzdNRGRHQkVFQjVwUWZDNjlGODhvUFplWE5KRzVWZVpmTFZrX1dmOHlhTlNrVDlIeQ?oc=5",
+        "headline": "Global investment outlook 2027: testing resilience",
+        "summary": "",
+        "source": "The Globe and Mail",
+        "published": "12/22 22:14",
+        "published_ts": 1797945240.0,
+        "tag": "Global",
+        "first_seen": 1797950736.2355042
       },
       {
         "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOS3FyUmxhZnlwUGRyd1NlMXdGNjcwQ0FUcWVrMFZZUWQwb0ltX1lYRk5PbHpYVktTWGtWeWNjS3RHaFd1eXlSb045QUFiQlk4X2ZsRDYtaDFhTS10Ry1GVWhhMDcyTnpVTVladG43SHNIR3RrcUttM0JaMmhnQ0RiMHhvOHVpQlIyR0V5clR2Y3NrdlNLQmJOWEJqTFJjcTQ3ZjhzYjNsUlNtVF9wVjVVZWxZaVBhbGd5dzF6WE10TW1WUC0wMy1LdFVoaVloTFpRSDV4UWtQQ2wyU3lrVnlpV0RvMldCam1yTXEyS0czRENaQzZGSmd1Y1Nn?oc=5",
@@ -1810,6 +1840,16 @@
         "first_seen": 1797925532.968173
       },
       {
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1TTDNrMW1LXzRUbl9BMW1MbEZURWZWajZZT0hPX0V0SG1OUTQzdDdab1NlS3JoZzM4SVBBM3hQRzFrZXh2WUpVeU96bjRLMngyZW9YTTJpakxWMUhYQ3lUazNvNUY?oc=5",
+        "headline": "China Bond Yields Hit Record Low of 1.5%... Is It Following Japan into a 'Lost 30 Years'?",
+        "summary": "",
+        "source": "아시아경제",
+        "published": "12/22 16:08",
+        "published_ts": 1797923315.0,
+        "tag": "JGB",
+        "first_seen": 1797950736.2355042
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1aTGhRYUhQaklpejl1SGhLV0lkMnlwR3oxQ21zS2R0MGFCVFc4UFNLZVhjQWlwRlpUem1XZFc0amk1NlZZZTh0MTZ4OFBpSk1lVWp2c0hBc0hldERaQU93VQ?oc=5",
         "headline": "中국채 금리 1.5% '사상 최저'…'잃어버린 30년' 日 따라가나",
         "summary": "",
@@ -1828,46 +1868,6 @@
         "published_ts": 1797922210.0,
         "tag": "JGB",
         "first_seen": 1797922851.5043797
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBLeFZSSEY0NmxQd01rdzRZd0ZaR0ZXMG9yTmdYd2VQQy04VloyMlg0aHNSODhxQ1o0TDVpdHhvYVlUNnRxRk9uUEwxUEVLS1hkel94d05lbHJuYi1zanZuOTQwMGc?oc=5",
-        "headline": "美 4.25%·유럽 2.75%·日 1.50%…굳어지는 ‘글로벌 고금리 뉴노멀’",
-        "summary": "",
-        "source": "매일일보",
-        "published": "12/22 15:44",
-        "published_ts": 1797921855.0,
-        "tag": "JGB",
-        "first_seen": 1797922851.5043797
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1wUHE0dDNGS3ByQkNuQnFaa2xJcHpqOWEzOXJWd0psMjE3Z2dLUUY4M0J5RjJHWVBwWU9JbXNSUFVSYU5yN3lwV1ZsMVVCRGhjS0Y5LTZmWjFzNGw0cUR2cjY1RGY1WFIzU0VRMEI3SEY0d3M?oc=5",
-        "headline": "중국 국채금리 사상 최저치에 '일본식 장기 침체' 가능성, 내수 부진 수출로 메우면 한국 위협",
-        "summary": "",
-        "source": "비즈니스포스트",
-        "published": "12/22 15:41",
-        "published_ts": 1797921686.0,
-        "tag": "JGB",
-        "first_seen": 1797921936.7060218
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1DQXZidW1OS3FiVUl4djFrU01TNGEwd3JpY09OX1JzYXVoak5YZ2hid2NTRjBnUFJ6b2hXYUlSWTVBc1NQVmZjUmdIQ0txYnVoRUt4RFljTUE3ZnAyaktKV2ZDbHNBdk5aSzU3VXhucVlqUQ?oc=5",
-        "headline": "[도쿄증시-마감] 美 반도체 수출규제 여파에 혼조…닛케이 61,000선은 사수",
-        "summary": "",
-        "source": "KB Think",
-        "published": "12/22 15:38",
-        "published_ts": 1797921525.0,
-        "tag": "JGB",
-        "first_seen": 1797922851.5043797
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNGF4aTQxQUNmS0drUWxFYWl5U0E1R2RvUG9nTjBuYlpKVTh6MFlRY3BkSmk2UFZCaW9ORWItdlZwTDdocjRYQmNNUW9qN0FMLTcyaGxMREtsRk1sa1l5WmpPU0VUVXZldFlQdjNaWEdQSkV5X3BEZ2k3T0NLMzQwcGU3RmhlVzdTS1M2VjRjRHBndU1saTBRbzNGNloxaVA2SUxlMlBGQldXeG9Tc0ZzTzdSWFBPcVg0clRaSWo0VWYwNkd3dkHSAcsBQVVfeXFMUGVVVWlUT1B3VEFKajJ6eUdyVlUxQ3E2dXk5dmJ4azdETXBmUlpiVk1LZzhDZnVXZ1pUX0wtLTRZNFR5NlNSdmRjSml6OHItSW9admtNdndVWV9DVkNwckt5TlBScTdrOVhoTjMzZXpxN3NGamRfb29sVnVHY0V4X1BoS2Zfcmg2emxFQ01Ha0VzWjBYZUFnLWhISWtBX3RSVTZWY2tVZ0t1WXRoN3l1X18wbC1RM2haelhDbWs3SFFwaHZWRThHbFpFaU0?oc=5",
-        "headline": "India bonds find footing after supply fears trigger selloff",
-        "summary": "",
-        "source": "The Economic Times",
-        "published": "12/22 15:35",
-        "published_ts": 1797921306.0,
-        "tag": "Global",
-        "first_seen": 1797946243.6413612
       }
     ],
     "watchlist": [
@@ -2675,7 +2675,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-22 23:31:10",
+  "updated_at": "2026-12-22 23:46:05",
   "yields": [
     {
       "label": "3년",
