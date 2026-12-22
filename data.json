@@ -1480,6 +1480,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPd2FDNmw4X3o1dkozdkt3ZWczZDA0QzVUQ1FEX2dVLVVuaDVrZzdHSmZfQThkRFBFaGY3dXA3RUZwcFVzVnN0OFlxaWFJWlFPRjdKeXNSYU1zTENwTWtpRHdwN1FkbE1FMHloYVkxVFdCY3JJRmlSLWp3UF8yUjZ3aGdqZkV0V191c3IzbmpkaE9pUTNJQzV3NXpEczVsQzNOSG9ieUJTZ3RGXzR1QWw3c1FEODg?oc=5",
+        "headline": "US consumer confidence falls in December as midterm elections euphoria fizzles",
+        "summary": "",
+        "source": "Reuters",
+        "published": "12/23 03:03",
+        "published_ts": 1797962588.0,
+        "tag": "Global",
+        "first_seen": 1797966932.971835
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1UYzZKblpCa0k2TnNfU1V6ejV1UG9QclBEQWVkX1AxTW9GVnowWlJlS0luZUJoZDJNMlY0SVY0VHQydTRTbU5BTXVnNnYzVFVZamlRWnhtQ20?oc=5",
         "headline": "S&P Downgrades Nvidia Long-Term Debt to AA- From AA",
         "summary": "",
@@ -1868,16 +1878,6 @@
         "published_ts": 1797930360.0,
         "tag": "Global",
         "first_seen": 1797951651.427674
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQOFJTblJrU2Vwd0xCY2h1U3RoNkwzTlRBV3hkUlF3VnhMWU5udkoxckxNZER2T1ZiNms1RmhjUHphZllXMkZadjFVMDJqbnZtOTQzR0NwSDBRYmltc2FrVlhMdHY1ejA2UjUzcXNUVVFEZmROcVd2Qld1bUR6amhheXR2Q2luV0prcHA4eC1QS1ZUWFROdUxQTVVUeDM4bnJFR0Q5YTlDNEx2dExKX3ZmYVlvV0dEVzNfbG1ET3FubmVxcTFoMVFMVC00eDliX2ZvSWQtWmdqajJiZG9iLTBuTQ?oc=5",
-        "headline": "Uh-Oh! The New Fed Rate Hike Forecast for 2027 Has Arrived, and It's a Doozy for Wall Street's AI-Driven Stock Market.",
-        "summary": "",
-        "source": "The Motley Fool",
-        "published": "12/22 18:01",
-        "published_ts": 1797930061.0,
-        "tag": "Fed",
-        "first_seen": 1797930936.296574
       }
     ],
     "watchlist": [
@@ -2685,7 +2685,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-23 04:01:18",
+  "updated_at": "2026-12-23 04:15:58",
   "yields": [
     {
       "label": "3년",
