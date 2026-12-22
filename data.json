@@ -1390,6 +1390,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQUDFuLTdIWWg0RGg1Tl9iWGRQYmhHSTJHT2J6alVlbmNZNzhydTZJaVZJUThBdThDWHFUbXNYVmpDZDIzUVFHb3NfeXZnZXcweUFJQWlvQ2tMZHQtd09WVkt1elkxaHZnMUk0NVBlN0VyWGNFdm56WHI5b01TR1ViZlhtbXkzaWdCT0t4dzRubzFsWVJRem92RjRabDE2Mm1IRGtEOVZkXzlWYTBQRkl2OUtLdGo1YTFzMy1HVGlyYjZsTDMxVzBHU3dnc0ZMWFFGUVJLY2tDQUxuUkVReFHSAeMBQVVfeXFMT1hoWjNiV0tpVnJNMUhKb05jZGRaekQzaGNneHY3TGRkNUZCQzZjcnJhQ1dvUWhtMVQ3Y2xmS01PeEQ3Z01tSm44eE44Z3NIVzNBMl80TENQX0lxVE5vQTFqejZBX0NMWUUwVDVpVU54OVBvNG9hR2ltMWI0SVFqVTJwUTRZSjMwbTRMWi1JbmMxS09RVEFkNXNKSTIwdVo0SmNFSmZpQ2Q4eHZiVHhMalRNelVQY3FPdTg3d05HYjNnNE9mTnRiNlgtY1JaM1NNT19KUk1UXzBSdlRHbHMwYTBPeW8?oc=5",
+        "headline": "Global Market Today: Asian stocks muted in early trade after US rally",
+        "summary": "",
+        "source": "The Economic Times",
+        "published": "12/22 09:52",
+        "published_ts": 1797900741.0,
+        "tag": "Fed",
+        "first_seen": 1797902135.4010606
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE10eFFLLXB4YlpST3FZNVNfNG52U1cwNjYya2wtYmUyTDVIaUNkU0VlN0RDVVhQdVBuTTl2b041WmNqOGc0eUFZMnhUUTdQeDVVaEM5c1hBS1A4cWo4czhzXy1vQWN3SW1IdmphZzVkczBvQQ?oc=5",
         "headline": "연준 가이던스 축소가 몰고 올 세계 채권 '나비 효과'",
         "summary": "",
@@ -1778,16 +1788,6 @@
         "published_ts": 1797865960.0,
         "tag": "Global",
         "first_seen": 1797869735.007477
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOX0llS0hkRW9Vc0RCTEVZdWZ6bllFbGJudm9ldHdyS0l4Vmo2X0ViaDg1MnF4WUoxNVcyNENMTTk3OTJaNEZkYm5RX1ZLbFl4V2U0aGdJTGtjNDBaandVSkhlX09oNW11QUJaTlpZazZoaHBLZTdBZ3BUQm5xR2NqeFF2WENEMmJYYWN2MFVRVkdVMUtYUU05amMtd2MtVzduSGVhVVkwSE8?oc=5",
-        "headline": "US Treasury chief Bessent backs using US financial power as foreign policy tool",
-        "summary": "",
-        "source": "DD News",
-        "published": "12/22 00:09",
-        "published_ts": 1797865753.0,
-        "tag": "JGB",
-        "first_seen": 1797877844.7431386
       }
     ],
     "watchlist": [
@@ -2595,7 +2595,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-22 10:01:16",
+  "updated_at": "2026-12-22 10:15:56",
   "yields": [
     {
       "label": "3년",
