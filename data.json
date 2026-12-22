@@ -2,6 +2,16 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB5TWQxcmROWktSQkZPZ3NxbG9QWlpKLTUyTzl4TFlGQU1DWHRQbTBuTHA0MHdvZ0xkS0YzMXpQc1NXTUZOZDhEa2lrS0xuTWFw?oc=5",
+        "headline": "S&P, 엔비디아 신용등급 'AA-'로 강등…전망도 '부정적'",
+        "summary": "",
+        "source": "블루밍비트",
+        "published": "12/23 03:27",
+        "published_ts": 1797964026.0,
+        "tag": null,
+        "first_seen": 1797965134.4177308
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1leTJVOHVUaVJxMHA5TEJWNndoeVlMbFQ2bzBQanJuMW5GcUJtVjl5YVhNMlhyWVU0a3F5MGozSHYyc0ZqaFpWLW5fSUVleVhlcHFkNW9tSFZUdw?oc=5",
         "headline": "이중펀치 맞은 뉴욕증시 닷새 만에 하락 전환",
         "summary": "",
@@ -390,16 +400,6 @@
         "published_ts": 1797907602.0,
         "tag": null,
         "first_seen": 1797938140.5148518
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5uNVBOYVRieGN3RHRMYm9udHdueFhZbFRNZE1NTnBWNUVhbTF2Q0NrTGJ0Q3M5MHlZeVJhbk12V2JWTVJtOVFWVXBMOVU5LVBHYmt5QkZyS0J3Y01ibWRxS3dSUjVXdU96MDdnamN5aGw?oc=5",
-        "headline": "연준 가이던스 축소가 몰고 올 세계 채권 '나비 효과'",
-        "summary": "",
-        "source": "연합인포맥스",
-        "published": "12/22 11:41",
-        "published_ts": 1797907314.0,
-        "tag": null,
-        "first_seen": 1797957055.241202
       }
     ],
     "perpetual": [
@@ -2685,7 +2685,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-23 03:31:05",
+  "updated_at": "2026-12-23 03:46:00",
   "yields": [
     {
       "label": "3년",
