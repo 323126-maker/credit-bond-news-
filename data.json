@@ -2,6 +2,26 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5aVjV1NENIYUR2MU16dTVLa2ZiWWotYVl0LTRlY2VuYm01MGdmdV9ZOHcxNmpSSUZmN0NiNjlsYV8tbnJ0Z2RXWWFkMFlrbnB1ZWFaTEdxNGdNajg5ZmNFWm9tNXlVX1NMbEMtMmpVZGlJbEXSAXdBVV95cUxNbGFyWEVZOWY3MkVSTzZneUVUX0ZmWmlQaS1TTDdRQUxVS3lTYUYwM3JFa3VfcDhRaDlxaUZrNnpkTEtqc3ZfZGk0ZU9CTlZSVlBBUXhRdUFvVGdTQk9ocFBqeGp2cVlldnJMMENmaFAydUVBeGVQaw?oc=5",
+        "headline": "엔비디아만의 문제가 아니다…AI 투자 폭증에 채권시장 비상",
+        "summary": "",
+        "source": "핀포인트뉴스",
+        "published": "12/22 08:44",
+        "published_ts": 1797896642.0,
+        "tag": null,
+        "first_seen": 1797897655.631249
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1zNmU0cTBDVFYtYUZCeUVMWTBrQ0RJMUxIWWxfUGNBdXM0SzRRODlpQzkwS3M3Snl1d0NCcHJJVm1aaG5YQWduNmFZNFdtN1BMdURJSGRXYkQtdWR4U2JXTE5xSGZXM2hPdEV3OVYzTUZSUQ?oc=5",
+        "headline": "국고채보다 강했던 여전채…연초 크레디트 강세 이을 주자는",
+        "summary": "",
+        "source": "KB Think",
+        "published": "12/22 08:43",
+        "published_ts": 1797896598.0,
+        "tag": null,
+        "first_seen": 1797897655.631249
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE40Y0VXbUp6TDFtclhzTk1FOUFuc2Jlbk9lQWMteHhGdWFvc01uM1EwN0VpdnNoaTByYVpkalhrSjlQbjVKVEN3?oc=5",
         "headline": "[성명] 금융당국은 AI 관련 미국장기우량회사채 위험등급 재조정하고 개인투자자 피해 예방에 나서라",
         "summary": "",
@@ -380,26 +400,6 @@
         "published_ts": 1797831883.0,
         "tag": null,
         "first_seen": 1797838242.92512
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9EUGhScWM2enZ0VkhNS3pDaHJsdmdoYzZCVDBqeGVzUlM1Rjh1UlVPUHJ5UTR6eXZBYy1wX3BQR2t2OEVVSHhoUmx1d2FhbHF4WFI5TWhLdHJzQTdCdl9UZ0dXSWV5Q21QcUVJTi04eW4tcFB0?oc=5",
-        "headline": "미래대응기금, 연초 크레딧시장 판도 바꿀까…35조 매수 여력",
-        "summary": "",
-        "source": "이투데이",
-        "published": "12/21 14:40",
-        "published_ts": 1797831600.0,
-        "tag": null,
-        "first_seen": 1797831932.4091442
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBja0RuMDZPQndsMWxhUTlodGRjcUVJZUY1ZHVwWXNJWEE1MjQ4ODVnUHNUcm1vUWF1T2R5Vmt2VWhCMkhFVjVUX2VGSXNnUFF5YVdMcG11dC1SY18y?oc=5",
-        "headline": "[주간 크레딧] 미국 AI 기업 신용위험 2주째 후퇴...무뎌진 공포",
-        "summary": "",
-        "source": "뉴스핌",
-        "published": "12/21 14:29",
-        "published_ts": 1797830940.0,
-        "tag": null,
-        "first_seen": 1797831932.4091442
       }
     ],
     "perpetual": [
@@ -2595,7 +2595,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-22 08:46:11",
+  "updated_at": "2026-12-22 09:01:25",
   "yields": [
     {
       "label": "3년",
