@@ -1440,6 +1440,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWG1lczRIVnpLVGZxaUJYS1NfcHZnMHFHd3hUZVBKaXZGV2p5MXF6TDVSV1lMMWtiY2tEMlZaS1psVGpDb0tYYlctSS1IMjQ2clpabkFiNEJ4Mjg3NVNfRy1RX0JNMmNoMnFDSUlGUWR3NDFIRkhNMjZOX0ZRb1E3WFItWUt6dUh6bUlyNld5X011eXBSRzQ4YnNHTVFneFNWWHpMLVdWUQ?oc=5",
+        "headline": "Japan bond yields rise with US rates on tightening bets",
+        "summary": "",
+        "source": "Zawya",
+        "published": "12/22 13:11",
+        "published_ts": 1797912660.0,
+        "tag": "JGB",
+        "first_seen": 1797912935.296715
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQTNjRUN0aWpvT19nN1UyWVBIZ1dEcDJkUUVRX2ozbG1MNVltRzFfM0tXTmd5X2RGTmc0SFZkQjBmZnVSYUVScHo1VlFsN2U0ODllbEJ0b0JqMTV5UmZ4TUVXaEcxdEtUeDZaeFlPR0pIQmg2Yy16VFFyR3VsWFFZUWc0cjdxZzdOUzJxUWM1a1VWNFdVaVNkbFVNQzFBcExYUFNMbQ?oc=5",
         "headline": "China’s 10-year bond yield falls to record 1.5% — CNBC",
         "summary": "",
@@ -1828,19 +1838,19 @@
         "published_ts": 1797872640.0,
         "tag": "Global",
         "first_seen": 1797873335.1404104
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTGZuNURSOF9IbFVuU3Y0bmZEZ3U2eXRrazJsdDBLNWJXRTZRWWFQdHZYVU1UWEVXSHAza08wUEVudTBYMkVTVW5mU2N3MmM0cVBlNFp4Q1ItSnlGNTlwVWxERFJaaURsMDYyTkxieF9HSEpHTFl2UGJWd0xwNHZNWXV5MURZV1hvVnpzOWZLWXBxcmptUHpCZDhYcWxfdHh5Rk01alp2RjFZd3hZTnFSekhYekM?oc=5",
-        "headline": "Another record wave of borrowing could shake global markets in 2027",
-        "summary": "",
-        "source": "Reuters",
-        "published": "12/22 02:02",
-        "published_ts": 1797872569.0,
-        "tag": "JGB",
-        "first_seen": 1797885935.359887
       }
     ],
     "watchlist": [
+      {
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9BcU9kQmJ3dzg1VGlxSHVGRm1Na0FlU3o2cEttUTdQWFZMeGZvX3FUOW5nZkJySUI2MDlJcVIwSXJ3al9nUDVxcUVlSnAzMlk?oc=5",
+        "headline": "카드론 금리 13.91%…고·저신용자 오르는데 중저신용자만 내렸다",
+        "summary": "",
+        "source": "이뉴스코리아",
+        "published": "12/22 13:08",
+        "published_ts": 1797912480.0,
+        "tag": "삼성카드",
+        "first_seen": 1797912935.296715
+      },
       {
         "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5jeVNIWjZSWVZKeS1oQ1dpRDBrbmxxaElGeVJIMEFUQkRYa1Q1UjliS21ERjdKMUE4Y0NDWTJsc0VyY2o0Q19Mc3NzTmY2Q0RIWUhMNFo3d21IdFlhYTh4ZzJzTkdIV21qZVJkR29CVGdQS3NwYWJiQTZBV1E?oc=5",
         "headline": "[프로필] 김지일 우리금융 CRO,, 은행-지주 거친 ‘리스크관리 베테랑’",
@@ -2230,16 +2240,6 @@
         "published_ts": 1797481920.0,
         "tag": "현대카드",
         "first_seen": 1797482730.1095603
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9IYXdYOXR4SEJvSEc1NjNGM3NTcUtyUHk5NjhqWXNGYjBUUW5KRnJVYmVYNEVxX0ZIZ0VQZk1kbUIwWG93RU9TNVNUMWdEZWJiRmRSZl9HQ3RiRVA0aE1Id0NJdGxITWhZVnZnRnRjam8?oc=5",
-        "headline": "日 지방은행, 회사채 발행 7배 급증…대출 수요 확대에 자금 확보 경쟁",
-        "summary": "",
-        "source": "연합인포맥스",
-        "published": "12/17 12:19",
-        "published_ts": 1797477548.0,
-        "tag": "우리지주",
-        "first_seen": 1797611443.7065313
       }
     ],
     "ktb_supply": [
@@ -2645,7 +2645,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-22 13:10:44",
+  "updated_at": "2026-12-22 13:15:58",
   "yields": [
     {
       "label": "3년",
