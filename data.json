@@ -806,6 +806,16 @@
     ],
     "policy": [
       {
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1tY1g1VEFmUVA1dlFmaDZvWmlDNlJNV3J6VDRRSDN5c3FseXU5WWhkV3NHUm5VNk5qZ0kyMFJUOThGbGoxZS1IZmdmSnNSNFlsLVgtSHhLZGRaeU5SLUhQbV9aTGNlTlpLR3JJ?oc=5",
+        "headline": "[2026년 금융 10대 뉴스] 금리·규제에 달라진 금융시장…기업대출 늘고 증시 출렁",
+        "summary": "",
+        "source": "대한데일리",
+        "published": "12/22 11:12",
+        "published_ts": 1797905521.0,
+        "tag": null,
+        "first_seen": 1797905739.1360362
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1JSmVFeldWVVhZMUp0bTFyVkEwMDN5Tjh6bXAwcEU4eDdld2lPNXUwa0xwVlpwM2RlY1RjNkJUbmNQUlQ1VW1sT1BlMzB2YWRWMzdlY3VpRnVoZw?oc=5",
         "headline": "HUG '리코본드' 첫 발행…임대리츠 조달금리 0.65%p 낮춰",
         "summary": "",
@@ -1194,16 +1204,6 @@
         "published_ts": 1797584057.0,
         "tag": null,
         "first_seen": 1797824737.0360014
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBlbE4zRkRyaC12d3BCYmVJZU1PWjFjcDNXeGFKX1JTRUhVY0YtM0FvUGs1Y2tNRDJRcm9VMHZMYlBpbmRfT0NUX29qdmVORzVNNHo5eQ?oc=5",
-        "headline": "[채권마감] 이틀째 약세, 미금리 급등+외인 선물 이틀째 매도",
-        "summary": "",
-        "source": "이투데이",
-        "published": "12/18 17:17",
-        "published_ts": 1797581820.0,
-        "tag": null,
-        "first_seen": 1797582656.303345
       }
     ],
     "politics": [
@@ -1419,6 +1419,16 @@
       }
     ],
     "global_bond": [
+      {
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSFZvd05PdlRNRUVZaTRCUjBCdzI2Y25zUFRINEh4a05pbGRsSkdyRzVlMVdBYkJ3WVJhZ2xTSUdFcmVXUWVUZDRTam54aFkybnZTRnlhU24tekhjbHBURjNVcGJMTmFfdnhqSXlrXy1tcGtwQ2R1UHhuOXFMSTg4S1lTWGZjMDFIemF4MjN5UW9YM1NpWHhhSmdTdjhtNTNLZC1sVmlzUQ?oc=5",
+        "headline": "Japan Inc's $160bn overseas borrowing binge runs into a sliding yen",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "published": "12/22 10:51",
+        "published_ts": 1797904260.0,
+        "tag": "JGB",
+        "first_seen": 1797905739.1360362
+      },
       {
         "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcWxzUnpHaXVad3hzSFdRbnExZWZTWmo1ZWh5SXhUY2JVTlVINHFXcTZBaGZEUVlhUHVfSk9ZMFdOa3psVURDcWEyRFZJLTNCVGlhLU9MSFNjT1VURUZ4ZUM3WVg0amhYM0pVM09JaDFkcXF1eWo0aVdvR2QzMDQ0cTFNSzlSb0lxLVlvWjBpNEI2NTI1c2lvMG96ZDdVV1BEdnZn?oc=5",
         "headline": "Third tanker mine strike near Strait of Hormuz in a week keeps oil near $91, pushes 10-year yield above 5%",
@@ -1808,16 +1818,6 @@
         "published_ts": 1797868319.0,
         "tag": "JGB",
         "first_seen": 1797900347.9572024
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPc2ZyVEV4VERJMHB1OXh5MXlSYkxpd3BhMEFrWk9hQmlTUERYS1pLNmI0TzRtelpWSUYzNGM5cElEazFKME1VMlJuTzlZbjNxa0NkM3ZmM0c3Q0FNamJhWHJjY29nUGtmVlRiT0VlU1kxNV9HRFc2QXRLbTI3NkZlXzRLM2twYWdwNTJVZ0tmaXFLTGRibVpPaXluQQ?oc=5",
-        "headline": "Fidelity Investment Grade Bond Fund Q3 2026 Commentary (FBNDX)",
-        "summary": "",
-        "source": "Seeking Alpha",
-        "published": "12/22 00:35",
-        "published_ts": 1797867300.0,
-        "tag": "Global",
-        "first_seen": 1797895845.4352741
       }
     ],
     "watchlist": [
@@ -2625,7 +2625,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-22 11:01:30",
+  "updated_at": "2026-12-22 11:16:12",
   "yields": [
     {
       "label": "3년",
