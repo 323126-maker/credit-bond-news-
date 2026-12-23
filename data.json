@@ -1470,6 +1470,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE01aGhjTFVFeGo1dUlOdl8zdjB6Y1BiZUZWT0R5S2VYeUJUNVQyMEIyUVBTV1F0ZjN4MHRaR0RBbUE2UzN2aU5FWTFZaTRKZ3h4c3h0Rm5mMjJyWmNoZnBfLVRTaXBES3o3QkJ0eC1PamE?oc=5",
+        "headline": "High PCE inflation reinforces hawkish Fed stance",
+        "summary": "",
+        "source": "Financial Times",
+        "published": "12/24 00:53",
+        "published_ts": 1798041200.0,
+        "tag": "Fed",
+        "first_seen": 1798045257.1402085
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMzRJVFB5dXlIelJhOWFfMXFwS1dGUjB1dDF2cUxmc0NmRVNrcV80MG5Pc29rWndoVTZYOEJaNWJyZ01ZdXNlU0t3bGRHODk4b0VzcEdoS2JfZnR4M2o0bUdrelRqVFZCLTNoTzltai1MNm1odzdkLXpSYll0dTJYcTVxcTdnOG5qbG50WkVaOHlacURWVi1vbER3Tm9FZ3g4ZmlKdnV0YmNFM2h3d2VzcDJULXh3cHpSVTVORA?oc=5",
         "headline": "Japan eyes more retail government bond buyers with $6 minimum, higher rates",
         "summary": "",
@@ -1858,16 +1868,6 @@
         "published_ts": 1798003302.0,
         "tag": "JGB",
         "first_seen": 1798004739.1898234
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBWNXhLRXpEMlBRN1dVVnhyczVOSGJpZDlOVUxpc2lMNW5KTXpPU0ZHcTI4dGozTm9uem1iRzFPb253Zll1UXIyYnFENUhrWVRrZjFqMGZFOUdISG9CdEVlTU9qc0dTTF9uVlRv?oc=5",
-        "headline": "[금융안정보고서]주요국 장기 국채금리 상승세 지속…국내 금융시장 불안 가능성",
-        "summary": "",
-        "source": "BBS불교방송",
-        "published": "12/23 13:51",
-        "published_ts": 1798001488.0,
-        "tag": "JGB",
-        "first_seen": 1798002936.1261988
       }
     ],
     "watchlist": [
@@ -2030,6 +2030,16 @@
         "published_ts": 1797987409.0,
         "tag": "삼성카드",
         "first_seen": 1797989443.5544903
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5qTm1VR0V4UzZCS0MwTWRpZUx0M1FCdDhGWWlUUVItdXdobk90X2JOY2lVeTRQV3daNzkteVVON1Vaa1N4WFZFSXZFcW1jTmxwYVJlNTVsRXctd21ZcExXbVRfR1l1SjFXZkk0?oc=5",
+        "headline": "美 수출통제법 '서명 대기'에 코스피 2%↓…엔비디아 신용등급 강등까지 겹쳤다",
+        "summary": "",
+        "source": "ISSUE ON (이슈온)",
+        "published": "12/23 08:48",
+        "published_ts": 1797983282.0,
+        "tag": "삼성카드",
+        "first_seen": 1798045257.1402085
       },
       {
         "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE04aFdSQjRVMTVMUXB0OTFzc2Q2cTFwYWZVSnlwal9TQm9fb1prVGpSQjQwbEdzbHluWlVud1Z3RS14ZlVHZ2FwWnFaZ2NzYmhCR0hmUmVBenRHWTdfc2FiOEJ0OS00a3AwcEZZ?oc=5",
@@ -2260,16 +2270,6 @@
         "published_ts": 1797908303.0,
         "tag": "우리지주",
         "first_seen": 1797909352.3998685
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE41clotZC1mdXRfdnNWRTZuTkczanktV3Z6UXkwbm85UWEyVHkxdjJnZUNubmFuSFdfZ0tfZmNfaVlWaW14TWx1WllJclRNYm5xT1ZFeFBMMS02LS1Mb2pMakpvOTBxcjBMNGRVU0xET3NyTTlC?oc=5",
-        "headline": "[분석_지주회사 ⑯신한지주] 증권 부문 성장으로 수익구조 다변화... 생산적 금융·AI 전환으로 미래 경쟁력 강화",
-        "summary": "",
-        "source": "뉴스워커 인사이트",
-        "published": "12/22 09:13",
-        "published_ts": 1797898420.0,
-        "tag": "신한지주",
-        "first_seen": 1797919251.9675746
       }
     ],
     "ktb_supply": [
@@ -2675,7 +2675,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-24 01:45:55",
+  "updated_at": "2026-12-24 02:01:27",
   "yields": [
     {
       "label": "3년",
