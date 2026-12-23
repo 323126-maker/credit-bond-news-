@@ -242,6 +242,16 @@
         "first_seen": 1798002936.1261988
       },
       {
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBhVHpHQWJPdDhMT2RhWUN6bWpSS0VNMWNyOVU4NmhPVzBxV3o2RFEydVNVS2VSc2k2b1V4MUhsVF96eXhBMlZ6WDFjdjlZMTVHV0HSAVNBVV95cUxNa0RjU0xQLXd1UHRWWmg0eWFpN3pIbzlQMURmYlNFZUtjMWJURHRSdnNwYTBYRkFUTWI0Z0NOR043YWVoc3Q2UzNUZlVBZXNnS29pUQ?oc=5",
+        "headline": "美 수출통제 강화에 中 비상…CXMT·YMTC 장비 재고 점검",
+        "summary": "",
+        "source": "서울경제",
+        "published": "12/23 13:09",
+        "published_ts": 1797998986.0,
+        "tag": null,
+        "first_seen": 1798040736.6933463
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE96dTR1OENlM2NuMVczbnNqU0h2SkZwWTczcC1lTERkcm03d0l4NGZUVnNlVldhV01FZXphUktYN0Q4NzZKRlpvMk10ZlhUaWR4NFN5akNaWUpsT2IwNVhrVVNrT0pNbXRfUTFKY9IBcEFVX3lxTE9SSzdoaG9CdjFMdzVhc2lJckVKOTAwM0oxMm13ZXhIZ1dKWHR0NTFFcWRQUFM5TXd2UTFWcjhBcVBpellESlpOcTMycFU1R1lyZ3Y4SHN2NkVNWmdyWGlXZmlKYWs4aWNyamNPdFdnWWo?oc=5",
         "headline": "엔비디아 신용등급 ‘AA-’로 강등…AI 반도체 공급망 비상",
         "summary": "",
@@ -388,16 +398,6 @@
         "source": "파이낸셜뉴스",
         "published": "12/23 08:40",
         "published_ts": 1797982823.0,
-        "tag": null,
-        "first_seen": 1797983135.7431262
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Ld0FVRjRkRHhXcGJRdms5aHdtMGhxUzFldzRYZFVmSXFGN3hXZlJTLVlacWU3dWpKU0xpRDRkdm1IakMtZjRTdGd5dWRwQk51SzUzbGl3eEp6LUtQNmZ2YkxocW1lSzZa?oc=5",
-        "headline": "젠슨 황 스캔들에 엔비디아 신용등급 강등…S&P, ‘AA-’ 로 하향",
-        "summary": "",
-        "source": "강원도민일보",
-        "published": "12/23 08:28",
-        "published_ts": 1797982101.0,
         "tag": null,
         "first_seen": 1797983135.7431262
       }
@@ -1470,6 +1470,26 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMzRJVFB5dXlIelJhOWFfMXFwS1dGUjB1dDF2cUxmc0NmRVNrcV80MG5Pc29rWndoVTZYOEJaNWJyZ01ZdXNlU0t3bGRHODk4b0VzcEdoS2JfZnR4M2o0bUdrelRqVFZCLTNoTzltai1MNm1odzdkLXpSYll0dTJYcTVxcTdnOG5qbG50WkVaOHlacURWVi1vbER3Tm9FZ3g4ZmlKdnV0YmNFM2h3d2VzcDJULXh3cHpSVTVORA?oc=5",
+        "headline": "Japan eyes more retail government bond buyers with $6 minimum, higher rates",
+        "summary": "",
+        "source": "Nikkei Asia",
+        "published": "12/24 00:13",
+        "published_ts": 1798038780.0,
+        "tag": "JGB",
+        "first_seen": 1798040736.6933463
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTTcyelBIWGxLZGRnX2VLVnNWMUpIWmFPOG9SNVNFSERnWGFZTlZhUzdycmxtdXRFU2FQUnJseG05aFA3WDRRYWlIeDZ0Yl9YQlR4dXRWZFhuaUhYLVQzZWZLUldWUC1lVzVCeFdCa3dYSTdQellpWkNXV0RxTEdHVk5jc0U1aW9yTjR4ckRuazhJS3piX3BCNnk0NW1Ud3J0eVRBQXM3aVRPQjB3Zjg3Z0Fn?oc=5",
+        "headline": "Margin Costs to Tumble on Fed-Rate Bets in US Clearing Revamp",
+        "summary": "",
+        "source": "Bloomberg.com",
+        "published": "12/24 00:00",
+        "published_ts": 1798038000.0,
+        "tag": "Fed",
+        "first_seen": 1798040736.6933463
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOYXZORWMyLTloWVlGclp6bU1qMHRSb0tYVEtIX2M1MDZ0WnRCQW1EcVJMR1p4WkZhdnF4cTAtbEo2aXRHU21mQWoyX2dDMVhVZ1FvRVNRYVQ1elRKU2xtcHBzcUZLRWx5OUdUbXIzOXFCRENjdEdHZjBSOHdXbFh6VXNoMlJqZ1JyQXZzRlk0NWMxRkd6c2haSGprOUFTei1IdldoNVdyUzFMbG45NjhVTVZ0Tlo1dGFxcUt5dDZKSXVzNkNwSzVWVzFmODI?oc=5",
         "headline": "Core inflation hits three-year high, putting more Fed hikes in play",
         "summary": "",
@@ -1848,26 +1868,6 @@
         "published_ts": 1798000440.0,
         "tag": "Strategist",
         "first_seen": 1798002052.941853
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZE5aLU01SDYwRzhTbTlIVGlfNHdITFFlVUt0T0ZoSjZHRDVfUXNudmZ5TkpBczk4RWJWWWdhLU1yQkN2LWl2dEg2NzVGV2VPazBubmlwZGp1MW9QVW5zdVIzOUZtb2p2LTJvMUFVV2RZZGJad3dBWDhPcHVLN0J3QzdmakNGd3lRV1BFQ1Y2RzdYX1JyRlJSdV9KYnpFelFySThjVEY4OXUtdl95Zml3UEMyU0w2YXFLSWc?oc=5",
-        "headline": "Fee Trimmed to 0.55%: State Street Blackstone Income ETF (ASX:SBHI) Sharpens Its Offer",
-        "summary": "",
-        "source": "Kalkine",
-        "published": "12/23 12:57",
-        "published_ts": 1797998220.0,
-        "tag": "Global",
-        "first_seen": 1798008340.9634607
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNGJfbUxCcUt3WVlydkxla0RXTl9lakEtRVFYenZ3ZnJCdUxIeU1GNndBdVFNcjRKMWdUMkRvcEVSbExvQXlpeFR3c2tJUmZWcWtsb3o0S2FQZVFKbFd3anlvTUduUjBKYnRyb3ZvUVREdTJIX1dCa3F6Q1JhQk93MjNaUGtxVWllZVF3LXhjank4S2VyaXQxcnJDT1pSZHYtMlFRNVZFeUpzSHZwenhwcUdCYXRLb3FVVXc?oc=5",
-        "headline": "Spreading the Loans Around: Vanguard Corporate Bond ETF (ASX:VACF) Tops A$700 Million",
-        "summary": "",
-        "source": "Kalkine",
-        "published": "12/23 12:57",
-        "published_ts": 1797998220.0,
-        "tag": "Global",
-        "first_seen": 1797999338.0656369
       }
     ],
     "watchlist": [
@@ -2675,7 +2675,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-24 00:31:29",
+  "updated_at": "2026-12-24 00:46:01",
   "yields": [
     {
       "label": "3년",
