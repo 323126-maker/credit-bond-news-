@@ -1470,6 +1470,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPekNkcUhUZWZQZTZDOHRmVEpwWW9tZFY5T0xYdWhIVHh6UE96WEEyR3U4eDdhalN5QUREa3JKMDJ3OFFqMmdCTHk5bm5VaTRrUVJBTEZ4R3hraFg4YkNkUk50VHR0Vm5iZ0RMdzI3c0g3NDV4Q0V4YmprSTQ2eDh0aHdXel82QnpoSjB1dFpCVlA0RHJZZnlNbGh2eEVzT2lzNUxTWlZLY3NDckZQU0t4VmtoRVRsaDlpZTAyQmxYcUFscmdtTDhWWXhtcw?oc=5",
+        "headline": "Seven months in, economists grade Kevin Warsh's start as Fed chairman",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "published": "12/24 02:21",
+        "published_ts": 1798046495.0,
+        "tag": "Fed",
+        "first_seen": 1798047051.4855626
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPYldXNEstQ2pFbW05V3JETzhIcG5sdm5kM1dmWGVlY2hpTlF4WDNzT3pxVE0zbHd3MWo2eTFYVHJnTV9uUkdPTGdvLW1iVnpMTkRoWjFPOVMwM1pqWEpZcDZONUZZaVNnelBsd2todGRDNEhLaE0tQVBxbGlSZXQ3cA?oc=5",
         "headline": "EPI: Q4 Resilience And 2027 Outlook (NYSEARCA:EPI)",
         "summary": "",
@@ -1858,16 +1868,6 @@
         "published_ts": 1798004340.0,
         "tag": "JGB",
         "first_seen": 1798007446.651595
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ScEFLNU9aVDB4OTNvR0REVGM2cUdfdXhwQzZCT0N4RklCbVd2SnBaVy10dHJpNG9OV1hKcUZaSy1qcy00SVRwN29VX0VkeW4tODA0RFJR?oc=5",
-        "headline": "오늘 금가격(금값) 5일 연속 추락... 국제 금시세도 13년 만에 최악 성적표 눈앞",
-        "summary": "",
-        "source": "위키트리",
-        "published": "12/23 14:34",
-        "published_ts": 1798004040.0,
-        "tag": "JGB",
-        "first_seen": 1798004739.1898234
       }
     ],
     "watchlist": [
@@ -2675,7 +2675,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-24 02:16:01",
+  "updated_at": "2026-12-24 02:31:13",
   "yields": [
     {
       "label": "3년",
