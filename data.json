@@ -2,6 +2,16 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9qNnA3d0JTbnUzSU1aRVFzWXQ5ZlFjUElwMEViWGE3c3RiZmw3dl8zYTZ5NUotYWE3d3J6NmE4NExPUW53dWJ5YXQ4bmhvbXVMWnJrOEs0cm9aSVh3M0RqM0dnLURVVl91dVh3?oc=5",
+        "headline": "연체율 29.7% 덮친 증권사, 저축은행 PF 뇌관 떠안아",
+        "summary": "",
+        "source": "한국신용신문",
+        "published": "12/23 13:47",
+        "published_ts": 1798001220.0,
+        "tag": null,
+        "first_seen": 1798002052.941853
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBqeHhkTEdmcWk2aEVZcnpBYWJOcWMxTklnVVg1TFVaOFFublFvSTg2Wm92Vk1JMjI2ZFhYelJTXy1sOHV0RTFzVWJIQjhTMHNFcFdPX3dRUmdvTEkxVzVpSUpJQzNLeG9wWlE?oc=5",
         "headline": "뉴욕｜프랭클린템플턴 \"AI 회사채 쏠림 분산, 신흥국 크레딧이 대안\"",
         "summary": "",
@@ -390,16 +400,6 @@
         "published_ts": 1797932600.0,
         "tag": null,
         "first_seen": 1797934537.5686874
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4zOV9LdE9tcnhGOVlDcWtMNXdPbVhTWGoxSGtzT2FCcnZwSlBMV21FQnJmTGM4U1ZwTWRkRVRvY0QzMGdQZ1RaLXlwRDNhTmZ4MWlYWlF2ODY4MW0zVGtwWjFHcWRWeE5uQTFLVHFFZlE?oc=5",
-        "headline": "[외환-마감] 연말휴가에 거래량 줄고, 환율은 뛰고…6.90원↑",
-        "summary": "",
-        "source": "연합인포맥스",
-        "published": "12/22 18:34",
-        "published_ts": 1797932094.0,
-        "tag": null,
-        "first_seen": 1797938140.5148518
       }
     ],
     "perpetual": [
@@ -1470,6 +1470,36 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQQ2RlODB2X1ZWaWVZaVo5S0g2NFEyN3hhV1JENTc0aVByNmZhWG94QkJuaG1RTTZKcmxVWHVab3NQR1BXR0dyVlRQdGZ6VnZtbVpoeXkxSGZVb2pHRTRJNTRwQl81Uk1FVTMwUWt1T00tZ2ZVSDZnX2EzUkttSThWR3d2VWlqUW00VFFYZkN3Q1JEM3lvWWhhSVVGeVVUUTV2anNId3Rqb2NfZ2VJSFVsTU1uaWxNLU5qWVU4bHlJWVBEb2lpNGJJTFU3dmRBMnJSYTJ3OUNZZ21qTTM4bVRfZW5pSmxUbkFXTDVJNHMxSVI0TV9fcHMtVnBSc9IBgAJBVV95cUxOZUFuWGU0aXVkb2RPdXo1ZlgzSEhIRDNFODU1d2ZIZS1ReGo2NUVSRWVHSUpQcEY2MmVPN0dBeVo4M2VhSl8yQ25IR20wLW5oT1lmYVF2RnF4d0QtdU8yUGVkMy0xR2otczFnblJFdDNJY1R3aEktSkVkZm02eEZva09YeWgzMUZKZFgtTHFEb3dIbHNoRzZlUk5GU3lqOGJiYnhNcE10MFJVYkZnZzRUOEpHcUdWdmk5S1RsUFFodFF2TFFTb3NDQTZCdzdjVnlqclhkSGpnenhTWHZyb01obm4zYkM2S0ltSmJnMGFCbDdBUTZpZUduWHM0bS1Gclo5?oc=5",
+        "headline": "China’s bond yields dive to 1.5%: What it reveals about Japan-style stagnation and its disconnect from global markets",
+        "summary": "",
+        "source": "Livemint",
+        "published": "12/23 13:50",
+        "published_ts": 1798001442.0,
+        "tag": "JGB",
+        "first_seen": 1798002052.941853
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxObEJMakI1YjNnSGZxU2tuSHVpb3FadlE3U0hMYl9wTHlUZDhiOTVZeE1XOEtIVTA4SDdDb0F5V2FRNElMZExPdDNVbjl1TGM2dDRMRkh2Sk1ycTgxR1lRY09TT3VhT3RvTWhyb2d3dnM2ZzNDUjVFUmpVODhlc3U5VUVRRVliLThaTVBFZnZkUjFyVHNVQldOTGl4SUVhRThNVjFDRk1ySUJMelpQNzBjcEYwejN4ampOZmZzbXpxWTFrR1hfeUJpWHgwNVVGMElzU2ZOOWpRZUVwYlXSAeABQVVfeXFMUGlMbHhWSjdlTlRobDRIRHA4dGJFbVRSU0JhQUJrNFBhZThkNG41d1VwVjk1V2hoOUN4dXdjYXp1U2x6VkNMVkdlRk8xaUk2SmFjSkNJZkN2UXBZaU9tUGVOanAzZ0IyZEJKLXlkV2xUcDFPa0dkRVBlTXBRSHVKU3NJLVBDNXJBdFlfTm9iY0hneXdOU0k2Q2NmUE9ubDlxSGpmOFhwY0FzM3BnSmVDOGpGNm1nc0tYdWNaMjNzdVY4ZDlmNzduWnZLUFQtMnhoMkxrS3EzY3FsQi1hQk1nM0Q?oc=5",
+        "headline": "Japan bond yields rise as oil price surge fuels inflation concerns",
+        "summary": "",
+        "source": "The Economic Times",
+        "published": "12/23 13:41",
+        "published_ts": 1798000872.0,
+        "tag": "JGB",
+        "first_seen": 1798002052.941853
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNbFk3VVJLRWJJQkRMcmV6amdIMmFXNHRtQ3JmNE9hX2JvdFNvNDctUkJVUEVWd0xrclNvUFdhRDBBU1hpbUhNcWdPZF9RRS1NbzZrcjJkMjZpWUZ4d2xVMXVMVDhFNUlwS291Q1VRbkZFRTc5V2xZczdnTTRkSlhiVF9nWmhNWlhSbVdvUXJpOGJYNDlIMXA1MWttXzE2dXlGd2E4TTJpZ21Xa1EweVFxZXdVVHhFT0VnTHVUSTJPVU5ETzVpdjRPSm8yald4THNLVS1LNllzQnEya0JoWGNPc2trZ0J6LXUzeVQ0eVhfNm1lSXJCRE91ZXBEZEZsczBxWU0xWVBnTmdwbEFL?oc=5",
+        "headline": "Dow, S&P 500, Nasdaq Futures Slip Overnight Amid Chip Selloff, All Eyes On Inflation Data — SPCX, AGLT, KODK, COHR, KBH In Focus",
+        "summary": "",
+        "source": "TradingView",
+        "published": "12/23 13:34",
+        "published_ts": 1798000440.0,
+        "tag": "Strategist",
+        "first_seen": 1798002052.941853
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNGJfbUxCcUt3WVlydkxla0RXTl9lakEtRVFYenZ3ZnJCdUxIeU1GNndBdVFNcjRKMWdUMkRvcEVSbExvQXlpeFR3c2tJUmZWcWtsb3o0S2FQZVFKbFd3anlvTUduUjBKYnRyb3ZvUVREdTJIX1dCa3F6Q1JhQk93MjNaUGtxVWllZVF3LXhjank4S2VyaXQxcnJDT1pSZHYtMlFRNVZFeUpzSHZwenhwcUdCYXRLb3FVVXc?oc=5",
         "headline": "Spreading the Loans Around: Vanguard Corporate Bond ETF (ASX:VACF) Tops A$700 Million",
         "summary": "",
@@ -1837,36 +1867,6 @@
         "published": "12/23 00:25",
         "published_ts": 1797953100.0,
         "tag": "Strategist",
-        "first_seen": 1797953446.383969
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQXItM0JCTXB1TXd2c1VCaUctczg4ZFVHblBxQ1lLdlJLUTRRZVVyMGRkUXROMGJhTmJvdnI1aXAzNW9wenRGMnQ2LVRqdHdWUkVuZTNhYkVwLVY5RGZYUHZqTjFSSDhHUTdrOV85RFViYW9PcXQzQ1VrQ3M2NnhuQko2Wmd2VjBFRExsSndrSTJYaXgxc3RKcDBJb3RfZVJBb0s2Smlya1JCeGJoRFpOWE9RTmJYVmdwZ0Y3OTljb2hjZw?oc=5",
-        "headline": "US Market Loses Momentum as Chip Stocks Lead Broad Tech Sell-Off",
-        "summary": "",
-        "source": "TradingView",
-        "published": "12/23 00:22",
-        "published_ts": 1797952963.0,
-        "tag": "Fed",
-        "first_seen": 1797967844.867912
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVFhMbnppakdQdDZVTVdsRXFPVGwxNHVjVGhLOHVPWlRFclRwMGdpZ2pHaERyXzBQUGNRU0R2M09yQ2RDQ3BER204eUVLQW9UMmxRNEpyNUgtZ0tRWFd3TXFfSUZQdmJMMFBpaWsteUNscGw2aUl1dGNRbnR0YWF2N1U5T3MzdnNhdTk0YTRqWTR3QQ?oc=5",
-        "headline": "Credit Rating Agencies and UK Ratings Explained",
-        "summary": "",
-        "source": "www.ig.com",
-        "published": "12/23 00:16",
-        "published_ts": 1797952608.0,
-        "tag": "Global",
-        "first_seen": 1797953446.383969
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWnpjOE1RR0laTDlzX1JXaVpkQW1NOUdjb3JCTTdQM08zWjI5RXdwNElqUE5SVkNKUXJsNkJFT2lud01Lc3k0eG00WjVTeENtVEdYUXJ3NEQyRnVmbnFlV3hWZmlZOGhYejBvRW45WnJHUWVJT1lwLXlvQmo5dXZvczl6Yzc4UGZ6TGhsanJOTnhnQkY5TG16cVJiWDQxQTdUVFlVUjNOOGFhd1JDYVdr?oc=5",
-        "headline": "Harbor Ares Systematic Convertible Securities Fund Q3 2026 Commentary (HACSX)",
-        "summary": "",
-        "source": "Seeking Alpha",
-        "published": "12/23 00:10",
-        "published_ts": 1797952200.0,
-        "tag": "Global",
         "first_seen": 1797953446.383969
       }
     ],
@@ -2675,7 +2675,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-23 13:45:58",
+  "updated_at": "2026-12-23 14:01:18",
   "yields": [
     {
       "label": "3년",
