@@ -1750,6 +1750,16 @@
         "first_seen": 1797992137.9685676
       },
       {
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE04U1R1Qm12dEI4WFdGaUt1QnpVWV81S2wtTmcwQkRBWjhDd1l3cnpDT0tmS2YycHlicUVmZkhYYWt4UFZIcEN2ZWZHU3NpY1E2elpDWnNXVEd0MElFcVd4TkR3WmRHRWpNN1Q2SDFaU2ExYi1VS3c?oc=5",
+        "headline": "Corporate Debt Maturity Wave Looms in High-Rate Era: $460 Billion in Junk Bonds and Leveraged Loans Due in 2028",
+        "summary": "",
+        "source": "BigGo Finance",
+        "published": "12/23 09:55",
+        "published_ts": 1797987300.0,
+        "tag": "Global",
+        "first_seen": 1798010139.0599356
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBRMEw0SktjVG9kS1ZONEVYYVFKMTYycFlxT3dkeWlqYmRmS3BhcmtMN3pSMU13X2lsWmhfeWttWGs3WUxmZFNTdFdCaEZlUnphUy1zNFV4VGx2TmZMdFBZZk9VbWZHVXBuM3hETVpnR2hEZw?oc=5",
         "headline": "BOJ 10월 의사록 \"금리 인상 지속 필요…조속히 중립금리 도달해야\"(상보)",
         "summary": "",
@@ -1868,19 +1878,19 @@
         "published_ts": 1797967600.0,
         "tag": "Fed",
         "first_seen": 1797967844.867912
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZTJaYVhaNzVoU2dPRjdoYkhyQ0hOa2NfN1NXTzJYMEUwN0lEdWRUdjUweXlkcUpmcDBtQV9qQUhtR3E5UTg5S0dzUXpqUktxUXFBclJ0SXIxQ1hwNFNJVmZ4QWxPemttUkNOcEdRS004UThfN1hubjVRa095QnVLa3NHZ1YxQldvTlJSTDJOa2c?oc=5",
-        "headline": "Fidelity Corporate Bond ETF Q3 2026 Commentary",
-        "summary": "",
-        "source": "Seeking Alpha",
-        "published": "12/23 04:22",
-        "published_ts": 1797967320.0,
-        "tag": "Global",
-        "first_seen": 1797968739.171011
       }
     ],
     "watchlist": [
+      {
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE80eTRoWUZtc0VfSnRGZ1V3TlBnYU9fR1NXd1pMUzI2V0RjTllOMlhRWnoybmJHRGw4Nlkxck1QNjdQVmNiMld5OU1CU25ObU5KQzdRcVNQaWxBcmZB?oc=5",
+        "headline": "\"점포 136곳 줄이고도 적자…\" 롯데하이마트 신용등급 '빨간불' [fn마켓워치]",
+        "summary": "",
+        "source": "부산파이낸셜뉴스",
+        "published": "12/23 15:40",
+        "published_ts": 1798008000.0,
+        "tag": "삼성카드",
+        "first_seen": 1798010139.0599356
+      },
       {
         "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1kdkpyTjhBeTlmUlNudzdjdXVWZFhIdmh3M0FTYlUyVG9qNzB0WlRCVHBBM3ctZXNqSjgwTmhtYXA3eWJmaGs1YXZheWRHU3dYNERFR01UV3hCM0hVb2xQZnJ3?oc=5",
         "headline": "코스피, 외국인·기관 매수로 1% 안팎 상승…'반도체주 반발 매수에 힘 실려'",
@@ -2270,16 +2280,6 @@
         "published_ts": 1797721325.0,
         "tag": "수협은행",
         "first_seen": 1797722140.0451014
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBYZ0J1OXg2MDBzeTVmR01YUWhrWEdGb3JQWDEwTVVXT1o0Sk1WVVlaNzVram42RklIeGM0LUtfQXlSUFlaS1JPVHRSbTAzMUZJNEYxcEtlNklzT2RnZHJpam5BaXpuWFJUaTBHeQ?oc=5",
-        "headline": "[2026결산/카드] 비용 압박 속 결제 경쟁 본격화···과제 산적한 카드업계",
-        "summary": "",
-        "source": "스마트비즈",
-        "published": "12/19 13:49",
-        "published_ts": 1797655796.0,
-        "tag": "현대카드",
-        "first_seen": 1797656447.075521
       }
     ],
     "ktb_supply": [
@@ -2685,7 +2685,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-23 16:01:22",
+  "updated_at": "2026-12-23 16:16:04",
   "yields": [
     {
       "label": "3년",
@@ -2739,6 +2739,33 @@
         3.611,
         3.6,
         3.557
+      ]
+    },
+    {
+      "label": "10년",
+      "value": 3.651,
+      "chg_bp": -2.0,
+      "series": [
+        3.761,
+        3.79,
+        3.832,
+        3.841,
+        3.86,
+        3.93,
+        3.956,
+        3.929,
+        3.878,
+        3.843,
+        3.776,
+        3.73,
+        3.642,
+        3.623,
+        3.588,
+        3.573,
+        3.645,
+        3.677,
+        3.671,
+        3.651
       ]
     },
     {
