@@ -1470,6 +1470,26 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOcVVtTlgtSkZyRlBQdHdOeFRaNzR3OTE1d0ZwUlNoNE4wY1NNQ3hieWJfSHpNa1VLazBKN2Fxak5NMFhMd2RMSExTQ1VWNlg3ckVmSEx5aFVoWFJBaEZCUlUyV3FUQ2ZlZzhPX2hDMGJoSTVrSzhWMmI3bTNCX1ZselN6azBOTFdzb3RkY3R3UE9GaEJlaFVKek16VXBGVWxYRlNYMUtJVm1Sbk9IVVczTkZ0LTc3eHVaU0VMaUhlZlZjRHhPbUhqOHpB?oc=5",
+        "headline": "Foreign Investors Pull RM2 Billion From Malaysian Bonds In November As US Yields Rise",
+        "summary": "",
+        "source": "BusinessToday Malaysia",
+        "published": "12/23 23:27",
+        "published_ts": 1798036044.0,
+        "tag": "Fed",
+        "first_seen": 1798036246.747147
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVDRRWHVwVV9YWWJHc1FpQ0JiMWx2M1hSS2xIbkc5dVdqaDYzeGc4XzRMUVozMTBpZWdGc0E3TWVCdEtzSkpNZ3VDNTJBandZZzNPOC0zanc5MVNkc3VGZFI0aTdELU9TVTNreE5vVUY0MUZzWnNIMjI1SHRFcEwtdEc1a0FZYjVnb05RMnhaS3g3R2c5?oc=5",
+        "headline": "Sticky US inflation keeps Fed on track for 2027 rate hikes",
+        "summary": "",
+        "source": "Reuters",
+        "published": "12/23 23:25",
+        "published_ts": 1798035928.0,
+        "tag": "Fed",
+        "first_seen": 1798036246.747147
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNb3pfbW5BWXlZZEZRNFRIWTNnRHBKOTZSTDktWUJ6RVdNRUdzdWN0ZjRjY1pFOWNRY2J3WWZLUjdxNnJ0LTcxQkhkc05qaWhwWUE4eDFpWUFJUUxuNnpHWVp5anRIamlxYS1USjRwTDJWVDlYc3pOTUQ2bmswT3JXSlQ3LUNkQQ?oc=5",
         "headline": "Traders bet on further Fed rate hikes in 2027",
         "summary": "",
@@ -1528,6 +1548,16 @@
         "published_ts": 1798026927.0,
         "tag": "Global",
         "first_seen": 1798032646.4490926
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOc2g3WmlzN1pwdk1VdHNaa2RvcG5xUEREb0lwelFocERXWGg5YkxQcHBneFBoNlJqaHJGQ1dQUHlJejc4ZXJ1dXlhSFhvWVpwa1NTN2pXZXdVSXhXSlV6eXRDaXFHeU85OFdmWGR0bmIxXzU4WGNfOVBrc3E0bzFCZ2tHVUsxSWJzMXBiZno0T0p6N0UzVDFXMHkxSjcwNnVnWGQ3X2pvdmZkLVRmbGlSQUJub1U3Mm0zS2tlUU9HblNaU2FYMkw5bHRB?oc=5",
+        "headline": "Could Monthly Income Come From the iShares J.P. Morgan EM High Yield Bond ETF (CBOE:EMHY)?",
+        "summary": "",
+        "source": "Kalkine",
+        "published": "12/23 20:52",
+        "published_ts": 1798026720.0,
+        "tag": "Global",
+        "first_seen": 1798036246.747147
       },
       {
         "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOazBsMHNHRTBVOGlHaWNyOHdrZzFtaVhzZHE3VnBXOTJBMzVxTU9TTXF4anBmMFYxWVpaamRpMXFQN1dHbHlqMElVcUUwb0MwbDBtd1ZvMHFIdUFaUzZwRnpRVWpSMzd2aXJHQWJrb1h2YTgxNmJpb1NIdGdzZWhqTzM2VzV5UndHdUNtUWNWS2U0LTZZMGJiZ3FDXzV4c3dJLUhDSGlfY2I?oc=5",
@@ -1838,39 +1868,19 @@
         "published_ts": 1797997292.0,
         "tag": "Fed",
         "first_seen": 1797999338.0656369
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPZU9Dbk1YLV9oUmpGX050c1ZOakNwaUdlbVVaS1BNcEhGX3Zob0puVzdCOVJMOHE3NUowZUEtNkYtejlERUV1T2RXZ0dwY0lYbWhSaVJ3alBnVVdRS1N6Vk1FYzI0R29zUmN2LTgtN0N6aHpnOFRTWlQtbkMtVEtGRnRWQWZpMGZyRlBSMEpET2VscktjQ2IzeTBiX2JmQVVQdzhkVXF4VWtVQ2I0aWNaM1FQRlNoaGhDOUNVVmljUTRQQUJGdy1xWVdOVWVFMXV1b2ZSRDdFbUFKZy1TckRfbXJaZ3hsNWE4SDkxZW1yNWRZSnBWdVcyTE81SlRlN05aTW92REhoQjdCM3Q0aHFKcdIBlgJBVV95cUxOOUlqRzQ2ekJIQ1NWbEY2VVpKeldCbW5UcHJFQ3JGN1dJWmFUeFdJbVFrR1pmSEhKakFEdFg3aFZZbkotWWRTR1J0NERMQTluUzI5MTJuTTdPbEppbGNuSEI2UlhuVV9GdWF3WkpoVXRIUHdHTlI4Y2dCX2xEOGF4SFREdi1adktGandnaGYtSGE2VW5kc2ZuanJ4RGY2dGxyQ08zMHVob2NPSHNXUXpOOUloZlZaRjFmY3Jtal9HbFBUcDdtX1dQT1N4T0JlM2VJM2tGcWlKZzdZZ01VRVdQR1AxSmlfVGlVZGxma0NDYzhiRWpKLUxfREZqaW5pVGZEWFV4eHE1MlRCWk9qLWxfWUlsd0RHdw?oc=5",
-        "headline": "Will 2027 be the year of Mr Bond? ICICI Pru's Manish Banthia on why debt looks more attractive than gold a",
-        "summary": "",
-        "source": "The Economic Times",
-        "published": "12/23 12:30",
-        "published_ts": 1797996600.0,
-        "tag": "Fed",
-        "first_seen": 1797999338.0656369
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWEhoTF9zX1NTaVMyNGJVajAzWVYwNU04VGlYWjNMUEo2WjZ0SlVEM1B4aWNrWWpEWllaSWxsYzU1bGs2c0tGdkhyR01IZEUtdzJQVVZpenlrVWZ1S2NBbFRqOU9xdjdiSGxJNkpycDhjS1h3bDlBd3ZXNmhPNlJ5Q2pJRVl3dEF5SXU0WXFMX25Ba0R2RlExZW9R?oc=5",
-        "headline": "일본은행은 추가 금리 인상 가능성을 열어두었다.",
-        "summary": "",
-        "source": "Vietnam.vn",
-        "published": "12/23 12:07",
-        "published_ts": 1797995230.0,
-        "tag": "JGB",
-        "first_seen": 1798005652.5959342
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBQNWJaWl83cV90cjlqTE1HY0ZKRW1keXpGQ0ZaNFp0Z2lUN1hnWkxKRF9jMXZ4YUlSWEtlS202NlotTEhZSUdzZDY2Ql9nSmNYcHBZQjRYSjBZN2lDWlh4VEZOQ01kaEhrbmNfajZ3?oc=5",
-        "headline": "세계 중앙은행, 2027년 5대 난제 직면…고물가·AI 투자 붕괴 위험·정치 압박",
-        "summary": "",
-        "source": "아시아투데이",
-        "published": "12/23 12:04",
-        "published_ts": 1797995049.0,
-        "tag": "JGB",
-        "first_seen": 1797995738.0286758
       }
     ],
     "watchlist": [
+      {
+        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBaTFNOZnRUVXY0aHdxWlBXOThwaGJhdG1aTS0tZEtjazhZTE5GY3pLRTFUcXdSbjFuR3h6a2t3RnJHUThHV1BWZE5aUDVlUVJwb1VwYzhQY0N4YW5CbnhYUGtRQzdUaGpkVFZGN0ZOVlRpMG1yUE1qbUtFeGE?oc=5",
+        "headline": "피치, 한국 신용등급 ‘AA-’ 유지…“AI 수출 호황에 내년 3.7% 성장”",
+        "summary": "",
+        "source": "글로벌에픽",
+        "published": "12/23 23:18",
+        "published_ts": 1798035515.0,
+        "tag": "현대카드",
+        "first_seen": 1798036246.747147
+      },
       {
         "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOM2Zqb1JGMzgxc0ZlbVZaY09XLVdlVmY0SW5td2c4VGo0QUl3MHlaNGY3MjJzTXpRejVBOV9EVm9TYmczcjFNemNJTnRoa2czSm5xS0JzaGpLUjZLOHpGa1c3MmpESzFFTnlHN3RvclA0NTk0ZW5rM2dUWmRNMnB1bzRfdVBocnRvSGQ3dnpFQWw?oc=5",
         "headline": "[마감시황] 12/23 코스피 5,223.44, 원전·건설 순환매 반등",
@@ -2260,16 +2270,6 @@
         "published_ts": 1797831765.0,
         "tag": "신한지주",
         "first_seen": 1797836470.2181408
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5zWDlZamRpWHVWNFJyel9zZGd3dG9UOFdpajJvT2Q0SEpDRWtpMGRoLVRWakw0RmlvQ1lRVWRVQzdIZ0FZTmdid09sd3gxRTdqZVRJVTlleTNkb29ydDlKZWxYWTNWa2drQzBKb3lvMWo5b3fSAXdBVV95cUxQUEU5dHV6c1hKV2ZSV3puMVdSS0VlaXRQUDNxQjZJc2FTWThwaFNDNzU4ZElVWmtFRkpUOXJHQW51WDVGMTc1WUszVFNoU0F1Q2V6cXRaeHNiaU1PZU9rU2NUNWRRb29QZDRxS2cwUzRDeG5oMTNuOA?oc=5",
-        "headline": "[수협은행장 인선 지배구조 해부] ⑤ 은행은 배당 축소, 중앙회는 빚내 출자···'3000억 딜레마'",
-        "summary": "",
-        "source": "뉴스프리존",
-        "published": "12/21 13:55",
-        "published_ts": 1797828932.0,
-        "tag": "수협은행",
-        "first_seen": 1797849040.556398
       }
     ],
     "ktb_supply": [
@@ -2675,7 +2675,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-23 23:16:02",
+  "updated_at": "2026-12-23 23:31:12",
   "yields": [
     {
       "label": "3년",
