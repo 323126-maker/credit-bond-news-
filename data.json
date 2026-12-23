@@ -2,6 +2,16 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBlaUM4ZlJtSnZmckRwTXFCM29mOXFoUkprSk9IY2o4UWwyaEdYS1BHMWdsbFVlLWVYTE5kdHI5WnVtS2RFWTg2d2MtcTBfMWYwRVE?oc=5",
+        "headline": "피치, 한국 신용등급 'AA-' 유지…내년 성장률 3.7% 전망(종합)",
+        "summary": "",
+        "source": "매일경제 마켓",
+        "published": "12/23 20:52",
+        "published_ts": 1798026768.0,
+        "tag": null,
+        "first_seen": 1798029045.411156
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPU05iVllZcUJNV0NHdGRtdDVNdmJHeThsOHVuV1d1NmV2RDR0QjR2eW9aYmFqSWRlRE50SUJ5VzZZX1FraUp5aWxaTTJ1WkYxLTlZUDJySHV0MXZDWU10VTdiQ2U4cUtaM1FibWkxRHI5ZFROSklXUWQzLVNWS3FmMkdMQlBjLXAxNEtXMW1B?oc=5",
         "headline": "피치, 한국 국가신용등급 ‘AA-’ 유지·등급전망 ‘안정적’",
         "summary": "",
@@ -50,6 +60,16 @@
         "published_ts": 1798017360.0,
         "tag": null,
         "first_seen": 1798019133.8626199
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1GamFQSnpDZVFZb2VJWnhWNkRzcHpRTWhVTGx1bFFyQ3pqTGFpVnhPQnoteVpCTldKZnRhTUl6TF9vZ0Zla0hmc05yWloyOWJRTi1ZTllUdVh5dw?oc=5",
+        "headline": "엔비디아 신용등급 강등…\"경영진 감독체계에 결함\"",
+        "summary": "",
+        "source": "한국경제",
+        "published": "12/23 17:57",
+        "published_ts": 1798016260.0,
+        "tag": null,
+        "first_seen": 1798029045.411156
       },
       {
         "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBncmpuMUI3TzE2YkNLYTFlZVRtVlFzcFUyWnE2eFgwVXlPRkRjYlU1ak9xTE02TUVHVzdLYVZVbE9BcFdCWkIxdDdZM0syMnJPZjFxc3h0dUZPZVRzelU4VGtsTTNhTXFzZWdTb241aFFjdw?oc=5",
@@ -378,26 +398,6 @@
         "source": "뉴시스",
         "published": "12/23 07:41",
         "published_ts": 1797979267.0,
-        "tag": null,
-        "first_seen": 1797980472.33411
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1pUGlUTzFCN090Qk5HV0pQSmVnQlMxZVBxQktUTEQ1dnVXMkFfNEJidkRDS1pyNEhya2VOZkVmd21nX1JtaF9jTVNGWXhtTGdDTnZLREtLRkFZN056UHVueHFVSmo5b2FLdVR4cQ?oc=5",
-        "headline": "삼성전자·SK하이닉스 또 긴장.. 엔비디아 신용등급 강등 파장 > 뉴스",
-        "summary": "",
-        "source": "지데일리",
-        "published": "12/23 07:28",
-        "published_ts": 1797978480.0,
-        "tag": null,
-        "first_seen": 1797979535.0082915
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE12WlJrMzZtU3ZYdkZWblltRlQxN2pVVHdJc0NtY3c3b3BwOEV1cFJudXNTb0M5MXNrQTZBVEpNU1BTWXNIeGMtaW0zS1BiR2h4eTQ0ckI1YWVuZF8tZG13dVNvRzF6QlpHcTFQcnJEeDnSAXRBVV95cUxPblRmcVYtRVRERWVlcjI3RTBkOEsxaU1fTzRlQnBQU3RSS2xvamRxUTRHVDJUTFQ5RWR6bFJpenE0V21ZS1E3TFJ3X3VIOUEyMjNxQi0tajFWdWpialFucXJLRDYtcDhoRjhmS2xUM3B1YUxqSA?oc=5",
-        "headline": "엔비디아 신용등급 강등… AI 투자 생태계에도 불똥 튀나",
-        "summary": "",
-        "source": "IT조선",
-        "published": "12/23 07:10",
-        "published_ts": 1797977446.0,
         "tag": null,
         "first_seen": 1797980472.33411
       }
@@ -1480,6 +1480,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNLWo0Y1JkREJTTnhRbkJ4OXlnOG1vNElUR0o4WV90eDczQzZYclpaYUlfQzhZR1UzUFVHd196TVJKZnNYckJOcEY1aDhjSDJBNjNqLTlLT1pZVkJLQVJKem13XzFhZEQ0VWl1bjZVOEFrRnRfM1FHellXUHgxRm5GOVY5Z1F0bkpZYTR2ZzBOaG9NQkF2MnZWT1FPaHJzVHkxWXJyNENZYlFHNUwt?oc=5",
+        "headline": "Allspring Ultra Short-Term Municipal Income Fund Q3 2026 Commentary (SMAIX)",
+        "summary": "",
+        "source": "Seeking Alpha",
+        "published": "12/23 21:10",
+        "published_ts": 1798027800.0,
+        "tag": "Global",
+        "first_seen": 1798029045.411156
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOazBsMHNHRTBVOGlHaWNyOHdrZzFtaVhzZHE3VnBXOTJBMzVxTU9TTXF4anBmMFYxWVpaamRpMXFQN1dHbHlqMElVcUUwb0MwbDBtd1ZvMHFIdUFaUzZwRnpRVWpSMzd2aXJHQWJrb1h2YTgxNmJpb1NIdGdzZWhqTzM2VzV5UndHdUNtUWNWS2U0LTZZMGJiZ3FDXzV4c3dJLUhDSGlfY2I?oc=5",
         "headline": "Allianz Chief Economic Advisor Warns: The \"Buy the Dip\" Strategy May Fail in 2027; Investors Should No Longer Rely on Trump or the Federal Reserve",
         "summary": "",
@@ -1866,16 +1876,6 @@
         "source": "이데일리",
         "published": "12/23 11:00",
         "published_ts": 1797991204.0,
-        "tag": "JGB",
-        "first_seen": 1797992137.9685676
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1vdVpKTUpMcTJnMEVGd210eGtsTTQwbFJJbDhfNEZQNVIzemNHazN6UWhnbmdYZHl3T0Zlb0U3NmhGY2R5Mjd0ZFl6X3dubHNzbEpsRUlyaXVzV1pmRHk1edIBeEFVX3lxTE9jYmV3OW5GSFJYVmZlSjJBZWszZXpKY1NRMFloOGxQYzN4R0lhV0lwZTdENnJXbEhqQWN0c2c1b1NPS0w3YjFEMUlzeThHcFk0cF9GTm1KanVSMUI5ZUpMRlF3MUJGS19yMU5TcUdEWkRtY19ZMGJmRQ?oc=5",
-        "headline": "'美 5%·日 3.1%' 국채금리 고공행진…한은 \"외국인 자금 유출 커질 수도\"[금안보고서]",
-        "summary": "",
-        "source": "뉴시스",
-        "published": "12/23 11:00",
-        "published_ts": 1797991200.0,
         "tag": "JGB",
         "first_seen": 1797992137.9685676
       }
@@ -2685,7 +2685,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-23 21:16:00",
+  "updated_at": "2026-12-23 21:31:14",
   "yields": [
     {
       "label": "3년",
