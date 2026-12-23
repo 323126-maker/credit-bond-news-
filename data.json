@@ -2,6 +2,36 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9hbFEzRmpNQWlXZEVpenRjeEFNWnRuaTJ2QXVQay0ybV81eFBPRWMwUlA3ZHJQa3V6TTRRODJ0QUdnNHRWNjNjLWhHNFA5NURRYTV5S3pTYWNnMzZrOUhnUWtjMWVoYmtCU0FSb2Radm0?oc=5",
+        "headline": "정부, 내년 서민금융에 31조 원 공급…저신용자 연 4.5% 장기대출 신설",
+        "summary": "",
+        "source": "https://www.thedailyeconomy.kr/",
+        "published": "12/23 09:15",
+        "published_ts": 1797984955.0,
+        "tag": null,
+        "first_seen": 1797985850.9881945
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1XWHJucFRiczA0R1dub25MVHhFQmstbTEyUUNWd2l6QmlWNGpyRVRrNFNBLWY3VGc5Z0hlTWQ3NmIyM0N1eGg1Ujl4Wm10T2F3T05hYXNxSEl4Ulh3aUltd2VCMGg0b1daTHh3?oc=5",
+        "headline": "두산 떠나고 대동 무너진 BBB급 회사채 올해 발행 60% 급감",
+        "summary": "",
+        "source": "한국신용신문",
+        "published": "12/23 09:14",
+        "published_ts": 1797984840.0,
+        "tag": null,
+        "first_seen": 1797985850.9881945
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ycU1QQ3NUT3ZSMGpscVZsSzBrMVJaVC01amtTcnA4RlhZSkdPV2RocWcxalBqbnduWlVqcWJrZHpwT1p6bTk3TG10MGt5R3JfRmlGY0V5OFNzQQ?oc=5",
+        "headline": "‘젠슨 황 리스크’에 엔비디아 신용등급 강등…주가 4.6% 급락",
+        "summary": "",
+        "source": "한국경제",
+        "published": "12/23 09:10",
+        "published_ts": 1797984615.0,
+        "tag": null,
+        "first_seen": 1797985850.9881945
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9CUml3enMxQWZjVmI0U1RpamVTUHNXczl1ajFKc2REaVJsZUxjZ1NjUUtielJSNTFSbmNQT2x1elJqQmNZYk12S3V1TWI3MWdfU3laeXpCNkdNdw?oc=5",
         "headline": "신용등급 강등 엔비디아…'반도체 임대'로 위기 돌파",
         "summary": "",
@@ -370,36 +400,6 @@
         "published_ts": 1797928020.0,
         "tag": null,
         "first_seen": 1797929135.4418955
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5GNGhsS3JzTHp4bG9HbzVhYVV1WlZvWVpCQzJraDlXTGZRQ1V1RXRWSmo4WndTQ1VqVHhSRndpYm5qbGNyRm9qNjF2aXFvNjVvcDZHYUYtYnQ2UWhrMzFBQnVzVGVtMVl5dTFhV2VldTg?oc=5",
-        "headline": "정부, 코로나 피해 자영업·소상공인 채무조정",
-        "summary": "",
-        "source": "숙박매거진",
-        "published": "12/22 17:23",
-        "published_ts": 1797927804.0,
-        "tag": null,
-        "first_seen": 1797928242.4826396
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NNDg1UU81cThIVVNDQlplQXJhY2NrYWFxYl81ZWtTM1o4a2JoTWpoSUp4R2hvRHlVVE5BbXdRc0Vpd2ZCMFh5MGhyeHFvVWVqcXRteFliMDhpa0k?oc=5",
-        "headline": "증시 약세에 국고채 금리 일제히 하락…3년물 연 3.475%(종합)",
-        "summary": "",
-        "source": "연합뉴스",
-        "published": "12/22 16:48",
-        "published_ts": 1797925713.0,
-        "tag": null,
-        "first_seen": 1797926449.5181966
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5CWU9nR25mR2lLT3dmT2ZjNF9lVzMwSmF1LTMxVExrZ3ljZlhyRU9zZExjaG95cEFZbVpXaTV6MjBJSU1Pa1hMVTNtbUlvd25IMUkwbjNPU2I4MXlmZHRwQ0s3aFVOMHNyUEhOamc1Rk84QQ?oc=5",
-        "headline": "[2027 경제정책] 서민금융 31조원 공급…약 207만명 혜택",
-        "summary": "",
-        "source": "프라임경제",
-        "published": "12/22 16:45",
-        "published_ts": 1797925532.0,
-        "tag": null,
-        "first_seen": 1797948056.307904
       }
     ],
     "perpetual": [
@@ -2675,7 +2675,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-23 09:16:22",
+  "updated_at": "2026-12-23 09:31:18",
   "yields": [
     {
       "label": "3년",
