@@ -12,6 +12,16 @@
         "first_seen": 1798061444.775402
       },
       {
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFAweFVZajdqX3BEWkViUUpfb3dJNTFpX1AwaVZSeHU3aWdFNHE1M0wwNTJyRDJaVG94TzZjd09saU55ZVZ4dEEyNFUtMEt2bmRFQkFLVVBldEh6N2ZlMUNrWHpYV3dDUnlQNTdBNXp2VnRMdw?oc=5",
+        "headline": "[뉴욕증시-1보] 트럼프 '반도체 규제' 제동에 랠리 재개…3대 지수↑",
+        "summary": "",
+        "source": "KB Think",
+        "published": "12/24 06:08",
+        "published_ts": 1798060137.0,
+        "tag": null,
+        "first_seen": 1798067734.936771
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBlaUM4ZlJtSnZmckRwTXFCM29mOXFoUkprSk9IY2o4UWwyaEdYS1BHMWdsbFVlLWVYTE5kdHI5WnVtS2RFWTg2d2MtcTBfMWYwRVE?oc=5",
         "headline": "피치, 한국 신용등급 'AA-' 유지…내년 성장률 3.7% 전망(종합)",
         "summary": "",
@@ -388,16 +398,6 @@
         "source": "한국신용신문",
         "published": "12/23 09:14",
         "published_ts": 1797984840.0,
-        "tag": null,
-        "first_seen": 1797985850.9881945
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ycU1QQ3NUT3ZSMGpscVZsSzBrMVJaVC01amtTcnA4RlhZSkdPV2RocWcxalBqbnduWlVqcWJrZHpwT1p6bTk3TG10MGt5R3JfRmlGY0V5OFNzQQ?oc=5",
-        "headline": "‘젠슨 황 리스크’에 엔비디아 신용등급 강등…주가 4.6% 급락",
-        "summary": "",
-        "source": "한국경제",
-        "published": "12/23 09:10",
-        "published_ts": 1797984615.0,
         "tag": null,
         "first_seen": 1797985850.9881945
       }
@@ -1862,6 +1862,16 @@
     ],
     "watchlist": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ONkFTTGpqbmNjUnJxRXYxQm5HUTl4cmNoS21QbDFZVnROZzVfLUVGeG5Cd1hqNE9WVU50c1FCTXVTUnJoOWk1Wm9XZks2RXlaSmo5enkzQ2NSQlVaMlhQZUhUd2plVGxMdUE?oc=5",
+        "headline": "\"치료 중이라도 보장 준비\"...동양생명, '우리WON하는다시온암보험' 배타적사용권 획득",
+        "summary": "",
+        "source": "청년일보",
+        "published": "12/24 08:00",
+        "published_ts": 1798066801.0,
+        "tag": "우리지주",
+        "first_seen": 1798067734.936771
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5SSlhJZFNYczZKS00zM1FySXdXUWlfdFlsZU5oOTJFeDB1amU5azJfS2JzekpSQTRoOVJwblJNYzJyVjlQWm9fMHNWSjhqSWEzTGhzUkVhSnpHRUxTSjdoX1VWbk9zOE1lbEduZng0Q3NZclRQ?oc=5",
         "headline": "[1224개장체크] 美 증시, 반도체 규제 제동 및 거부권 행사 시사에 상승",
         "summary": "",
@@ -2250,16 +2260,6 @@
         "published_ts": 1797919200.0,
         "tag": "우리지주",
         "first_seen": 1797926449.5181966
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9BcU9kQmJ3dzg1VGlxSHVGRm1Na0FlU3o2cEttUTdQWFZMeGZvX3FUOW5nZkJySUI2MDlJcVIwSXJ3al9nUDVxcUVlSnAzMlk?oc=5",
-        "headline": "카드론 금리 13.91%…고·저신용자 오르는데 중저신용자만 내렸다",
-        "summary": "",
-        "source": "이뉴스코리아",
-        "published": "12/22 13:08",
-        "published_ts": 1797912480.0,
-        "tag": "삼성카드",
-        "first_seen": 1797912935.296715
       }
     ],
     "ktb_supply": [
@@ -2665,7 +2665,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-24 08:01:18",
+  "updated_at": "2026-12-24 08:15:57",
   "yields": [
     {
       "label": "3년",
