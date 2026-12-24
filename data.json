@@ -2274,6 +2274,16 @@
     ],
     "ktb_supply": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1SNTVEelRudzY0R0hERmd2LVZwaUVEUE5aSy1wTnlZUGd5WWFaUkdJMnFFU3FoYkQzdzJRQy1rZXFDVEI0TXlneURHalp0TTRzamp1dFR3UjhhYzhZdzdWdg?oc=5",
+        "headline": "재경부, 내년 국채 3조원 발행...필요시 추가 발행 검토",
+        "summary": "",
+        "source": "증권일보",
+        "published": "12/24 13:05",
+        "published_ts": 1798085100.0,
+        "tag": "발행계획",
+        "first_seen": 1798085735.8974774
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9iTVJMV0Y5dk9EakpNcDUtTHRFSGd2NEhoalpZT1E4dVBQcEphcDdBei1SS01ndjZWeG1tNE9lVVk2Q3BkQmFvUi1DaXFwVUFFNmcxVVhUVWY2VGJoU2NkN1dwMGhxUkk1M1JRRw?oc=5",
         "headline": "2027년 1월 개인투자용 국채 발행계획 발표",
         "summary": "",
@@ -2662,20 +2672,10 @@
         "published_ts": 1797557973.0,
         "tag": "입찰",
         "first_seen": 1797559021.7396183
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5UMlRoMEYzUGVYcjZmZ3F6ZXBjRXVEUzhuNEpXbjZDMXp4R1FuLTRQT3ByRko5Q1Ywb3haMDJDTzZydU9GTU1IZjRlMTdDZkRmeWhtcmRMXzBxSFVS?oc=5",
-        "headline": "[국가채무 1500조] ④ 국채금리 0.01%p 차이에 연 220억…나랏빚 관리하는 DMO란",
-        "summary": "",
-        "source": "뉴스핌",
-        "published": "12/18 10:00",
-        "published_ts": 1797555600.0,
-        "tag": "매입·교환",
-        "first_seen": 1797556555.679865
       }
     ]
   },
-  "updated_at": "2026-12-24 13:01:10",
+  "updated_at": "2026-12-24 13:16:01",
   "yields": [
     {
       "label": "3년",
