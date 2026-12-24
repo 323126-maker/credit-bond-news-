@@ -1862,6 +1862,16 @@
     ],
     "watchlist": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9hTGdHZ0Mtb1AtRFZfX1ZYN2NuQkUwSFAwUDVqVTJJdEhXNE1pdWNWMzRWZ1l4d2JraURhSU1ONHN4YWJQSEpCQjJUSVpFQ3FQUms00gFYQVVfeXFMT0ZnM0tlQkYxX0lra3pQcVBTcGZFdXk4bGJTZV9meDZGMG1odEU0NTlJTXhKSVRLcVFCSk5vSTd0TGJHamxCOUNEWENrRUc4SFc3Z3RNNEpIbw?oc=5",
+        "headline": "하나증권, 각자대표 체제 맞춰 조직개편…정보보안실·글로벌상품실 신설",
+        "summary": "",
+        "source": "SBS Biz",
+        "published": "12/24 09:39",
+        "published_ts": 1798072740.0,
+        "tag": "현대카드",
+        "first_seen": 1798074054.1774366
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBIY1VXcldpQXFoOUtDNXBlc1ltSGd5WVVHcURkc2NCOC0wai1tY1dWSEluRjhjWktFSm1zSDNsY1E3YkdISmNBYVVXVjNnQXdlTGJJ0gFYQVVfeXFMT09qc2lqcVNsRG95SzA3dTI4LW03alNWOERSc2FBZGx6Uzdodk5ZZFNHWjB0LVNwaFN0VUd6bXlEbEVrTEtpWWtCOWhoYWJka3pSb3FocVhMYQ?oc=5",
         "headline": "[속보] 강태영 NH농협은행장 1년 연임",
         "summary": "",
@@ -2250,16 +2260,6 @@
         "published_ts": 1797927369.0,
         "tag": "현대카드",
         "first_seen": 1797928242.4826396
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5DOUFTdEg4UVBucE50VmVndmhoN0hySS1vYk94RHh6V0t0TXhNeHRYWTYzaE13WllIcWFKcXpUZWZEUkFjTkpvZHNwSzFGOXpjLWtDZU1YSExMTzUydC1DQ2w1bXg3V0JXbm5HTGluUXd2STkyWWc?oc=5",
-        "headline": "[오늘의 금융지주] KB금융·우리금융·BNK금융",
-        "summary": "",
-        "source": "파이낸셜리뷰",
-        "published": "12/22 16:53",
-        "published_ts": 1797926008.0,
-        "tag": "우리지주",
-        "first_seen": 1797948056.307904
       }
     ],
     "ktb_supply": [
@@ -2665,7 +2665,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-24 09:46:02",
+  "updated_at": "2026-12-24 10:01:20",
   "yields": [
     {
       "label": "3년",
