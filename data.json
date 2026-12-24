@@ -2,6 +2,16 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5QdFRSMWJEdUs4ZmF3aDBJZmJHRWNCV0Z6elFKdjJZYnk3Z0J6dkxEMDBkNnZyUlEwOVo5SnZyV0JCVWVvdEY1RzYxLW1scE1DaTYzbmMzMTJiWElhM2pCT19FQm9NY0Y2eHc?oc=5",
+        "headline": "에코프로, 모든 신평사 A급 지위 상실...무림페이퍼도 BBB-급으로",
+        "summary": "",
+        "source": "금융소비자뉴스",
+        "published": "12/24 15:13",
+        "published_ts": 1798092834.0,
+        "tag": null,
+        "first_seen": 1798093842.7365625
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9hazFET1hQRVYyV0ZNaU8tVTM0MVg3ZXJDb0djZ0hwOWF5WVN3QXYwRENZZnZENmh3LWlsSWdjMkJrbHhZOFptQXpTTTZNVFB3SzNHVm5BRjh4UQ?oc=5",
         "headline": "포스코, 연초부터 1兆 조달…회사채 시장 큰손 귀환 [fn마켓워치]",
         "summary": "",
@@ -390,19 +400,19 @@
         "published_ts": 1798008540.0,
         "tag": null,
         "first_seen": 1798009257.7854083
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ORmFZT054SjdMSHgya1RJSFdhVUJiRy1WYURRWlI4RmR0dG8xZmhEMzJyZndqVEdoWHZEbHlXaHBMQU05ajQyZk40UC04dmlMQkc4eWMxYWZ6cEdfbk1SOElyakRya3JsNjA5OUtya2I?oc=5",
-        "headline": "[도쿄환시] 美 금리 상승에 달러-엔↑…연휴 전 관망세",
-        "summary": "",
-        "source": "연합인포맥스",
-        "published": "12/23 15:33",
-        "published_ts": 1798007598.0,
-        "tag": null,
-        "first_seen": 1798072261.999424
       }
     ],
     "perpetual": [
+      {
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1NVDBIejdvOWJ0RWNlenpaUmpCbmVFQW5uVWM5R04xSzZWSlF2bU1tR180bUNIV19qZHp2aVhJcE5xSFJVZXpDemdTaW9lU0J4bWxBT0FxcXNoZTI1Qm85b0x0OWYwTHpr?oc=5",
+        "headline": "하나손보, 누적 결손금 3000억 넘었다...흑자 전환만으론 역부족?",
+        "summary": "",
+        "source": "녹색경제신문",
+        "published": "12/24 15:10",
+        "published_ts": 1798092657.0,
+        "tag": null,
+        "first_seen": 1798093842.7365625
+      },
       {
         "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9MTE1IZEpENTltb1Znblh3MXZ4Z2lEVktmcHYwUHMwckh4SGZnb0Z2QjhlbENjb0VJM1VSbjVyNUx1bXg4RlBVQnoyS3JnWGw5WjhEelhwRGl2dFVFSFVLYXU3QWhndHZUbUtqbkJ4aUNpTW8?oc=5",
         "headline": "에코프로, 300억원 규모 신종자본증권 발행 결정",
@@ -792,16 +802,6 @@
         "published_ts": 1797820100.0,
         "tag": null,
         "first_seen": 1797841842.813351
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5rV055Y3ZlSllxVnpjQk5kekNpTkNEMDRlOUtPekh0ekVxSTY3ZjhVSmJFWGE1RFZBT0hQTG45S0dGcnVKUUdid1AzLWc1MnFkZmNpbmVaeEg0NDNuUXJTYUQtaS1hT1NvMUtz?oc=5",
-        "headline": "미래에셋생명, 기본자본 규제 앞두고…경과조치 없이 기준 1.9배 채웠다",
-        "summary": "",
-        "source": "뉴스저널리즘",
-        "published": "12/21 11:26",
-        "published_ts": 1797819993.0,
-        "tag": null,
-        "first_seen": 1797821136.4336584
       }
     ],
     "policy": [
@@ -2675,7 +2675,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-24 15:16:21",
+  "updated_at": "2026-12-24 15:31:05",
   "yields": [
     {
       "label": "3년",
