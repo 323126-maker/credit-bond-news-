@@ -2,6 +2,16 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1Ed09OVHEzdFBVUkw3V3U1dm1uekZlRlN0TlgzYjg2SV9YYTVhVFQ3ZFdndEhBUnRPTmszOUI5M19vTzhLZWNQemVYLU1ldGQyQzl1TnBwLWFQSk9RalE?oc=5",
+        "headline": "\"미래대응기금, 연 30조원 신규 크레딧 수요 기대\"",
+        "summary": "",
+        "source": "뉴스투데이",
+        "published": "12/24 08:53",
+        "published_ts": 1798069980.0,
+        "tag": null,
+        "first_seen": 1798070455.2307513
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE10N3VoMHlEX3hrd3ZndVB2a3ZZaDNTSVVVdl95T0F4cTJZb3llZUwxVkloUHF2UUNpMUdxd2hpUWxWbEhIekJqM05weEhfT2dTbnIwTWdYZ0dabFg1T2IzVXhVdnU5TGFySHdUTk9lVEdNZw?oc=5",
         "headline": "[뉴욕채권] 국채가 소폭 약세…증시 반등 속 美 물가 우려 지속",
         "summary": "",
@@ -388,16 +398,6 @@
         "source": "https://www.thedailyeconomy.kr/",
         "published": "12/23 09:15",
         "published_ts": 1797984955.0,
-        "tag": null,
-        "first_seen": 1797985850.9881945
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1XWHJucFRiczA0R1dub25MVHhFQmstbTEyUUNWd2l6QmlWNGpyRVRrNFNBLWY3VGc5Z0hlTWQ3NmIyM0N1eGg1Ujl4Wm10T2F3T05hYXNxSEl4Ulh3aUltd2VCMGg0b1daTHh3?oc=5",
-        "headline": "두산 떠나고 대동 무너진 BBB급 회사채 올해 발행 60% 급감",
-        "summary": "",
-        "source": "한국신용신문",
-        "published": "12/23 09:14",
-        "published_ts": 1797984840.0,
         "tag": null,
         "first_seen": 1797985850.9881945
       }
@@ -1882,6 +1882,16 @@
         "first_seen": 1798066854.5258472
       },
       {
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1TdTVVVm1rTUpicEo1TlY5a0hTaDVMaWZzMFZNUExLTy00RzJaZk5nWWMxa3poNUhuSmpyVnJyLTdxWUVjVHVuWnkzSVVZUUhlcko40gFYQVVfeXFMTkM4OVc4aGhBN1ZESlpsNDA0Y0hiR2d4a2NMUVNVVWkzRGllYnBoYUVHc3dFSVhEYXJwQ2NfdjRYZUxpb1JEcS1PT0dKT1lKWjBqQTdjak9sWg?oc=5",
+        "headline": "피치, 韓 신용등급 'AA-' 유지…내년 성장률 3.7% 전망",
+        "summary": "",
+        "source": "SBS Biz",
+        "published": "12/24 06:01",
+        "published_ts": 1798059660.0,
+        "tag": "현대카드",
+        "first_seen": 1798070455.2307513
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE03clJpck5QTEdmeHFsdEVwSW9kODhnVHBGM25xWWVpZWVURXBFYWVfaENhaHZxVS1tb0RSWjRIbzBPRzUtTl9nZUVkcnNuTGhCd3ZSVDhXcWsyakJfUk1wVdIBeEFVX3lxTE1iUTVsRjh0bFBCdGpaVGh1TjQtZ1NNaUp0ZXVJaG5xREhiU3hZdjVWLS1ESlBJY0ViRzNiU3piVDItQmJwaGpCWDNFUGF1ejdqaWZLY3Z2UUFJQWc2UDNPOThFSnN5bkYyR01RMEtQblNZUkVGbkRCWA?oc=5",
         "headline": "14거래일 만에 돌아온 외국인…삼전·SK하닉부터 담았다",
         "summary": "",
@@ -2250,16 +2260,6 @@
         "published_ts": 1797922030.0,
         "tag": "수협은행",
         "first_seen": 1797944453.4283078
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9IVzFpZ1piWDJwX0N1WFJFblVBdUxJaEg2MXVhcXJYNGUtTS1DendVSWttWVc2ZFRyM2VhQlZuVWhPSFd5N09qMEE4aDFkTUxnSVZobTVJSXdUcTZSSVBuTExmYlNjOGExUmNXMg?oc=5",
-        "headline": "내년 4%대 성장 전망에도 은행·보험·카드 ‘실적 경고등’···연체·NIM 부담 커질 듯",
-        "summary": "",
-        "source": "스마트비즈",
-        "published": "12/22 15:23",
-        "published_ts": 1797920592.0,
-        "tag": "현대카드",
-        "first_seen": 1797923734.386461
       }
     ],
     "ktb_supply": [
@@ -2665,7 +2665,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-24 08:46:13",
+  "updated_at": "2026-12-24 09:01:21",
   "yields": [
     {
       "label": "3년",
