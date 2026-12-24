@@ -2,6 +2,16 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8zRlItanVwVEpUVDJ4eUNyZngxdThHSndpZFo1eHpQd1p1cVJqZzVpaW5sTHR2Ni1PY1RhbUtLdl81TUZRUFBXU2dLTkUyYVlGWUhvWTlTZjhWempKRUlCMkJ2QndfNFhBSFFwSEk3WdIBc0FVX3lxTE9ncmJIazYwOUF3Ylc1WGRhYkpLRzkwSm9GYzFHUDNheWoxTXFXNWFBdTRka1FvWVY2V2ItbnhZOXdVNWZhNWNsMExIdzdrQ2J6d1U5X0ViS2MyWmZKZVVDSi1VUms1VmhyQkJ3bVJGX2tiUUk?oc=5",
+        "headline": "[지방이전의 그늘③] 국책은행 서울 남는데…돈 풀고 거두는 한은 '세종행'",
+        "summary": "",
+        "source": "뉴스웍스",
+        "published": "12/25 08:00",
+        "published_ts": 1798153200.0,
+        "tag": null,
+        "first_seen": 1798155043.0026312
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE44TXdkR0NQUGpWVHJwOWNYUGx2S2I4N0o0S0VEZ0JnSUp0QnVpZlo2M2R6N2U5NUFrN05VbnFfd3I0UE8yOEJ0SXAzVG1Jem8tckhwX3VBVmJCcFFQeFF3MU5FczBCc0hnMEk1Y2V1UFFadw?oc=5",
         "headline": "\"미래기금發 연초효과 강할 것…'AA-' 크레디트 최대 수혜\"",
         "summary": "",
@@ -390,16 +400,6 @@
         "published_ts": 1798026768.0,
         "tag": null,
         "first_seen": 1798029045.411156
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPU05iVllZcUJNV0NHdGRtdDVNdmJHeThsOHVuV1d1NmV2RDR0QjR2eW9aYmFqSWRlRE50SUJ5VzZZX1FraUp5aWxaTTJ1WkYxLTlZUDJySHV0MXZDWU10VTdiQ2U4cUtaM1FibWkxRHI5ZFROSklXUWQzLVNWS3FmMkdMQlBjLXAxNEtXMW1B?oc=5",
-        "headline": "피치, 한국 국가신용등급 ‘AA-’ 유지·등급전망 ‘안정적’",
-        "summary": "",
-        "source": "조선일보",
-        "published": "12/23 20:22",
-        "published_ts": 1798024920.0,
-        "tag": null,
-        "first_seen": 1798025446.9174757
       }
     ],
     "perpetual": [
@@ -2685,7 +2685,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-25 08:16:00",
+  "updated_at": "2026-12-25 08:31:10",
   "yields": [
     {
       "label": "3년",
