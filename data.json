@@ -2,6 +2,16 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVVltOFNZY0x3dXNWcWVhRksxNHJvY1NqTldFWmFjMUJKbnBIM0ZRQ2tuUW9DZ2tPZnVYdjlZSHNXZVhQWFRqd3l5ZnpJZ3kycHlaUHVjTTVVMWczekI0Rk44c19LdG9NZm1Gc0Vkb05Kekd0UVZCRG1fRGM4Z1FuSjVCZVNGLWZ0WEFNQlRYejczY2VhNnMtNFB0SE9VYnh4RHBaVHhoTjl5Q00yTXh0NmVSU2U4b3RDU3U5ZVJPNE0xeDd1?oc=5",
+        "headline": "중국의 희토류 수출 제한 검토에 유럽 증시 5거래일 연속 상승",
+        "summary": "",
+        "source": "VT Markets",
+        "published": "12/24 12:39",
+        "published_ts": 1798083589.0,
+        "tag": null,
+        "first_seen": 1798087534.8850422
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE05ZXFXSnFVU21oV1R0NHNraTRxOS1tUDVSNlF6RkZwQzZrdmJRMlpNYl9BVUhLTi1DY21vRUNaamlNdy11SXlacW5LbFNOVnd5Nld6RzNqdFVVRUNvN1RONHR2cTdFaFFuM3c?oc=5",
         "headline": "신한캐피탈, 자산 13조 회복…여전한 PF 부담",
         "summary": "",
@@ -390,16 +400,6 @@
         "published_ts": 1797998986.0,
         "tag": null,
         "first_seen": 1798040736.6933463
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE96dTR1OENlM2NuMVczbnNqU0h2SkZwWTczcC1lTERkcm03d0l4NGZUVnNlVldhV01FZXphUktYN0Q4NzZKRlpvMk10ZlhUaWR4NFN5akNaWUpsT2IwNVhrVVNrT0pNbXRfUTFKY9IBcEFVX3lxTE9SSzdoaG9CdjFMdzVhc2lJckVKOTAwM0oxMm13ZXhIZ1dKWHR0NTFFcWRQUFM5TXd2UTFWcjhBcVBpellESlpOcTMycFU1R1lyZ3Y4SHN2NkVNWmdyWGlXZmlKYWs4aWNyamNPdFdnWWo?oc=5",
-        "headline": "엔비디아 신용등급 ‘AA-’로 강등…AI 반도체 공급망 비상",
-        "summary": "",
-        "source": "엠에스투데이",
-        "published": "12/23 13:02",
-        "published_ts": 1797998554.0,
-        "tag": null,
-        "first_seen": 1798013737.494911
       }
     ],
     "perpetual": [
@@ -2262,14 +2262,14 @@
         "first_seen": 1797984959.47278
       },
       {
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ta0g5dlRXT3VQRmJtTnNESU41clFkMGxFS3VTVXIzQ213eVdIRWRleHpFSVNoZVlOc1d5eUJGSHFWRDlEZUZYTTNtTnNBRmVhc3J2RktBWVc5VjhqMHRreWwzMGwxX3V1?oc=5",
-        "headline": "우리금융, 지주·은행 보안 수장 '일원화'…대응 속도 높이기",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1QMmhPbTVVSDdodGxlNkJYMGM2a05qZmdSb2NBUlVOeW5BNG1xejhCNXhqLS1nUFlwRWhXV3JvcEY4WTI3RWg1c1pCUlhZZTN5YktNeVpZV01oVVpXd2dDZWh1bUw3emlH?oc=5",
+        "headline": "[RWA 70%룰] ②신한·국민은행, 내부등급법 효과 제한 '30조 청구서' 직면",
         "summary": "",
-        "source": "www.fetv.co.kr",
+        "source": "FETV",
         "published": "12/23 07:00",
         "published_ts": 1797976800.0,
-        "tag": "우리지주",
-        "first_seen": 1797977734.494172
+        "tag": "수협은행",
+        "first_seen": 1798087534.8850422
       }
     ],
     "ktb_supply": [
@@ -2675,7 +2675,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-24 13:31:09",
+  "updated_at": "2026-12-24 13:45:56",
   "yields": [
     {
       "label": "3년",
