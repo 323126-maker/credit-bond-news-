@@ -2,6 +2,16 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBIcHdLOGNwYnQyR3pHWTRJWnFUR0RvY1poRzlHdTl4VDJOcTBiWVozc2MwaGVkMDZDN2U4OWdpd0RzbzJrVjRRNVU3UmRSR0U2N3U5ZDFqYjNUdjJqV0FoQXN6VV8yX2p6NmhpVHVNMU3SAXRBVV95cUxNYXFpVm9ydUlBVWdMZlhyMlpKbWFDY1RGeDNCV01XOVJHek9UendrbEUtcXl3Q2NzQnNVS3BSU0psZktqeDJYaHdkbXUzZ2FpRGlOdE5ZRDZPbE5NTGJ1emowVi1CbEVid2VVd2NXQlE0OXRPRA?oc=5",
+        "headline": "[외환-마감] 성탄절 환시는 개점휴업…거래 '제로'",
+        "summary": "",
+        "source": "연합인포맥스",
+        "published": "12/25 17:54",
+        "published_ts": 1798188863.0,
+        "tag": null,
+        "first_seen": 1798189256.666389
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5wUFNuSUxZbVk1WExscU5JTGNCa0ZRaVZyZ3lqMnJNbHdDSjFTZ01RSk1aS19JcTZBenc3YTZKc3NyRC12V0g5OXV4UVIyZy1JSy1JUFluTnlqWm1lbXZ2Wm4tSTdHVHhX?oc=5",
         "headline": "[中小 증권사 생존전①] 단기 빚 갚으려 5%대 회사채",
         "summary": "",
@@ -390,16 +400,6 @@
         "published_ts": 1798074000.0,
         "tag": null,
         "first_seen": 1798082140.027227
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5OOHVHNHVRX0FQVm52ckEwT3haVlZSVzJ6WXZFQTJqOWpVRWFqa2RiSS1vT1FkRlc3Qm9XUnBUNk5VWlBEUHVkMnpBWG1IUjZvUEFmYQ?oc=5",
-        "headline": "해외 법원서 380억 채권 확보⋯국세청 추적팀에 포상금 2000만원",
-        "summary": "",
-        "source": "이투데이",
-        "published": "12/24 10:00",
-        "published_ts": 1798074000.0,
-        "tag": null,
-        "first_seen": 1798074933.8465588
       }
     ],
     "perpetual": [
@@ -806,6 +806,16 @@
     ],
     "policy": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBiWWZPbXZOV0lRRGE0RDVzMEVCWHBzeFVYUTBXSmF4Vkc5ZTBYSG1fS1dZdzNwRTgxTDB1eEVnVXoyWlFZbHJ3eXE1ZFRFam5OeFVtTk1pRkNKNGd3emtpYg?oc=5",
+        "headline": "[2026 증시 실록] 9월호 국내편 | 오픈AI 훈풍에 7,000선…추석 지나 금리 충격",
+        "summary": "",
+        "source": "https://www.theconnectmoney.com/",
+        "published": "12/25 08:16",
+        "published_ts": 1798154160.0,
+        "tag": null,
+        "first_seen": 1798189256.666389
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8zRlItanVwVEpUVDJ4eUNyZngxdThHSndpZFo1eHpQd1p1cVJqZzVpaW5sTHR2Ni1PY1RhbUtLdl81TUZRUFBXU2dLTkUyYVlGWUhvWTlTZjhWempKRUlCMkJ2QndfNFhBSFFwSEk3WdIBc0FVX3lxTE9ncmJIazYwOUF3Ylc1WGRhYkpLRzkwSm9GYzFHUDNheWoxTXFXNWFBdTRka1FvWVY2V2ItbnhZOXdVNWZhNWNsMExIdzdrQ2J6d1U5X0ViS2MyWmZKZVVDSi1VUms1VmhyQkJ3bVJGX2tiUUk?oc=5",
         "headline": "[지방이전의 그늘③] 국책은행 서울 남는데…돈 풀고 거두는 한은 '세종행'",
         "summary": "",
@@ -1194,16 +1204,6 @@
         "published_ts": 1797986454.0,
         "tag": null,
         "first_seen": 1798112734.5407562
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBjZk8xUVJ2NjhBMVZhUmN3N0NNM3NBM3R3SGZSUDhuckdhMjVmeFV1YW1PTms5T1g1bExuVl9xS2FnVWVqM01hOVJYemR5RWJheG9aWExTeGhydEJGdFoySTZITFllYmlDelZYOXNCVkdyZw?oc=5",
-        "headline": "[2027년 눈여겨볼 이슈는] WGBI 편입 끝…외국인 국고채 수급 시험대",
-        "summary": "",
-        "source": "KB Think",
-        "published": "12/23 08:50",
-        "published_ts": 1797983401.0,
-        "tag": null,
-        "first_seen": 1797986735.6286902
       }
     ],
     "politics": [
@@ -1469,6 +1469,16 @@
       }
     ],
     "global_bond": [
+      {
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBSZHVxX2tNenNqQ1Q0THg0R3I3aWFyOGotZ1B3YlNYckxNZWZrMEJmSm9CXzNueU1tWDNYZGVYYnRHTzlqN1Y3d19mVzhDR00?oc=5",
+        "headline": "AI Boom Defies High Rates as Data Center Demand Outstrips Supply",
+        "summary": "",
+        "source": "매일경제",
+        "published": "12/25 17:31",
+        "published_ts": 1798187467.0,
+        "tag": "Strategist",
+        "first_seen": 1798189256.666389
+      },
       {
         "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdlpCdi1KNGozNUhEM0xMTnV5dmNZM1QwVVlUUENiMkRHRHZqQUkwVy1wbTY1UlhhbWJVZnpzSTIwR1JkQXhFQjBEamtnN1prZjJIbThIZGdoUVJSb0FJOVZ4cmNWT0EtUXV4RlJXbzJndHktSWFOSE5VNC1yRkZnMWZpOE92QQ?oc=5",
         "headline": "30-year mortgage continues to climb",
@@ -1858,16 +1868,6 @@
         "published_ts": 1798112182.0,
         "tag": "Strategist",
         "first_seen": 1798113649.5096753
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9TSkRkWUczOWNkUzhBbjcxRGs1VFhPY0dsTHlwOVhtMmYwVE5xWG5fODRrbUNSQWZsVDNIOGp6YktLVFNPVmloeGVwTTNYQWtNdmlnZ2VPMWRlem9oNElSdjdWVU9SYUZma1VZSk1WU1VhcXViR2c?oc=5",
-        "headline": "Warsh Draws a Line in the Sand: 'Main Street Needs Stable Money'",
-        "summary": "",
-        "source": "BigGo Finance",
-        "published": "12/24 20:24",
-        "published_ts": 1798111458.0,
-        "tag": "Fed",
-        "first_seen": 1798117254.4673219
       }
     ],
     "watchlist": [
@@ -2675,7 +2675,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-25 17:45:57",
+  "updated_at": "2026-12-25 18:01:21",
   "yields": [
     {
       "label": "3년",
