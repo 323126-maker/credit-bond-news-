@@ -1460,6 +1460,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONTVSLV9WYXU4UHRqYTh2c1lwTFpJeFZLWUMtemR1QlN0UVp1RmpGRmJyanFkZHFjT1lHY2tMUnFSeUwxVE56em5BUXYxNUNnUFNkSXRRQ2RycWpnLVh4SnFzeGtSNVhfb2ppbGg2dVcyNFZEd0lDQndQd3FmdWhVMmt2YWxxSE8ycHF5QW9qWnhpRVRnVXMxNHhxcHV4VlBNNFlEVHRZOEgxZzIwcURxaklBa3g3UTlZ?oc=5",
+        "headline": "Trump drags Fed into affordability debate, argues rate hikes are another form of inflation",
+        "summary": "",
+        "source": "Washington Times",
+        "published": "12/26 03:21",
+        "published_ts": 1798222886.0,
+        "tag": "Fed",
+        "first_seen": 1798229733.7186117
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQkNzWFlFYi1jTGhUUGJEeTBFMllSVjJtUkhreUUtTkpaalR3YnZPOVIxSDNYNElEd2E0RlpPUGQ5S0hQcTU4SER6ODM5S2lxMG0tQjRiOGltckxJWDZpS2xTcC1ZeWpfQzVnYkpIbjRtSVNkVTJDcDd4VlhBSTdTQWE4S0R4dTZnem1GaGwtaUZZS1lM?oc=5",
         "headline": "Lazard U.S. High Yield Portfolio Q3 2026 Commentary (RLCIX-DEFUNCT-192005)",
         "summary": "",
@@ -1730,6 +1740,16 @@
         "first_seen": 1798174857.1835244
       },
       {
+        "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9KUkZNSUF6NHY2T1F3T2h1anpsZk0wMHhhR2YyRE9oN1Y5a2Q1eXRwSDlkODNSbmx3cGln?oc=5",
+        "headline": "30-Year Mortgage Rates Rise to Highest in Months",
+        "summary": "",
+        "source": "Howl.link",
+        "published": "12/25 11:50",
+        "published_ts": 1798167013.0,
+        "tag": "Fed",
+        "first_seen": 1798229733.7186117
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB4dkk2YUxwZmhWdVVZWk1NM3I1bEhfWDNXTTNic1NnMHdsTldLNE5XMkFjckx4UnlFZTRJRFdxUENidVYzNkZ1SGtXMTJ3LXdLdnFGWEJJUkJCQkloeEdQR1VrMkxyQQ?oc=5",
         "headline": "Corporate Bond Research: 17 Steps to Evaluate Bonds",
         "summary": "",
@@ -1838,26 +1858,6 @@
         "published_ts": 1798140897.0,
         "tag": "Global",
         "first_seen": 1798148369.0066383
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMHFNdzgtTVlMYkt5dXFPWUk0am1vNVJadFNUVlpZU3JMR0toMFJCNUZhanF6Uy1ncWtLS0stWEg1VDZ2QUtndzNkOGhoMEFRTlBpbktteVdEZERxMUxURHlCLVREZjlnVnVMZmFrNkFWMW1JMGVXWlRpblBrMXZSM09MMDhVQ01JbXhxcWlHZmF5ajNlU3BiaElxblhJckVSWlJDMGg4VzM0WEprbnlBZk5fVzU?oc=5",
-        "headline": "Mortgage Rates Today: 30-Year Rate Rises to 7.21%, Up From 7.15% Last Week and 6.18% a Year Ago",
-        "summary": "",
-        "source": "Around Prague",
-        "published": "12/25 02:07",
-        "published_ts": 1798132057.0,
-        "tag": "Fed",
-        "first_seen": 1798132534.1199174
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPaTdUOFgzNmpEZHF3OG5HN3hUQTZUYlRmYnlwbnlobHQwck5sUkpYenRuSVV5YnRlMjhwREJvdWNON3BCa2prTlVXSDE5Y193NHc3a3ljSXluMVRjSk9PZm5yQmJ6ajQ5ME1YVkFjNUJ5V0FvTmhTa0VLbUUtUkhjV3E0S2lHcTFNWXRad0M4TDBRdi0ybTRTQlgxNkFQbkF3QXZuOXp2TnpRXzFLV1RGYlpkT0xUMlYwMUhwOFRINmFsQjlxV2Z2Sw?oc=5",
-        "headline": "Average US 30-year mortgage rate inches up to 7.21% this week, remaining a hurdle for homebuyers",
-        "summary": "",
-        "source": "WTOP News",
-        "published": "12/25 02:04",
-        "published_ts": 1798131864.0,
-        "tag": "Fed",
-        "first_seen": 1798132534.1199174
       }
     ],
     "watchlist": [
@@ -2665,7 +2665,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-26 05:01:17",
+  "updated_at": "2026-12-26 05:15:57",
   "yields": [
     {
       "label": "3년",
