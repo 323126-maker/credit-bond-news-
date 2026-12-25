@@ -42,6 +42,16 @@
         "first_seen": 1798152332.0573854
       },
       {
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE91bmMwcmdmb0ZGVmVfdElfUGo0eFJVVHFjcF8yTWJ6Y1pfaUNHSnJSSUliTU5YMEJiTGRxU1d6M0pWdTNWU0RQbDg1N3U0bHd5STBrWkhuTzYtRjcwdmNfdFlRYUVBbmM4U0dIamd2SnM3dw?oc=5",
+        "headline": "국채선물, 휴장 앞두고 혼조…10년물 10틱↓",
+        "summary": "",
+        "source": "KB Think",
+        "published": "12/25 06:09",
+        "published_ts": 1798146562.0,
+        "tag": null,
+        "first_seen": 1798164934.0885065
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5TdE8wczV4a1QyMHkxSGtqMk5YTGdPM0VScThYVjI3UU5tYy1VUmFiUUdZZS1scHhmUE5obWFIaE8tUC16M1RFMDBLdFJpQmlFR3lSZHkyenhOZEpUU0xB0gFfQVVfeXFMTlN0TzBzNXhrVDIweTFIa2oyTlhMZ08zRVJxOFhWMjdRTm1jLVVSYWJRR1llLWxweGZQTmhtYUhoTy1QLXozVEUwMEt0UmlCaUVHeVJkeTJ6eE5kSlRTTEE?oc=5",
         "headline": "‘우수 대부업’ 3곳, 5000억대 대출채권 ‘중복담보’…서민 자금줄 막히나",
         "summary": "",
@@ -390,16 +400,6 @@
         "published_ts": 1798069980.0,
         "tag": null,
         "first_seen": 1798070455.2307513
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE10N3VoMHlEX3hrd3ZndVB2a3ZZaDNTSVVVdl95T0F4cTJZb3llZUwxVkloUHF2UUNpMUdxd2hpUWxWbEhIekJqM05weEhfT2dTbnIwTWdYZ0dabFg1T2IzVXhVdnU5TGFySHdUTk9lVEdNZw?oc=5",
-        "headline": "[뉴욕채권] 국채가 소폭 약세…증시 반등 속 美 물가 우려 지속",
-        "summary": "",
-        "source": "KB Think",
-        "published": "12/24 06:14",
-        "published_ts": 1798060496.0,
-        "tag": null,
-        "first_seen": 1798061444.775402
       }
     ],
     "perpetual": [
@@ -2685,8 +2685,35 @@
       }
     ]
   },
-  "updated_at": "2026-12-25 11:01:18",
+  "updated_at": "2026-12-25 11:16:00",
   "yields": [
+    {
+      "label": "3년",
+      "value": 3.456,
+      "chg_bp": -0.7,
+      "series": [
+        3.685,
+        3.674,
+        3.693,
+        3.739,
+        3.766,
+        3.741,
+        3.704,
+        3.682,
+        3.64,
+        3.628,
+        3.555,
+        3.558,
+        3.531,
+        3.475,
+        3.51,
+        3.543,
+        3.528,
+        3.475,
+        3.463,
+        3.456
+      ]
+    },
     {
       "label": "5년",
       "value": 3.543,
