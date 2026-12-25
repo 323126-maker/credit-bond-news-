@@ -1470,6 +1470,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE15SVowUHdPVnhMc3B5X3dhdHFkVjVSbUdGTl92aUxkckRfR2czbGctSzlBbGRJUHpZWVhzYlRXN3lQVTZVTnc?oc=5",
+        "headline": "\"고금리에도 AI 붐 안 꺾여…데이터센터 수요가 공급 압도\"",
+        "summary": "",
+        "source": "매일경제",
+        "published": "12/25 17:31",
+        "published_ts": 1798187467.0,
+        "tag": "Strategist",
+        "first_seen": 1798193735.9159641
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBSZHVxX2tNenNqQ1Q0THg0R3I3aWFyOGotZ1B3YlNYckxNZWZrMEJmSm9CXzNueU1tWDNYZGVYYnRHTzlqN1Y3d19mVzhDR00?oc=5",
         "headline": "AI Boom Defies High Rates as Data Center Demand Outstrips Supply",
         "summary": "",
@@ -1857,16 +1867,6 @@
         "published": "12/24 20:49",
         "published_ts": 1798112998.0,
         "tag": "Global",
-        "first_seen": 1798113649.5096753
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQY3UzTHVQVDFVdnVGMEVjVzFfREREWFJaS1pNUDEtWV93VWt4ZE5QOXE5MFliOUs1bkZGMm43T0lyRWRqUTBua0FnbHNVdXJZeWljc2RybkJPWFk2amZEdTFFQjJvZEZTZVpudDVGVkNsRHctZ01sNUVXbjNWbDZzcW4wNWRUZzRYdUoxY2pOdUw3RFdLdHVIR0pLUkhfVmZBQVowR0xWRTBJUV9B?oc=5",
-        "headline": "Why T-Bill Yields Can Rise Above the Policy Rate, and What Near-13% Means for Loans and Savings",
-        "summary": "",
-        "source": "UrduPoint",
-        "published": "12/24 20:36",
-        "published_ts": 1798112182.0,
-        "tag": "Strategist",
         "first_seen": 1798113649.5096753
       }
     ],
@@ -2675,7 +2675,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-25 19:01:17",
+  "updated_at": "2026-12-25 19:16:02",
   "yields": [
     {
       "label": "3년",
