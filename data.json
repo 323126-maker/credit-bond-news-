@@ -806,6 +806,16 @@
     ],
     "policy": [
       {
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8zRlItanVwVEpUVDJ4eUNyZngxdThHSndpZFo1eHpQd1p1cVJqZzVpaW5sTHR2Ni1PY1RhbUtLdl81TUZRUFBXU2dLTkUyYVlGWUhvWTlTZjhWempKRUlCMkJ2QndfNFhBSFFwSEk3WdIBc0FVX3lxTE9ncmJIazYwOUF3Ylc1WGRhYkpLRzkwSm9GYzFHUDNheWoxTXFXNWFBdTRka1FvWVY2V2ItbnhZOXdVNWZhNWNsMExIdzdrQ2J6d1U5X0ViS2MyWmZKZVVDSi1VUms1VmhyQkJ3bVJGX2tiUUk?oc=5",
+        "headline": "[지방이전의 그늘③] 국책은행 서울 남는데…돈 풀고 거두는 한은 '세종행'",
+        "summary": "",
+        "source": "뉴스웍스",
+        "published": "12/25 08:00",
+        "published_ts": 1798153200.0,
+        "tag": null,
+        "first_seen": 1798187445.14375
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE53UlhNbzNZZU1fbXlZRVVCWnFadEcxSGhiMy1heHlfU0tpWl9mNW1lRzBDbHYzM2R5V0xYUGJrRjVpLWlXbzhTWFNfNVc5NkZ3ZE9VTUZQZUtWUV9FZ3hPY3Z4dFdUQ2JzNnfSAW5BVV95cUxOTGc4ZG1NSTBPYm5TTExuZ2hCZTFGcG93emlWNzgxVXB1bXhtVndLbElRV29PSDJCNU5JZnUySGdoMTlEYkM3STloY0NnM2tQd2g2MHBIODViMm9oWXoxNVFqUVNHdTI5NGlWeW5xQQ?oc=5",
         "headline": "올해 환율과 금리 선방의 비밀, 그리고 내년",
         "summary": "",
@@ -1194,16 +1204,6 @@
         "published_ts": 1797983401.0,
         "tag": null,
         "first_seen": 1797986735.6286902
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBoYmhPUG9YZ3ZHTzBiNkRqWmhpTjQ0OVVkUVJyYW0xQUlURWNUNUFYTjNTTGx1cF9YUjhIT2lPYkFLNXFqeGZodEdYZ1BrSV9iendKRWxRN3VpT3ByLW5naWdUejJZSUhScXIxVnFESHhqdw?oc=5",
-        "headline": "[2027년 눈여겨볼 이슈는] 신현송 체제 2년차 한은",
-        "summary": "",
-        "source": "KB Think",
-        "published": "12/23 08:50",
-        "published_ts": 1797983400.0,
-        "tag": null,
-        "first_seen": 1797984054.2468395
       }
     ],
     "politics": [
@@ -2675,7 +2675,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-25 17:15:59",
+  "updated_at": "2026-12-25 17:31:10",
   "yields": [
     {
       "label": "3년",
