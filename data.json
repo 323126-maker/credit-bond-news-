@@ -404,6 +404,16 @@
     ],
     "perpetual": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5kRk9LNUJ6OHFOYnBlS3NEeG00MFFMQU5jeDJDNGViQ1lEbHJyREt4Q1doT2FrUXVYalZndWo3MUwyaG5VWTJWRU9JVUM2dXBmZGllYnF1V2dWdw?oc=5",
+        "headline": "에코프로그룹, 연말 재무구조 선제 정비…CB 200억 조기상환·신종자본증권 300억 발행",
+        "summary": "",
+        "source": "경북매일",
+        "published": "12/25 10:52",
+        "published_ts": 1798163520.0,
+        "tag": null,
+        "first_seen": 1798166737.2672076
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQaUoyQTBjSHdaMS1zSFA2cTBmR3JkRXV3S0ZtTlhrYm5wamtBaWt2Wm41UnFpUUFKa0ViWENmTUwzN25UakNvd3dzbGRweU9aZURDeFUtN2R0ai1oY0RIaHZnUVZoc1VKRTlZY3k5Sy1wOUlJWUVseGo3ZjJxOGNKWTIzY0tDU0RicDhsRjE2bTZRc3FHLVBoNHQtME1kRUZSWXJlakM2dTRIZnh2T3hvdDBMTGJZc1l3cEI1WUNQMjVBVU4x?oc=5",
         "headline": "CII는 LGC 주식 1,750만 주를 담보로 연 이자율 12%의 5,000억 VND 규모 채권을 성공적으로 발행했습니다.",
         "summary": "",
@@ -792,16 +802,6 @@
         "published_ts": 1797845529.0,
         "tag": null,
         "first_seen": 1797890447.2721999
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB1Z29tTnhLNHFJZkZ4MVFFWS1lVVp3Tm1jdXBrM0JKV1dmX2trbU55U3p6NGlZTlVmUVA4Z202WE5BcGZob2xaSnlOeUVCV1Q0OEQwSHdRTXp1QQ?oc=5",
-        "headline": "상장기업 영구채 발행 40% 급증…‘숨겨진 빚’ 주의보",
-        "summary": "",
-        "source": "한국경제",
-        "published": "12/21 18:25",
-        "published_ts": 1797845143.0,
-        "tag": null,
-        "first_seen": 1797845441.5563374
       }
     ],
     "policy": [
@@ -2685,7 +2685,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-25 11:31:25",
+  "updated_at": "2026-12-25 11:46:03",
   "yields": [
     {
       "label": "3년",
