@@ -1460,6 +1460,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPLW1JMFJad2x2Vi1MZ3A5cThzd0Y4dkJpSDEzT2EzZ3o5WlhxLXlSVjhaLXd1SE56TzBmTEVtXzdJdkF3NlNhUnp2RU1HSk5UT0poOHYwVEJkSi1qWG9kVUlpTG11TndWRWVlakNNUmZiSkl6Q19Yb0NCcm1wY2htLWlwOEVicjFTS1ow?oc=5",
+        "headline": "PIMCO Makes the Case for Peak Inflation. Is the Fed About to Overstay Its Welcome?",
+        "summary": "",
+        "source": "The Dark Side Of The Boom",
+        "published": "12/25 21:01",
+        "published_ts": 1798200118.0,
+        "tag": "Fed",
+        "first_seen": 1798200954.2705965
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1NWThISVVFSnZheEc2ZXhuakVSM3lIT0tuckdSNHNwUEFXeW81TVVVODFEaDRNYWh6Q09FT08xN1N3ckRrQi12bFFoZzRSMGpINHRucjMyU2stUQ?oc=5",
         "headline": "日, 17개 전략분야에 5년간 160조 엔 투자…내년 예산안 사상 첫 150조 엔 돌파",
         "summary": "",
@@ -1848,16 +1858,6 @@
         "published_ts": 1798116943.0,
         "tag": "JGB",
         "first_seen": 1798118133.5012395
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE12UE5OS2tLQTJYaFo4OGhCTjZrZ3JCc2FIUE4wbW9ib1VvNE9oQVBOTjl5bzRPVmZjam9EeUtHYjFrQlA1cjRKaEFDTkRaY1QxMUZhS0RELUlhWUlLYUxrb1NKZV8xbW9LemRRREd5ZGQxZlBYMEE?oc=5",
-        "headline": "Japan's Ministry of Finance to Add Compound-Interest Retail Government Bonds from January 2029, Offering 10- and 20-Year Issues with ¥1,000 Purchase Units",
-        "summary": "",
-        "source": "BigGo Finance",
-        "published": "12/24 21:38",
-        "published_ts": 1798115933.0,
-        "tag": "JGB",
-        "first_seen": 1798137941.9493594
       }
     ],
     "watchlist": [
@@ -2665,7 +2665,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-25 21:01:14",
+  "updated_at": "2026-12-25 21:16:17",
   "yields": [
     {
       "label": "3년",
