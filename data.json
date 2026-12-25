@@ -1470,6 +1470,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdlpCdi1KNGozNUhEM0xMTnV5dmNZM1QwVVlUUENiMkRHRHZqQUkwVy1wbTY1UlhhbWJVZnpzSTIwR1JkQXhFQjBEamtnN1prZjJIbThIZGdoUVJSb0FJOVZ4cmNWT0EtUXV4RlJXbzJndHktSWFOSE5VNC1yRkZnMWZpOE92QQ?oc=5",
+        "headline": "30-year mortgage continues to climb",
+        "summary": "",
+        "source": "Northwest Arkansas Democrat-Gazette",
+        "published": "12/25 16:46",
+        "published_ts": 1798184760.0,
+        "tag": "Fed",
+        "first_seen": 1798188333.7591445
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1OVWcxZzF3dWFXbWhDRXo5emFsanAyM2tYWTlHSlVJWVpzV1Z6RFl0U0RVaFhoUFpQdHpVNUwzN0RIdi1IUDBpZHRGa0N6RWVpYklXVm9ndkJyOHFtUE9xQTZKeUJiUXY5a2RGVXUzaWlWdw?oc=5",
         "headline": "[도쿄증시-마감] 美 반도체 수출 규제 강화 우려 속 약보합",
         "summary": "",
@@ -1857,16 +1867,6 @@
         "published": "12/24 20:24",
         "published_ts": 1798111458.0,
         "tag": "Fed",
-        "first_seen": 1798117254.4673219
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUUd1alN5Q3dTVFB3eC1WcjFRX290S1RWeDFXSGdBQ1N5OVVNOUlYeVZYM1VIanJWU1BoYndHS01nTVVsMzAwOWNHTFJtT1dPdmtqb3huTFdvYURSWV9LRi11TmI1cWZ5b1FTRnhUV0J0ZlAyMGt2VW5hNlpfdVJkMUNTaTVVS3VsUFRBMURfY9IBlwFBVV95cUxNQ3lQLUJRY1E3RkszUXZkRmpFRFRNNXlwa3JDQ2hnTG42TnpnNW9qczRsaDNKS3VTendxRmpwS3laMHlFQlVmUU51Z3FnaklVSFZkZi14Tk1RU2xLYlJpZ3pqTVNLZEJnVTNVZndJV0hrbW54WDlva1Fha3VZc2VBNFc4UTZhaTBZVjJQOEtKaml3QVFpdURZ?oc=5",
-        "headline": "Stock Bull Run Powers Ahead After Blockbuster Jobs: Markets Wrap",
-        "summary": "",
-        "source": "NDTV Profit",
-        "published": "12/24 20:14",
-        "published_ts": 1798110878.0,
-        "tag": "Strategist",
         "first_seen": 1798117254.4673219
       }
     ],
@@ -2675,7 +2675,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-25 17:38:33",
+  "updated_at": "2026-12-25 17:45:57",
   "yields": [
     {
       "label": "3년",
