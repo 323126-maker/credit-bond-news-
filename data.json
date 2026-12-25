@@ -2,6 +2,16 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9iSGpKTHRqZm1Pd1dSOEttczV3a1hNVzJSWUh1VkxDWUQ2eTlKeG1yRWIyMTF4aTZtbkhhRTV0SF80Yjl5azBudllUVQ?oc=5",
+        "headline": "투자등급 기업 부도 12년 만에 재발…올해는 두 곳",
+        "summary": "",
+        "source": "재경일보",
+        "published": "12/26 07:32",
+        "published_ts": 1798237920.0,
+        "tag": null,
+        "first_seen": 1798240533.8287985
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9SSmVhUXVlaDhxQTJBY3JwZmUxVG5pWnY2MDNHM242T3NCb21zbHVrWHNudHVxZjBuenJnNmVpQWN2YmlTTENydk0wU3pXXzVlRHZXcWo4Qkl2VGfSAWBBVV95cUxPRVVKYXlWc0dhNnd2Qi1NdmprQVpKakFGV0tTMl9tV0RWeWtDaXJvSGIwMjhyd1RTVmVjcVg4U1NpYUwySC1pMFRfUkNpc1ZiZmI2UzRadW0wY051X2FMS0c?oc=5",
         "headline": "올해 신용등급 상향 우위에도 곳곳서 '경고음'…기업 신용도 희비",
         "summary": "",
@@ -390,16 +400,6 @@
         "published_ts": 1798077454.0,
         "tag": null,
         "first_seen": 1798084847.4078772
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5BLWZ4M2tzT1RzOFNCVnk5MndYZVVJN3MxVlZPampJV0xiTjR3YTdneWdiQVg5ZTFkM0NiMkRTZUJ1bkFseVhvSTZUSEptM193LS00UGxLYTFHX21BWTRtUE5FSzJQNDRaMzJJ?oc=5",
-        "headline": "해외까지 쫓아가 380억 조세채권 확보…국세청 체납추적팀 2000만원 포상",
-        "summary": "",
-        "source": "www.hdnews.co.kr",
-        "published": "12/24 10:27",
-        "published_ts": 1798075655.0,
-        "tag": null,
-        "first_seen": 1798076738.5738034
       }
     ],
     "perpetual": [
@@ -2655,7 +2655,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-26 08:01:21",
+  "updated_at": "2026-12-26 08:15:57",
   "yields": [
     {
       "label": "3년",
