@@ -1450,6 +1450,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdGl0a1hiVEs0alJsUlJ4VFZyUDI5b0lpemlJRVViNU9kZ2MxR2J6QUk0Y21fckd2cG1Eejk0bGVXYW8tcnN0SW40M2xHeFk5S19yYlNYZ2plYmRxenBMZG9Cb2pRdncxOFVVeTVuVXVKbjA4R0hyYzBnd18yMWc4Yi1zRV9odDRh?oc=5",
+        "headline": "RBI Governor meets US Fed chief Kevin Warsh at G20 meet",
+        "summary": "",
+        "source": "DD News",
+        "published": "12/26 13:10",
+        "published_ts": 1798258219.0,
+        "tag": "Fed",
+        "first_seen": 1798269929.0820084
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONUhOdjRHQ2NkVkFDOVhObHNEUDNmMzVEUHprek54c090SlNqVmFLRG1OaVJEZDlzOUVDbXlWNU50Mzh6emFSVkxVb3h6RE4zWG4td2ptSW4yLUlENlhZTWdzUFBNRkVZUThSREpqQ25taFJBMkZxc0hneUpMWHZoeUFHT1pnRDVOcng0RDlnSDg0OF9SZU15dQ?oc=5",
         "headline": "일본, 금리 인상 압력 속 사상 최대 규모 예산 편성.",
         "summary": "",
@@ -1838,16 +1848,6 @@
         "published_ts": 1798184050.0,
         "tag": "JGB",
         "first_seen": 1798203652.5847032
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBGNVF4Sm56OUwyTGF0SF9GaWhuNmxJclZhVUtjTFZ0dHAtNk00dmJjWVFVYy13ME9pMWo0b0RaY19taGg2V2V2em1JRDNnZ2EwQzZSNjZ2cG8tYndpanZpWjNJamE3Q1JvejhnemhGSzFHSEstZkE?oc=5",
-        "headline": "Fed's \"Warsh Era\" Set to Fully Launch; Rate Hikes May Come First in 2027, With Uncertainty in Second Half",
-        "summary": "",
-        "source": "BigGo Finance",
-        "published": "12/25 15:55",
-        "published_ts": 1798181700.0,
-        "tag": "Fed",
-        "first_seen": 1798198244.2970293
       }
     ],
     "watchlist": [
@@ -2655,7 +2655,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-26 16:15:56",
+  "updated_at": "2026-12-26 16:25:51",
   "yields": [
     {
       "label": "3년",
