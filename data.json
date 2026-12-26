@@ -1440,6 +1440,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxNdHVreVFid284UHB5NWQ1TVNGTmlXY2JNak9rdjJ3Mjk4NURnb3o5Y3owN2hQTDdweWlGY3BJRWh5SEdvOU5yTFA4Qk0zX0RJVHVaWU1hNE1LYnNXbkI1UlZRdV9BYjZUckJRX29GUndJMjF1WEdiUGlRV0RGN0xYMnctWTNvNk9xUV9zR09taHFhZ08zLURSY0tFZ0JoMklTMUFkN0dtUFJtcVgzMG9FT19LWHdpZ3VZdHJGY2FPWG1xYVFwVDVMX1RyVzM3dkVwSXRNX0hWWjl3bl9BMUswUzhma0YwcGtEQzFUcHRucEFfbjg1LWJ2WGhoTVRmdGVyRWJISmN4NVdZSkdqUnpDRzZNZnB1OGNmYUpfbENBWlVBSDM0dEhWREpOdVBLQS0wOE9F?oc=5",
+        "headline": "우에다 가즈오, 한때 ‘기다리자’던 경제학자가 일본 금리를 거듭 올리는 이유",
+        "summary": "",
+        "source": "Martin Cid Magazine",
+        "published": "12/27 05:43",
+        "published_ts": 1798317795.0,
+        "tag": "JGB",
+        "first_seen": 1798322449.0671494
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRjBRTWNCXzdwbXdCTGZBNGxvTUY4TWtVaXA2U202RTdqZkZ6cnBzbTNxTnk4Vm1hdmluMExzRkM5UUtuR01TVk1POTNJX3FKUlVsV29NRExKZV9saVpKM1pjN3BYbXpfZDl5Z1dzXzFPN2VTVVo0aklqbGdHRU9JMnlOQVFJTE16NmJNTjF3bkRKcHp0eWVSMkZrMk9RbDd2eXJNM0JMbw?oc=5",
         "headline": "Biweekly Investment Insights: A Look Back and a Look Ahead",
         "summary": "",
@@ -1828,16 +1838,6 @@
         "published_ts": 1798230822.0,
         "tag": "Fed",
         "first_seen": 1798231535.135441
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1LYml3cmFCa2dvTU52dGEzd21Ld2RKQjJQemxPRE00SngzNndzRjdBWFE5cVV0djRVMjNaSTB0Y0oxRUZXSjdVWWhuV2tqVTllZ1pqWkRpME1PUEZNZVkzYTQzdFBCMUF3T2g4?oc=5",
-        "headline": "The Market That Underpins Global Finance Begins to Show Strain",
-        "summary": "",
-        "source": "International Business Times",
-        "published": "12/26 05:26",
-        "published_ts": 1798230400.0,
-        "tag": "Global",
-        "first_seen": 1798304455.0811176
       }
     ],
     "watchlist": [
@@ -2645,7 +2645,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-27 06:45:55",
+  "updated_at": "2026-12-27 07:01:15",
   "yields": [
     {
       "label": "3년",
