@@ -1440,6 +1440,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQd1lEYW1rOWthMGZoaW9NeU1BN3QzOFpRODdsNG1ncnVvZDRTOFJYdi03NzdHT2Yzclk5SW43NUNFRjdicnB0OGpfOVpybTJTSWNYbzQ1UGpuNGtEU1VhV2g3d2t3UUsxNzQzb1JUNV94cVEwVkVydHA2bWFZWkRJX3RYSkFOb1J4TUxReDdDYnFrRGswcEZoTGl6R2hXMUgxbTNhX3ZPWTdEOFB1MTk4dg?oc=5",
+        "headline": "Bond Investing in Canada: Yield, Duration and Credit Risk Explained",
+        "summary": "",
+        "source": "kalkine.ca",
+        "published": "12/26 23:21",
+        "published_ts": 1798294860.0,
+        "tag": "Global",
+        "first_seen": 1798295443.74267
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4xa0pFVTZySldOTHA0RmtqdDdUSGxyWl9WZU5LTmZscVRaT2hzdXhiTmVEb3RhZ2ZNQlZXWkdrSjRFRkJJa0p1OFo5Yw?oc=5",
         "headline": "루비니 교수 '한국, AI 시대 반도체 우위·인구 적응력 갖춰'",
         "summary": "",
@@ -1548,6 +1558,16 @@
         "published_ts": 1798256222.0,
         "tag": "Global",
         "first_seen": 1798261249.9337804
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOUFpxaGRCRm11SkhBMFZXVzJ0TEFPVkxiVWlHWEJVNHctRnAyNEFsUmRZTS0tLTBtQk1TWnRnUjljX09BanN4a1haUWtRWVNoS2JfQlk5UV80SXAteHRpU1JtR0ZBLWEzY2EtanljeS1OSmFDMlFGcUktdk9TeDZlejdqMVBBdTNLMGN6Tm5ybm9EbmtKcWRQdWZmM2J2MXJ0WUZJNGRGLXcyQUR5cjBFN1FwZFNxcFN5WWluMldzWVllQW1NNEJzRWxZaGZFZ1c3bTZCTDh0SQ?oc=5",
+        "headline": "Malaysian Bond Yields Rise Amid Political Uncertainty, Lighter Auction Calendar Expected In 2027",
+        "summary": "",
+        "source": "BusinessToday Malaysia",
+        "published": "12/26 12:24",
+        "published_ts": 1798255468.0,
+        "tag": "Fed",
+        "first_seen": 1798295443.74267
       },
       {
         "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9Sb0JTQmhWUlJPYy04aXdEOEU4WkxaX1A1bjhuWlE2NmpkMVV2U29SVS1fVnRrRW1NdHpkNll1TEZkXzZ0VEgtOWJ6c2EzRUV1blBpMTNuM0JxSWVNVlJKSmpEYW9MVVNfTTU2OU53?oc=5",
@@ -1818,26 +1838,6 @@
         "published_ts": 1798206855.0,
         "tag": "Strategist",
         "first_seen": 1798209935.3467586
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSGFpYmhXUkV1OGFZWnE2bnBfQ2Fick5yN29zbXgzOFFqcjRQWk5aOU51QV93cTVidDRwOHJQMnZ6aDQxd0tLQXV3OTREU0ZKUTF6NHpJd2VjUzluZmRPM0ducW5McXBfNDQtVk4zcjhQdS1OMU9qNlEtQVlGbnlTY2JwNDY1QUMwcjRkcWIyTmNWbjlWXzN2SnMyMjYySjA?oc=5",
-        "headline": "Year-End Review of the Bond Market: Global Debt Issuance Hits Record Highs as AI-Driven Bull Market Faces Major Debt Test",
-        "summary": "",
-        "source": "富途牛牛",
-        "published": "12/25 22:17",
-        "published_ts": 1798204620.0,
-        "tag": "Global",
-        "first_seen": 1798235155.0893605
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNXgwaTVaenJMMUhTMHU0TzVVd2VZOERYeVhwVXZUYmxLSzNJMTY3VG8zeWp0VFN0cGRzb05mWE9fTEVJMFJwaHVUbTc4UGxiZ2xwWGFMak1aQk9IYTFsQktYX29ESDFHTjJ6dmVsU2NRaF9EZzVuRTFGc2FoejIwTFRlMjdwdTFaZXlEMFo3YnE2TXZaSWJpVg?oc=5",
-        "headline": "Ray Dalio Predicts Debt Crisis, Urges Ditching Market Timing",
-        "summary": "",
-        "source": "Bitcoin News",
-        "published": "12/25 22:07",
-        "published_ts": 1798204063.0,
-        "tag": "Strategist",
-        "first_seen": 1798204532.6912742
       }
     ],
     "watchlist": [
@@ -2645,7 +2645,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-26 23:23:20",
+  "updated_at": "2026-12-26 23:31:08",
   "yields": [
     {
       "label": "3년",
