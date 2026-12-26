@@ -2,6 +2,16 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ncU5JcDYyUXVHTGJfYkF4elJITy04SkpNVzZKMWRKNE95b1VFeXNxMEtmVm1yWk5XSFN3cmxseGcxTkI0YWV1Rm9qcUZtVVpM0gFWQVVfeXFMTXg1UjZZbHZxX0V4azM2Rm9ZLUd3WTlIWUZCQ1FkTmJQbEQtUDFOM01UNzlrbEpJczJZUTRxazNoRUI3ZmR6YTlhZlltVTZKMjY4NDRzTWc?oc=5",
+        "headline": "OECD, 채권 차입 29조달러 전망…AI 장기채 비중 확대",
+        "summary": "",
+        "source": "토큰포스트",
+        "published": "12/26 13:57",
+        "published_ts": 1798261021.0,
+        "tag": null,
+        "first_seen": 1798261249.9337804
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1aZW9jaUdWY0VJMkkwTGFYSVVEdDFSLXhmWkQ1TGRzQ3U2Yy12RkVGRUZuZTFNSV9tVXF1SnptXzFWbWxhbzNFRHdmdGtpbnBQQzRqWW1LanlEWHgzOFUtcDZaMnJMQ1ltcGdiLUhaMA?oc=5",
         "headline": "여천NCC·LG화학 등급 뚝…여수 석화 줄강등",
         "summary": "",
@@ -390,16 +400,6 @@
         "published_ts": 1798081900.0,
         "tag": null,
         "first_seen": 1798088448.7128317
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE05ZXFXSnFVU21oV1R0NHNraTRxOS1tUDVSNlF6RkZwQzZrdmJRMlpNYl9BVUhLTi1DY21vRUNaamlNdy11SXlacW5LbFNOVnd5Nld6RzNqdFVVRUNvN1RONHR2cTdFaFFuM3c?oc=5",
-        "headline": "신한캐피탈, 자산 13조 회복…여전한 PF 부담",
-        "summary": "",
-        "source": "IB토마토",
-        "published": "12/24 11:42",
-        "published_ts": 1798080160.0,
-        "tag": null,
-        "first_seen": 1798086645.8915627
       }
     ],
     "perpetual": [
@@ -1450,6 +1450,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBvU1A3YXdwdkdEeEhvQ1lLLVhhUk9sWUdXUFdDb1F4NjUxRDlnVDFkOUNjdFVjbTBBc09kNmNkRl9UbzkyOFVvbjIxYjFoMVQ3MUNJNGFmOA?oc=5",
+        "headline": "US-China trade truce lifts emerging market stocks",
+        "summary": "",
+        "source": "The Economic Times",
+        "published": "12/26 12:37",
+        "published_ts": 1798256222.0,
+        "tag": "Global",
+        "first_seen": 1798261249.9337804
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9Sb0JTQmhWUlJPYy04aXdEOEU4WkxaX1A1bjhuWlE2NmpkMVV2U29SVS1fVnRrRW1NdHpkNll1TEZkXzZ0VEgtOWJ6c2EzRUV1blBpMTNuM0JxSWVNVlJKSmpEYW9MVVNfTTU2OU53?oc=5",
         "headline": "[전규열의 경제포커스] 끝나지 않은 인플레이션, 더 길어지는 고금리",
         "summary": "",
@@ -1838,16 +1848,6 @@
         "published_ts": 1798173000.0,
         "tag": "Global",
         "first_seen": 1798180245.9107583
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQekFReWV1U2pDMXQ1OVBtTThrNGV3WVhsS3hFQVNpQktWNVhILUJjY1BYZ3BiQjRQejI3bG9VNVc1U25YYjlCdXFDOHZzeGxyb2tPNThKdVJIcF83b2oyX3RqR2pYVG5jUVdEdWtDR21KbDY0U255Wk1BQkRVdEF6S2VaWWpRRUd4cnZNbzNzQkEzM2M?oc=5",
-        "headline": "Columbia Short Term Bond Fund Q3 2026 Commentary (NSTRX)",
-        "summary": "",
-        "source": "Seeking Alpha",
-        "published": "12/25 13:15",
-        "published_ts": 1798172100.0,
-        "tag": "Global",
-        "first_seen": 1798177534.72342
       }
     ],
     "watchlist": [
@@ -2655,7 +2655,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-26 13:45:58",
+  "updated_at": "2026-12-26 14:01:16",
   "yields": [
     {
       "label": "3년",
