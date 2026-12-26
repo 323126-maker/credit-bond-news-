@@ -332,6 +332,16 @@
         "first_seen": 1798100135.6486938
       },
       {
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1kaGtubzRBSktIbkd5NkFvUXhuYXBWdzZ2ZjJ1S041VVoyT1F3SkRmVjRlOW9hUjZGODdOY2hCUVdjVTNoVlFKQTk5ajBISWZsYlJ4Nw?oc=5",
+        "headline": "美 경기 떠받치는 AI…금리·회사채·보안으로 번지는 ‘성장의 비용’",
+        "summary": "",
+        "source": ":: 위즈경제 ::",
+        "published": "12/24 17:00",
+        "published_ts": 1798099200.0,
+        "tag": null,
+        "first_seen": 1798325135.60154
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1PSE1MQXJRRlpzUlZ2R2pFVkZzc2Jla21neGwwWHNkdTBWYWt3YTEyRUgzQU5mMk9LQjNQeFpSa3BObFh5aHN3NGVBdWk4aWhvNEHSAVNBVV95cUxPN2VpMG9CNk04U2NZaHNpRkFjNVNsc0J6RXhSWU5PSVVXTlRRSksxdFItYjNHTERDR0VjWHJ6SXY3NFVPRGNKdDVhVVR5Z3JjTGZXYw?oc=5",
         "headline": "나이스신용평가, 케이프證 신용도 전망 ‘부정적’ 강등…“사업기반 약화” [시그널]",
         "summary": "",
@@ -390,16 +400,6 @@
         "published_ts": 1798092834.0,
         "tag": null,
         "first_seen": 1798093842.7365625
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9hazFET1hQRVYyV0ZNaU8tVTM0MVg3ZXJDb0djZ0hwOWF5WVN3QXYwRENZZnZENmh3LWlsSWdjMkJrbHhZOFptQXpTTTZNVFB3SzNHVm5BRjh4UQ?oc=5",
-        "headline": "포스코, 연초부터 1兆 조달…회사채 시장 큰손 귀환 [fn마켓워치]",
-        "summary": "",
-        "source": "파이낸셜뉴스",
-        "published": "12/24 15:11",
-        "published_ts": 1798092664.0,
-        "tag": null,
-        "first_seen": 1798092956.2002575
       }
     ],
     "perpetual": [
@@ -2645,7 +2645,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-27 07:42:45",
+  "updated_at": "2026-12-27 07:45:58",
   "yields": [
     {
       "label": "3년",
