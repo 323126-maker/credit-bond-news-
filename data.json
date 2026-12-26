@@ -2,6 +2,16 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBiWFBna09kVWpfUWtyTE1EUEY0M25LLXcwanlHSVpFYklWOS1UckpscW14emprNWdmTWNhRXlWSGt3d0tqS19NSnV6SjZhY2p4Ny1Da25yRHNYeHhxaVM0ZmZGNGdxemdXaVFv?oc=5",
+        "headline": "'AA급' 잃은 롯데케미칼·한화솔루션…1.3조 PRS 조기정산 뇌관",
+        "summary": "",
+        "source": "한국신용신문",
+        "published": "12/27 08:37",
+        "published_ts": 1798328220.0,
+        "tag": null,
+        "first_seen": 1798328734.8202882
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1WOW5yeHVLMTh0czZfZWdUS3YyeC1pVG9rRU5Uc3YxemN1LUVydHN5blExcExYTzM3aEQ4RTJ0TTlDUUdtem1ydm8wWmJRb3BEZmoxS0kxalBGTkXSAWBBVV95cUxOMEVGM01ZYUlSRUMtMWQ1bTU5N2FwaGoycm9CaFJpQjcyTWI3d0Y0Tjc3UWRxMC1xbXc4QnhPX0dQeHZlLVRoWU0zOHRGOFg2TjBtbldNZExCcS1QVFNNN2c?oc=5",
         "headline": "[2026 증시 결산] ⑤ '기준금리 인상·증시 급등락' 출렁였던 채권시장(끝)",
         "summary": "",
@@ -390,16 +400,6 @@
         "published_ts": 1798095808.0,
         "tag": null,
         "first_seen": 1798100135.6486938
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5kMmQ1YUs4alUwazI0X2lkNXR4cGxvRlNxazZKVjIxTHVsS0JMcDkyZ3NMdkdJWXNoUTNfc3dfZENLMlBiSUd6b1ZJSU5QQnlrclBJM0x5QUd1UQ?oc=5",
-        "headline": "PF대출 대신 회사채… HUG, 임대리츠 금리부담 낮춘다",
-        "summary": "",
-        "source": "파이낸셜뉴스",
-        "published": "12/24 15:54",
-        "published_ts": 1798095284.0,
-        "tag": null,
-        "first_seen": 1798209935.3467586
       }
     ],
     "perpetual": [
@@ -2645,7 +2645,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-27 08:31:16",
+  "updated_at": "2026-12-27 08:45:57",
   "yields": [
     {
       "label": "3년",
