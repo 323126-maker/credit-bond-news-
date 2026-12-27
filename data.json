@@ -62,6 +62,16 @@
         "first_seen": 1798327853.0108285
       },
       {
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1sWTJuZDRVajcwQzdBMnZEc21PM2FnOTJzWmg0OUhwN0hGeHpmYmZRdDBtVThPem0xcUdOSWhZcjhEZjdqLWZDeXpQVWVvNWM5cVBacTFoSzMybG5BcFkwX9IBeEFVX3lxTE9ZVFJid3pMemptaDBmOHQ3eThReEJ3azNRUmV1dFJvbUk0N05LbVpKYzQ0Qk9KTUtScDNid1pUWHFvRzZLa1U4Ymxib25JUU9CNWVVTFJabnhuMnlzRnV6SzJMR1h4dFVXNENBRnZYWm5kcWt4Q2JMbw?oc=5",
+        "headline": "주가는 웃는데 채권시장은 경고음…경기침체 신호인가",
+        "summary": "",
+        "source": "뉴시스",
+        "published": "12/27 00:00",
+        "published_ts": 1798297200.0,
+        "tag": null,
+        "first_seen": 1798339534.982668
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1SOEZKYWhfVzBsLWZLYnpiZDMtNUg4RTNHcU55ek5NVWZFRVpQdW01ekpzTzhCUDZlb19RdWF0WW1FajZTZDltQVRuMjRxcjVPSzdyNkNDcERYWjRaQmc?oc=5",
         "headline": "테슬라, 무디스의 신용 등급 상향 · 중국의 계속된 폭발적 수요 '관건은 마진'",
         "summary": "",
@@ -390,16 +400,6 @@
         "published_ts": 1798103241.0,
         "tag": null,
         "first_seen": 1798103740.0580938
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBIWXhvbDZOck1uSFEyMzdWcEhRYi1Sa1ppYXQ2dUgybDdYaFdEbzJvQW1RS3NHWmJiaEFzMXY2RE9HQWN0dGFXUzFxMWFFVVQ1WGFKNm1Qb3pkWlhQc3hqeHFrNFRfR1ZWYnJMTUpjSm3SAXRBVV95cUxQak9KWDNoaDZSWGU0UnFmbXB2QlpVQmxnYVplZW81akFJWXQtZEpBbjFRak9MSmdWTUV3SEFRQmx6S1M3dnRxZWR2bURXMm4yX0dTUFJkS0NjNV9WbWstRDdvcWRKT2VPVUNZWnh1Mk1Qc1hnVw?oc=5",
-        "headline": "FX스와프, 美 PCE·연말 달러 수요에 하락",
-        "summary": "",
-        "source": "연합인포맥스",
-        "published": "12/24 18:05",
-        "published_ts": 1798103127.0,
-        "tag": null,
-        "first_seen": 1798109139.4676456
       }
     ],
     "perpetual": [
@@ -2645,7 +2645,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-27 11:31:02",
+  "updated_at": "2026-12-27 11:45:58",
   "yields": [
     {
       "label": "3년",
