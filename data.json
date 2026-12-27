@@ -806,6 +806,16 @@
     ],
     "policy": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4zMTZTSWhsOExGTnhSTE1EZ2d4MENMaWlibkY0YlBUY3NqcUNPT3M1dWJCUlZiM29zUkpWbVRkRlZuUnVWanB5cTR3aFUzZ1g3M3hHSmFVMWl2dXBnQmNVLXZPONIBZ0FVX3lxTE92S2dYVnZOSXQtNlB0cS1LTDJlSGlTUXBCZFlBQjRlaEhQaXhldElyMEc4MW5EYVJ0UTU5X2paLWNXLVJra2NBemNUNU53X0hXUzJmTHdURlpUVVNfQXlkMnF4cVVBT3M?oc=5",
+        "headline": "주담대 금리 7% 턱밑…'내년도 상승 압력' 전망에 영끌족 비상",
+        "summary": "",
+        "source": "ABC뉴스",
+        "published": "12/28 06:04",
+        "published_ts": 1798405440.0,
+        "tag": null,
+        "first_seen": 1798406133.2512276
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9vQkJmN3ZacWRWN1hxelNxcTZIUE1PSmxKQTJtaFl5VVJyMF9pUWhTUkRNajJBeGl2ZE9Fa19jalFEMVFkNFNkQzRnWVIxV3NFWkHSAVNBVV95cUxOTWZOdjM1d1VXcjFPNXBLVzlFaG5mT2dfaWdYRVAzUzJTNUh2ZmxSbC1Yam1ucVNNdGh6elQzUmVwZXBDTUF0Tkp6S2EzUWZIemRUUQ?oc=5",
         "headline": "대만은 또 40만원 준다는데…韓 국민배당 가능할까 [Pick코노미]",
         "summary": "",
@@ -1194,16 +1204,6 @@
         "published_ts": 1798069919.0,
         "tag": null,
         "first_seen": 1798076738.5738034
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9lRUZtV2dNdWd4S3dwUy1PZlFEdVFzSV9CZnZESFo5NVRoQU56QU9Yb2htai1MUlFXY1BjQS1OTjNSVk9yV1VvS2Q0eHlEUXZOSGloQmo3bE1aTGl1bkdMLUdXYUJnWTl4ZEHSAW5BVV95cUxNT3c4RVg3SnFDNHFvRGlSNnJNTzJ4aTFNaFFIaDVkcE5nbVRMUC10dkM0LWJNSEJKbmpNM2FqXzR3ci0xd3JyMjM5SGYxeGpfY0N1RGpWdTZxMDh6SUtNdU1fc1RLZkJrWUtJdjdDUQ?oc=5",
-        "headline": "막힌 바닷길, 비싸진 돈줄…공급망 위기의 역습",
-        "summary": "",
-        "source": "파이낸셜투데이",
-        "published": "12/24 08:41",
-        "published_ts": 1798069304.0,
-        "tag": null,
-        "first_seen": 1798072261.999424
       }
     ],
     "politics": [
@@ -1449,6 +1449,26 @@
       }
     ],
     "global_bond": [
+      {
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9YUmEwVGxWOGU3SFZQdm95YjJPYkRtSE92Sm1JdFpmOTVWZTNCYnpBODctUUJrenRmV2VtaU51ZTV2dUVDS0pYcEtWa0ktY25pVnUyMlhsZGpUZ3B0?oc=5",
+        "headline": "[미리보는 증시재료] 연말 수급 변수에 출렁일까…FOMC·수출 지표 주목",
+        "summary": "",
+        "source": "뉴스핌",
+        "published": "12/28 06:00",
+        "published_ts": 1798405200.0,
+        "tag": "JGB",
+        "first_seen": 1798406133.2512276
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSExiMGV5dVRzUk54UG05ZnUtOG9GOFFBVktxekdkUGd4Q3dTZUU2Z05oSUdfS3dWQUI0VmNjNXMtWWJFZ2lCSFlXS3VIOVdnTXVkTXdvTEZWZVdIalltMkJkN1pnSDhlUnUyZmpZUHZFekt2Zk4ybzNyM1VXZHlVeHlyUldnbGNNRHBWQkxnYnJMYjg5VVFKbEhGSVpYOEVXQk5WdHBmYm5DbzJYTVM1dmd2SQ?oc=5",
+        "headline": "US Bond Market Focus Turns to Fed Minutes in Last Week of Year",
+        "summary": "",
+        "source": "Bloomberg.com",
+        "published": "12/28 05:00",
+        "published_ts": 1798401600.0,
+        "tag": "Fed",
+        "first_seen": 1798406133.2512276
+      },
       {
         "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1HMzRXeGU4NGRBWmFMSENPVVdnRHlDX09yVWJmMkZZYzFLa2pUc2VPQXNtYXotbVpNZlBpX1lOREt1NG1ieTM2eXJZMXBRR1pwaTJB0gFYQVVfeXFMTi1NOFpaR3FYT1JVS2liekUzLXBObGY4RFhMNVc5OFJpSzI2U2hPRjV6Z2VzWXVnMHB3WnVUZUhlVENOZjZpTzU2X3ZkNXVUNmY1ZU5RQnJXdg?oc=5",
         "headline": "비트코인 '대폭락 공포'…'창시자, 현금화·이동 가능성' 제기 外 [글로벌 비즈 브리핑]",
@@ -1828,26 +1848,6 @@
         "published_ts": 1798344000.0,
         "tag": "JGB",
         "first_seen": 1798344938.7058864
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOc3REdVJDci1kX0ZJWkJIOElOajFBQVB1eTg4NDFxTS0tWDN2SjlUS1VVOGRWRHRlUi1BNmkteUtKWlZadHF0MTBVNFhsU3RSYUxYNHVtbk44TGk1U1hqbnl2OEZFb2NRWlpacjVZcEk2VU9zMkpuRS1jeWpsUlhDaXlINnFIa1lvRjJWTnhoUm1RZGk0VXVySmRtSjdQc0d5X1BMaE9Nbw?oc=5",
-        "headline": "Invesco Income Allocation Fund Q3 2026 Commentary",
-        "summary": "",
-        "source": "Seeking Alpha",
-        "published": "12/27 12:35",
-        "published_ts": 1798342500.0,
-        "tag": "Global",
-        "first_seen": 1798343133.6697707
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYjNfWEpwTEc4ZGNZWWNkREhWWERzMUkxLWI5UFpSTWk3UmU4SUNUV3ZpZllpUFVqM2NFbUVOOGZER0lROW9aQV81b2Uyb0N6WDNGRjlQWWZPZmozejNfVGZLSjZ3N21BVHRyclJFQlFKLUlfdnRfWEd5a3NQMTdfWXJhb1hLMTluRFFJTHdyVFJFUkN6MklMYVozMl9hTFBhSENXT0t6QnMzcXg5SFpmZVFMMA?oc=5",
-        "headline": "Is FRFZX a Strong Bond Fund Right Now?",
-        "summary": "",
-        "source": "NewsBreak: Local News & Alerts",
-        "published": "12/27 12:25",
-        "published_ts": 1798341902.0,
-        "tag": "Global",
-        "first_seen": 1798374645.3706284
       }
     ],
     "watchlist": [
@@ -2655,7 +2655,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-28 06:01:14",
+  "updated_at": "2026-12-28 06:15:55",
   "yields": [
     {
       "label": "3년",
