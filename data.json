@@ -1440,6 +1440,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5BSWFiTjlyaHRRcTEwNE1hVjNBcWhXWjR6THk5QXdOUmJOZWdsUlF0cEp4RDdFTnFMcDdGUnloSmdHSHBLazY5eEFoeHRZQTM5MDh3ekQ0RHNPV3A3c2JBTmR4a0tDMnpJLVptRQ?oc=5",
+        "headline": "[JAPAN 위클리(WEEKLY)]151조 엔의 실험…금리 상승기에 돈을 푸는 다카이치 일본",
+        "summary": "",
+        "source": "https://www.climatepol.com/",
+        "published": "12/27 17:12",
+        "published_ts": 1798359149.0,
+        "tag": "JGB",
+        "first_seen": 1798360242.570922
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5HZTh3YndIYy1vc2VZTGZRbWNqTEFBcDRma3pxX1pfT0dFNHA2Zm0xelJQVnFfVWVZNjVUVzJ0bFdqdFQ5R0hvMEdpbDZnd0Q0enhTTkM4am83em8waWYtVVBPWDFScWo1bTZyeVM2dmk?oc=5",
         "headline": "[뉴욕환시-주간] 연말 모드 속 中에 촉각…반도체 보복하면 강달러 관측",
         "summary": "",
@@ -1828,16 +1838,6 @@
         "published_ts": 1798270380.0,
         "tag": "JGB",
         "first_seen": 1798271133.8757203
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcW5QTzA3LVRFbXFkV01PUEVhXzZlVzdZRHU4T0Q2TFE2Y2xPRlN6Rk54SHQyMWN6Z0FRMjRHTUdLeEVCMVRBdmJ6eFZUb21zWDVyZktVcHozdXVnRXVtWG5LUDBHYjN3bHhkNWVJbmtUVWcwZWdLbndxaVRsS0Y3V3pXYmNVcjI0Z3BZbTRtcXBqeW91SlRNSjBUZEZoXzFoSjJYdXB3STFqbEMtNGVPR3BobjhSV1U?oc=5",
-        "headline": "Global fixed income rallies",
-        "summary": "",
-        "source": "The Globe and Mail",
-        "published": "12/26 15:22",
-        "published_ts": 1798266146.0,
-        "tag": "Global",
-        "first_seen": 1798277445.1334252
       }
     ],
     "watchlist": [
@@ -2645,7 +2645,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-27 17:15:55",
+  "updated_at": "2026-12-27 17:31:05",
   "yields": [
     {
       "label": "3년",
