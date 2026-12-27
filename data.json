@@ -1440,6 +1440,26 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1XOWtCcnN1OWFMeEZEdEJrU2FoZG9mbUJRQlNMRFBYMjlfWjFHN2tma1pQLWcyMS10ODNVWVFiejE2Tm1SY2xBTFhONXktZFBwUnFIekdR?oc=5",
+        "headline": "전쟁·부채·인플레 다 터졌는데 올해 금시세(금값)는 왜 반토막 ?... 금가격 추락의 이유",
+        "summary": "",
+        "source": "위키트리",
+        "published": "12/27 14:27",
+        "published_ts": 1798349220.0,
+        "tag": "JGB",
+        "first_seen": 1798350334.3811033
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBOaWJuMHRhSlVrUXQzZUU5TnB6X25CMUFtQVpkNjJwTkVYQklrMUNWbWUzNnZBRjdoLXBuYmZDU2dTbGttano0Q29lU3o4SlVhOEozRUw5Um8?oc=5",
+        "headline": "South Korea's Year-End Credit Downgrade Wave Hits A-Tier Companies [fn Market Watch]",
+        "summary": "",
+        "source": "파이낸셜뉴스",
+        "published": "12/27 13:53",
+        "published_ts": 1798347187.0,
+        "tag": "Global",
+        "first_seen": 1798350334.3811033
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9MbFJ5X1BCSThYOWZfUWo2VEREZFlOZkNXX182TTQwZl9qSjVURUNVaHlTZHdSRnI4dnZwOVRWNVItSE5iX2VId0xJSC01RTVJYmc?oc=5",
         "headline": "[단독] 300조엔 굴리는 日 GPIF 이사장 “日 경제 고려해 포트폴리오 구성···자산배분 바꿀 필요 없어”",
         "summary": "",
@@ -1818,26 +1838,6 @@
         "published_ts": 1798255883.0,
         "tag": "Global",
         "first_seen": 1798304455.0811176
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOUFpxaGRCRm11SkhBMFZXVzJ0TEFPVkxiVWlHWEJVNHctRnAyNEFsUmRZTS0tLTBtQk1TWnRnUjljX09BanN4a1haUWtRWVNoS2JfQlk5UV80SXAteHRpU1JtR0ZBLWEzY2EtanljeS1OSmFDMlFGcUktdk9TeDZlejdqMVBBdTNLMGN6Tm5ybm9EbmtKcWRQdWZmM2J2MXJ0WUZJNGRGLXcyQUR5cjBFN1FwZFNxcFN5WWluMldzWVllQW1NNEJzRWxZaGZFZ1c3bTZCTDh0SQ?oc=5",
-        "headline": "Malaysian Bond Yields Rise Amid Political Uncertainty, Lighter Auction Calendar Expected In 2027",
-        "summary": "",
-        "source": "BusinessToday Malaysia",
-        "published": "12/26 12:24",
-        "published_ts": 1798255468.0,
-        "tag": "Fed",
-        "first_seen": 1798295443.74267
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9Sb0JTQmhWUlJPYy04aXdEOEU4WkxaX1A1bjhuWlE2NmpkMVV2U29SVS1fVnRrRW1NdHpkNll1TEZkXzZ0VEgtOWJ6c2EzRUV1blBpMTNuM0JxSWVNVlJKSmpEYW9MVVNfTTU2OU53?oc=5",
-        "headline": "[전규열의 경제포커스] 끝나지 않은 인플레이션, 더 길어지는 고금리",
-        "summary": "",
-        "source": "폴리뉴스 Polinews",
-        "published": "12/26 12:00",
-        "published_ts": 1798254035.0,
-        "tag": "Fed",
-        "first_seen": 1798255842.5591166
       }
     ],
     "watchlist": [
@@ -2645,7 +2645,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-27 14:31:05",
+  "updated_at": "2026-12-27 14:45:57",
   "yields": [
     {
       "label": "3년",
