@@ -1208,6 +1208,26 @@
     ],
     "politics": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5PTEVrZ29SSHN1SjNQblVLanZKS0dOX0FjOE1jVmZXN3I4TUFOcFFSb1QxX0hEcUhYdU03NUNjQnp1OFc2clFlWFRCUFV5QkQtWXc?oc=5",
+        "headline": "李대통령, 한은 노조위원장 발언에 “세종 이전 이유 스스로 밝혀” 직격",
+        "summary": "",
+        "source": "매일경제 마켓",
+        "published": "12/27 20:31",
+        "published_ts": 1798371108.0,
+        "tag": null,
+        "first_seen": 1798371933.2870338
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBUMXI3ekZmR1JNSWk1YzlkaFFob0Y5V3h5a2FjZHAwNXk5UFFzNUpYdm9ENHAxOEZWRGRsMURNSlZydzg3VVFnN0JqTkFPdl8wWXBfZk9pTGNpMWpTaVZ4ZDg5OTlGbUxJTzZ4cQ?oc=5",
+        "headline": "이재명 대통령, 한은 노조에 일침.. '서울 잔류론' 정면 반박 > 뉴스",
+        "summary": "",
+        "source": "지데일리",
+        "published": "12/27 20:25",
+        "published_ts": 1798370700.0,
+        "tag": null,
+        "first_seen": 1798371933.2870338
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE52X2g5OS1IaVZ1T3VBVDM2bHJHaTVyaDdvdktaVmMxSkZadjNiRG40TXF3MmRtRTBaWjhrODNqbllOaWk5LXVXVFA0WVpZYUlnMlVSRnZSM2pENUZoOFRDUlZBZXc0VHBxalR4YmNR?oc=5",
         "headline": "李, 지역별 소비 부진 점검…“경제 상황 개선 중요”",
         "summary": "",
@@ -1438,6 +1458,16 @@
         "published_ts": 1798367080.0,
         "tag": "Global",
         "first_seen": 1798367461.8071272
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMW9GWG9pYU8yMUE4bHpZc19HUkdCWnlMRThwSTZHc0NnWXk1Xy1jWTkxZTZKQS14T3AzWFB2Y092N1NENHkwUll4Q1RHdHdOcWNiemE1cDdCRTRrZFBvM3kyUnB3NlFWZVNiaWpLWkRFZkRYS0NXSE14TzEzMDlUYVJTbGQ1c2p0eHpTU1FUWnZZLU9ub0lwTUxjVXBsQlZlZWRWRw?oc=5",
+        "headline": "A year of market shocks leaves Wall Street split on 2027 trades",
+        "summary": "",
+        "source": "The Business Times",
+        "published": "12/27 18:22",
+        "published_ts": 1798363320.0,
+        "tag": "Global",
+        "first_seen": 1798371933.2870338
       },
       {
         "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUDNfVXQyRDVQM1VxUENhdDRGNU9PWURjX3QzNmVCZHZzUk5XQnQ0U0hLbTRvZU5ndXE1ekctdjY3YWRhaDlvcEEtSWEyR1ozMmFBRWd4bjBNdjlzZXRJSnVpMmg1RzkxSjJuaVUxZE5XRkU2U0YxN1JJTnhjckpVMlhHVXRrNHpIQndLQ1I1MzdvOU1MbDJncHJhUmdpdUszUTFwVUdaX2NKS1ptM2NFVkpDQQ?oc=5",
@@ -1808,16 +1838,6 @@
         "published_ts": 1798287585.0,
         "tag": "Strategist",
         "first_seen": 1798288244.734336
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOOXFkanY5ZXUwYXc3WTBaTVBaLWZSM3V6eUxseTJHM0pha3FZZWljYTJnemJJeWN2eFJ4MXEzVkwzSGUtd2VGUDRkZFVJcVFGa004SVV2eDZKcUdIRUtjMTlvVmg2MzNQZWVMQWpDYUduT2c1enEtQVNYcnVMSF9qVHg3aGdJaExxVVE?oc=5",
-        "headline": "My 2027 Outlook: A Major Market Pivot Is Coming",
-        "summary": "",
-        "source": "Seeking Alpha",
-        "published": "12/26 21:18",
-        "published_ts": 1798287537.0,
-        "tag": "Global",
-        "first_seen": 1798349444.7365975
       }
     ],
     "watchlist": [
@@ -2625,7 +2645,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-27 20:31:07",
+  "updated_at": "2026-12-27 20:45:56",
   "yields": [
     {
       "label": "3년",
