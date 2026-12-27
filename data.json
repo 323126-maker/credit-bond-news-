@@ -1450,6 +1450,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9nS1k5enFnSFVtWFdEOU5OUG5SNkd5TFg5Y3RNLWZ3dDdhaUpoUTNsMS1VdkhMOTlfU0NSOHplVjloSjlZM05BVmN0NFhwVDZ6SXFR0gFYQVVfeXFMUEVpZ1BSN0dwWVhmUDFxaENqOEVnMGQyb3JFS1NQUWU5dlN5dFFKTDZCajAta1o3N3FrNzFxc1MyU0xQX01HNXhqcXNFTTE1c0dPZXllUXFJMA?oc=5",
+        "headline": "월가, 내년 주도주 'AI 하이퍼스케일러' 낙점 [외신 헤드라인]",
+        "summary": "",
+        "source": "SBS Biz",
+        "published": "12/28 06:04",
+        "published_ts": 1798405440.0,
+        "tag": "JGB",
+        "first_seen": 1798411534.8409104
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9YUmEwVGxWOGU3SFZQdm95YjJPYkRtSE92Sm1JdFpmOTVWZTNCYnpBODctUUJrenRmV2VtaU51ZTV2dUVDS0pYcEtWa0ktY25pVnUyMlhsZGpUZ3B0?oc=5",
         "headline": "[미리보는 증시재료] 연말 수급 변수에 출렁일까…FOMC·수출 지표 주목",
         "summary": "",
@@ -1838,16 +1848,6 @@
         "published_ts": 1798347146.0,
         "tag": "JGB",
         "first_seen": 1798347654.627604
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE01YzJ4dVNnbkdEMHVESFNTVkJOd3NZWnB5OHZpOWZaSGZ1eXlFT0wxeUxLb1hBSHBWbFhaZ243eUtkZHBEUWdhUzhlWnpWbEx0WXNUSG5Ob2pscnY4Qm1wVnhOcXRrR19zMHZyUHlkTF9Gdw?oc=5",
-        "headline": "[외환-주간] 송구영신(送舊迎新)…14조원 배당과 새 환율의 기준",
-        "summary": "",
-        "source": "KB Think",
-        "published": "12/27 13:00",
-        "published_ts": 1798344000.0,
-        "tag": "JGB",
-        "first_seen": 1798344938.7058864
       }
     ],
     "watchlist": [
@@ -2655,7 +2655,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-28 07:31:08",
+  "updated_at": "2026-12-28 07:45:59",
   "yields": [
     {
       "label": "3년",
