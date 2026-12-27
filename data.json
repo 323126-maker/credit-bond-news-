@@ -806,6 +806,16 @@
     ],
     "policy": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9XRjEwcDdaMWpLVXdmeFRYSEFHcUhYeHpFcTNQbDVXM2tqMEgyUjhRWXA1X2xaTy1VdlJPeFBTbXk5aTh6OV9rMkwxQ0FPNEhyMjloaW0wMXh1ZnowX0xQZGFvWmxNNGVX?oc=5",
+        "headline": "한국은행 내년 금리, 물가에 맞춘다…올해 세 차례 인상",
+        "summary": "",
+        "source": "자본시장뉴스",
+        "published": "12/27 15:10",
+        "published_ts": 1798351800.0,
+        "tag": null,
+        "first_seen": 1798353044.744872
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9yRHR3UG9PVDBZNzg4NjlOa2ZPTFNGbnFvdGx2aUlXb3dYRWxVckFkVUZwVUN0dTBleU9IM0lXeXhINkEwYWtlekw5YkJfcU1SYU43UE00a1RhY0lZam0xMHdJUkdzUmc?oc=5",
         "headline": "고금리에 위축된 올해 채권시장, 내년 미래대응기금이 매수세 불붙일까?",
         "summary": "",
@@ -854,6 +864,16 @@
         "published_ts": 1798340401.0,
         "tag": null,
         "first_seen": 1798341344.6070647
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9SUEFxS2J4VkRhOEU3WjJTd3NlcEFHTFdiZHdGcjdVNDFRN2VPRUFOd2lZcGNWVGJfampIR2pVYjdRLS1oUFNBTXNOeEd1d2U5Z2RVUVlVUUJzNDBrU01xRlFvVk9CZG9TejRLaVA0Zw?oc=5",
+        "headline": "물가 뛰고 성장세 견조…한은, 내년 통화정책 무게추 옮기나",
+        "summary": "",
+        "source": "조세일보",
+        "published": "12/27 12:00",
+        "published_ts": 1798340400.0,
+        "tag": null,
+        "first_seen": 1798353044.744872
       },
       {
         "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBHSXNWX3hKaWlTMVZCUFU3aGVnYTZHbFRRRG8tNko0S3NpdU5NYXR3azhPUDdmWG82bi1KSG9OYnFLZDc1ZW5OMUI1MVB1UzV5NzJvYmZsS3l5bk9JR1ZKTVBZNWJvbHZ1NEJF?oc=5",
@@ -1184,26 +1204,6 @@
         "published_ts": 1798022703.0,
         "tag": null,
         "first_seen": 1798023097.0939178
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0tR3IzRTNJOVhlQlptdzg2MGUzLUw4dzBfLXpaal9oSzJBbHdUdjgyOC1MbUhGcE5UV2g4UTBlS05KNGlhUzFERVF5d3B4WWJnNmUtNmJoQm9rQ0Zzak1ZblE4ZnZrWGEyeXNBZ1l2aUVOSnM?oc=5",
-        "headline": "日 내년 예산 1256조원 '사상 최대'…빚 갚는 데만 287조원",
-        "summary": "",
-        "source": "마켓인",
-        "published": "12/23 18:53",
-        "published_ts": 1798019620.0,
-        "tag": null,
-        "first_seen": 1798263062.9166853
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9HdUZTTHVRQmRRNVJyY0ZLM1R2YnZYNDBFOFJueERfRFliaDZSaGhiQmhrRDk1ZXA5S0tMWmNNT2E2clNzX2UwX2tFaHJ1aXJaRnhJ?oc=5",
-        "headline": "[찬반논쟁] 신현송을 왜 데리고 왔나",
-        "summary": "",
-        "source": "더칼럼니스트",
-        "published": "12/23 18:21",
-        "published_ts": 1798017660.0,
-        "tag": null,
-        "first_seen": 1798019133.8626199
       }
     ],
     "politics": [
@@ -2645,7 +2645,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-27 15:16:18",
+  "updated_at": "2026-12-27 15:31:07",
   "yields": [
     {
       "label": "3년",
