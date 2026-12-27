@@ -2,6 +2,16 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9uZ3hNMmM2Tkc4MmJ2NEhtN21lTUlQanpQd3ozdmJKZEJqeVh0Y0JOR2lreW03TmJBMUxtdV9DbDlLOW1VODVrWktR?oc=5",
+        "headline": "[서학개미 레이더] 연말 4거래일 63% 올랐지만…최근 10년은 4승 6패",
+        "summary": "",
+        "source": "코인리더스",
+        "published": "12/27 20:48",
+        "published_ts": 1798372087.0,
+        "tag": null,
+        "first_seen": 1798372870.9121366
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBIODQxUlM1dUdaSkJYd2U3SENlUmoxeC1GQ191UjNDNTlfdndwY2V3c251QkdiX3NPaDc4bVdnVlkxZFJ4TWF6My1laWZSbXExdnl3X1lad2lJQQ?oc=5",
         "headline": "1180억弗 보증한도…엔비디아 강등에 AI 금융도 경고등 [fn마켓워치]",
         "summary": "",
@@ -390,16 +400,6 @@
         "published_ts": 1798169300.0,
         "tag": null,
         "first_seen": 1798366537.2425609
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQV1dFdXJMU2hpSzhSbGRvUzRwd2diSjBETmFOMV9aa1h0QnFqU3VpME9wYnpVLTVYUUhSSjRWbWZXQVdGN09qYng5NUZibXJET0ZUcEhSS04tSXp4Q2liNlU1Y05EZnFob0gtdDRFWnlzWHNqcUdvckhjZ0R0LU5lWHp1NFdTMENtdXBMMDlGYngxazJ6bEhpdHM0bENzMTVka3RnQU5XaTRRY3R4UkU3Si1KTU9jYU9vWUlja3ZEbDVkUlJHcVBiTHdOR2k1MHlhOEN4bXNSdkdSN3pvOVdjbmhnV3lzMGU3UG5Eb1Z2aUY2TUd6Q0pKVDRjVjgtNTRqV19WdlBiTG1sM0F1SUtldk4zV2VzMEhqSlV1MWZKekZDdzJhb0c4dnNSMA?oc=5",
-        "headline": "S&P, Nvidia 신용등급 하향 조정...지배구조 문제 부각",
-        "summary": "",
-        "source": "IDNFinancials",
-        "published": "12/25 12:00",
-        "published_ts": 1798167600.0,
-        "tag": null,
-        "first_seen": 1798211731.3903255
       }
     ],
     "perpetual": [
@@ -1530,6 +1530,16 @@
         "first_seen": 1798351254.855444
       },
       {
+        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZTVyLVVLcG9leUpHbE5vNzJWV0FfZEN4U09UMFp1ZVJreFdTSWp3OHMtYklibk1HdjZkSVdLMFlSZk5INGxQODQ0anNyS2VpS3hNQ2ppOXpwemdfS0NDbEZZUy1kanZkT2FrTU5pNUx0Z3FZcThyM25IelNLNEcyYjY5c0IyYzRWU0E?oc=5",
+        "headline": "Weekend Commentary: Just The Facts For Now",
+        "summary": "",
+        "source": "Seeking Alpha",
+        "published": "12/27 14:30",
+        "published_ts": 1798349400.0,
+        "tag": "Global",
+        "first_seen": 1798372870.9121366
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1XOWtCcnN1OWFMeEZEdEJrU2FoZG9mbUJRQlNMRFBYMjlfWjFHN2tma1pQLWcyMS10ODNVWVFiejE2Tm1SY2xBTFhONXktZFBwUnFIekdR?oc=5",
         "headline": "전쟁·부채·인플레 다 터졌는데 올해 금시세(금값)는 왜 반토막 ?... 금가격 추락의 이유",
         "summary": "",
@@ -1828,16 +1838,6 @@
         "published_ts": 1798287767.0,
         "tag": "JGB",
         "first_seen": 1798296333.6734266
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4xa0pFVTZySldOTHA0RmtqdDdUSGxyWl9WZU5LTmZscVRaT2hzdXhiTmVEb3RhZ2ZNQlZXWkdrSjRFRkJJa0p1OFo5Yw?oc=5",
-        "headline": "루비니 교수 '한국, AI 시대 반도체 우위·인구 적응력 갖춰'",
-        "summary": "",
-        "source": "재경일보",
-        "published": "12/26 21:19",
-        "published_ts": 1798287585.0,
-        "tag": "Strategist",
-        "first_seen": 1798288244.734336
       }
     ],
     "watchlist": [
@@ -2645,7 +2645,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-27 20:45:56",
+  "updated_at": "2026-12-27 21:01:35",
   "yields": [
     {
       "label": "3년",
