@@ -806,6 +806,16 @@
     ],
     "policy": [
       {
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5mMVNlZXplcy11LTN4Wm5Mck9YV3pUSzN4dWQ0dk1ucVUtdzVVNFV0bE5tNjVDdjNjSTRaOVpjNnowZVpFQTFaaVFkdW5PUXh4bk1XcFF1ZHR4VDlnMHJhNjR3VTFXT3g3Y3FOaFZWOTU?oc=5",
+        "headline": "[NPL 이슈분석] 은행은 팔아야 하고 투자기관은 회수해야 한다…2027년 부실채권 시장의 향방",
+        "summary": "",
+        "source": "www.thedailyeconomy.kr",
+        "published": "12/28 09:33",
+        "published_ts": 1798418023.0,
+        "tag": null,
+        "first_seen": 1798418735.0783067
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5nYmdzbTFhcHZqd2sxOE0zMzZHaW5aV0ZPcDlORGd3a3A3S1pyV19ONVVuVUlqVnF4VjBhaVhYci1JYWQwZUZGY3BUZFRiM1lOS3JDQTF5aFVVczU5TmtUSzlrbE55ZVdwTUo2X0FVMGptcXMz?oc=5",
         "headline": "‘인상’ 뺀 한은, 속내는 ‘매파’…내년 상반기 3.50~3.75% 열어둬",
         "summary": "",
@@ -1194,16 +1204,6 @@
         "published_ts": 1798074395.0,
         "tag": null,
         "first_seen": 1798074933.8465588
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE41TW02ZWxYQXZUZnRYeTdGRWQ3eEFnU2t3V2lhaE5sNlljMUlEQXB2X041bDU2Q1EtOXhzSUJQQmpGRDJhdURvVVh5YjJXSkU2UFJ1N0ZmdVU5TnlpTGFXN0oyVUtIQmd3NXNVRDRtS3poQQ?oc=5",
-        "headline": "주택 하락거래 속출 속 '아직 덜 왔다'는 한은…통화정책 변수 될까",
-        "summary": "",
-        "source": "KB Think",
-        "published": "12/24 09:47",
-        "published_ts": 1798073260.0,
-        "tag": null,
-        "first_seen": 1798075848.0502205
       }
     ],
     "politics": [
@@ -1459,6 +1459,16 @@
       }
     ],
     "global_bond": [
+      {
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9fODZpUlgxdDVlLXpQU3duVGNxVHJkUHBnYkgyUGE3NVo1bmhOcHJULVpmLUE5aUduRTBuS3VROEZISC1CckxtY3Y5WEh2ZG85WGtSTzBaQWdEMXM2MGc?oc=5",
+        "headline": "환율, 1330원대 중반서 등락…미·중 긴장 완화에 상승세 주춤",
+        "summary": "",
+        "source": "뉴스투데이",
+        "published": "12/28 09:39",
+        "published_ts": 1798418340.0,
+        "tag": "JGB",
+        "first_seen": 1798418735.0783067
+      },
       {
         "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9QMndNLVFPN3dlX2JiZ3ZCb09NY2hlWXl6alQ1SE1TeHV3YUFfYUY4cktqWUlSSFhpeU8tRWZ2LUlYaHluWkozcmZfUVprcTYxa1RFcmNFY9IBXEFVX3lxTE5tSS0zWGoxNDM4ZV9hZ2FoQktsSWZzODdGakZ6UXktbzlFUnVURzlncWRMSU1kVGRwQlpxdHk0N0QydzJ6dEptTEZRNU1MWmVrd09QOUw5RmlDRnFs?oc=5",
         "headline": "日 내각부, 일본은행에 가계·중소기업 금리 영향 점검 요구",
@@ -1848,16 +1858,6 @@
         "published_ts": 1798355962.0,
         "tag": "JGB",
         "first_seen": 1798356641.3885634
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB1Nl9EWjlwVkpWSXdFenpiejdRQWZHTzhKNVFwQ3dyOER4YjhXWkpKZ0lRTHhXVFZwLThlRGNBX3BOaDBKQlZEaTNCZUdHYWZRYWhzbnB5VVh6alJCdmdGdEF6MnRmckl60gFuQVVfeXFMUHh1WGlDYlpNTXlQTXZDdlRNSnpPci15VHg2ZUF2cW1ueVNVLWtFRnNybXRKZHI1SkdmaXdvaGo4cVFpRjZXQk04d1VsbGtlc2RLNmxud1JaMlpwR1ltcnhqV0VjYS13UmJZdHE1MHc?oc=5",
-        "headline": "'제2의 파월' 되나…인플레 속 트럼프 금리인하 압박 마주한 케빈 워시",
-        "summary": "",
-        "source": "머니투데이",
-        "published": "12/27 15:27",
-        "published_ts": 1798352863.0,
-        "tag": "Fed",
-        "first_seen": 1798388133.93667
       }
     ],
     "watchlist": [
@@ -2665,7 +2665,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-28 09:31:13",
+  "updated_at": "2026-12-28 09:45:58",
   "yields": [
     {
       "label": "3년",
