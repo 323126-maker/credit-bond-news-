@@ -82,6 +82,16 @@
         "first_seen": 1798449334.940309
       },
       {
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1kbm9ETUFjb3VaallGUGFsTXZvSVhaUFotazBVU0RxZURYY3dZZjg4QTc2MExDUThDZ0xGdXFwU3FoWVJYYzA0STQySXkweFZhemdHMkE5QWVna3VEZVhRNnItb3JHS0NmS3RBMDZ2cDjSAXRBVV95cUxQSTFSeVBUOWNsUjU3eldBY3ZFNW9jNS0xLXVyQll0cC00bHdSM1dqU3NoQmNsaDJ0cjVwWmVSdXNsb21GaDBrV2dQX0pwckhvRXViS2hBREFNQnEtVmtJQ3VjazAtS01kWWpWMWV4d1dRSG5fSg?oc=5",
+        "headline": "FX스와프, 연말 달러 수요에 단기물 하락…장기물은 상승",
+        "summary": "",
+        "source": "연합인포맥스",
+        "published": "12/28 17:58",
+        "published_ts": 1798448332.0,
+        "tag": null,
+        "first_seen": 1798478137.2346783
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQYWVVVHNoLTJ0T3JGbkkxdHdreV95X0h6cjRIc1ZKQXhmbndNV2M0a1NWSDBiaVQ1aXhkaXdGemgtemZ3dVh0TWVscFhud1ZxbF9QQy1qSHlRS3JyS3FfNXU5bWFUSjN4X3ZUM0hzajVVS3luMHlFTXEzdVkzMjJFYQ?oc=5",
         "headline": "[마켓인]빚이 버는 돈의 22배…동화기업, 신용등급 전망 ‘부정적’",
         "summary": "",
@@ -390,16 +400,6 @@
         "published_ts": 1798415498.0,
         "tag": null,
         "first_seen": 1798416051.1344216
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9Jb3c1dkdHZ0lFbGRFOWJvSGE1WlZSNU5sVTJVTzNtdVdHdS1xZHdibzJuZHNUTUFfck1WbFNtRERod1pwZHZPMjhWVmxRLUxucDRYMlBRMFFSbXNmTEtqZjhoSlNINnU0ZzNIUEhvRi1BZw?oc=5",
-        "headline": "다이내믹했던 한 해, 연말 채권시장 인사는…일부 대형사 '세대교체'",
-        "summary": "",
-        "source": "KB Think",
-        "published": "12/28 08:28",
-        "published_ts": 1798414086.0,
-        "tag": null,
-        "first_seen": 1798415114.3266828
       }
     ],
     "perpetual": [
@@ -1480,6 +1480,26 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQeGptNktIWUw5VHNDbWtWVWRDTTByZ2g4c0V0TTB5WXY5OWFuSnR0aDZxSHE1TWo1LUtQVVVwWE9DdlFITVVrRDFBWnAwb2JGY2NlR3BhbE9XZ2J0aU4zUHloQ2lkb3drc1l6Zm94U2JXTlB0Mk5kWVhTMjZEMXB3cEhYMGF1OFlOTGh2Y0lndWxUMzRhbVFLY0tPSnZXcTQ3cU42Y0hneDNoV2JnNjR0SzkzU3ctR1E2UUFSZnFuVEhYbUZVVDZPcEwtYXdrRF8tS3BhM2V6amVyQ1pLRmc?oc=5",
+        "headline": "America’s National Debt Grew $8 Billion a Day in Q4. It Could Hit $45 Trillion Before Trump Leaves Office.",
+        "summary": "",
+        "source": "24/7 Wall St.",
+        "published": "12/29 02:09",
+        "published_ts": 1798477740.0,
+        "tag": "Strategist",
+        "first_seen": 1798478137.2346783
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaVc2WG93WkZKWWdvUURWUTNWM0RLd2czYmRNb0pYUEZkc2tlZjhWSGR0UlhjMVR4eUg0aHQzNFRvSzBSbkk3Rl9yY3NVczVfTTN4UHo4YXpVOXJkdFhMel9ZNmktQndFazhJUTRNMzhxcU1KbnVkWDZFSHlEUXVQdHpaSzZFYzhlalVVM2lva3dLODlXa09ydDg3MFRHZw?oc=5",
+        "headline": "Foreign Investors Still Love America, Just Not Its Stocks (SPY)",
+        "summary": "",
+        "source": "Seeking Alpha",
+        "published": "12/29 02:02",
+        "published_ts": 1798477344.0,
+        "tag": "Global",
+        "first_seen": 1798478137.2346783
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQemNIMEZLb3h3djdWbkQweGliM1FZdXBPMDRxVzFyNXczZENOVHV5Qk1xNzlKWHBnS3dNY0JsSmFOWDBqOGY4NWgwN1l3SUNxTmZBT01fS0ltUGYyanNNdXRKak9BcExtbllYeTA2dWpzVDQtazZ3Z3hzRWJWdUh5U0xuYWE1aDlQajhoTUtQOUt4Wkk4NjNlMlhleERCTUdVX0pqYzE4LWFUWVNobnJXbC1qUzc2VzJQYzhDTjZCcURSclVnS3RjckUzazI4VEJJdDBzUHVB?oc=5",
         "headline": "Trump Calls the Fed America’s “Most Dangerous Enemy,” but His Own Policies Are Pushing Rates Higher",
         "summary": "",
@@ -1858,26 +1878,6 @@
         "published_ts": 1798448564.0,
         "tag": "Strategist",
         "first_seen": 1798449334.940309
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1hbDZZcWlyVmY0XzNEeU1kckpPTnNBUzFoNWJscjgxcXNhV3NzUThmSWhtOEFDa1ZSbDZDaHhfbkMxN0hpZFNIMEcyZ0JkNkFMbGN1SnpCcmRKSy02NWVpaldoNC1ldFIzMFNZMVdOZEZjUQ?oc=5",
-        "headline": "[亞증시-종합] 美 반도체 규제 우려에 대부분 하락",
-        "summary": "",
-        "source": "KB Think",
-        "published": "12/28 17:37",
-        "published_ts": 1798447057.0,
-        "tag": "JGB",
-        "first_seen": 1798448452.210909
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOd09mQkg2WV9MM05rc2NCNF9MZEdJX1BXM2NmT1BVVjVQLW9jdFFOWDdaeGlwM0lfUWlMekRpT0lXLU9VWFoyX0Rhbkl4MlJ6WUZFZk56NW5BWmxFLUhmVUhkNndNX016cmhXWFhpb3hyaFIzdnBOV2xsakYtRlJTZmxqb2dQWjQ?oc=5",
-        "headline": "Egypt’s $750m Dollar T-Bill Sale Tests Refinancing Costs",
-        "summary": "",
-        "source": "Serrari Group",
-        "published": "12/28 17:31",
-        "published_ts": 1798446660.0,
-        "tag": "Strategist",
-        "first_seen": 1798447533.9416728
       }
     ],
     "watchlist": [
@@ -1930,6 +1930,16 @@
         "published_ts": 1798436093.0,
         "tag": "한국항공우주",
         "first_seen": 1798455655.81857
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5uOWgtcGVRU2ZiUFJnalVOd2F6RHp5RHZHcnE4OHYyRjVvYXVCUV9ZWlgyZ1k5Rk5IYjJFZ2RqZXVPU0J1QkowZXVFSWZzUC0zWFBjbzFyblo1MFdDTkIwUGVQazFTMC1fSVpLTHJkdGhJbTA?oc=5",
+        "headline": "“상생금융 가치 빛났다”…Sh수협은행, 중소벤처기업 금융지원 대통령 표창",
+        "summary": "",
+        "source": "오늘경제",
+        "published": "12/28 14:03",
+        "published_ts": 1798434181.0,
+        "tag": "수협은행",
+        "first_seen": 1798478137.2346783
       },
       {
         "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBnQmQ3YmYyTGQ0d0hvbHVTeXhZNEI0VkxTRXNMVHhMMC0xU3F5UmRvalpTNHY5VGhhZTFYaG5HYmN4Z0FkNVJpMDlNbzlBWGRYdFNEMGQ0TmgxcV9JNnRMZtIBb0FVX3lxTE5yS1lUS0ZGYnJ0TmRUc2w3Z0U4UFF6TC1vOWFCcHBfdW1Wb2x3UHRKeW15ODMtVTFLazBGMVNnVDRJcnRFYjNQdjR2QlY4ZUpEQ0RDRUt2d3BZQjdsZFdZVWZKbG95Sno0MXBTWDU3Yw?oc=5",
@@ -2270,16 +2280,6 @@
         "published_ts": 1798076332.0,
         "tag": "신한지주",
         "first_seen": 1798076738.5738034
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1CZk41dDloSlh4RVhjbzgzbGdUaEQzc1NHMzJSRTMwc3h5RWRBVFo3REhRSUN6a2FEZFh0VjZQSjQ0M21MRXZTczFhRDhYWTZlU0HSAVNBVV95cUxPOVRYZHlic1cyTTBXOHduWmxwanlFSW9GSkpLdk9UTVBFQnBhbHZnbEVUUktiSU1ERUhvY1MxTG0zYlFYN2czZEFpaGhTSmxyanZRZw?oc=5",
-        "headline": "한은 세종 이전 추진…국가신용등급 하락 우려 확산",
-        "summary": "",
-        "source": "서울경제",
-        "published": "12/24 10:21",
-        "published_ts": 1798075265.0,
-        "tag": "삼성카드",
-        "first_seen": 1798077659.39249
       }
     ],
     "ktb_supply": [
@@ -2685,7 +2685,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-29 02:01:21",
+  "updated_at": "2026-12-29 02:15:59",
   "yields": [
     {
       "label": "3년",
