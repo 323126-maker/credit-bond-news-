@@ -2,6 +2,26 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxONjBkaGRfVktuWkt2MmtmNkFobU9rRW1PcW9OX0h2bmpkOTZLRk90UXhLY0FaMThZNzBVMUVyNXJ3SkVpV0RNMEQ4WFFWVnhfb1RkSGJFWl9USVhZVVByOHNBYXZDX1NhUkNxaFo0bENFbFQ5OGVKRUlXcy1JSHRkV21fWGY0UUNEOXY2dE1ZektkRnlGUVlJWjdlOTdKcWFqZDVzb1RkZTJtTl8xempzVlozS281NHM5TW9IcjRVNkotWE8zV1FPOGxKeVFVQWVOLUt5TE9tS1UxOEkwbTBWSQ?oc=5",
+        "headline": "IPO 5주 후, Anthropic은 여전히 투자 등급 신용 등급이 없습니다. AI 부채 시장이 냉각되면서 이는 문제가 되고 있습니다",
+        "summary": "",
+        "source": "TIKR.com",
+        "published": "12/28 10:37",
+        "published_ts": 1798421849.0,
+        "tag": null,
+        "first_seen": 1798422333.1313527
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAwLVRZaHNGM21FbHdRd0ZMRDlpd3VJb0RTamd3SzdmZGZfcmZCZ2VpREwwYjQtZEtWT2lkNS1yOV9xbWVsM0Rzc1VnX3JoeWpyZWduc1NVeHo1alRPUTJz?oc=5",
+        "headline": "[표] 삼성자산운용 KODEX 월배당 ETF 12월 분배금 내역",
+        "summary": "",
+        "source": "스마트투데이",
+        "published": "12/28 10:25",
+        "published_ts": 1798421100.0,
+        "tag": null,
+        "first_seen": 1798422333.1313527
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9UdllwMWlXOUVNU0wzal9Fc2pOajMyR3oweUNvaTFQbjRQNlNmT0ZESlFrb1ZXc1RULXRXVlRNRjFHU0llWXJiMkgzeWJWY3lIZTQ3N1dBZmZGeTjSAWBBVV95cUxQcW5nY0pDZk5mOU92X0hwN09QMXNxUkNDOGxpQnNNNTJVTlVjSVl0ZjBnWjBFaTFoeWU4a0hmSkUweVFUdUxFcjk2NE5aYWtNWUZraHloQkNnTVN4OG9OZDQ?oc=5",
         "headline": "올해 세계 국채·회사채·주식 발행총액 15조달러…역대 최대",
         "summary": "",
@@ -380,26 +400,6 @@
         "published_ts": 1798258914.0,
         "tag": null,
         "first_seen": 1798292736.4517965
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBPd1RjNzR2bjB3Sm9LSFZOM05BbG13YnQ0SVJKUmxnY3RCU2k2LWQwZW02Skd2RmhLemhpaDY4cjR1Q2hG?oc=5",
-        "headline": "[칼럼] 국제 신용평가사 피치, 한국 신용 AA- 안정적의 의미",
-        "summary": "",
-        "source": "케이에스피뉴스",
-        "published": "12/26 12:50",
-        "published_ts": 1798257000.0,
-        "tag": null,
-        "first_seen": 1798409734.067048
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1aZW9jaUdWY0VJMkkwTGFYSVVEdDFSLXhmWkQ1TGRzQ3U2Yy12RkVGRUZuZTFNSV9tVXF1SnptXzFWbWxhbzNFRHdmdGtpbnBQQzRqWW1LanlEWHgzOFUtcDZaMnJMQ1ltcGdiLUhaMA?oc=5",
-        "headline": "여천NCC·LG화학 등급 뚝…여수 석화 줄강등",
-        "summary": "",
-        "source": "전남일보|진일보",
-        "published": "12/26 11:21",
-        "published_ts": 1798251690.0,
-        "tag": null,
-        "first_seen": 1798258535.2565632
       }
     ],
     "perpetual": [
@@ -1460,6 +1460,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaEVOMlNKclRQcGxOSU1fTkhrQmRvc2FiQ2FiQ2c1TTNUUy1JcUR5QndOMHZhSFFjQ2JUNXFJMUhRQjdSVG50WjJySFVQcy1sUzZXRTU1NUJqQ0ZXazhSN0p1NXRTLV9VS2ZiLXBEMTdUbF90cTlXWEFfc0RXaXFBdGJIX2FqZ3BUcFc1emlKd0E1MEtVbnpaVTZpTEJqR1d1clZWaXBIUmZhNGJDS2N3QUJxMFg4SmNlWnBTSnpkOHY?oc=5",
+        "headline": "Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year",
+        "summary": "",
+        "source": "Reuters",
+        "published": "12/28 10:28",
+        "published_ts": 1798421330.0,
+        "tag": "Fed",
+        "first_seen": 1798422333.1313527
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeXdRYlB4NjJVRmUzdkluV25TT2RjUWVaT0FuYTd3LTBBbEU3TUhDdUFIeXN6bk4yRUxLZDFnZVlad2pHMHo3Ty0xV1NBN3dzWG8yYWRlV2d6NFlRZUdkaWR5Zldxb2lEelhCcW95NUstcm5UY3c4VHl3TzZDUWdOalJrT2xrUDFUMjlSbldwOFM?oc=5",
         "headline": "일본은행 금리 1.5% 이후, 중소기업의 부담은?",
         "summary": "",
@@ -1530,6 +1540,16 @@
         "first_seen": 1798417847.5733771
       },
       {
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9DUHBCY3BNd2ZHMlJ6c1BFY0x2dTF4cFZDMHRBXzBwUE1iampuQWo0X29ScUNZczNtNWxqTl92OFJPT3JsS2FvV1FrOVZnNjlpb2UzZ2tnY2NSLUJFd0tBMjJiUGNfZUNRQlN4c1lPZzRZdw?oc=5",
+        "headline": "BOJ 의사록 \"환율, 물가에 가장 중요…통화정책에 고려해야\"(상보)",
+        "summary": "",
+        "source": "KB Think",
+        "published": "12/28 09:17",
+        "published_ts": 1798417021.0,
+        "tag": "JGB",
+        "first_seen": 1798422333.1313527
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9XTmd5cjBRME9SbDlaUGM4TWYtR1QxRHlLTGJrbmxSYjdyT2RMMno1Yi00LXVNQ1BKaHlpbzVfcW5qMTNMaVk0aHhqdlhmMXlOX1hVZnU1dFdoMHN1YktiWFJZa19PYlRQTmFRQ3JqdzBDdw?oc=5",
         "headline": "日 증시, 반도체 수출통제 우려에도 장 초반 반등",
         "summary": "",
@@ -1568,6 +1588,16 @@
         "published_ts": 1798414980.0,
         "tag": "Strategist",
         "first_seen": 1798415114.3266828
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUDNfVXQyRDVQM1VxUENhdDRGNU9PWURjX3QzNmVCZHZzUk5XQnQ0U0hLbTRvZU5ndXE1ekctdjY3YWRhaDlvcEEtSWEyR1ozMmFBRWd4bjBNdjlzZXRJSnVpMmg1RzkxSjJuaVUxZE5XRkU2U0YxN1JJTnhjckpVMlhHVXRrNHpIQndLQ1I1MzdvOU1MbDJncHJhUmdpdUszUTFwVUdaX2NKS1ptM2NFVkpDQQ?oc=5",
+        "headline": "Japanese Yen Forecast 2027: Fed Hikes Could Push USD/JPY to 175",
+        "summary": "",
+        "source": "FXEmpire",
+        "published": "12/28 06:17",
+        "published_ts": 1798406226.0,
+        "tag": "JGB",
+        "first_seen": 1798422333.1313527
       },
       {
         "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9nS1k5enFnSFVtWFdEOU5OUG5SNkd5TFg5Y3RNLWZ3dDdhaUpoUTNsMS1VdkhMOTlfU0NSOHplVjloSjlZM05BVmN0NFhwVDZ6SXFR0gFYQVVfeXFMUEVpZ1BSN0dwWVhmUDFxaENqOEVnMGQyb3JFS1NQUWU5dlN5dFFKTDZCajAta1o3N3FrNzFxc1MyU0xQX01HNXhqcXNFTTE1c0dPZXllUXFJMA?oc=5",
@@ -1828,36 +1858,6 @@
         "published_ts": 1798367655.0,
         "tag": "JGB",
         "first_seen": 1798368338.0055153
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPR1FCbjBiTkQyWXJSWF93Nl93UUVOa1kyZUZJaXVScU1CRFRLWmh3Z0haUnN6bWdmZE1hTThhMVdIdDhLWlZhMW16MGxMRFBqazRYRzlWdnR6bEctVldFVTlFSlEyQmZOX19hcDlRS3ZpbTg0WGpDU2ZUZFlYdzFpd3ExSGo1ZW9QbGt2X3cxdDRZOVdBX0tGZ2JVaw?oc=5",
-        "headline": "Euro Cross-Border Bank Credit Added $424 Billion in the Quarter",
-        "summary": "",
-        "source": "CEOWORLD magazine",
-        "published": "12/27 19:24",
-        "published_ts": 1798367080.0,
-        "tag": "Global",
-        "first_seen": 1798367461.8071272
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE43NmpuOUo3aXd6WGZ4enc5NnRfMGZKbDdVMjZTdk83SEpycVRnWEpjUzhRc2pIcWQ0YVZ1NThMRFU0MlU?oc=5",
-        "headline": "주요국 긴축에 국고채 금리도 상승…취약차주·중소기업 부담",
-        "summary": "",
-        "source": "한국공공정책신문",
-        "published": "12/27 19:00",
-        "published_ts": 1798365659.0,
-        "tag": "JGB",
-        "first_seen": 1798383649.6204255
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMW9GWG9pYU8yMUE4bHpZc19HUkdCWnlMRThwSTZHc0NnWXk1Xy1jWTkxZTZKQS14T3AzWFB2Y092N1NENHkwUll4Q1RHdHdOcWNiemE1cDdCRTRrZFBvM3kyUnB3NlFWZVNiaWpLWkRFZkRYS0NXSE14TzEzMDlUYVJTbGQ1c2p0eHpTU1FUWnZZLU9ub0lwTUxjVXBsQlZlZWRWRw?oc=5",
-        "headline": "A year of market shocks leaves Wall Street split on 2027 trades",
-        "summary": "",
-        "source": "The Business Times",
-        "published": "12/27 18:22",
-        "published_ts": 1798363320.0,
-        "tag": "Global",
-        "first_seen": 1798371933.2870338
       }
     ],
     "watchlist": [
@@ -2284,6 +2284,16 @@
         "first_seen": 1798420537.117253
       },
       {
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBQdER1MTdoWW1yQWpoNjNEbm5hU2paTzMwNGFERUE2NEQ4QVVnZ280VTN4TWkxSTkyNXNzbTNFY1pwRGQ4ckhEeWtES0V4WFhBRWszNkx1eXNBV3FYLXk0dQ?oc=5",
+        "headline": "보험사, 장기 국고채 매입 축소…올해 순증가분 중 23%만 소화",
+        "summary": "",
+        "source": "라온신문",
+        "published": "12/28 09:30",
+        "published_ts": 1798417847.0,
+        "tag": "발행계획",
+        "first_seen": 1798422333.1313527
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBoYldZOHFPUHZKei02TWJ3SmhxaTZPR3VkUVhkWnBWXzVsa3c5dzR3dC1kb19kTXZsRUpEUWF3YUZnT3BaNXBCT2RGRVRyR1kzOUFTRg?oc=5",
         "headline": "장기금리 하락에 초장기채 ETF 강세…KB운용 '국고채 30년 ETF' 주목",
         "summary": "",
@@ -2652,20 +2662,10 @@
         "published_ts": 1798065163.0,
         "tag": "발행계획",
         "first_seen": 1798069551.1160781
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9iNHFrYW9STlhZSDg4MlNKZTUyU0hiS1NRQTFLOHdrU2ZOUlRRYmIxTlg0bVVVeGN3SW9GQW4tN3hKVDBTSVVaLWhaYU8zZW5mcXVBRlBxb2hQekdERkZYeWRWMUJnbXA0YUtFZW1NV1k?oc=5",
-        "headline": "美 5년물 물가채에 양호한 수요…낙찰 수익률 18년來 최고",
-        "summary": "",
-        "source": "연합인포맥스",
-        "published": "12/24 05:28",
-        "published_ts": 1798057702.0,
-        "tag": "입찰",
-        "first_seen": 1798156872.1672153
       }
     ]
   },
-  "updated_at": "2026-12-28 10:31:24",
+  "updated_at": "2026-12-28 10:45:55",
   "yields": [
     {
       "label": "3년",
