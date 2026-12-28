@@ -1470,6 +1470,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOa0NqbnJjVFFmZ2xsa1dzWUxvUlU4VjRlYkp0enJKZlpRYmpwNmZOcVFfX3d0dlBaak1SUm4ySDZVRHk1NlRwYTBfTGdKOHVSb1cwUFo1dTdvbExFb01ESFlaVlVHVHFFMWV2bnlOMjBVS0Iwbm5jYUY1TzctOGc5UU84cHQ0ektuRERQM29EX1c4TVNIZUJvR2RhdV8?oc=5",
+        "headline": "Trump Calls the Fed America's Most Dangerous Enemy as More Hikes Loom",
+        "summary": "",
+        "source": "Startup Fortune",
+        "published": "12/28 13:54",
+        "published_ts": 1798433699.0,
+        "tag": "Fed",
+        "first_seen": 1798434056.755235
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOG1uYU9uNm5EWjFYM0xrd19yNTNucU90VlY4UjZfbnZGZHFqLUhyOEZFbjdDeWJ1ZGVNOWZ3OVR0Y0tDZ19pWHIyME9vQVRZenZwallpd0N3Tzd2MTBpdUtNNmlsQTdpMDdPTFAwazB3QVkweHhVbnhVa0tGS0JRWVhSdHVUV0dJOUhURVAzZjFFLXR5SjdweUVXc0toR2NyOHllMWVic2RYaGpLbko4?oc=5",
         "headline": "TFS Financial: The Dividend Is Better Covered Than The Selloff Implies",
         "summary": "",
@@ -1858,16 +1868,6 @@
         "published_ts": 1798399204.0,
         "tag": "Strategist",
         "first_seen": 1798400735.0848942
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE12UE5OS2tLQTJYaFo4OGhCTjZrZ3JCc2FIUE4wbW9ib1VvNE9oQVBOTjl5bzRPVmZjam9EeUtHYjFrQlA1cjRKaEFDTkRaY1QxMUZhS0RELUlhWUlLYUxrb1NKZV8xbW9LemRRREd5ZGQxZlBYMEE?oc=5",
-        "headline": "Japan's Ministry of Finance to Add Compound-Interest Retail Government Bonds from January 2029, Offering 10- and 20-Year Issues with ¥1,000 Purchase Units",
-        "summary": "",
-        "source": "BigGo Finance",
-        "published": "12/28 03:08",
-        "published_ts": 1798394917.0,
-        "tag": "JGB",
-        "first_seen": 1798399845.234632
       }
     ],
     "watchlist": [
@@ -2675,7 +2675,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-28 13:45:58",
+  "updated_at": "2026-12-28 14:01:19",
   "yields": [
     {
       "label": "3년",
