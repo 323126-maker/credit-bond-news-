@@ -2,6 +2,16 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBSQzlOYmE0TDJNYW9iQmpfNjRRS0lNZVJwamtCVWllWFJJbmxKYmNHNi0wU1U0Wk5TS01NVm9TMHNKUDlqMi12TXpfRFFKdldrUHhWNkcyTlJ0SHRZamptSE5KeUtaTnZuMHBwOWFZdHc?oc=5",
+        "headline": "달러-원, 뉴욕장서 1,340원 초반대 거래",
+        "summary": "",
+        "source": "연합인포맥스",
+        "published": "12/28 23:46",
+        "published_ts": 1798469195.0,
+        "tag": null,
+        "first_seen": 1798470053.3693733
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBqNVVoWDFaUEFlWElGVi12RUE2NkgwaGRGdHVKM3dsR19ybUkyOGg3cTQ3b0g5Tm5DaWhMYzBXNkwtUEYwV3NtVFU4d252bTZiT0VvbkdaLUtFX1pjR2xnay1oaFdLUTBYblB1YVh2RHA?oc=5",
         "headline": "‘원전 차액계약 효과’ 한수원, 독자신용등급 8년 만에 상향",
         "summary": "",
@@ -390,16 +400,6 @@
         "published_ts": 1798405200.0,
         "tag": null,
         "first_seen": 1798412455.2879474
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBJbGZZTExBZTdrOTBZMmpzeUhlVEZ0YWUtamgyY0FJZ3JYOHc1dEtjdDV2RnlBMzM5Tml3TW9uSkwtUW51NTVHTk1rOXZ2NVUyZWfSAVNBVV95cUxQT3A1SFJvckdYTmo3VFlHZGc1cHlOdlp0WEg1eXdQLWFmbWFfU2tCaG1udzhTbWpJZ0gwTGZEc01scFZvVHRzLUZYQWpDWXBrOTRfTQ?oc=5",
-        "headline": "회사채 침체에도…KB證, 명가 자존심 사수 [시그널]",
-        "summary": "",
-        "source": "서울경제",
-        "published": "12/28 05:47",
-        "published_ts": 1798404420.0,
-        "tag": null,
-        "first_seen": 1798416051.1344216
       }
     ],
     "perpetual": [
@@ -1480,6 +1480,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB1eWF5Q3hYQks3R0pkYWhGaTMyUXhWUXBzamk0dVRWcjlZTWdiWC1XUTVmaVBiLU5Oc09rQUpNQ016bEdSZll4VDVmZzdLaWdJbXNB?oc=5",
+        "headline": "일본 엔화 5개월 만에 최저…아시아 외환시장 비상",
+        "summary": "",
+        "source": "유스연합",
+        "published": "12/28 23:51",
+        "published_ts": 1798469492.0,
+        "tag": "JGB",
+        "first_seen": 1798470053.3693733
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaXV4SzU5WFhjYlNyeUtLeHhmNUp1TnVhckNYbmlCdnZpNFRuQXhFSWJCdUM5U25ZLURyMXpaOEpId2V2ei1NOFNYOFhudF9uT0RpYjBMdnNUQVlsU0s2N3kweHBsOGRKWXJTREYwdlhxemNfQU4tY2piX3BWSUJRRFVBLVdMeVFXdE1jWG5QQ3IyNlcxa3c?oc=5",
         "headline": "Touchstone US Quality Bond Fund Q3 2026 Commentary (TCPAX)",
         "summary": "",
@@ -1868,16 +1878,6 @@
         "published_ts": 1798440688.0,
         "tag": "JGB",
         "first_seen": 1798448452.210909
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPN1VrQzRxcy1HQk1oTmJhV3NCQ2pqSnQ4Y2VrN0tqLWg0WkFVaUVDU3Y3d3dld3NzUV96RkZKR1I0MDh6RHRnTUxKV2lhYXJsU1JXMWFvQ3cxVlVXalhNekxfMFptRVpkaXFRZ1FBc29pS3h4N0ZzX1V3TDBlZU9CVElmVDJZdw?oc=5",
-        "headline": "Don't predict 2027, prepare for it",
-        "summary": "",
-        "source": "FXStreet",
-        "published": "12/28 15:44",
-        "published_ts": 1798440240.0,
-        "tag": "Fed",
-        "first_seen": 1798443937.3552034
       }
     ],
     "watchlist": [
@@ -2685,7 +2685,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-28 23:46:06",
+  "updated_at": "2026-12-29 00:01:21",
   "yields": [
     {
       "label": "3년",
