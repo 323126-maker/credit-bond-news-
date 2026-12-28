@@ -404,6 +404,16 @@
     ],
     "perpetual": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1zZnVncl9MQkxhcVFRTkRTNTdHMU1veXBzQnlha01nTGZWT3pkdnFjT2dPcEJpTEV6eHl1N1YwQ2RUdDhvYk9EY3RhaUtXY1g4TjVPSktqQTVEdw?oc=5",
+        "headline": "'빌린 자본' 빼도 탄탄…미래에셋생명 \"기본자본비율 규제 기준의 1.9배\"",
+        "summary": "",
+        "source": "한국경제",
+        "published": "12/28 18:16",
+        "published_ts": 1798449363.0,
+        "tag": null,
+        "first_seen": 1798450248.6120894
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9oWjlsazU1Zllsb1REQUdURWwyVXh6TTkwdnEzVnZCRXE1amNNalJDQ2RLT1Y1M3lKblRHV1JUdmVGLXN6RFI5QjJLeW84MVRZNVRleFRMSzVyd0lRNVhYeDRqQnBwNEpLampwYQ?oc=5",
         "headline": "내년 보험사 기본자본 규제 시행…미래에셋생명 “규제 기준의 1.9배 확보”",
         "summary": "",
@@ -792,16 +802,6 @@
         "published_ts": 1798095510.0,
         "tag": null,
         "first_seen": 1798253134.929328
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9wcEZyMVloT1p4eDliMFd0ZmxtX21OS2swNHVEMVp1QTVzUTVoMnh1aU1VT2J0aEw1OHRYcF80M09yUm5xZHdsM0EyN01aUWJOdTZ1VmdQclZOanFXVjdOLTBiWHQ0SDk4VVcxNkxNTQ?oc=5",
-        "headline": "시장에서 주주들이 불만의 목소리를 높히는 한화생명의 구조적인 한계",
-        "summary": "",
-        "source": "보험저널",
-        "published": "12/24 15:40",
-        "published_ts": 1798094400.0,
-        "tag": null,
-        "first_seen": 1798290050.3332763
       }
     ],
     "policy": [
@@ -2695,7 +2695,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-28 18:15:55",
+  "updated_at": "2026-12-28 18:31:16",
   "yields": [
     {
       "label": "3년",
