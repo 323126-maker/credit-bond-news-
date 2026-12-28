@@ -1208,6 +1208,16 @@
     ],
     "politics": [
       {
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5EOTA2Z05mdk5uZER4Z2dsMDNOc1Vkclk1NjJvUFM2NkVxeFVJeFJIdFhQTVU1dkI1S21VbkFXZ3hRRXpicWlkdS1jXzkybEZ3d25xSHJ1ZkpYVTJKMTZqdGNEUVF6cWpwYTI2WnFFLUJQUQ?oc=5",
+        "headline": "靑, 李대통령 '한은 세금으로 운영' 발언에 \"공적 성격 고려한 포괄적 표현\"",
+        "summary": "",
+        "source": "KB Think",
+        "published": "12/28 15:02",
+        "published_ts": 1798437769.0,
+        "tag": null,
+        "first_seen": 1798439445.070635
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5fUFBMaDBQSFNOcklpWjhkX0xxdS0tQ1BIVGdCTGRBc2o1b0RiNjFlRkhhbTE4aDFBbTNXSmJ4TDdJRUszNlpGY2dKVWxDNFowbjNZNjFR?oc=5",
         "headline": "이 대통령 비꼬는 글 올린 한국은행 직원... 수위가 세다",
         "summary": "",
@@ -1469,6 +1479,26 @@
       }
     ],
     "global_bond": [
+      {
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNS0lJdUdLNHVOSEwtTVJLQ3FkOTBwVk9zdHBTX3dNcTAyOHJPT3dkOTBSdUdqQWRkbjdJNHdxMEpaaHZaVGZUNG9uTVE4UlJfRU5ZN3JwYVJCbkx0LUZzM1lYbm1sU2RLY1BOSkFrMU1ucWVKSzR5WEhEUWhWTGFfVA?oc=5",
+        "headline": "Japan's Longest Bond Yields Rise As Yen Weakens",
+        "summary": "",
+        "source": "Finimize",
+        "published": "12/28 15:27",
+        "published_ts": 1798439254.0,
+        "tag": "JGB",
+        "first_seen": 1798439445.070635
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5QeklyRHBrYWh4a3pxWGJFcXJNQXN0OVRUN2tRaS1SanlDc1FSYllscDc1Sm40aDNMaGV3TE1TYmtQVmZfMnNFeHlabk9oNk1vSzNUb3oxQkVibHo4QTdvMWxVeFk4bVByVXdCWC02Q1ZvSWM?oc=5",
+        "headline": "엔저에 물가 자극 우려 커진 일본은행…추가 금리 인상 속도 내나",
+        "summary": "",
+        "source": "마켓인",
+        "published": "12/28 15:20",
+        "published_ts": 1798438815.0,
+        "tag": "JGB",
+        "first_seen": 1798439445.070635
+      },
       {
         "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPbWxUc3A2a0hPOXozSzlFWXJWVmRnRVVjbkNSV1FjRDJSOWZ4cnpYcGxNV1JkT2ExOUhWa2dzY2pfZlJQWENqbEFZNlF6QXZRR0hjWWZmSGNCaEtiSXpKdm16YXF4cnZQRVdNNEo5U3ZBbVVCcVlIdWpSZ2g3Wm5aMWFBM3BObjE4eFZMaXhhOGt3X3Z1eDFQVVlFX2JKRGhRVl9QNHVrbC1La2JLdmNxc2RCbmV6bVJuRXRaaG5HXzktdnVWR0MxX1JZWnVvamV3VU1r?oc=5",
         "headline": "Markets Rise, But Radiant Cash Management Services Ltd Slides to All-Time Low Amid Stock-Specific Sell-Off",
@@ -1848,26 +1878,6 @@
         "published_ts": 1798405440.0,
         "tag": "JGB",
         "first_seen": 1798411534.8409104
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOLTVQR2JVcnVGY0pDVks3c1E4UWxWTVNKV0RJcjFHeFZQbTFGZDlsdHBpSVFsNE54dXFMdy0zM1dEeFp4VjVLN1U1MlI2THhmZTZINWpQeXYydDF4N3Z5Zy1wWEZFYnFxMVJLTTZ0NFB1dEZpdTZvc0VtYkRvUUJxVWpoRWNpUGJ6bFVN?oc=5",
-        "headline": "Where I’m putting the money: Jay Sivapalan",
-        "summary": "",
-        "source": "Forbes Australia",
-        "published": "12/28 06:00",
-        "published_ts": 1798405200.0,
-        "tag": "JGB",
-        "first_seen": 1798436752.1321929
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWDdGTWFoaDd2elZmSFliSGtNVXFxRmJ0cXhqU1hjWXZuaXJfbDhtT3dacmdDdnM4Y01kWFU4bnF0MTQ3MWNGR1pzRzVLbHJGNkkwak1LLVk2WGlxYWNwSFVZLTVuMjgtc1FDU0c0Z1d3WVNHMVlqZVhLSW5nT3hVQlVlS1UyaGtIYU1wNWMwMXNQekdZNFU5YmJnOXhGRVJIR3FNZnhUTGxNSmFCWGh1eGxnc05SSG0wNGR3d3hIdVJMVkpqV1E?oc=5",
-        "headline": "Strong dollar, rising rates, AI concerns set to shape Asian markets in 2027",
-        "summary": "",
-        "source": "Nikkei Asia",
-        "published": "12/28 06:00",
-        "published_ts": 1798405200.0,
-        "tag": "JGB",
-        "first_seen": 1798432246.9791853
       }
     ],
     "watchlist": [
@@ -2274,6 +2284,16 @@
     ],
     "ktb_supply": [
       {
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE83Yi1nUTY4aFZHcWVubG9NOEtva2xuNV84LUJFcGFyWHk5QzFyV0J2dVVEczZGcUtEdjVadEJnLWxYaVRpUlRFbUdZbTNWR0MzYTRlSXF0QzRZeVQ2bnozVjdjb1duTFVQcTh3?oc=5",
+        "headline": "자본연 \"국고채도 만기 분산해야…단기물 도입 논의 시급\"",
+        "summary": "",
+        "source": "한스경제",
+        "published": "12/28 15:05",
+        "published_ts": 1798437907.0,
+        "tag": "발행계획",
+        "first_seen": 1798439445.070635
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE95RThXUkhLckJfbnU2aGlOX3VJZ3BXUnY0Znk2RGpld2dZN2ljME9GazVoOGxGM0ZuYUk1dUVDV0NkTEZjajQ3a1JURFhPRG5NLTFWNQ?oc=5",
         "headline": "자본연 \"만기 1년 이하 '단기 국고채' 도입⋯지금부터 논의해야\"",
         "summary": "",
@@ -2662,20 +2682,10 @@
         "published_ts": 1798085871.0,
         "tag": "발행계획",
         "first_seen": 1798341344.6070647
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5qNTI2enhhaHBjMVBwVmVURkliYnlGMzg0QTlldjk1ZU5DaFZCWXQzX3ZVWGJTY1NyVHVNVVlfb3hyUWx1Ujd3dmRlWlE4R2xwMW1PdHlUVUFOR3AtQ2tTeXJVZ0lROXNRVEhIaG41WU5rQQ?oc=5",
-        "headline": "日 국채 2년물 입찰서 응찰률 3.72배…직전치 3.48배 상회",
-        "summary": "",
-        "source": "KB Think",
-        "published": "12/24 13:11",
-        "published_ts": 1798085494.0,
-        "tag": "입찰",
-        "first_seen": 1798091136.8258483
       }
     ]
   },
-  "updated_at": "2026-12-28 15:15:58",
+  "updated_at": "2026-12-28 15:31:08",
   "yields": [
     {
       "label": "3년",
