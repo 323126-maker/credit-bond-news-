@@ -404,6 +404,16 @@
     ],
     "perpetual": [
       {
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5uUUFpRERjQklYd1p0UC1jRWFVUEJUVXVfMm04RHE0ODktb0xsaFVJeHdIeG9kOVlpamF5UkplOTN3bEQ2RF9qZ2NEY2UzTDhJd3VpUWV4a1lfcVFIOTJWeGo4d0JMWWJTVk1NNWxhT0Q?oc=5",
+        "headline": "보험사 내년 갚을 빚만 6조… '누구한테 손 벌리나' 골머리",
+        "summary": "",
+        "source": "IT조선",
+        "published": "12/29 06:10",
+        "published_ts": 1798492200.0,
+        "tag": null,
+        "first_seen": 1798493446.1893141
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE56RDVzNU81SkFUcEhLc0Jvb1FQTF9iMGtiZ1lZY1o0emYxTVc0UjVwNFBoc0pYOFFUZ3BmVy1JSEpxb2dSNFN0VlFTRDNFYkRsUGU3LXBiR2VyMlo4X1RMSEt5dEtQajZvOFZR?oc=5",
         "headline": "[재무이슈] 수주는 폭발인데 현금은 바닥난 LIG D&A....첫 사모신종자본증권까지 부랴부랴 발행",
         "summary": "",
@@ -790,16 +800,6 @@
         "source": "뉴스톱",
         "published": "12/24 17:19",
         "published_ts": 1798100344.0,
-        "tag": null,
-        "first_seen": 1798101043.6784418
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1aV0VHRHR3YndJR0JaeTNNYnpjZm1EbnpDaFVkbHBkcnlQRzI2dm12OVNyTUJSWFNkX1U0dWtWVjMwN0h1Q3hnY1hHUzFJR0pBYUJGd09rT3V4NXJvdkdVRGVKVzdvQkVG0gFsQVVfeXFMTmM5QkJpd0YxUC1yLXNlRDFuV0dXSmpmUVVEaVhKVmYzd2tpNzVVTm8xN19vaUppb0lkcC0xOEZZTWhyMEJSM1VScDdJYXZFMFZiYlZCYnNldEJtbzBaam00RDl6ZlBsOFhuTmQ1?oc=5",
-        "headline": "LIG D&A, 올해 수주 잔고 줄었는데 영구채 발행 강행…KAI 인수 포석 관측",
-        "summary": "",
-        "source": "필드뉴스",
-        "published": "12/24 16:00",
-        "published_ts": 1798095605.0,
         "tag": null,
         "first_seen": 1798101043.6784418
       }
@@ -2685,7 +2685,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-29 06:16:02",
+  "updated_at": "2026-12-29 06:31:11",
   "yields": [
     {
       "label": "3년",
