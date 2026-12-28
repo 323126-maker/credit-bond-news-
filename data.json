@@ -806,6 +806,16 @@
     ],
     "policy": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9JYl81OUdtSzBNU2pqZlU0OUtoSFJycXRkRWtaVE81NTBValJGOUZpYk1WRnhYMWlYVFN5bFJXaHVZQjlnMDh5SHlaTFhETF9RZmtZcHB2UTNwMWZESDdqa3kzVGd1ek0?oc=5",
+        "headline": "한은 세종 이전 논란 ‘시장 속 존재감’ 살릴 계기로 [왜냐면]",
+        "summary": "",
+        "source": "한겨레",
+        "published": "12/28 18:44",
+        "published_ts": 1798451040.0,
+        "tag": null,
+        "first_seen": 1798491653.3483388
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE50Nk41LWQ0VElIY2plYUc1Tk1QalB3XzVSSS1GOVNmV0hrcjZfMDk3eEdzNlJiN3NYbklmQ3pQTWtiT2p6Yk5hODFQcEFab3g4Qk5r0gFYQVVfeXFMT2VCTjJNMWVxekVldlY5NFFRWlR1MGstMlZQMWRucjRGYUk0cnNQRjM1TmJLZTd2Z09CNEo0THEtNllfb1FHQUgtV09sdzlIX0h5Y1oyZkpZOQ?oc=5",
         "headline": "국고채 금리 대체로 상승…3년물 연 3.470%",
         "summary": "",
@@ -1194,16 +1204,6 @@
         "published_ts": 1798153200.0,
         "tag": null,
         "first_seen": 1798187445.14375
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE53UlhNbzNZZU1fbXlZRVVCWnFadEcxSGhiMy1heHlfU0tpWl9mNW1lRzBDbHYzM2R5V0xYUGJrRjVpLWlXbzhTWFNfNVc5NkZ3ZE9VTUZQZUtWUV9FZ3hPY3Z4dFdUQ2JzNnfSAW5BVV95cUxOTGc4ZG1NSTBPYm5TTExuZ2hCZTFGcG93emlWNzgxVXB1bXhtVndLbElRV29PSDJCNU5JZnUySGdoMTlEYkM3STloY0NnM2tQd2g2MHBIODViMm9oWXoxNVFqUVNHdTI5NGlWeW5xQQ?oc=5",
-        "headline": "올해 환율과 금리 선방의 비밀, 그리고 내년",
-        "summary": "",
-        "source": "피렌체의식탁",
-        "published": "12/25 05:50",
-        "published_ts": 1798145400.0,
-        "tag": null,
-        "first_seen": 1798156872.1672153
       }
     ],
     "politics": [
@@ -2685,7 +2685,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-29 05:45:55",
+  "updated_at": "2026-12-29 06:01:23",
   "yields": [
     {
       "label": "3년",
