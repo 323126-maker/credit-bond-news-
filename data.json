@@ -1480,6 +1480,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQemNIMEZLb3h3djdWbkQweGliM1FZdXBPMDRxVzFyNXczZENOVHV5Qk1xNzlKWHBnS3dNY0JsSmFOWDBqOGY4NWgwN1l3SUNxTmZBT01fS0ltUGYyanNNdXRKak9BcExtbllYeTA2dWpzVDQtazZ3Z3hzRWJWdUh5U0xuYWE1aDlQajhoTUtQOUt4Wkk4NjNlMlhleERCTUdVX0pqYzE4LWFUWVNobnJXbC1qUzc2VzJQYzhDTjZCcURSclVnS3RjckUzazI4VEJJdDBzUHVB?oc=5",
+        "headline": "Trump Calls the Fed America’s “Most Dangerous Enemy,” but His Own Policies Are Pushing Rates Higher",
+        "summary": "",
+        "source": "24/7 Wall St.",
+        "published": "12/29 00:41",
+        "published_ts": 1798472460.0,
+        "tag": "Fed",
+        "first_seen": 1798472736.1715162
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNX2NESFV1X1kyc21FTWRhV3BBT3dFcW5ZMWxqTEZzMWdxQktFOVd3anJCbmlHWDkwd0YwRXRVNlpUXzJZV1RQY3ZodWZNUHZsUDcxUDJ4OGJVcUpxMXExLXlySmNpZFZBcTNzNlltUUgxajRRbEpnTHZtTXdmaklEYXNQdVZ5Vy04akk5dTRESnQ?oc=5",
         "headline": "Japan Real Estate Could Rebound as Yields Ease",
         "summary": "",
@@ -1867,16 +1877,6 @@
         "published": "12/28 17:02",
         "published_ts": 1798444920.0,
         "tag": "Global",
-        "first_seen": 1798447533.9416728
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBpX2lpdE9Cd09fQXpJaGw1bWRLQXlMMkRLVFpYdy1jZEQwQk9oRUROdTNudDdnZXFUeXk4LVpzczNhWThOckU1aWdESVBpRGYyTXI5c2FCMHJiUQ?oc=5",
-        "headline": "중앙은행 이익금은 정부 몫?…손실 땐 재정 부담으로",
-        "summary": "",
-        "source": "아주경제",
-        "published": "12/28 16:23",
-        "published_ts": 1798442593.0,
-        "tag": "JGB",
         "first_seen": 1798447533.9416728
       }
     ],
@@ -2685,7 +2685,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-29 00:31:16",
+  "updated_at": "2026-12-29 00:46:01",
   "yields": [
     {
       "label": "3년",
