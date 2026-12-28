@@ -1480,6 +1480,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPN1VrQzRxcy1HQk1oTmJhV3NCQ2pqSnQ4Y2VrN0tqLWg0WkFVaUVDU3Y3d3dld3NzUV96RkZKR1I0MDh6RHRnTUxKV2lhYXJsU1JXMWFvQ3cxVlVXalhNekxfMFptRVpkaXFRZ1FBc29pS3h4N0ZzX1V3TDBlZU9CVElmVDJZdw?oc=5",
+        "headline": "Don't predict 2027, prepare for it",
+        "summary": "",
+        "source": "FXStreet",
+        "published": "12/28 15:44",
+        "published_ts": 1798440240.0,
+        "tag": "Fed",
+        "first_seen": 1798443937.3552034
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1NMndiT3RNYWdQMkRwLXZYSlVJQzdnekJueUtycXg4QWpXQXF1Mzc5ZkdYMXRNV29sNUc1dGFFdUl2N0FqUkVFcmxRQm80bjVIcmZqNjVBbk9pWmQ5Yzl5TV9mdmJKeS1wc0liZEFOWGNIT0pSZXc?oc=5",
         "headline": "Dollar Strength Reflects Over-Tightening Risk, Not Economic Resilience, Sinolink Securities Warns Fed Policy Pivot May Be Forced",
         "summary": "",
@@ -1867,16 +1877,6 @@
         "published": "12/28 09:15",
         "published_ts": 1798416935.0,
         "tag": "JGB",
-        "first_seen": 1798417847.5733771
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPLUZNWHNzUnhCeDdDREkyZ016ODFQNXhHa2o0empiWWxidDM2emVkRG5uc0NIQTRFSWhrMVZtZDVFY1lrbURhbHZQSjY3bXZ4SXU3ODFIZ2VNRl90R3M4VlZVdjBCUXFsSHdGM3prSEpyQjVpUHZ3eUlndmJnTTk1SlAxYlZ1QTF4SW9VanV6aU9SNkU2aE9jSU5JMHM1bUVUdVY1eGdvX2gxa2N5OUw3Vkl2OEVHN0hsT21GQg?oc=5",
-        "headline": "Trump calls Fed the ‘biggest’ US enemy over China or Russia",
-        "summary": "",
-        "source": "Free Malaysia Today",
-        "published": "12/28 09:12",
-        "published_ts": 1798416724.0,
-        "tag": "Fed",
         "first_seen": 1798417847.5733771
       }
     ],
@@ -2685,14 +2685,13 @@
       }
     ]
   },
-  "updated_at": "2026-12-28 16:31:06",
+  "updated_at": "2026-12-28 16:45:58",
   "yields": [
     {
       "label": "3년",
-      "value": 3.456,
-      "chg_bp": -0.7,
+      "value": 3.47,
+      "chg_bp": 1.4,
       "series": [
-        3.685,
         3.674,
         3.693,
         3.739,
@@ -2711,15 +2710,15 @@
         3.528,
         3.475,
         3.463,
-        3.456
+        3.456,
+        3.47
       ]
     },
     {
       "label": "5년",
-      "value": 3.543,
-      "chg_bp": -1.4,
+      "value": 3.537,
+      "chg_bp": -0.6,
       "series": [
-        3.734,
         3.726,
         3.736,
         3.806,
@@ -2738,15 +2737,15 @@
         3.6,
         3.557,
         3.557,
-        3.543
+        3.543,
+        3.537
       ]
     },
     {
       "label": "10년",
-      "value": 3.642,
-      "chg_bp": -1.8,
+      "value": 3.627,
+      "chg_bp": -1.5,
       "series": [
-        3.832,
         3.841,
         3.86,
         3.93,
@@ -2765,15 +2764,15 @@
         3.671,
         3.651,
         3.66,
-        3.642
+        3.642,
+        3.627
       ]
     },
     {
       "label": "20년",
-      "value": 3.87,
-      "chg_bp": -0.5,
+      "value": 3.876,
+      "chg_bp": 0.6,
       "series": [
-        3.965,
         3.939,
         3.946,
         4.048,
@@ -2792,15 +2791,15 @@
         3.895,
         3.861,
         3.875,
-        3.87
+        3.87,
+        3.876
       ]
     },
     {
       "label": "30년",
-      "value": 3.853,
-      "chg_bp": -0.9,
+      "value": 3.865,
+      "chg_bp": 1.2,
       "series": [
-        3.9,
         3.887,
         3.895,
         4.015,
@@ -2819,7 +2818,8 @@
         3.873,
         3.825,
         3.862,
-        3.853
+        3.853,
+        3.865
       ]
     }
   ]
