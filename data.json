@@ -1510,6 +1510,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORnMwWnNMMVNmVzFMMzFhWUVGNGxUbHFFUkZza1Z2TWRPUEZOSUJJa3JWNjk5NXE3aHk0SE9nYm5fLXlPNlcyWEF3RVFSd2hZS25ZZEo5azRxY29WeDJ5aTJFak1Wcl9sTEx3OTNhRTFpVS1iYWtSa3Q3QzI1QUs3NU80MXMxSXZaWUgzWXJMOUNrbUNPXzAzV2lZdGRHdi0y?oc=5",
+        "headline": "Golub Capital pool reduces covenant-lite assets to close out 2026",
+        "summary": "",
+        "source": "Asset Securitization Report",
+        "published": "12/30 07:28",
+        "published_ts": 1798583294.0,
+        "tag": "Global",
+        "first_seen": 1798584334.301395
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5hRHFvZlBQNF9QQkFkeFZYSkJ3Zkc4WU9lY3hlX1gtdjdHVVJrTEVwc2RwRU4zZUNWc3FzbDJLb25uUVRMWkZEM1NkR1ppellhYzRnek1jZTZuTnFM?oc=5",
         "headline": "[채권/외환] 美 국채금리 연중 최고치 근접…달러, 유로 대비 22개월래 최고",
         "summary": "",
@@ -1898,16 +1908,6 @@
         "published_ts": 1798545900.0,
         "tag": "JGB",
         "first_seen": 1798549269.1404989
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNczVrb1IzUWJ5RnIza2VCQ2x2UTg1cjJYZmhrN2NiOThreDRUZ3JPMGhPX0t0SHl0Y0tVZVc2OHBtUFkxcjBLdDR2N0JFRDl4a3VFYUo1ZlFyZ19HY0lNU1RUR3Y0OHpaX3ZLVmNyRzRiX05EVUxSSmk5SkpINlQzcDQ1SU5qWHVSRXNN?oc=5",
-        "headline": "Moat Index Adds Chip Stocks After Sell-Off",
-        "summary": "",
-        "source": "Seeking Alpha",
-        "published": "12/29 21:03",
-        "published_ts": 1798545780.0,
-        "tag": "Global",
-        "first_seen": 1798554644.2549753
       }
     ],
     "watchlist": [
@@ -2715,7 +2715,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-30 07:31:22",
+  "updated_at": "2026-12-30 07:46:00",
   "yields": [
     {
       "label": "3년",
