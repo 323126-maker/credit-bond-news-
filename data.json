@@ -2,6 +2,16 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1uQ2hHZUJhQ2FIWEFMeHA5UmxNTTBqaXBfLXVYSVJQUjBLTmV0UEVpWF9HNVpWR1pKNE5GU1ZkaHZZS2dmX1c1Smt1UTNMY0pq?oc=5",
+        "headline": "기업 자금조달 ‘꽁꽁’… 회사채 발행 29% 감소",
+        "summary": "",
+        "source": "문화일보",
+        "published": "12/29 11:43",
+        "published_ts": 1798512200.0,
+        "tag": null,
+        "first_seen": 1798512340.7575505
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9GeVZjeEN1QUlySzlaYV9HelI5MXIxTDdMMzRVdnJSOHNNa2w4M1Q5NUtXcHZWdWI1eUZDdk1xeHhNWTA5MnM5TzhVTmVFbVFNcjZDS3dTRUpMU1pTclM2ZFNGaTZzTF9oeFFNTg?oc=5",
         "headline": "IMF “베트남, 구매력 기준 경제 규모 태국 제치고 동남아 2위 부상할 것”",
         "summary": "",
@@ -390,16 +400,6 @@
         "published_ts": 1798441920.0,
         "tag": null,
         "first_seen": 1798445735.6434257
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE94c3FMNHlTeDRucFhtZ1V2bFNvTGRzc1QzMVZOZkRTVjJhMnV1bHY5c1kyUFVWcFVEc0ZjcHVvalhPSERsa1FTVlQyRGpoZ2RSb1hkd29kSWViVFN6blVWR012MmhPOWJ1VmxrRUozYnU?oc=5",
-        "headline": "[도쿄환시] 달러-엔 상승…BOJ 추가 금리인상 신중론",
-        "summary": "",
-        "source": "연합인포맥스",
-        "published": "12/28 15:46",
-        "published_ts": 1798440412.0,
-        "tag": null,
-        "first_seen": 1798460134.5185585
       }
     ],
     "perpetual": [
@@ -2695,7 +2695,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-29 11:31:13",
+  "updated_at": "2026-12-29 11:46:04",
   "yields": [
     {
       "label": "3년",
