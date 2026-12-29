@@ -2,6 +2,16 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5uSDhwVmFzbmJzSXNHY3hBVHpqaEpCN1pSeDFIUExJdUM1ejdLbzZ3S1NTRndkUGZMelhYQUdjZC1RRWlYQ2dfRUlqdHpBQkg2STlsdG53dUNvaDBFaV9PbnJOYXhyMmFy?oc=5",
+        "headline": "동화기업 신용 강등 경고…공장 투자·골프장 지원에 빚 급증",
+        "summary": "",
+        "source": "자본시장뉴스",
+        "published": "12/29 14:15",
+        "published_ts": 1798521300.0,
+        "tag": null,
+        "first_seen": 1798522263.871079
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE45U2FwR0g1Nm16RVBWc1VtT0p2Q3NhMHZzZTM2VjkyQ0p4X2RpOTJCTGhMd3l6ZjJwZ2NPN2JlWG9sWXUtNHRsMDFHQlU2OHQxMlEwbU11R2pSSm9kU2ZNQWFBajdaX3Zk?oc=5",
         "headline": "[특징공시] 에코프로 신용등급 강등…180억 대여는 연장",
         "summary": "",
@@ -30,6 +40,16 @@
         "published_ts": 1798510268.0,
         "tag": null,
         "first_seen": 1798518647.0366359
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBZVndiQi1VYWxvcGt1VTFJX3hnLUxNLXpyb1hnWDVIZjZkem9fZEFKdUxtaXhQbnpYY1JoUWFMb1lqNHh3bjl0UVBwZ1M2X205bVJBbFIzTVVKUkVXVFhvSWJtUURVN3NTN0t1Q255ZW91d2Q3SWFkQTE4NFV3UQ?oc=5",
+        "headline": "11월 기업 주식·회사채 발행 32.2조…중소기업 조달 58% 급감",
+        "summary": "",
+        "source": "더파워",
+        "published": "12/29 11:02",
+        "published_ts": 1798509778.0,
+        "tag": null,
+        "first_seen": 1798522263.871079
       },
       {
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9GeVZjeEN1QUlySzlaYV9HelI5MXIxTDdMMzRVdnJSOHNNa2w4M1Q5NUtXcHZWdWI1eUZDdk1xeHhNWTA5MnM5TzhVTmVFbVFNcjZDS3dTRUpMU1pTclM2ZFNGaTZzTF9oeFFNTg?oc=5",
@@ -380,26 +400,6 @@
         "published_ts": 1798445133.0,
         "tag": null,
         "first_seen": 1798446646.6376457
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9rTENJaVpsWHN5c3hGXzRGSkcwOGpTNXhrSlp4N0l6a2tvYVlFR3NvTFl0YW5MSDRxajlobEM5emFJbjhkS0xUNy16ZUUyX2RwZVJTR2pRMklhb1J2N1NLUzNKd2trSWtE?oc=5",
-        "headline": "위기의 K-화학, 신용등급 강등 ‘도미노’… 롯데·여천NCC, 차입금 상환 부담 ‘가중’",
-        "summary": "",
-        "source": "CEO스코어데일리",
-        "published": "12/28 17:02",
-        "published_ts": 1798444965.0,
-        "tag": null,
-        "first_seen": 1798446646.6376457
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBGV1dyQ2xBRmlCZjdyM1JzMzZXRUNMSy1yU25PRElhWnZ2YmplaDVjWTZncS1HWUd4eXBGM3o3cXhGZzd6RGtPMDh2Z1BCSXR2YzYwRVVSZ1p3MVluNF8xVVJyVjQxOWZfY2JSaU5ralY5RG8?oc=5",
-        "headline": "국고채 금리, 증시 약세 속 대부분 상승 마감",
-        "summary": "",
-        "source": "스페셜타임스",
-        "published": "12/28 16:59",
-        "published_ts": 1798444745.0,
-        "tag": null,
-        "first_seen": 1798445735.6434257
       }
     ],
     "perpetual": [
@@ -2695,7 +2695,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-29 14:16:04",
+  "updated_at": "2026-12-29 14:31:27",
   "yields": [
     {
       "label": "3년",
