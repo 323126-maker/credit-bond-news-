@@ -1510,6 +1510,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYXdLbkdUb3p5d2FmSlMyRmxvN1VhRjZBQnA0V3AzbjEwdVczcUJCNzJuX25GeVhCMDFIaGpRTnhwSEVSWTUxRi1WOVg0eXZOM1RVQ185Z1A4bVZwQ1puV1JXUkdfWGtiUERRbWxaM25pdTljRnltbzY5bmV3SVlrVTBmNkpMZ0FEREhmWnJhclc5Qkh1UDRPY3I2LTlkXzFmTm1TcjJkYjB5aHdtVm9zZ0paWktMUmVQcEpQWjJ4TmxIMzA?oc=5",
+        "headline": "Canadian 10-year bond yield rises as global debt selloff pressures markets",
+        "summary": "",
+        "source": "Investing.com",
+        "published": "12/30 04:52",
+        "published_ts": 1798573977.0,
+        "tag": "Fed",
+        "first_seen": 1798574453.021931
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZENlLWxySlJwTTRKYWlvdjFlaS0yRWt0VGpvLXF1Yk1tUlMtTmlraXZxLXRHNjZTcGZLMkJhdkhtTGJtbXFicGRyeEVfY0FrVFQxQlozbmxXYXVTcV9HOVZ0dzIwSmx0cEVweDVNU0lucHU5NnVHZFVKTVg4STQwZXF3?oc=5",
         "headline": "Goldman Sachs throws a Fed interest-rate curveball for 2027",
         "summary": "",
@@ -1628,6 +1638,16 @@
         "published_ts": 1798557000.0,
         "tag": "Global",
         "first_seen": 1798557336.243289
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE05TnBjTVlsdnFUWFZVb29Rc0FzZ1k4czhjY1BXbVA1anhpUWViRG1LRy1xdUluTU9LbUViMFVIXzJBWnYyRkt0a0hVVmU0aUdJU0VWNFlSRkZRcjduVXhpeHR3YkRzOGdWYUZWZ09OcTFJeG54VFE?oc=5",
+        "headline": "Fed's December Minutes Due Wednesday; Market Bets on at Least Two More Rate Hikes Next Year",
+        "summary": "",
+        "source": "BigGo Finance",
+        "published": "12/30 00:05",
+        "published_ts": 1798556700.0,
+        "tag": "Fed",
+        "first_seen": 1798574453.021931
       },
       {
         "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPa3drcHhkZDU2ZHB6Zjg2cl96S1lKTXJmTkhTM2VjeFFYWEpoc2tRTjlhcWlIQnktRzVxd0hhLVhFcldDZFduaWtVc2dsUlFRTUJhelF6WGtsc2thbDVKcnBLNDVLTTA2VU4tdWEyNUZfYndodTVnYlJ0c0JCR1RMVHB3VVN1NVlPcnZJaGxKc0xBOHY3ZDQyZWlBSzZXUWlvY0szQlhJSQ?oc=5",
@@ -1888,26 +1908,6 @@
         "published_ts": 1798540560.0,
         "tag": "Global",
         "first_seen": 1798553736.9306164
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5yR25VX2lGclF4aFJlV2ZyWEpJdlpab2pUeDZQY0Jqck80bng4R2tDUlJzR3NlczkxN2l4cU9hZHY3aGJZaDZnQjF6TW51SE1nX2NYc25Kclp0OHhLUDlDNFNaR19hdGtHZDdyb0VlQTk?oc=5",
-        "headline": "[亞증시-종합] 美 쿠바 공습에도 기술주 강세에 상승",
-        "summary": "",
-        "source": "연합인포맥스",
-        "published": "12/29 19:19",
-        "published_ts": 1798539553.0,
-        "tag": "JGB",
-        "first_seen": 1798567272.6489618
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPckhVYW5sQWFXM3ZSUEtfbFJBR1YzVUd4T1hTTnJPcE94bmtaUzBycF9JblZYaWt3eVJaQ1ZMaTJHM01wODB2TFdhNzR3M1luS2F0T0ZLTEpWdUxDeE9ZT0hXUllRTHBYRzloSmtTU1FGZWZIOS1OVEN4a01sMUZBb1J3NWNoRE1KVTJkNHFJY05SWDEtSXQ5X3BWUERIV3RLVmhNa3BiNXNZblZQMExjS25GUEM2V0k?oc=5",
-        "headline": "Global fixed income rallies",
-        "summary": "",
-        "source": "The Globe and Mail",
-        "published": "12/29 18:54",
-        "published_ts": 1798538086.0,
-        "tag": "Global",
-        "first_seen": 1798541133.9259167
       }
     ],
     "watchlist": [
@@ -2715,7 +2715,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-30 04:45:59",
+  "updated_at": "2026-12-30 05:01:21",
   "yields": [
     {
       "label": "3년",
