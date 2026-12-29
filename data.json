@@ -2,6 +2,16 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE84SjhRQl9Va0NCaHVYVzZtYnZQaG80WFRfOHZpWHpJSG9oS3lpX0ltd0hRWWxmVFdSVUc5ZGRGVkJNbXJlMUVtY0E1LWdfdFZyeHB0b2RBSk5sbGJKT1pmLVNhNmNhaFBnRC15SnFkTzjSAXRBVV95cUxQYzdiN0ZxMTVrS1hXVzBud25hSTNmT3NEWlFHdmdBa0lGTW5wWmdBQ0NwSTlNWkk0NHluRVI5MmNadUhtNUxQUnlONkFIc01CdkVwOTF4UnF3UHBzVUF3ZXo4OXEzZGVaVUJabk1zRFBUWGZtcw?oc=5",
+        "headline": "FX스와프, 연말 달러 수요로 단기물 중심 하락",
+        "summary": "",
+        "source": "연합인포맥스",
+        "published": "12/29 18:23",
+        "published_ts": 1798536206.0,
+        "tag": null,
+        "first_seen": 1798536662.5119863
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1kTV9pVzRxNDBWYXhwUlFaVHhweEF0bllaWVJhNHI5RHBXRjRFZDRBdG51WnNpQlJpUDU3RW1ycmdZblNQT3ZSS3g0M3JmRU1QSW9QVlQxb0dldTNVQmMwVE5SQ20wWjEwTmRVLWctSEvSAXRBVV95cUxORXpGRkY5S2hhTHh0LVpZQjBrMGhGV3BFYVJiTWpyS2xUX0c4aVE5aVBPU0R0Q0NaZzRSaVFfZ29vZXFQUVhtOThrNWRuTXd6YWszelNYWm1qYXp2dTAwTWF4bGpxOHZ0Y3Q2eWpMQjQzLUQzSA?oc=5",
         "headline": "[외환-마감] 쿠바 이기는 네고…장중 1,330원선 하회",
         "summary": "",
@@ -390,16 +400,6 @@
         "published_ts": 1798498398.0,
         "tag": null,
         "first_seen": 1798532134.7472675
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1aZHY4cFQwdjhnR3BZNV9WUXpzYmxfeHBPc3RSSlNtbDZucm9HQm4yeF9JWFRHaWF3Y0JFV1lfeFJKZXNfbHVLTTJvZ0xHeGpGOEdZZ2JNbXotQQ?oc=5",
-        "headline": "11월 주식·회사채 발행 32조원…전월 대비 4% 감소",
-        "summary": "",
-        "source": "아주경제",
-        "published": "12/29 07:48",
-        "published_ts": 1798498084.0,
-        "tag": null,
-        "first_seen": 1798498853.938769
       }
     ],
     "perpetual": [
@@ -1500,6 +1500,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNR3Y3MVkyZENyMDRfc1Vmcm83SUpkY3YtbkRBY0VwclZYbUw0V0pXekFMeDVsUkVsSk1zVEVBdmtNbEo0dmVIOHN1V0t6ZjR0M1lMVEtDRllDQk1GZlR0MURVSkY2UUhGcHBHVGdpSV8zS3hLeWtQeEN4RU9JZDRSNUN5QTBYM3lDN09FejBVS3lqLVZiM25ZWHhn?oc=5",
+        "headline": "Morgan Stanley Sees $940B of AI Debt Deals in 2027",
+        "summary": "",
+        "source": "shattered.io",
+        "published": "12/29 18:18",
+        "published_ts": 1798535894.0,
+        "tag": "Global",
+        "first_seen": 1798536662.5119863
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWGJsMTBPYjlHeTNqdkh5QWE3ZGk0ZnFiUW5EdjhyTFg4UnJIM1AtUzdKa1FGRUZCZjNrbmsyOFJtXzctam8zNVFPcVh4dC01V3ZJMzNzRkNTYTB0clRyYlRpSk9mZ3NhOHhSSEhKa3p5Q3FvX281OXFzSE1MQTU5Y3hFNUJGQjY2TGtVaVNUOVVFdHMxQ3cwcTBNU25iZ25LZmtOUl9KUVRXTnM?oc=5",
         "headline": "Move Over, Donald Trump! There's a New Stock Market Sheriff in 2027.",
         "summary": "",
@@ -1628,6 +1638,16 @@
         "published_ts": 1798527300.0,
         "tag": "JGB",
         "first_seen": 1798530334.1717124
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNa1lIaVFJNjhvSGNNZlpFTkdhX2FLRkYxbVEzTEJEaVVQVHZkTDREWHFZUlJyckM3RzVtVnRmMXozNzBoUExycmFPemFRS2dVcDVYdTR1blFzOGk5OE1uVnhaWlRmem9vT0MwRmM3VWV4R3MwWk5YY0ZIS3AyZkpaN3huTGxsLVhOTno2dDFraWUxU045bWtRWWR1WFhMc2FhRDVnVU4yMEpxejlNOWplb1owODc4WjRxWkE?oc=5",
+        "headline": "EM Rundown Which emerging markets will capitalize on falling currencies",
+        "summary": "",
+        "source": "Forex.com",
+        "published": "12/29 15:52",
+        "published_ts": 1798527123.0,
+        "tag": "Global",
+        "first_seen": 1798536662.5119863
       },
       {
         "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ZVzJIRFhfVVJ2MGhmSVVOX1BkYUVISHhPVXRqbnNzc0VwUHl6cjFaWnBmTFFOc25lYUpOSTFaXzhLenBROGNjcEt0X3RmcnhNUTBwR1hzVUk3NFlpMk9SbXktTW43UkFQSHN3NHZRd2xndw?oc=5",
@@ -1878,26 +1898,6 @@
         "published_ts": 1798501229.0,
         "tag": "Fed",
         "first_seen": 1798524934.2187033
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNTk2Y3g1RDlES0h3cFpBZmtxeFB0WkZmTXdxQno5VVItTVZ0SmhIaDBxMVF3aW5iVjRvdnpDVV93ZFlPR0xHa0xsZmhucmVqSkF0dFdOTGIyYVNTUUhDdWlpT3pqRTk1cTlLTmFyRkFkaHlwcDlrbnEtRVYtZHR6Unhqb1RRQThPTzhwZWpKN1lRazYzeHZ2c2ZVelhhLUZoc0kwazlsTmhicENIMjVfenhMMA?oc=5",
-        "headline": "Goldman sees no US recession if AI spending slumps, but stocks are the weak link",
-        "summary": "",
-        "source": "investingLive",
-        "published": "12/29 08:33",
-        "published_ts": 1798500813.0,
-        "tag": "Global",
-        "first_seen": 1798502461.475125
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE8zc3JxLVh5NTJkSS1PWkt4MEoyVWszN1Nlc1FITi1SVk5OTXFUWVJ3X0xrODU0VGFaT3EtX0RNQU55S3JkR3h2T1FJNnRyMUNEbnhvUjNGa3JNN0NoU0hDM1BJU1cyZnlWMTViM2FIa05rUdIBdkFVX3lxTE9tb3pPMnpMTFlQbnBKWDdBMG1GV2ljemRvUy1IRGdNLWliVC1ZNnplV3B2MDhXWmtUQlBzVndjSHRHT0U3cGNGLS00S2ZUSG5UMk1HTHdUVlNya1pvSTJoZkR1MTN1UlVxT0ZGZjRWYjRYLXZXQmc?oc=5",
-        "headline": "“중국도 러시아도 아니다” 트럼프가 지목한 미국 최대 적",
-        "summary": "",
-        "source": "포춘코리아",
-        "published": "12/29 08:20",
-        "published_ts": 1798500016.0,
-        "tag": "Fed",
-        "first_seen": 1798500660.0304763
       }
     ],
     "watchlist": [
@@ -2304,6 +2304,16 @@
     ],
     "ktb_supply": [
       {
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcG1wc0l1c1piWElXWlhFVWZuWldsdUNmeWtmLXZVVFpxcFppZjM2TThJeFZPRURNLUUyRGtLTnlGQ2ZreWtfSGJPRUNma1AzaXFPcFBxZUhITGdDM0o0ekpyN1J1YlRJOUtueFFrZWxQZm80LWl6aExmRTI0b1Atek9wNlpSZw?oc=5",
+        "headline": "내년 국고채 총 219.8조 원 발행…'전 국민 국채투자 시대' 구현",
+        "summary": "",
+        "source": "news.sbs.co.kr",
+        "published": "12/29 18:14",
+        "published_ts": 1798535655.0,
+        "tag": "발행계획",
+        "first_seen": 1798536662.5119863
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9rTXhZZ1RmVGZQaDVEc3J0S012S2tEeW9ub2tyQWZ5Q2duT3VGZTFBMld3QXJfclBQLS1GeFg2TGlJTy1FRG1hVVRlLVo?oc=5",
         "headline": "내년 국고채 219.8조…순발행 줄이고 차환 늘린다",
         "summary": "",
@@ -2692,20 +2702,10 @@
         "published_ts": 1798424640.0,
         "tag": "발행계획",
         "first_seen": 1798425935.4080024
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8zRkFQOTgtOFBhbUEzb2tUQlBzTFQyU2ZpR1hWZDlnN2RTVHJHUGh5RVZDOWs1ZDFQSHJuRFRxbDNBbHlGZjY3a29WZW80eER0amc?oc=5",
-        "headline": "2026년 12월 28일 글로벌 경제 주요 뉴스",
-        "summary": "",
-        "source": "AI경기방송",
-        "published": "12/28 10:15",
-        "published_ts": 1798420500.0,
-        "tag": "입찰",
-        "first_seen": 1798421460.7058406
       }
     ]
   },
-  "updated_at": "2026-12-29 18:16:01",
+  "updated_at": "2026-12-29 18:31:27",
   "yields": [
     {
       "label": "3년",
