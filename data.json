@@ -2,6 +2,16 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBvTjJ5ZkFsS0Zybl9sSlNhdGR1djMyc1Jwa3JadlMtSlhsa1lvcF9EQlpLY1JCa1o4azJtVElFZGs2Rmw4YkdhcHdfRURjNHo4STRqRWgtSXBlWTh0Umlwc01XcG5GVm16bmt5MGZsbzRiUQ?oc=5",
+        "headline": "[뉴욕마켓워치] 고금리 앞에 산타는 무력…달러↑채권·주식↓",
+        "summary": "",
+        "source": "KB Think",
+        "published": "12/30 06:47",
+        "published_ts": 1798580867.0,
+        "tag": null,
+        "first_seen": 1798581653.4024444
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9sLXdNcUhpTU5ybVdpZjZpUWs0RWhJQW5ISHh4cWg3VUZheTMtUmJrWWI4NFgwYUxIVC1PcWlZOG5JbDFJMVNDNkFvVXBGaFRyNWtvRHlZVU8?oc=5",
         "headline": "[뉴욕증시 마감] 기술주 부진에 나스닥 0.61%↓…산타랠리 기대 약화",
         "summary": "",
@@ -388,16 +398,6 @@
         "source": "시사캐스트",
         "published": "12/29 09:17",
         "published_ts": 1798503456.0,
-        "tag": null,
-        "first_seen": 1798504243.9567306
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBEM3dQNXNJV01XQ3NaODF3VWVkOVpWai1tRUhGTjh3eVZXbF9ZekVSYVFSbTAzZmZiZkxRUFJ3U2ZRd1ZHR0ZkS0hleEpyUGpTSTNMNXVTZGxHLV9vdmlUM21GS1hvb0JSbWdR?oc=5",
-        "headline": "연말 앞둔 회사채 발행 8% 감소 속 우량채 비중 90% 육박",
-        "summary": "",
-        "source": "한국신용신문",
-        "published": "12/29 09:14",
-        "published_ts": 1798503240.0,
         "tag": null,
         "first_seen": 1798504243.9567306
       }
@@ -2314,6 +2314,16 @@
     ],
     "ktb_supply": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ZSXNjMm1CLUo5clJ4eENJTmltV2h0bVVXbzJJMldnU0FEcHdTZXA5TzlSanhmWWo5dHc0aVNrczlLUm1nQnhYRExPOEt0eEtGS2fSAVNBVV95cUxPTEpHLUk5UUx6RDlMbjYwZF9qRDdXRFR5UWxQMVZuRlVSRFRENDk5d093QTBWQVd6UVNrbGN4LTdIOEZpMFNzYWdCb2YtZXc5OFBjQQ?oc=5",
+        "headline": "내년 국고채 220조 발행...개인투자용 ‘3조+α’로 확대 [Pick코노미]",
+        "summary": "",
+        "source": "서울경제",
+        "published": "12/30 05:30",
+        "published_ts": 1798576205.0,
+        "tag": "발행계획",
+        "first_seen": 1798581653.4024444
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE15WnN6clJEcmVGMWVuLVRMQWNhTXM4V0F0ZTRqLVE2NWJNNHlIbF82dzhJbmFZX2x3ekdlZXgzSVZBa1hLbm9VYTRjakxtdmsyZHFCTWRqRQ?oc=5",
         "headline": "내년 국고채, 순발행 줄고 휴일에도 비대면 청약",
         "summary": "",
@@ -2702,20 +2712,10 @@
         "published_ts": 1798437033.0,
         "tag": "발행계획",
         "first_seen": 1798455655.81857
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE95RThXUkhLckJfbnU2aGlOX3VJZ3BXUnY0Znk2RGpld2dZN2ljME9GazVoOGxGM0ZuYUk1dUVDV0NkTEZjajQ3a1JURFhPRG5NLTFWNQ?oc=5",
-        "headline": "자본연 \"만기 1년 이하 '단기 국고채' 도입⋯지금부터 논의해야\"",
-        "summary": "",
-        "source": "이투데이",
-        "published": "12/28 14:46",
-        "published_ts": 1798436760.0,
-        "tag": "발행계획",
-        "first_seen": 1798437650.7508097
       }
     ]
   },
-  "updated_at": "2026-12-30 06:45:59",
+  "updated_at": "2026-12-30 07:01:20",
   "yields": [
     {
       "label": "3년",
