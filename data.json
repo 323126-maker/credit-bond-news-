@@ -2,6 +2,16 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1sbW00Rjdrd2dXZnNXb1FmX0VlR3lXemFSbkdrOVpYMURTX3hxQTN3ZEZMcU14MFQxQkZHUzBhREc5VmRTSkpONWp2YmpLR01zYkk5X0ZoVHd5RGctVHJrTGFWaEotdXpxUXZR?oc=5",
+        "headline": "케이프투자증권 신용등급 전망 '부정적' 하향…순이익 91% 급감",
+        "summary": "",
+        "source": "한국신용신문",
+        "published": "12/29 15:42",
+        "published_ts": 1798526520.0,
+        "tag": null,
+        "first_seen": 1798527656.3687294
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ZVzJIRFhfVVJ2MGhmSVVOX1BkYUVISHhPVXRqbnNzc0VwUHl6cjFaWnBmTFFOc25lYUpOSTFaXzhLenBROGNjcEt0X3RmcnhNUTBwR1hzVUk3NFlpMk9SbXktTW43UkFQSHN3NHZRd2xndw?oc=5",
         "headline": "[도쿄증시-마감] 美 쿠바 공습에도 1%대 상승",
         "summary": "",
@@ -390,16 +400,6 @@
         "published_ts": 1798451700.0,
         "tag": null,
         "first_seen": 1798455655.81857
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9jeVpYQjRYSEtGOF9EZEg1aUZSejRpbEdHMnJ3a1p0X2tjY2RSTV9kajAzdzVsb05XZUM0WDZFLWJ0a0o0bWlSQW9UTjdzR1NnOFh1eTBUbFNWMzc0VGlWemNzbkV1d0N2MGE1aVZtc0TSAXRBVV95cUxQXzNBT2lsaG1qRHhveG9ueTFwRndEaHFVMGxYQ0lyQm94MjVVLXJ3ZmxWVHM2SWpsVkhoQXZ0LUxIMWF3TGMxaGoyRGlYRzVIbXJRdEFsdXNJbnZFT2hXQ2F0SWxDbnZlN1dMNUg0UGdTUnlicg?oc=5",
-        "headline": "[외환-마감] 연말 모드 돌입…수급 소화하며 1,330원 중후반대",
-        "summary": "",
-        "source": "연합인포맥스",
-        "published": "12/28 18:30",
-        "published_ts": 1798450235.0,
-        "tag": null,
-        "first_seen": 1798451137.5866992
       }
     ],
     "perpetual": [
@@ -2695,7 +2695,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-29 15:45:58",
+  "updated_at": "2026-12-29 16:01:22",
   "yields": [
     {
       "label": "3년",
