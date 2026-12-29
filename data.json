@@ -2,6 +2,16 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1sTHhwcEUxWVFKdEd5YjVqOGtwVGpHRDJ5d3ZNeHN5N1hia1NXSEtHMFlTNXJGbkpDUGc5OFNxMWVYNURMUmtpOUFudk1oYWZnczNSczZkeXFYc0lxUHhiSmRNTVRqdXc?oc=5",
+        "headline": "11월 기업 자금조달 4% 감소…주식 발행 급증에도 회사채 위축",
+        "summary": "",
+        "source": "데일리톱텐",
+        "published": "12/29 10:13",
+        "published_ts": 1798506837.0,
+        "tag": null,
+        "first_seen": 1798507847.1369166
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE16NTdQWTlFdVZrNEdBZUlpQWQtVUNZNC1SVzZabW9McjZTSFhIVmREcjFPRkJuamx5SDRzWERQZnhxVWlsVEFsWk5qSDJFekhmQmlzLU9USlFVdnp5VU1jWkVIRVdRanp3eXc?oc=5",
         "headline": "새해 공모채 발행 시험대…기관 자금 몰려도 신용도 따진다",
         "summary": "",
@@ -390,16 +400,6 @@
         "published_ts": 1798438033.0,
         "tag": null,
         "first_seen": 1798438535.7903345
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1YQzFBa21UdDhkRVZHa3RWMG41Y2ZnUHFpbGN2Y0FsQjc2c0M4Q3J3aDM3cUY2Mnp0dzJfNzFoOHFMUnZ0eFJKTWVLaV92M2dsczNVWE4wTzBhSHpKSHNKZzZfMmpYSkszTV9qQzVGcXU3a2s?oc=5",
-        "headline": "KB자산운용, 초장기채 ETF 3개월 수익률 17.76%...금리 하락 효과",
-        "summary": "",
-        "source": "핀포인트뉴스",
-        "published": "12/28 14:30",
-        "published_ts": 1798435813.0,
-        "tag": null,
-        "first_seen": 1798436752.1321929
       }
     ],
     "perpetual": [
@@ -1490,6 +1490,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNHVYYXNNSDdwRDFsRE1NUGlOZGFEdDg5aXpNeE5jNFlQU0ZxUElXRzE5NlE2R0dBTU5xbFhteUhMUUhQTzY1ZHQ2UzBuTUZpZ2xkMVIyYXROak13Q24wSjVrd2taTE1XXzViR3hraEpqX2JGVUlfXzlsekNlR2M1WVhhU0o?oc=5",
+        "headline": "Chinese stock markets hit by ‘absolutely brutal’ tech sell-off in 2026",
+        "summary": "",
+        "source": "Financial Times",
+        "published": "12/29 10:00",
+        "published_ts": 1798506001.0,
+        "tag": "Global",
+        "first_seen": 1798507847.1369166
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBPTlFMdjJveVo1Sm84UzNFMzBhSU5vakRvWFlkYXpCaDJSczI5bWRKMEdWbXk5YkR1WjFkRnJEbllXWXNkSFlyTE5GRXFxTmd2dWlYbjNhdkhKZw?oc=5",
         "headline": "“이러다 달러당 170엔 간다”…美 쿠바 공격에 日 ‘비상’",
         "summary": "",
@@ -1878,16 +1888,6 @@
         "published_ts": 1798465815.0,
         "tag": "Global",
         "first_seen": 1798467352.6961744
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE95aHRrZDMweFpWRkxGS1ktU2JyUGJINWpCN2FEbFdWbXdFSUdjZDdmcVlTUzFsN1BWaWd4b1hUZjZrd3NHeGwwam9ULUF1UmJLNnVvNHNMVUdoUjBPaVJmeTFRcmJxLWlZaVE?oc=5",
-        "headline": "Treasury Yields Top 5% as Bitcoin Weakness Raises Stock Risks",
-        "summary": "",
-        "source": "cwibc.co.id",
-        "published": "12/28 22:31",
-        "published_ts": 1798464670.0,
-        "tag": "Fed",
-        "first_seen": 1798465535.959505
       }
     ],
     "watchlist": [
@@ -2695,7 +2695,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-29 10:16:07",
+  "updated_at": "2026-12-29 10:31:14",
   "yields": [
     {
       "label": "3년",
