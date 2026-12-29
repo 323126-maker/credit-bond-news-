@@ -1208,6 +1208,16 @@
     ],
     "politics": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE94QXRnVnVSS1c3RG4ya2loYTNjNmZCLXpoTTJmZTFTdnhpdXhXdk90SmtOaGJzMDlzb0o1QlVyRFRDNDFZWEZTdzkxS0dLeDYtd3FUdmwtSks0emlrVnpPQzFB?oc=5",
+        "headline": "李 \"직장인 스텔스 증세 이제 끝…물가연동제, 재정 여력 생겨\"",
+        "summary": "",
+        "source": "매일신문",
+        "published": "12/29 19:35",
+        "published_ts": 1798540508.0,
+        "tag": null,
+        "first_seen": 1798542078.7165833
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5QOTZaZGtFcWFfT1hxdzlQbGtqeG5za1RSUG1uMTRXS3FyUUJFc3BlaGNEX2swNi1OdmFrM3FlVTVmeVkxeGJqMk9HdVB2a21lVGNfZE9vYUxSbFU3NXlPeW1CWGtsckc4bl9ubGRfTEFyWWRw?oc=5",
         "headline": "이 대통령 `재정여력 생겼는데 직장인 `스텔스증세` 방치할 수 없다`",
         "summary": "",
@@ -1499,6 +1509,16 @@
       }
     ],
     "global_bond": [
+      {
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMVZEVjNZYU9raVlyelJKRGYxQkV4YVg3UHlsNXJyZlE5dmpNT1Q3ODZrOUNfWVR5OTRiTU1HcWJ4cTcyUVBQVUoxX3VMOE9PUmhTM3I0TEtiWlRFVzhwWmpVRXpMREE5cnFQaFhCZGhKZEdiWVRmYXZwOUVXQnkwb19ia1A3aFNDb0Y3RHRqU3ZLMkJFLUc1ckRydFNPa1ZG?oc=5",
+        "headline": "PBF Energy: Fairly Valued After A 33.2% Sell-Off (NYSE:PBF)",
+        "summary": "",
+        "source": "Seeking Alpha",
+        "published": "12/29 19:44",
+        "published_ts": 1798541071.0,
+        "tag": "Global",
+        "first_seen": 1798542078.7165833
+      },
       {
         "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPckhVYW5sQWFXM3ZSUEtfbFJBR1YzVUd4T1hTTnJPcE94bmtaUzBycF9JblZYaWt3eVJaQ1ZMaTJHM01wODB2TFdhNzR3M1luS2F0T0ZLTEpWdUxDeE9ZT0hXUllRTHBYRzloSmtTU1FGZWZIOS1OVEN4a01sMUZBb1J3NWNoRE1KVTJkNHFJY05SWDEtSXQ5X3BWUERIV3RLVmhNa3BiNXNZblZQMExjS25GUEM2V0k?oc=5",
         "headline": "Global fixed income rallies",
@@ -1888,16 +1908,6 @@
         "published_ts": 1798505718.0,
         "tag": "JGB",
         "first_seen": 1798506053.7693865
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRDIzNVA0YWdfcndZNE9yelFITzRPdHdNMEtXXzNfalFUbWZNa3BzbEV2Nk9iMEZWdWdIRWdCMHBQazI0N2lZLXNhYThvbDhrdFd4RWoxTWZtamJnSllnalB5eGxFR3JHM1NPczBFSkdwQjczNjBSemtuUk5nMDcxc0NjRGpmY2J4RjZwenYwZ2N2dXUyeGNlRDRUcFAzYVY2NlVURkpTSzVEYVlCcDZfR0JNOVFjUmY1bnJsVWJvc2JQVjA?oc=5",
-        "headline": "Goldman sees one more Fed hike, then a November cut, defying bond market bets for 2027",
-        "summary": "",
-        "source": "investingLive",
-        "published": "12/29 09:44",
-        "published_ts": 1798505089.0,
-        "tag": "Fed",
-        "first_seen": 1798508736.379251
       }
     ],
     "watchlist": [
@@ -2705,7 +2715,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-29 19:45:59",
+  "updated_at": "2026-12-29 20:01:43",
   "yields": [
     {
       "label": "3년",
