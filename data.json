@@ -52,6 +52,16 @@
         "first_seen": 1798504243.9567306
       },
       {
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1kdWZRNVRfQmtjOTkyWTlRc1ZyR0haRnk0NVRpdzQ2UmxrdHhBX1htRXNKM2V5d3JtRHB5Uk45TUFVa1NpSmo5M0RUTlhJUXVGR21abkt3VWVjdUlzczZoTWxYRTZNbEYt?oc=5",
+        "headline": "급전 필요할 때 연 4.5% 대출…햇살론 특례보증 이자 절반 환급 추진 [2027 민생정책]",
+        "summary": "",
+        "source": "데일리팝",
+        "published": "12/29 08:38",
+        "published_ts": 1798501132.0,
+        "tag": null,
+        "first_seen": 1798506053.7693865
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9COTBmVlRLelJEVk01cnlON1pXNXVVVXFuMlFtQ2MwQktSOE44SjRSdWlGcUxoMHFFQjNJVFlKcGdrTzFPSmF0cW9ZeVN5WHJoX3M1ZUZZMUZBTVlaUGJtNFdseXRJTUlyaXI2WUhsc3QzUQ?oc=5",
         "headline": "[노현우의 채권분석] 웬만해선 강해지지 못한다…존재감 커지는 숏 재료",
         "summary": "",
@@ -390,16 +400,6 @@
         "published_ts": 1798429447.0,
         "tag": null,
         "first_seen": 1798505135.0640473
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9mUzdCWDlCZjZxT1lGUWJqaVA5WXJ4c0hjNnRtWHZTdjk2em03VXk0MHJDcURHaWRVMjFjVlQzaXg0SC1DanNzZFJUdw?oc=5",
-        "headline": "연말 채권시장 국고채 금리 대부분 상승",
-        "summary": "",
-        "source": "재경일보",
-        "published": "12/28 12:05",
-        "published_ts": 1798427149.0,
-        "tag": null,
-        "first_seen": 1798429536.1340523
       }
     ],
     "perpetual": [
@@ -1480,6 +1480,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBPTlFMdjJveVo1Sm84UzNFMzBhSU5vakRvWFlkYXpCaDJSczI5bWRKMEdWbXk5YkR1WjFkRnJEbllXWXNkSFlyTE5GRXFxTmd2dWlYbjNhdkhKZw?oc=5",
+        "headline": "“이러다 달러당 170엔 간다”…美 쿠바 공격에 日 ‘비상’",
+        "summary": "",
+        "source": "한국경제",
+        "published": "12/29 09:55",
+        "published_ts": 1798505718.0,
+        "tag": "JGB",
+        "first_seen": 1798506053.7693865
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1SZmo5YnBINFdDY2dHNzdVaUppN2dZMGIxRHBLQ19hRGY0UnMzcDNWMVdMaVoyWlpHLXRCODkweTVURnFKZHZwZFFsM2ZIa2dnbWs0VERCbDdTZWdkX3NXNTlGR2hOMGVDeGxNWF9XNUJDVUU?oc=5",
         "headline": "트럼프의 금리 압박에 달러·국채 출렁…외국인 자금 돌아올까",
         "summary": "",
@@ -1866,16 +1876,6 @@
         "source": "cwibc.co.id",
         "published": "12/28 22:31",
         "published_ts": 1798464670.0,
-        "tag": "Fed",
-        "first_seen": 1798465535.959505
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5CZmJUR2VyUjYySk9UQW9uUTVKcU81eTVoZ2tWOHJvQTFNTWU2WTl2Q3dNTEZaZmxxWnVtZEFabGJXNnE0UVlMNkp3LTBzNEU2NDY0?oc=5",
-        "headline": "Armenian government bonds and national debt, signals from the Federal Reserve and the Bank of Russia: what investors should watch from December 28–31",
-        "summary": "",
-        "source": "ArmBanks.am",
-        "published": "12/28 22:30",
-        "published_ts": 1798464647.0,
         "tag": "Fed",
         "first_seen": 1798465535.959505
       }
@@ -2685,7 +2685,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-29 09:46:00",
+  "updated_at": "2026-12-29 10:01:28",
   "yields": [
     {
       "label": "3년",
