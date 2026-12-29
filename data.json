@@ -1540,6 +1540,16 @@
         "first_seen": 1798580734.7110164
       },
       {
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUkdGaHpRei1naTV5dEl6dTVubnhaRThOQTZpZU00aGhFbEM3TjNLcE01ZnlwekFfNEhGaUs4MGlwMFh3YThyVnRnWF9pZzdwNVVoRl9VbHVnWXN3dzl5aENMcjBWanpPeU5mVFUwZzRNTldXdkF5d2poNGN1emtDVkZSOWNfVXBDV29oSkJMVVRUdw?oc=5",
+        "headline": "As bond yields rise worldwide, borrowing costs may stay high for a while",
+        "summary": "",
+        "source": "www.marketplace.org",
+        "published": "12/30 06:10",
+        "published_ts": 1798578600.0,
+        "tag": "JGB",
+        "first_seen": 1798585256.275681
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1NckRhRGMxMnYzV2hvc1lmTnZZMTFMZjlPWmMtOElfZUk2MThwcXUxTVVrSFlnc0xlcFdSWlBENF8yYUliNW93b09sWi1lRUU?oc=5",
         "headline": "AI Debt Boom Lifts Default-Insurance Costs as Borrowing Nears 1,250 Trillion Won",
         "summary": "",
@@ -1898,16 +1908,6 @@
         "published_ts": 1798546013.0,
         "tag": "Fed",
         "first_seen": 1798550135.9200819
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9iVGZING9sQlVlYXVnRWpQdmF3RW50SUlVWWhkTVJKTHhpQm5zRjZoZHoxZEZvZmFNTWpjUXcwVVJXdm5hUDlPNHZxSUJYU2djY3pGQWZUeGc3czlRQVVONld0M2pJbEVPekNWMEkySTFmYm9SYkE?oc=5",
-        "headline": "U.S. Treasury Bonds Sold Off After U.S. Airstrikes on Cuba; 10-Year Yield Hits 5.10% Intraday",
-        "summary": "",
-        "source": "BigGo Finance",
-        "published": "12/29 21:05",
-        "published_ts": 1798545900.0,
-        "tag": "JGB",
-        "first_seen": 1798549269.1404989
       }
     ],
     "watchlist": [
@@ -2715,7 +2715,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-30 07:46:00",
+  "updated_at": "2026-12-30 08:01:21",
   "yields": [
     {
       "label": "3년",
