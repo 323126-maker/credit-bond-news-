@@ -1488,16 +1488,6 @@
         "first_seen": 1798100135.6486938
       },
       {
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBnV2lKM05VSTVUN2kyZTVzQXdRR2NoV2MyRUR4WENDYXByVFJLY0pBMFNKR0JhcWV2TTdpS0NoaTR2bndJbTNiZWplYlV2UFhDbVUycGdyMmp4Zw?oc=5",
-        "headline": "[비즈토크] 李 \"한국 주식 지금이 가장 쌀 때\" 발언 무색…코스피 5000선 붕괴 - 경제 | 기사",
-        "summary": "",
-        "source": "더팩트",
-        "published": "12/20 00:00",
-        "published_ts": 1797692403.0,
-        "tag": null,
-        "first_seen": 1797693331.8920317
-      },
-      {
         "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5nc1k2TEJDZmM1dFZxMFBwV0xyZkJseDdvdl9TZWM0WDFEd3hib2FLOE9ZdEE2cmVrMmVLRUVMM1RoUDVZMHByc2lOTWxoV2JZUXY4NkRRTHduNGdJdG1NWjl3MGtISVE?oc=5",
         "headline": "한은 노조, 이재명 대통령 발언에 발끈.. '지방 이전' 정면충돌 > 뉴스",
         "summary": "",
@@ -1509,6 +1499,36 @@
       }
     ],
     "global_bond": [
+      {
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYkJkWmtka3J2elVYR0NvMzRGY2V6ZWp6NjBDZ1RZOEJlVUg2UE54TTc2a2ZZVXU4eURhaW5BMC00emFjbG5SdURiV1NSNXNJYmZSSUZxU2dWeVR1M1p6MDRLTHpmYTMxbGcweGxVa2VZOGd0czFDZk0zVmFYZjlPZnF2TnlqUUY1WkxOcDVR?oc=5",
+        "headline": "BlackRock High Yield Fund Q3 2026 Commentary",
+        "summary": "",
+        "source": "Seeking Alpha",
+        "published": "12/30 00:10",
+        "published_ts": 1798557000.0,
+        "tag": "Global",
+        "first_seen": 1798557336.243289
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQbTFWanBXaUtzUEhsVUxObTVNaXI1Qi15Uzc1c2swSU04OTJERURrUzYxV1lRUElwRkNDYlM5NG1vNllKTkdVa3c2Y3dHZTR2cHl3ZmhoNVhFZ1AyUUhWVDhrdUVnNjN1TnM1aHJzVEJ4RXdIUldFMjNWZm5qMHJIcXhZXzdmMnJNWWIybHp3WmJmYVNTT2dyRlFYYUdYTkdoRXIyWm9CNUpFeXcteElHOU4yRlgyZW1zNDE1bC1PVkI0a1pTa3M4RjNMZUllQmV1WDRTUzNEbjdLQWZNeHk0Tk9jNml4R2FuSklVOU930gHzAUFVX3lxTE1VNmdEam1jWUU1U3ZNZmg2V3NGQTBXUkNycUM0enJieUw1LTctOWZTcEV1Sk5ZTjNqY1VYSFRWTUJvRk5UUkl4LUZjUUo4YjVxWGxQMDhMYjZLeldrT2VUTl9tTDBmNmFXSmFKVDhyZU5HQWgxZjFlOXpUMUxUQjVUZGx1ZFpEb1JSZDVQTWYxY2dabnJkUE15aE84RVB1bXpremVOdFZhSXNJSlV0a2hwUGJ2SUhUSXFwSklSblEtNERVOTJjMkxEWkRCV2tPUFVSLUlQM2M1QlhKeGRSMVJNTURNV212TXczdmw1bUVyMlFiUQ?oc=5",
+        "headline": "Mortgage rates today: 30-year, 15-year fixed interest rates rise ahead of New Year holiday",
+        "summary": "",
+        "source": "The Economic Times",
+        "published": "12/30 00:00",
+        "published_ts": 1798556402.0,
+        "tag": "Fed",
+        "first_seen": 1798557336.243289
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1GRV9VZkpBVkwwRkFQMThPRXBUcncybF9xVG9GNDJJVklaTktuZEVUVlhySXB6MEJqSnJab2xXMEt0cTBVMnpmSFlieUkxaVFubUViQ0ljN3pBOVFTRUFROGhJd2xtZEhZQ0p1ZkNjNDVKUVZXREE?oc=5",
+        "headline": "Weak U.S. Treasury Auctions Spark Global Selloff; 10-Year Yield Hits 5.118%",
+        "summary": "",
+        "source": "BigGo Finance",
+        "published": "12/29 23:55",
+        "published_ts": 1798556100.0,
+        "tag": "Fed",
+        "first_seen": 1798557336.243289
+      },
       {
         "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSS1NSTMtNmlDcDdJTTh5SmZFaEJfRWxqLW5fWlR2ZGFCUTNhbF91am5ocjkxdnFKcnZ1SUxtalAtS3JidGZXX1JiV3hPZ3lsVFVtMzNVbE5ReWhsbTZKZUk2WmVXcXo2amdkcDJ5c2RyMHFxZUsyNFotOXFkbkJKWkNyTHE3TjJBNlFtMUxXZkFRZWswWi00VHBUVmpRMUxZNlo5OXJvUEZnb2tROF95dGU3aVN4YkFOdFVOdHdiYlh0Wnk3NUVreFg3ay1lSmx2dVE0?oc=5",
         "headline": "Top ten risks and top five investment opportunities for 2027",
@@ -1878,36 +1898,6 @@
         "published_ts": 1798527482.0,
         "tag": "Global",
         "first_seen": 1798528541.128843
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5GM0I2dWtHMnNQMDExdEpZNkpKWXJVb3hsU3ZJcXl2TzhqT0dNUFFtZWRsdUJiSVlpZDM5UXhfYUtfa1daMUlmYkNoNEZ2UzRwTGNkRl9sV3N3N3lsaXRabkZESHVwTlNJdnc3RlpnMnpfZWFJcGc?oc=5",
-        "headline": "Dollar-Yen Little Changed in Upper 162 Range as Rising U.S. Yields and Higher Japanese Bond Yields Pull in Opposite Directions",
-        "summary": "",
-        "source": "BigGo Finance",
-        "published": "12/29 15:55",
-        "published_ts": 1798527300.0,
-        "tag": "JGB",
-        "first_seen": 1798530334.1717124
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNa1lIaVFJNjhvSGNNZlpFTkdhX2FLRkYxbVEzTEJEaVVQVHZkTDREWHFZUlJyckM3RzVtVnRmMXozNzBoUExycmFPemFRS2dVcDVYdTR1blFzOGk5OE1uVnhaWlRmem9vT0MwRmM3VWV4R3MwWk5YY0ZIS3AyZkpaN3huTGxsLVhOTno2dDFraWUxU045bWtRWWR1WFhMc2FhRDVnVU4yMEpxejlNOWplb1owODc4WjRxWkE?oc=5",
-        "headline": "EM Rundown Which emerging markets will capitalize on falling currencies",
-        "summary": "",
-        "source": "Forex.com",
-        "published": "12/29 15:52",
-        "published_ts": 1798527123.0,
-        "tag": "Global",
-        "first_seen": 1798536662.5119863
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ZVzJIRFhfVVJ2MGhmSVVOX1BkYUVISHhPVXRqbnNzc0VwUHl6cjFaWnBmTFFOc25lYUpOSTFaXzhLenBROGNjcEt0X3RmcnhNUTBwR1hzVUk3NFlpMk9SbXktTW43UkFQSHN3NHZRd2xndw?oc=5",
-        "headline": "[도쿄증시-마감] 美 쿠바 공습에도 1%대 상승",
-        "summary": "",
-        "source": "KB Think",
-        "published": "12/29 15:38",
-        "published_ts": 1798526337.0,
-        "tag": "JGB",
-        "first_seen": 1798526737.1446772
       }
     ],
     "watchlist": [
@@ -2715,7 +2705,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-30 00:01:23",
+  "updated_at": "2026-12-30 00:15:59",
   "yields": [
     {
       "label": "3년",
