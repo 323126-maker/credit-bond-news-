@@ -2,6 +2,16 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9SQ1ZjQktiZmZyZjlyQk1HX09hbUJxOXhzMWQ5TnVMSUs2aG5hSDZCRlJuSDJsWHNwS3Jma21yTDZCajVZVnRqdlk5emZNV0FVT2JWTThRWkE1MFhlcWh6QnJhdFlHalBkYlE?oc=5",
+        "headline": "대부업체 3곳 '중복담보대출' 파장… 금융권 빌려준 돈 3287억원",
+        "summary": "",
+        "source": "한국면세뉴스",
+        "published": "12/30 16:23",
+        "published_ts": 1798615431.0,
+        "tag": null,
+        "first_seen": 1798615845.3361833
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE55bWJ0dnVrcEFWMWVKck5yTWNvM2ZCU1JqeHZLSnQ2cXFXUklWVVp2aVNJS2ZKQkZfWXdraXdzZFR4MUdkMzBJSHRKOWFTMGRhZkFsd2c3NVFTMldnYW81YTBJNzBpQ29WdWhV?oc=5",
         "headline": "고금리에 롯데·현대위아 자산 매각, 내년 구조조정 M&A 본격화",
         "summary": "",
@@ -390,16 +400,6 @@
         "published_ts": 1798532400.0,
         "tag": null,
         "first_seen": 1798613135.8671217
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1wYmJkZ09PMWRfV0dXdzJjM1JyWEhFWU5oY3RBRmFLZ3B1dzQ1VG5BWTJHNzRUeDUzekpuMk9pNi1OQzVNXzM2V25sSmRTNjV3VmxNRlpKRWQ0V3dSOUI4M213NV9GOGdLS0Z1SXRUQ2lhT0U?oc=5",
-        "headline": "나이스신평 “PF 부실 상호금융에 집중…저축은행도 매각 후 위험 남아”",
-        "summary": "",
-        "source": "핀포인트뉴스",
-        "published": "12/29 17:06",
-        "published_ts": 1798531598.0,
-        "tag": null,
-        "first_seen": 1798532134.7472675
       }
     ],
     "perpetual": [
@@ -1500,6 +1500,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTGIzTjdKN2tjVVhzVzdCcmowVHdiajRpQWowaWVjQWlNVC1qUUNKSjRycmFnbjdlckZKNi1ORFdnTk1MSmUwOTFGQl9nWE9JWHRRNkZGeV9wRDlOSWh2QUtGamZXcmRhdXdDS2tCcEdJUENqaG1iZ1JxM3JvRHUxcHFHcGM2QVhvYVYzamRFNE93N3pka2Z2Zg?oc=5",
+        "headline": "U.S. 10-Year Treasury Yield Tops 5.1% Intraday as Dollar Strength Persists",
+        "summary": "",
+        "source": "Seoul Economic Daily",
+        "published": "12/30 16:01",
+        "published_ts": 1798614102.0,
+        "tag": "Fed",
+        "first_seen": 1798615845.3361833
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9SUWktXzBiQTJ2MGxmWkVJNnBObDIwOFpJcWptbHVPaU1NYVd6S2xSWjc1VGVTY21SZkpQaVhHbVZKZVNrbmplRU04ekJMeHdxWTEwbzNQM1ZoVzhhdGhkaHRmMWI5TzJGYmJ0c0M5VkpnQQ?oc=5",
         "headline": "[도쿄증시-마감] 올해 마지막 거래일 상승…연간 포인트 상승폭 역대 최대",
         "summary": "",
@@ -1888,16 +1898,6 @@
         "published_ts": 1798588800.0,
         "tag": "Fed",
         "first_seen": 1798611334.6680484
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBQRXZsRE9XUDVmOC1YZU9JQmFXR2d1UUExYWxqSGxlUFQ3bnd5VEFFLU15YXZEV19RNUJtYVdNbi01ZGhheFdPMVI0d2drTzNINmZESXF1TGYtUQ?oc=5",
-        "headline": "[국제금융리포트] 구글 AI 모델 코드 해킹에…알파벳 1.3% 하락",
-        "summary": "",
-        "source": "아주경제",
-        "published": "12/30 08:27",
-        "published_ts": 1798586824.0,
-        "tag": "JGB",
-        "first_seen": 1798588854.5229442
       }
     ],
     "watchlist": [
@@ -2705,7 +2705,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-30 16:16:01",
+  "updated_at": "2026-12-30 16:31:18",
   "yields": [
     {
       "label": "3년",
