@@ -1510,6 +1510,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBQRXZsRE9XUDVmOC1YZU9JQmFXR2d1UUExYWxqSGxlUFQ3bnd5VEFFLU15YXZEV19RNUJtYVdNbi01ZGhheFdPMVI0d2drTzNINmZESXF1TGYtUQ?oc=5",
+        "headline": "[국제금융리포트] 구글 AI 모델 코드 해킹에…알파벳 1.3% 하락",
+        "summary": "",
+        "source": "아주경제",
+        "published": "12/30 08:27",
+        "published_ts": 1798586824.0,
+        "tag": "JGB",
+        "first_seen": 1798588854.5229442
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVnp0Z2NRME9UV2d6VUJVQUFHZjkyc0FFV2dpdnlTUGtydTRTOU1PWEpEZzh0bHdhOGlJakUtYzhjd1IxZ0gzVGg3MnM0M2FaeDcwOWVlVDI0TlhfLUxsWkNGQ0dwRUpVSGxGOVRPZzF1c0xOSzc1bDFlSU5VZWFPd0VpTU5wOVNEdklHaHdDRW9Qdw?oc=5",
         "headline": "Bitcoin Eyes $45K as Yields Push Higher",
         "summary": "",
@@ -1898,19 +1908,19 @@
         "published_ts": 1798549364.0,
         "tag": "Global",
         "first_seen": 1798550135.9200819
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWnhxWHhHcDRQRExPSHV6NnJqdXAyUXRMV0dQaGFZMWJaRHl1YXJCeXVvQjBwcXBjSU1JY3JLdlpmYlYxT0QzUTQwR1ZzMUVXcHM1d2RaemkxWUNMZEN6b1lUNzFNOFNGTHFJS0t1UTlWaFIxNVFCYjd5SkhxaERSTHJ1N0VRS1Bibk9HTXlfdklrZEs1Yi1oTk1aYXZEWVhJS3c?oc=5",
-        "headline": "2027: No Illusions—Key Predictions and Warnings from Investment Gurus",
-        "summary": "",
-        "source": "Oninvest",
-        "published": "12/29 22:01",
-        "published_ts": 1798549286.0,
-        "tag": "Strategist",
-        "first_seen": 1798550135.9200819
       }
     ],
     "watchlist": [
+      {
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONlFQX0NxZnpvS3ljbFRPNVZfWHQwRkFhS1l5dHZZUDRjN2xwUkUyeWJtNmNIbWdETlFXckI4WDFzOTNKX2IzOGx6ZU10OHNSV2IzS0VzUGdjLWpIclhYejZWeXdhZkl0MGtyLWlWMXpNYWJfM2VxMjFHUjQwX1RGRDRYYWlvWm5IX1JUQTJkNA?oc=5",
+        "headline": "신한금융, 경쟁사 전략통 영입…KB 출신에 자본시장 맡긴 이유는 : 네이버 블로그",
+        "summary": "",
+        "source": "Naver Blog",
+        "published": "12/30 08:47",
+        "published_ts": 1798588037.0,
+        "tag": "신한지주",
+        "first_seen": 1798588854.5229442
+      },
       {
         "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBMRk5DUGpDanh3c2NVREFTTXNqX3ktd0U1RFdZY3pISGpUX2lYRXRxRmpuSEp1QWotZXZrZGl4SFI1WHR0LWdMMmVfb05XR0FvVkphQVUwXzBGMXlrTGh4NEx5Y0R3dzU0S2c?oc=5",
         "headline": "증자 재원 활용처는 '예금'…한화에어로, 투자 부담에 차입금 증가 '골머리'",
@@ -2300,16 +2310,6 @@
         "published_ts": 1798264690.0,
         "tag": "삼성카드",
         "first_seen": 1798265737.0833774
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOMkhkN0dKLUY0dmZFVTZrZ3lKNVRPU1hCbUFla1A5OXpiZjk5RVFaV0lOaXd2a3UzbnczaDdwc0RlczhGcGJwOGY0UkdxSFMxNVZmTXJkb3huOTdRZ2ZNOW95OFRzaWtReWtSQUhfeUg0NjR5TEZHM3JPY2ZPXzlDMzhxQVQ?oc=5",
-        "headline": "기업 신용도 양극화…조선·방산·반도체 웃고 석화·이차전지 울상",
-        "summary": "",
-        "source": "글로벌이코노믹",
-        "published": "12/26 12:13",
-        "published_ts": 1798254801.0,
-        "tag": "현대카드",
-        "first_seen": 1798347654.627604
       }
     ],
     "ktb_supply": [
@@ -2715,7 +2715,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-30 08:46:00",
+  "updated_at": "2026-12-30 09:01:30",
   "yields": [
     {
       "label": "3년",
