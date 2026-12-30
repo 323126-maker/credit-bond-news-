@@ -1196,14 +1196,14 @@
         "first_seen": 1798404334.5736551
       },
       {
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE83UkVPLVdzSU1xbXJESEp5TktjSXhtZGI4N1RZUWZOb0hCWm9BUmc1TEc1T1RKdkxrVEpLZkdrNDF2Q1VpckR6U0U4aTVFeFp1MzdLRFRCaGl6ZVhIZDRoVHJENnFzd1VRbUhB0gFvQVVfeXFMTnE2S05DNVBqSDVSS3p5RXNyT19HdUNZbmJlWlJOcFFiMEtSSFBoZnhkOS1nVUNLSGhKVXVieGQ0TEYzNkhyLWQtWUVZNE1vRVRkSTV4XzF4Y2VnWXM0cEJEWWdEaTJ0dGJXRjJuZWhJ?oc=5",
-        "headline": "보험사 기본자본 늘었지만 규모별 격차… 은행·국채시장도 경계",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9aRFNBQzB2YWJRd244d2tOMUlmXzB0NTdnVzFnQ25WLXE2cmF5OEhTX0ZPMk0xdkljTmZoTDFJQUt6T2dOZkNLRjc4QVFuSVE2UllVZ1p3?oc=5",
+        "headline": "‘국민배당’ 군불 때는 與… “미래기금으로 설 전 지급도 가능”",
         "summary": "",
-        "source": "한국보험신문",
-        "published": "12/28 00:00",
-        "published_ts": 1798383600.0,
+        "source": "미주한국일보",
+        "published": "12/28 00:11",
+        "published_ts": 1798384268.0,
         "tag": null,
-        "first_seen": 1798385879.5903678
+        "first_seen": 1798614055.848973
       }
     ],
     "politics": [
@@ -1499,6 +1499,16 @@
       }
     ],
     "global_bond": [
+      {
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9SUWktXzBiQTJ2MGxmWkVJNnBObDIwOFpJcWptbHVPaU1NYVd6S2xSWjc1VGVTY21SZkpQaVhHbVZKZVNrbmplRU04ekJMeHdxWTEwbzNQM1ZoVzhhdGhkaHRmMWI5TzJGYmJ0c0M5VkpnQQ?oc=5",
+        "headline": "[도쿄증시-마감] 올해 마지막 거래일 상승…연간 포인트 상승폭 역대 최대",
+        "summary": "",
+        "source": "KB Think",
+        "published": "12/30 15:54",
+        "published_ts": 1798613685.0,
+        "tag": "JGB",
+        "first_seen": 1798614055.848973
+      },
       {
         "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMVJyOG9OUGZwNFI1b0ZQanczQ29ERTJzVURNZDhQNFU0eS01dmdQbmV2U2lidGtJUk5GUnZRNXJZZ3p4M1VRcTYtTzZSMmd3bnNVZHljRlNMRUpoOHo4Yl9JeFZfTktwbW9mRWZZT2lobWpySEtQQmF2ajloT0xaajdtbF9jOG5oMGlldkNPbFNrWEY1MldDTWo3Rjg4eVNPdUlnTG53?oc=5",
         "headline": "Japan’s Nikkei set for more than 20% annual gain as yen, JGBs tumble",
@@ -1886,16 +1896,6 @@
         "source": "Briefs Finance",
         "published": "12/30 08:22",
         "published_ts": 1798586520.0,
-        "tag": "Strategist",
-        "first_seen": 1798587939.4275527
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBfam5EbUZWZmNZWXJsYWFOWk9UeGRuVlJoM0R0OEd4OVFpZ1BZd1NCbHMyVDAwdDdsQVFteXQwMU96TVp6eE1RNVpoZzhaMHZrTVpqeTlCNVZhd291TklkRVlDM0prQ1V2cFItQjhHWVBXY00?oc=5",
-        "headline": "비트코인, 5만달러 돌파 실패…4만5000달러 추락 경고",
-        "summary": "",
-        "source": "디지털투데이",
-        "published": "12/30 08:17",
-        "published_ts": 1798586262.0,
         "tag": "Strategist",
         "first_seen": 1798587939.4275527
       }
@@ -2705,7 +2705,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-30 15:46:00",
+  "updated_at": "2026-12-30 16:01:22",
   "yields": [
     {
       "label": "3년",
