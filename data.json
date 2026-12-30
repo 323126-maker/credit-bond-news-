@@ -12,6 +12,16 @@
         "first_seen": 1798615845.3361833
       },
       {
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNTlJel9fTHFGa29Fb1czNW9HeERDNDZ4bkxlTU50V1VzSTRxMkdaQ2t2WmlYd1ZwWFF6YWQtd2ZEZHJvYWU2ckwyTi1HUlZYSHc0ZWFHQjZCWkQzYlkyVWp0REN0REZmc2VkMHlCT2FpRnVZVjFNUXd6d2dOMVdyXw?oc=5",
+        "headline": "채무자 바뀐 폰번호, 소액결제로 알아내…서금원, 재기지원 명분에도 적절성 지적",
+        "summary": "",
+        "source": "이데일리",
+        "published": "12/30 14:33",
+        "published_ts": 1798608806.0,
+        "tag": null,
+        "first_seen": 1798616735.452766
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE55bWJ0dnVrcEFWMWVKck5yTWNvM2ZCU1JqeHZLSnQ2cXFXUklWVVp2aVNJS2ZKQkZfWXdraXdzZFR4MUdkMzBJSHRKOWFTMGRhZkFsd2c3NVFTMldnYW81YTBJNzBpQ29WdWhV?oc=5",
         "headline": "고금리에 롯데·현대위아 자산 매각, 내년 구조조정 M&A 본격화",
         "summary": "",
@@ -390,16 +400,6 @@
         "published_ts": 1798534536.0,
         "tag": null,
         "first_seen": 1798535736.1893904
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1NbFVKQnpETTFsT0IxcTZJZVRJUmZ2ekpNQnlHSnNlVFRrelRtX3dBOGVELUVfOE5wZXJtcGFTMXY0THdZMUF4SWhKTUFER0stRlJhTVBjTQ?oc=5",
-        "headline": "K뷰티 브랜드 쏟아질수록 웃는 ODM…덩치 커진 인디는…",
-        "summary": "",
-        "source": "증권플러스",
-        "published": "12/29 17:20",
-        "published_ts": 1798532400.0,
-        "tag": null,
-        "first_seen": 1798613135.8671217
       }
     ],
     "perpetual": [
@@ -1500,6 +1500,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE40blZYNWNFSzdCZW12WEZyUWdwTjNybTMwazFzbFFMR000Rnp5UTM3a01xc0N3dkVqQXdMck9sMjRZU3R1QmxWTjZ4Z2xKcGIzczFHd0h0OXpEZkJsaXdLZzRYUkZ0YlBlRGxZVlpNM0JOVGZ1Ync?oc=5",
+        "headline": "U.S. 10-Year Treasury Yield Breaches 5.1% Intraday as Weak Auctions Rattle Global Bond Markets",
+        "summary": "",
+        "source": "BigGo Finance",
+        "published": "12/30 16:25",
+        "published_ts": 1798615500.0,
+        "tag": "JGB",
+        "first_seen": 1798616735.452766
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTGIzTjdKN2tjVVhzVzdCcmowVHdiajRpQWowaWVjQWlNVC1qUUNKSjRycmFnbjdlckZKNi1ORFdnTk1MSmUwOTFGQl9nWE9JWHRRNkZGeV9wRDlOSWh2QUtGamZXcmRhdXdDS2tCcEdJUENqaG1iZ1JxM3JvRHUxcHFHcGM2QVhvYVYzamRFNE93N3pka2Z2Zg?oc=5",
         "headline": "U.S. 10-Year Treasury Yield Tops 5.1% Intraday as Dollar Strength Persists",
         "summary": "",
@@ -1887,16 +1897,6 @@
         "published": "12/30 09:00",
         "published_ts": 1798588805.0,
         "tag": "JGB",
-        "first_seen": 1798611334.6680484
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbTYySHI0UmExRjlmTEI2X0hHT2hJbzRldk1wTGxHOFBtcThYMEQyQVk2S3VySmlXRzF2bFJVUEVzODhMRjBCX3Rtcm5JRWhoSFNHNTZQYmp6dzVsNUxvbFdubkphS2FtTDk4Y0lXZUZTd04wXzZRQjNOdnYySmhWUjNwQ1JiTUVrT2ZBN2M4bDVpc2hiV0xYN24yNkhGX0E?oc=5",
-        "headline": "Three things that will shape Warsh’s Fed reform agenda in 2027",
-        "summary": "",
-        "source": "American Banker",
-        "published": "12/30 09:00",
-        "published_ts": 1798588800.0,
-        "tag": "Fed",
         "first_seen": 1798611334.6680484
       }
     ],
@@ -2705,14 +2705,13 @@
       }
     ]
   },
-  "updated_at": "2026-12-30 16:31:18",
+  "updated_at": "2026-12-30 16:46:00",
   "yields": [
     {
       "label": "3년",
       "value": 3.511,
-      "chg_bp": 4.1,
+      "chg_bp": 0.0,
       "series": [
-        3.693,
         3.739,
         3.766,
         3.741,
@@ -2731,15 +2730,15 @@
         3.463,
         3.456,
         3.47,
+        3.511,
         3.511
       ]
     },
     {
       "label": "5년",
-      "value": 3.593,
-      "chg_bp": 5.6,
+      "value": 3.566,
+      "chg_bp": -2.7,
       "series": [
-        3.736,
         3.806,
         3.838,
         3.816,
@@ -2758,15 +2757,15 @@
         3.557,
         3.543,
         3.537,
-        3.593
+        3.593,
+        3.566
       ]
     },
     {
       "label": "10년",
-      "value": 3.688,
-      "chg_bp": 6.1,
+      "value": 3.681,
+      "chg_bp": -0.7,
       "series": [
-        3.86,
         3.93,
         3.956,
         3.929,
@@ -2785,15 +2784,15 @@
         3.66,
         3.642,
         3.627,
-        3.688
+        3.688,
+        3.681
       ]
     },
     {
       "label": "20년",
-      "value": 3.95,
-      "chg_bp": 7.4,
+      "value": 3.943,
+      "chg_bp": -0.7,
       "series": [
-        3.946,
         4.048,
         4.108,
         4.057,
@@ -2812,15 +2811,15 @@
         3.875,
         3.87,
         3.876,
-        3.95
+        3.95,
+        3.943
       ]
     },
     {
       "label": "30년",
-      "value": 3.964,
-      "chg_bp": 9.9,
+      "value": 3.935,
+      "chg_bp": -2.9,
       "series": [
-        3.895,
         4.015,
         4.073,
         4.023,
@@ -2839,7 +2838,8 @@
         3.862,
         3.853,
         3.865,
-        3.964
+        3.964,
+        3.935
       ]
     }
   ]
