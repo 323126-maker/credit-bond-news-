@@ -1500,6 +1500,26 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQLTVJTndfNWtWVlQzcDVSaG5MZGZ2bEwwNDc1ak03UnBDZGNldHB4dFhjS3lmVl9oYVNha1cxX1N1M2RFT0N6dUZHMTJQWmtsV3hJYmVaZ2xJVU82OG5NcjNPbmVsT0o3dVMwOXNtRUdHN2J2LV9LS1luQ19wY2hVZWVxZ2c3Zw?oc=5",
+        "headline": "Japan's Stocks Head For A Strong Year As Bonds Fall",
+        "summary": "",
+        "source": "Finimize",
+        "published": "12/30 14:52",
+        "published_ts": 1798609976.0,
+        "tag": "JGB",
+        "first_seen": 1798610455.59118
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5Cc19COE1HZ3hvVUlJdWVwbHFIblNZei1KbWZYNXF2TDJqeFR4UDROQlR6SDQ1aXZlU25WMjdyLXlpQVhYd21ENmxONUtab0JOXzZoZ05LOXM4QWRWMklzcmpFOGNJNE9HRGJ1OTZwWVHSAXRBVV95cUxOekg4ekZOV3dxLWN4MllOdFZzMXJBUG9HcjNNZXNtc0FRQlBOSDI4N3czM2FyT2d6dU56cXVDa25oT28yQVIxN2xPbHYxbXh6b05SNFktTVE3QXNRNTZseElDTmtocS1YZVhlUFJtMGFBWnpTTQ?oc=5",
+        "headline": "日 국채금리 31년 만에 최고 연말 수준 전망…막 내리는 초저금리 시대",
+        "summary": "",
+        "source": "뉴스워커",
+        "published": "12/30 14:33",
+        "published_ts": 1798608831.0,
+        "tag": "JGB",
+        "first_seen": 1798610455.59118
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPM19Tbi1LLUljcV92SnpLd29oXzBlOXIyR3JPNmpZUmpuMkM1OTJwOHU0em9zRk9JbVdKOVoweWc1UGxGcGVaaUs3LXY1dXFDeFJ6QjZVTndDbTd4TUpmLTdLNWx2aFdRS2psQktmYXVjY21jTWhQRURhVlRncE54aHNSZmQ4WjEzelkyMG8xeFZUVmRYeU56T2ZKUjF2LWJqZjRpQk5zbUR0MzBHZ3RhUlU0N2tUWGFpUnA4?oc=5",
         "headline": "Janus Henderson Global Multi-Asset Moderate Managed Account Q3 2026 Commentary",
         "summary": "",
@@ -1638,6 +1658,16 @@
         "published_ts": 1798595914.0,
         "tag": "Global",
         "first_seen": 1798596949.307536
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFA0a0NrM0VkRHRYOEZJV050Y0VCQURQcFktTDJGdWpCalhaZHdsaWV0aXo4MEo1REI2NFNv?oc=5",
+        "headline": "Even as policy challenges mount, the Fed is retreating from transparency",
+        "summary": "",
+        "source": "Howl.Link",
+        "published": "12/30 10:49",
+        "published_ts": 1798595340.0,
+        "tag": "Fed",
+        "first_seen": 1798610455.59118
       },
       {
         "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObFFWaXhESnhwdDhXZF9FdmNJcV96VGZFRDg1eHlpS1F5WHpicWc1RHpXZkE5dU5nYk1lU2ZEdWIwRDEwandES3JLc1UtRjBaMVh1UlJkT3FtQnBkVy1vazBvRVZncHZiYW5jdXJrWUFIQ0piamoyLXJ3eDBQVU9SMnYydC1UNEtxU09PSlM5Q1c?oc=5",
@@ -1868,36 +1898,6 @@
         "published_ts": 1798578600.0,
         "tag": "JGB",
         "first_seen": 1798585256.275681
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1NckRhRGMxMnYzV2hvc1lmTnZZMTFMZjlPWmMtOElfZUk2MThwcXUxTVVrSFlnc0xlcFdSWlBENF8yYUliNW93b09sWi1lRUU?oc=5",
-        "headline": "AI Debt Boom Lifts Default-Insurance Costs as Borrowing Nears 1,250 Trillion Won",
-        "summary": "",
-        "source": "매일경제",
-        "published": "12/30 05:57",
-        "published_ts": 1798577840.0,
-        "tag": "Global",
-        "first_seen": 1798578935.5799825
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYXdLbkdUb3p5d2FmSlMyRmxvN1VhRjZBQnA0V3AzbjEwdVczcUJCNzJuX25GeVhCMDFIaGpRTnhwSEVSWTUxRi1WOVg0eXZOM1RVQ185Z1A4bVZwQ1puV1JXUkdfWGtiUERRbWxaM25pdTljRnltbzY5bmV3SVlrVTBmNkpMZ0FEREhmWnJhclc5Qkh1UDRPY3I2LTlkXzFmTm1TcjJkYjB5aHdtVm9zZ0paWktMUmVQcEpQWjJ4TmxIMzA?oc=5",
-        "headline": "Canadian 10-year bond yield rises as global debt selloff pressures markets",
-        "summary": "",
-        "source": "Investing.com",
-        "published": "12/30 04:52",
-        "published_ts": 1798573977.0,
-        "tag": "Fed",
-        "first_seen": 1798574453.021931
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBSSFlVamRIbDZtN29oNFlQWWY2Y2xMNXRtZmUyc1liYU5XRmVQRzNTX3ZBdHN1V0RjeFRidGh1ZDZGUm5DSkQ4VV9MTDgwM2dpQTAtMjhNZUYwN1lFVGtzdnhSNl9iSk1TZ1dRNmN0Wjl3Zw?oc=5",
-        "headline": "Key questions facing the Federal Reserve in 2027, from inflation to interest rates",
-        "summary": "",
-        "source": "CBS News",
-        "published": "12/30 04:29",
-        "published_ts": 1798572554.0,
-        "tag": "Fed",
-        "first_seen": 1798604134.214716
       }
     ],
     "watchlist": [
@@ -2705,7 +2705,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-30 14:45:58",
+  "updated_at": "2026-12-30 15:01:20",
   "yields": [
     {
       "label": "3년",
