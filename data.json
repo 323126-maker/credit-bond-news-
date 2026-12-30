@@ -2,6 +2,16 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ya3NndFJrREZlYTVtRmkwNXd6dnp5akhuTUxySHRfSlpFd1BFNTYwa2RuMmZQLVBKMW5rUEtlM1pKblhURENXbWVxWkRZR0N0RnJpWTFFRUFldGJyTnUtQjBxck16XzA?oc=5",
+        "headline": "유로존 국채금리 한 달 만의 최고치 근접…인플레이션 충격 속 2026년 마감",
+        "summary": "",
+        "source": "Investing.com 한국어",
+        "published": "12/30 19:12",
+        "published_ts": 1798625520.0,
+        "tag": null,
+        "first_seen": 1798629337.7167196
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFByWTFPX2NOREwwS2pTU2paUkwwSTd0a2tTSzB0UVNRaXBCaDQ0TkFoV05hZU16SGJHVlNQcGM5NWl1UU5QMWFnbUJTUzhXN0JqRXNRaDRXVFdKQlh1bHJUMWNwNnBVUndfdTBhNXZXM2o?oc=5",
         "headline": "[외환-마감] 마지막 MAR 거래…하이닉스 배당 역송금 속에 2.70원↑",
         "summary": "",
@@ -390,16 +400,6 @@
         "published_ts": 1798581540.0,
         "tag": null,
         "first_seen": 1798604134.214716
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBvTjJ5ZkFsS0Zybl9sSlNhdGR1djMyc1Jwa3JadlMtSlhsa1lvcF9EQlpLY1JCa1o4azJtVElFZGs2Rmw4YkdhcHdfRURjNHo4STRqRWgtSXBlWTh0Umlwc01XcG5GVm16bmt5MGZsbzRiUQ?oc=5",
-        "headline": "[뉴욕마켓워치] 고금리 앞에 산타는 무력…달러↑채권·주식↓",
-        "summary": "",
-        "source": "KB Think",
-        "published": "12/30 06:47",
-        "published_ts": 1798580867.0,
-        "tag": null,
-        "first_seen": 1798581653.4024444
       }
     ],
     "perpetual": [
@@ -1520,6 +1520,16 @@
     ],
     "global_bond": [
       {
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5FRmxrcFI4eUZVZldPc0dOQW12UGRNWTMzVjJ2Zl8waDZiUXlvMWtfdGtrQmtJazhZLTdkcGUxWXpud1hiRkVMaGtTdTNlZkgxbVJvb2JDemU4SU83aG5UM01tSnRnWWp4RmFRRzhYU1BMaGpZSmc?oc=5",
+        "headline": "German 2-Year Yield Set for Nearly 100-Basis-Point Jump as 2026 Closes",
+        "summary": "",
+        "source": "BigGo Finance",
+        "published": "12/30 20:05",
+        "published_ts": 1798628700.0,
+        "tag": "Fed",
+        "first_seen": 1798629337.7167196
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5IMVZjTU1fdVdWNnFmZ3RhbGJySUV6RG9sTGFYcDVoZHM3VWlVZVFucEhqYW5FRk0xckJRS1BUS1dXZHFvT3dCb3hJRGxORlh4MXFoRk9jX3htRFZ3akExZ2wwTnZ4YkpvZnBWSkNZNlNreFc5elE?oc=5",
         "headline": "Nikkei Ends 2026 Up 20% as Yen Slides to 40-Year Low, JGB Yields Hit 1995 Highs",
         "summary": "",
@@ -1907,16 +1917,6 @@
         "published": "12/30 10:20",
         "published_ts": 1798593600.0,
         "tag": "Global",
-        "first_seen": 1798594245.416715
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1fNi1ObzZ4V0FLT3AwNnN1cTFLZkdDOHd2aDRqQnZ1RWZnNTJvOXdjR3I1NnpNWnRIREQ4NkJpWFFWUUVabEFoNkNXaGJXWTZNWFZZMmJyTlFMUzN3ZFVLeC1tVzNQZWpXcTB5SQ?oc=5",
-        "headline": "미 연준 내년 1분기 두 차례 금리 인상 가능성 커져…선물시장 확률 60%",
-        "summary": "",
-        "source": "뉴스토피아",
-        "published": "12/30 10:18",
-        "published_ts": 1798593480.0,
-        "tag": "Fed",
         "first_seen": 1798594245.416715
       }
     ],
@@ -2725,7 +2725,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-30 20:01:21",
+  "updated_at": "2026-12-30 20:16:01",
   "yields": [
     {
       "label": "3년",
