@@ -856,6 +856,16 @@
         "first_seen": 1798600558.53747
       },
       {
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1OS1NXajd0SmJ5TXBTd04wcGxrRlRoSkpZWFBQalJQbEd6RWlJUWJxU0dPX24yakdhb29BMTQtQVJIc2VzOGVlSnd5SGo5dnlhdV81WTBvbDZ0RGFLblNnc1UtZnFJLXhvN3BmRA?oc=5",
+        "headline": "내년에 금리 인상 후폭풍 우려…증권사 유동성 관리 ‘시험대’",
+        "summary": "",
+        "source": "굿모닝경제",
+        "published": "12/30 10:18",
+        "published_ts": 1798593528.0,
+        "tag": null,
+        "first_seen": 1798638334.590936
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1RX2pqQlZia2xtNFpYT3BtcnJ6NnY2SnZVX2o0a3J3bE9hbXBMN2kyNzR4RUgtX256UkdyZWZpcUhYbFpscWY2MlRudm45d3VQOXFjanJiNDhYVzUwUU5jejdfQnJrVVpY?oc=5",
         "headline": "\"한은 추가 금리인상 없다고? 채권시장 너무 앞서가\" [오늘의 보고서]",
         "summary": "",
@@ -1194,16 +1204,6 @@
         "published_ts": 1798410026.0,
         "tag": null,
         "first_seen": 1798410643.681011
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4zMTZTSWhsOExGTnhSTE1EZ2d4MENMaWlibkY0YlBUY3NqcUNPT3M1dWJCUlZiM29zUkpWbVRkRlZuUnVWanB5cTR3aFUzZ1g3M3hHSmFVMWl2dXBnQmNVLXZPONIBZ0FVX3lxTE92S2dYVnZOSXQtNlB0cS1LTDJlSGlTUXBCZFlBQjRlaEhQaXhldElyMEc4MW5EYVJ0UTU5X2paLWNXLVJra2NBemNUNU53X0hXUzJmTHdURlpUVVNfQXlkMnF4cVVBT3M?oc=5",
-        "headline": "주담대 금리 7% 턱밑…'내년도 상승 압력' 전망에 영끌족 비상",
-        "summary": "",
-        "source": "ABC뉴스",
-        "published": "12/28 06:04",
-        "published_ts": 1798405440.0,
-        "tag": null,
-        "first_seen": 1798406133.2512276
       }
     ],
     "politics": [
@@ -1519,6 +1519,16 @@
       }
     ],
     "global_bond": [
+      {
+        "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOcC1mUFZvRWE0YkU4QVJhNm9OcGlvWmJPYVFMa1ZsSUZyNlNQQWRhTmFyTExVdEtDUkZTWHQ0U01pWEJLRjMzNDRyQzM4Y1MtYTFlU0o0Sjd6Y0FiYTRjVWxlVU9XdnBPdk05Tk85dTQzY3VwbW9pYkpvVFpNNFB5ZEVEZ2w4ODBCckNHUnIzekI2STJWN0JIbTBlaW84WTlFMEV2N0VOaU1fQ0VMODlLMDVJWTk0cDhPcGd3b3JXWFZnalZWeVhWbWtmSVNVWjd1NlptYV9GVl9mTVFEWUdTNWhmc3Y?oc=5",
+        "headline": "Ray Dalio Debt Crisis Warning Focuses on Why Investors Should Ditch Market Timing and Hedge With Gold",
+        "summary": "",
+        "source": "Crowdfund Insider",
+        "published": "12/30 22:29",
+        "published_ts": 1798637352.0,
+        "tag": "Strategist",
+        "first_seen": 1798638334.590936
+      },
       {
         "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9jcHM4aXo5QXlzWEp2VXZwcy00VkFfeFZqQno3ZTlZZTBQLXgzZjg4V3NHYk03NTRUY3ZWR2tqTEdRMFJ1VVZlallKd1liX1V6WWVoY1JXQ2FqSURSS01NS3lFZ1JSYzBnRjZmSk9ucmkwMjByNlV0aFhJSXQ?oc=5",
         "headline": "A U.S. Debt Crisis Isn’t Coming—It’s Here",
@@ -1907,16 +1917,6 @@
         "published": "12/30 11:09",
         "published_ts": 1798596586.0,
         "tag": "JGB",
-        "first_seen": 1798596949.307536
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9GMl8yR2VzeVluWl9YaE9GZ1g5eUN1QS1tdFcwYUppM3JlYy1GUDBiY1BtOTFnR3FyalpuOEFBSE81YVZyMjMteU9oQTZfdm00WmlQRFFzeGNxc2g2Yk9fLTFkQjJJRk9WWGVpUmlsMERqUFFORHc?oc=5",
-        "headline": "Gold Faces $5 Billion Rebalancing Wave in January as Rate Risks Loom",
-        "summary": "",
-        "source": "finance.biggo.com",
-        "published": "12/30 11:06",
-        "published_ts": 1798596360.0,
-        "tag": "Global",
         "first_seen": 1798596949.307536
       }
     ],
@@ -2725,7 +2725,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-30 22:31:17",
+  "updated_at": "2026-12-30 22:46:00",
   "yields": [
     {
       "label": "3년",
