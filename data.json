@@ -2,6 +2,26 @@
   "categories": {
     "credit_issue": [
       {
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFByWTFPX2NOREwwS2pTU2paUkwwSTd0a2tTSzB0UVNRaXBCaDQ0TkFoV05hZU16SGJHVlNQcGM5NWl1UU5QMWFnbUJTUzhXN0JqRXNRaDRXVFdKQlh1bHJUMWNwNnBVUndfdTBhNXZXM2o?oc=5",
+        "headline": "[외환-마감] 마지막 MAR 거래…하이닉스 배당 역송금 속에 2.70원↑",
+        "summary": "",
+        "source": "연합인포맥스",
+        "published": "12/30 18:43",
+        "published_ts": 1798623794.0,
+        "tag": null,
+        "first_seen": 1798624851.312947
+      },
+      {
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1XQ25mUGJSaGVXc3ZEVE1FZl9zTVFkR0Uzd0ZONnpqczk1a3J0LUktdTZqM1RlWnIwd25iYThVa2k5S1FRYmYyN282SlRmX1NQUGRGRlk0cWFSTXNCOXUtRlZOVElhOXZoMElRc21HY0fSAXRBVV95cUxQQ0pnV3NwTmMxb3RQUDRtTnhmcnMzc1hNeG9lVHJmWEdNRDVzV1NqUHo1bmZ0OWlxWXhvNzlMSHZtTm05UlBrazBPZk52cXhTalgtVUVFd1lub3FJOHh2U1VPZjlJVmxxR0VHRlRUS3ViNDItSA?oc=5",
+        "headline": "IRS 금리 하락…한산한 연말 속 단기 구간 오퍼 우위",
+        "summary": "",
+        "source": "연합인포맥스",
+        "published": "12/30 18:39",
+        "published_ts": 1798623548.0,
+        "tag": null,
+        "first_seen": 1798624851.312947
+      },
+      {
         "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQellYOFhkWkpSRlVJbkZBUWpkcWE2ZGY0TklWaVFMS1g0bllvTWVNelpLTmhCaG4xdzhzeUhDbTlkTFlMLVh1bVdxcFUwemZXZk9jdGxYa0xMNlRaX1RTLU9mSHRrYnhIeHpQRGNLUGxFbkVJSll5RTF6aGYtVldmQw?oc=5",
         "headline": "[마켓인] 조선이 쌓은 순현금 10조…HD현대 4개사, AA 가능성 높아졌다",
         "summary": "",
@@ -380,26 +400,6 @@
         "published_ts": 1798576949.0,
         "tag": null,
         "first_seen": 1798578075.4023962
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA4ejhBQlhUblI3NmRPY2pvTHhOZW5pajR6VmpXaFhDR1pMUEdXQXVvNEstMkVEZGNVQUpYZ0hsODBhaFhVSVRuNTRCSlVCTi1Tc2wxQXNtT2Y3c0k?oc=5",
-        "headline": "“GPU 먼저 팔고 대금은 나중에” 신용등급 강등에도 성장세 이어가는 엔비디아, 외상대금 회수는 변수",
-        "summary": "",
-        "source": "The Economy Korea",
-        "published": "12/29 22:32",
-        "published_ts": 1798551141.0,
-        "tag": null,
-        "first_seen": 1798589740.0290227
-      },
-      {
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9XbktxQ3VvWEVRcDJsc1BlUjhpRVVmX3I2Z00zYnIxMG9PSzFXQjBaeXVJZTEyMEtSMGJUQkV4QlJGRWxfTXA4UV9BZ2R4NUJqUnFBYmVScjZkNVZWMThTUU53ZlBNbV81Si1jNGh5NXg3eE0?oc=5",
-        "headline": "장기채 금리 급등에 성장주 부담…바이오·2차전지 밸류에이션 흔들릴까",
-        "summary": "",
-        "source": "핀포인트뉴스",
-        "published": "12/29 18:49",
-        "published_ts": 1798537763.0,
-        "tag": null,
-        "first_seen": 1798538456.3466594
       }
     ],
     "perpetual": [
@@ -2725,7 +2725,7 @@
       }
     ]
   },
-  "updated_at": "2026-12-30 18:45:59",
+  "updated_at": "2026-12-30 19:01:15",
   "yields": [
     {
       "label": "3년",
